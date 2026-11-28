@@ -14,7 +14,7 @@ const pri={politica:['flavio_emendas_dino_28','stf_vaga_alcolumbre_messias_26','
  mundo:['taiwan_eleicoes_locais_28b','paraguai','espanha_eleicao_domingo_28','israel_netanyahu_rodizio_28b','ucrania_mar_negro_tregua_28b','canarias_cayuco_14_mortos_28b','albania_protesto_independencia_28b','suica_referendo_armas_29n_28b'],
  regioes:['am_stf_queimadas_para_28b','tiete_carreta_cabine_25','rj_18bpm_ocupacao_jacarepagua_28','mg_cleitinho_propag_prazo_28b','mt_sergio_ricardo_papudinha_28b','rj_mprj_reintegracao_policiais_28b','sc_aurora_argentinos_resgate_28b','ma_alcantara_sebit_28b','sp_natal_nunes_enfeites_28b','am_cnj_tjam_buffet_28b','al_jhc_falta_transicao_17_11']};
 for(const k in ord){const top=pri[k].filter(i=>ord[k].includes(i)).concat(ord[k].filter(i=>!pri[k].includes(i)));code+=`ORDER.${k} = _top(ORDER.${k}, ${JSON.stringify(top)});\n`;pri[k]=top;}
-code+="HOME_LEAD = 'trabuco_fazenda_26';\nHOME_ROW = ['taiwan_eleicoes_locais_28b','am_stf_queimadas_para_28b'];\n";
+code+="HOME_LEAD = 'trabuco_fazenda_26';\nHOME_ROW = ['flavio_emendas_dino_28','am_stf_queimadas_para_28b'];\n";
 const cut=(s,n)=>s.length>n?s.slice(0,n-2).replace(/\s+\S*$/,'')+'…':s;
 const g=i=>{const o=novas[i];return [cut(o.t,90),cut(o.sub||'',170),o.fontes[0][0].replace(/\s*\(.*$/,''),o.fontes[0][1],'',i]};
 const pick=[];['politica','economia','mundo','regioes'].forEach(k=>pick.push(...pri[k].filter(i=>i.endsWith('_28b')).slice(0,4).map(g)));
