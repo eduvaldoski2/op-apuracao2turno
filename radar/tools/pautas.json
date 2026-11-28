@@ -17,10 +17,10 @@
     "itaipu_ueno_18",
     "itaipu_diretor_destituido_20"
    ],
-   "verificada": "2026-11-28-15h",
-   "fato_novo": false,
-   "ultimo_fato": "27/11: o ex-ministro Valdovinos se entregou à Justiça paraguaia no começo da tarde.",
-   "proximo": "Interrogatório em 28/11, 10h30; Lula-Alliana em 4/12."
+   "verificada": "2026-11-28-19h",
+   "fato_novo": true,
+   "ultimo_fato": "28/11: o ex-ministro da Economia de Peña foi acusado formalmente de quatro crimes, com pedido de prisão preventiva.",
+   "proximo": "Decisão do juiz sobre a prisão; Lula-Alliana em 4/12."
   },
   {
    "id": "transicao-lula",
@@ -28,6 +28,10 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "mercosul_cupula_lula_28b",
+    "bastidor_trabuco_sim_28b",
+    "esquerda_trabuco_psol_28b",
+    "motta_cargos_esplanada_28b",
     "alckmin_seguranca_28",
     "lula_ajuste_niteroi_28",
     "trabuco_fazenda_26",
@@ -68,10 +72,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-11-28-15h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": true,
-   "ultimo_fato": "28/11: Trabuco aceitou a Fazenda; Camilo Santana (Casa Civil) e Alckmin (Segurança Pública) devem ser anunciados na semana que vem, segundo O Globo e o Diário de Pernambuco.",
-   "proximo": "Anúncios de Camilo e Alckmin antes da viagem ao Mercosul (3 e 4/12)."
+   "ultimo_fato": "28/11: Lula defendeu Trabuco em live e Alckmin aceitou a Segurança Pública, segundo O Globo.",
+   "proximo": "Anúncios de Camilo e Alckmin antes do Mercosul (3 e 4/12)."
   },
   {
    "id": "tse-acoes",
@@ -88,9 +92,9 @@
     "toffoli_contas_campanha_lula_14_11",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
-   "verificada": "2026-11-28-15h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo nas ações até a madrugada de 28/11; prestação de contas segue em análise técnica.",
+   "ultimo_fato": "Sem fato novo confirmado nas ações até a noite de 28/11.",
    "proximo": "Parecer conclusivo sobre as contas da chapa."
   },
   {
@@ -112,10 +116,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-11-28-15h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/11: Fachin prorrogou por 60 dias o inquérito sobre Jaques Wagner (caso Master) e a apuração sobre o financiamento do filme Dark Horse; Dino suspendeu R$ 79 milhões em emendas de Flávio Bolsonaro.",
-   "proximo": "Resposta do Senado às emendas; julgamento virtual até 30/11."
+   "ultimo_fato": "28/11: Flávio chamou de \"malandragem jurídica\" o bloqueio das emendas e acusou Dino de perseguição.",
+   "proximo": "Respostas do Senado e do senador ao STF (cinco dias a partir de 27/11)."
   },
   {
    "id": "congresso-novo",
@@ -123,6 +127,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "motta_cargos_esplanada_28b",
     "camara_protocolo_racismo_escolas_28",
     "stf_vaga_alcolumbre_messias_26",
     "tornozeleira_alerta_agressor_26",
@@ -166,10 +171,10 @@
     "sus_piso_saude_ajuste_23",
     "gilmar_sumula_pautas_bomba_28"
    ],
-   "verificada": "2026-11-28-15h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": true,
-   "ultimo_fato": "28/11: Fachin pautou para 11/12 o início do julgamento da súmula de Gilmar Mendes contra pautas-bomba, no plenário virtual até 18/12.",
-   "proximo": "Julgamento da súmula a partir de 11/12; recesso em 23/12."
+   "ultimo_fato": "28/11: Motta mira Turismo e Esporte na Esplanada; Alcolumbre apresenta o presidente do STJ como opção ao STF.",
+   "proximo": "Encontro Motta-Lula; súmula das pautas-bomba em 11/12."
   },
   {
    "id": "seguranca-publica",
@@ -205,9 +210,9 @@
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-11-28-15h",
-   "fato_novo": false,
-   "ultimo_fato": "28/11: O Globo informa que Alckmin aceitou comandar o Ministério da Segurança Pública; o anúncio oficial deve sair na semana que vem.",
+   "verificada": "2026-11-28-19h",
+   "fato_novo": true,
+   "ultimo_fato": "28/11: Alckmin aceitou comandar o Ministério da Segurança Pública e já articula equipe.",
    "proximo": "Promulgação da PEC e medida provisória que cria a pasta."
   },
   {
@@ -224,10 +229,10 @@
     "escala_6x1_20",
     "hora_extra_divisor_21"
    ],
-   "verificada": "2026-11-28-15h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo localizado desde a fala de Marinho de 26/11.",
-   "proximo": "Início da vigência em 16/12."
+   "ultimo_fato": "Sem fato novo desde a fala de Marinho de 26/11.",
+   "proximo": "Vigência em 16/12."
   },
   {
    "id": "economia-mercado",
@@ -235,6 +240,11 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "tesouro_direto_outubro_28b",
+    "black_friday_vendas_online_28b",
+    "brb_liquidante_master_ressarcimento_28b",
+    "opep_reuniao_cotas_2027_28b",
+    "agenda_semana_pib_30_11_28b",
     "desemprego_outubro_51_28",
     "superavit_outubro_52bi_28",
     "fachin_brb_316mi_28",
@@ -318,10 +328,10 @@
     "diesel_subvencao_25",
     "black_friday_golpes_sinais_22"
    ],
-   "verificada": "2026-11-28-15h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": true,
-   "ultimo_fato": "28/11: Trabuco aceitou a Fazenda; na sexta (27) o dólar caiu 3,97%, para R$ 5,51. A Aneel manteve a bandeira verde em dezembro e o diesel teve subvenção de R$ 2,12 por litro prorrogada por 30 dias.",
-   "proximo": "Anúncios da equipe econômica na semana que vem; nova decisão sobre o diesel em até 30 dias."
+   "ultimo_fato": "28/11: Lula defende Trabuco em live; liquidante do Master contesta pedido de R$ 12,2 bi; Black Friday soma R$ 5,45 bi no comércio eletrônico.",
+   "proximo": "Focus 30/11, PIB 2/12, Copom 8-9/12."
   },
   {
    "id": "eua-meio-mandato",
@@ -344,9 +354,9 @@
     "eua_delta_atlanta_atrasos_22",
     "eua_tarifas_china_ue_subsidios_25"
    ],
-   "verificada": "2026-11-28-11h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": false,
-   "ultimo_fato": "26-27/11: Trump publicou mensagem de Ação de Graças após liminar de 25/11 sobre cidadania; nada novo sobre certificação.",
+   "ultimo_fato": "Sem fato novo desde 26-27/11.",
    "proximo": "Posse do novo Congresso em janeiro."
   },
   {
@@ -355,6 +365,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "ucrania_mar_negro_tregua_28b",
     "zelensky_bbc_trump_putin_28",
     "ucrania_drones_recorde_28",
     "trump_putin_europa_26",
@@ -380,10 +391,10 @@
     "ucrania_navio_russo_libia_23",
     "ucrania_zelensky_prazo_janeiro_25"
    ],
-   "verificada": "2026-11-28-11h",
-   "fato_novo": false,
-   "ultimo_fato": "27-28/11: Moscou diz ter abatido 1.246 drones; Zelensky cobra os EUA; cúpula da UE terminou sem o empréstimo.",
-   "proximo": "Conversas trilaterais em dezembro; cúpula da UE em 17-18/12."
+   "verificada": "2026-11-28-19h",
+   "fato_novo": true,
+   "ultimo_fato": "28/11: Ucrânia propõe trégua no Mar Negro para escoar alimentos e aguarda a Rússia.",
+   "proximo": "Resposta de Moscou; conversas trilaterais em dezembro."
   },
   {
    "id": "israel-governo",
@@ -391,16 +402,17 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "israel_netanyahu_rodizio_28b",
     "knesset_kahana_18",
     "israel",
     "israel_oposicao_acusa_netanyahu_golpe_16_11",
     "israel_coalizao_20",
     "israel_eisenkot_governo_23"
    ],
-   "verificada": "2026-11-28-11h",
-   "fato_novo": false,
-   "ultimo_fato": "27/11: Eisenkot acusa o Likud de protelar a formação do governo.",
-   "proximo": "Fala de Mansour Abbas em 28/11; prazo em 6/12."
+   "verificada": "2026-11-28-19h",
+   "fato_novo": true,
+   "ultimo_fato": "28/11: Netanyahu ofereceu a Eisenkot a primeira vez num governo de rodízio.",
+   "proximo": "Reunião em 29/11; prazo em 6/12."
   },
   {
    "id": "ira-oriente-medio",
@@ -419,72 +431,72 @@
     "houthis_pif_tower_20",
     "ira_cantora_chibatadas_24"
    ],
-   "verificada": "2026-11-28-11h",
+   "verificada": "2026-11-28-19h",
    "fato_novo": false,
-   "ultimo_fato": "27-28/11: EUA anunciam disparo contra o navio Pacific Archer no bloqueio ao Irã; coalizão diz ter interceptado míssil houthi contra Riad.",
-   "proximo": "Reação ao bloqueio; reunião da Opep+ em 29/11."
+   "ultimo_fato": "28/11: Irã promete furar o bloqueio; sem decisão nova confirmada.",
+   "proximo": "Reação ao bloqueio; Opep+ em 29/11."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Chefes de Estado: nenhuma queda, golpe, renúncia ou morte nova; Netanyahu propõe rodízio em Israel."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Paraguai acusa ex-ministro de Peña; Lula vai ao Mercosul sem reunião marcada com Milei."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Trégua no Mar Negro proposta pela Ucrânia; protesto violento na Albânia."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Taiwan: eleições locais; Espanha e Suíça votam em 29/11; 14 mortos nas Canárias."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução.",
-   "feita": "2026-11-28-15h"
+   "achado": "Opep+ reúne-se em 29/11; nada novo em bancos centrais.",
+   "feita": "2026-11-28-19h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Live de Lula sobre Trabuco; Alckmin na Segurança; agenda do Mercosul."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Motta mira pastas; disputa pela vaga no STF com Alcolumbre."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Dino e emendas de Flávio; Fachin e inquéritos do Master e Dark Horse."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Racha na esquerda sobre Trabuco; bastidores de ministérios; sem pesquisa nova lida."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Trabuco, liquidante do Master, Black Friday, Tesouro Direto, agenda do PIB."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "AM x PA no STF; Tietê; Jacarepaguá; Cleitinho; TCE-MT; SC resgate; Alcântara; DF."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-11-28-15h",
-   "achado": "Passada 2 (15h): varredura parcial. Fatos desta edição: Trabuco na Fazenda e dólar; FHC; diesel; súmula de Gilmar; Malvinas; Afeganistão; Mianmar; Tuta (PCC); Pé-de-Meia; Espanha; Black Friday; Carandiru. Varredura completa não concluída nesta execução."
+   "feita": "2026-11-28-19h",
+   "achado": "Pautas P0/P1 pesquisadas; sem novidade: TSE, 6x1 e EUA."
   }
  ]
 }
