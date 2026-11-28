@@ -22,7 +22,7 @@ code+="GIRO = "+JSON.stringify(pick)+".concat(GIRO).slice(0,20);\n";
 // retenção: aposenta o que não tem fato novo há mais de 48 h
 const P=JSON.parse(fs.readFileSync('radar/tools/pautas.json','utf8'));
 const p0=[].concat(...P.pautas.filter(p=>p.aberta&&p.prio==='P0').map(p=>p.materias));
-code+="var _manter="+JSON.stringify(todos.concat(p0))+";\n(function(){var n=0;var d=function(i){var m=String(S[i].hora||'').match(/^(\\d+)\\/(\\d+)/);return m?(+m[2])*100+(+m[1]):0;};Object.keys(ORDER).forEach(function(k){ORDER[k].forEach(function(i){var s=S[i];if(s&&!s.velha&&_manter.indexOf(i)<0&&d(i)<1126&&n<76){n++;s.velha=true;s.velhaMotivo='sem desdobramento novo desde '+(s.hora||'25/11');}});});})();\n";
+code+="var _manter="+JSON.stringify(todos.concat(p0))+";\n(function(){var n=0;var d=function(i){var m=String(S[i].hora||'').match(/^(\\d+)\\/(\\d+)/);return m?(+m[2])*100+(+m[1]):0;};Object.keys(ORDER).forEach(function(k){ORDER[k].forEach(function(i){var s=S[i];if(s&&!s.velha&&_manter.indexOf(i)<0&&d(i)<1126&&n<52){n++;s.velha=true;s.velhaMotivo='sem desdobramento novo desde '+(s.hora||'25/11');}});});})();\n";
 if(fs.existsSync(d+'_extra.txt'))code+=fs.readFileSync(d+'_extra.txt','utf8');
 fs.writeFileSync('radar/_edicao.php',src.replace(/\s*$/,'\n')+code);
 console.log(Object.entries(ord).map(([k,v])=>k+':'+v.length).join(' '));
