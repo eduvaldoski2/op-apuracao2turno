@@ -75,9 +75,9 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-11-29-11h",
+   "verificada": "2026-11-29-15h",
    "fato_novo": true,
-   "ultimo_fato": "29/11: Alckmin aceita comandar o Ministério da Segurança Pública e acumular a Vice-Presidência; Camilo Santana é indicado para a Casa Civil (O Globo, Extra).",
+   "ultimo_fato": "29/11: Fachin diz que não cabe ao STF indicar nomes para a vaga aberta, e que o Senado deve analisar a escolha de Lula, que ainda não enviou novo nome (Folha).",
    "proximo": "Anúncios de Camilo e Alckmin no início da semana, antes da Cúpula do Mercosul (3 e 4/12)."
   },
   {
@@ -481,8 +481,8 @@
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-11-29-07h",
-   "achado": "Camilo, Trabuco e Alckmin; Valdemar no Planalto na terça."
+   "feita": "2026-11-29-15h",
+   "achado": "Camilo Santana na Casa Civil e Alckmin na Segurança, anúncio previsto para a semana, antes da Cúpula do Mercosul (Estadão)."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
@@ -491,8 +491,8 @@
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-11-29-07h",
-   "achado": "PF prende Augusto Lima; Dosimetria em plenário virtual de 4 a 15/12."
+   "feita": "2026-11-29-15h",
+   "achado": "Governo prepara reforma do Judiciário com idade mínima e freio a conflito de interesse (Folha); vaga do STF segue aberta."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -501,13 +501,13 @@
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-11-29-07h",
-   "achado": "Reunião Trabuco-Durigan na terça; BRB; Raízen; POF do IBGE."
+   "feita": "2026-11-29-15h",
+   "achado": "Pacote do CMN e do BC muda o rotativo do cartão a partir de julho de 2027 (Agência Brasil)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-11-29-07h",
-   "achado": "Chuva no Sudeste; resgate de trabalhadores no MA; TJRJ; Fethab; Acre; Santarém; Tocantins; Sul."
+   "feita": "2026-11-29-15h",
+   "achado": "Buscas por Poços de Caldas, Cuiabá e Maranhão não trouxeram fatos de 29/11 confirmados; sem registro novo."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
