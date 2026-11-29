@@ -10,3 +10,13 @@ Nenhuma mudança de regra, corte ou critério de aprovação; o período de test
 - Em dia "ex", passa a ser anulado só o salto próprio do papel; a parte comum a todo o mercado permanece.
 - Valor de mercado antes de 2020: o arquivo da CVM com a composição do capital só existe a partir de 2020, e os indicadores de preço (lucro/preço, patrimônio/preço, EV) ficavam vazios de 2015 a 2019. Passa a ser usado o número de ações implícito no próprio balanço (lucro ÷ lucro por ação), só para o valor de mercado; a nota de saúde não muda. A conferência entre as duas fontes, onde há ambas, sai no registro da execução. A execução em andamento foi interrompida e refeita antes de qualquer resultado.
 - Registro: espera menor pelo FRED (que não responde) e sem o aviso repetido do otimizador. Nenhum efeito nos resultados.
+
+## Abertura do teste final (29/11/2026)
+Registrado antes de calcular qualquer número de 2023 em diante. Código, dados de referência e protocolo sem mudança desde `fee138de`.
+
+Desenvolvimento (2015–2022), 198 versões, PBO 0,17:
+- Escolhida pela regra do protocolo: `arvores|10_8|20|0.03` (excesso de +9,24 pontos ao ano sobre o CDI líquido, queda máxima 21,3%, 393 operações).
+- Ela **já reprova** o critério contra compras ao acaso: nos mesmos dias, ações sorteadas igualam ou superam (p = 0,999); só a escolha das datas se destaca (p = 0,001).
+- `logistica|5_5|40|0.01` cumpriu os sete critérios no desenvolvimento (+6,37 pontos), mas **não** é a escolhida pela regra. Ela não é calculada no teste final; seu período de 2023 em diante continua sem uso.
+
+A regra de seleção não foi alterada depois de ver os resultados.
