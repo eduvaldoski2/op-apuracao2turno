@@ -173,7 +173,7 @@ echo $topo; ?>
 
 <?php $mod = pi_modelo(); $sin = $mod ? pi_json('sinais') : []; $boas = array_values(array_filter($sin['itens'] ?? [], fn($x) => $x['aprovada']));
   $emTeste = $mod && !pi_desempenho((float)pi_get('sim_capital', '8000'))['liberado'];
-  $alertas = pi_alertas($cot, pi_json('noticias')); ?>
+  $alertas = pi_alertas($cot, pi_json('noticias') ?? []); ?>
 <div class="duo meio">
 <section class="cartao destaque"><div class="linha"><h2>Oportunidades<?php if ($boas): ?> <span class="conta"><?= count($boas) ?></span><?php endif; ?></h2><a href="./?aba=oportunidades">Ver detalhes</a></div>
 <?php if (!$mod): ?><p class="sem-dados">Os alertas de oportunidade começam quando a tarefa automática for ligada na hospedagem: é ela que baixa o histórico, testa as regras e calcula os sinais.</p>
