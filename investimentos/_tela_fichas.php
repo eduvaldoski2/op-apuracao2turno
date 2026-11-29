@@ -6,7 +6,7 @@ $passam = array_filter($lista, fn($f) => $f['passa']); $fora = array_filter($lis
 $max = array_sum(PI_PESOS);
 $linha = function (array $f) use ($max): string {
   [$rot, $tom] = PI_STATUS[$f['status']];
-  return '<li><a class="linha-acao" href="' . link_empresa($f['ticker']) . '#nota"><span class="ativo">' . selo_acao($f['ticker'], '', true) . '<span><b>' . e(pi_nome($f['ticker'])) . '</b><small>' . e($f['ticker']) . ', ' . number_format(abs($f['queda252']) * 100, 0, ',', '.') . '% abaixo da máxima</small></span></span><span class="fim"><b>'
+  return '<li><a class="linha-acao" href="' . link_empresa($f['ticker']) . '#nota"><span class="ativo">' . selo_acao($f['ticker'], '', true) . '<span><b>' . e(pi_nome($f['ticker'])) . '</b><small>' . e($f['ticker']) . ', ' . number_format(abs($f['queda252']) * 100, 0, ',', '.') . '% abaixo do maior fechamento</small></span></span><span class="fim"><b>'
     . ($f['faltas'] ? '—' : number_format($f['total'], 0, ',', '.') . ' de ' . $max) . '</b><span class="selo' . ($tom ? " $tom" : '') . '">' . e($rot) . '</span></span></a></li>';
 }; ?>
 <h1 class="titulo-tela">Sinais</h1>

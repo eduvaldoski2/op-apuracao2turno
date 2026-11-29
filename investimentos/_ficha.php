@@ -5,7 +5,7 @@
 // enquanto não houver, ficam sem valor e a nota é mostrada sobre os 65 pontos calculáveis.
 declare(strict_types=1);
 
-const PI_NOTA_VERSAO = 'ficha-1.0';
+const PI_NOTA_VERSAO = 'ficha-1.1';
 const PI_PESOS = ['saude' => 25, 'desconto' => 20, 'catalisadores' => 10, 'dividendos' => 5, 'liquidez' => 5];
 const PI_PESOS_MODELO = ['probabilidade' => 20, 'retorno_risco' => 15];
 const PI_NOMES_PARTE = ['saude' => 'Saúde financeira', 'desconto' => 'Desconto', 'probabilidade' => 'Probabilidade e prazo', 'retorno_risco' => 'Retorno esperado e risco',
@@ -67,14 +67,14 @@ function pi_nota_monta(array $p, ?float $exSetor, ?array $e, ?array $fatos): arr
   $pontos = []; foreach ($partes as $k => $v) $pontos[$k] = round($v * PI_PESOS[$k], 1);
 
   $favor = []; $contra = [];
-  if ($p['queda252'] <= -0.15) $favor[] = 'Está ' . pi_num1($p['queda252'] * 100) . '% abaixo da máxima de um ano.';
+  if ($p['queda252'] <= -0.15) $favor[] = 'Está ' . pi_num1($p['queda252'] * 100) . '% abaixo do maior fechamento em um ano.';
   if ($nota !== null && $nota >= 0.7) $favor[] = 'Saúde financeira forte pelos balanços da CVM.';
   if (($p['dy'] ?? 0) >= 5) $favor[] = 'Pagou ' . pi_num1($p['dy'], 1) . '% do preço em proventos em 12 meses (histórico, não garantido).';
   if ($confirma) $favor[] = 'Parou de cair: subiu nos dois últimos pregões.';
   if ($nota !== null && $nota < PI_SAUDE_MIN) $contra[] = 'Saúde financeira abaixo do mínimo do método.';
   if ($cresc !== null && $cresc < -0.3) $contra[] = 'O lucro caiu ' . pi_num1($cresc * 100) . '% em um ano: a queda do preço pode ter motivo.';
   if ($exSetor !== null && $exSetor <= -0.10) $contra[] = 'Caiu muito mais que o setor em 20 pregões: procure o motivo antes de comprar.';
-  if ($p['queda252'] > -0.05) $contra[] = 'Está perto da máxima de um ano: pouco desconto.';
+  if ($p['queda252'] > -0.05) $contra[] = 'Está perto do maior fechamento em um ano: pouco desconto.';
   if ($fato) $contra[] = 'Há fato relevante de ' . date('d/m', strtotime($fato[0])) . ' para ler' . ($fato[1] !== '' ? ': ' . $fato[1] : '') . '.';
   if (!$confirma) $contra[] = 'Ainda não há sinal de que a queda parou.';
   if (($p['liq'] ?? 0) < PI_LIQUIDEZ) $contra[] = 'Negocia pouco: pode ser difícil vender no preço desejado.';
