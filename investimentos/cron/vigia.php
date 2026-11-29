@@ -31,6 +31,7 @@ if (($primeira && pi_get('tentativa_modelo') !== date('Y-m-d H', $agora)) || ($u
   pi_set('tentativa_modelo', date('Y-m-d H', $agora));
   $n = pi_hist_baixa(pi_simbolos()); $feito[] = "histórico de $n séries";
   if ($n < 20) { $feito[] = 'histórico incompleto: teste e sinais ficam para a próxima tentativa'; pi_fim(implode('; ', $feito)); }
+  if (!pi_cvm_atualiza()) $feito[] = 'fatos relevantes da CVM indisponíveis';
   $mod = pi_modelo(); $cot = pi_cotacoes(pi_tickers());
   $pat = pi_caixa(); foreach (pi_carteira()['posicoes'] as $t => $p) $pat += $p['qtd'] * ($cot[$t]['preco'] ?? $p['custo'] / $p['qtd']);
   if (!$mod || $agora - strtotime($mod['quando']) > 6 * 86400) { $mod = pi_testar($pat > 1000 ? $pat : 8000); $feito[] = $mod ? 'teste das regras refeito' : 'teste das regras falhou (CDI ou histórico)'; }
@@ -46,8 +47,8 @@ if (($primeira && pi_get('tentativa_modelo') !== date('Y-m-d H', $agora)) || ($u
     foreach (array_slice($ops, 0, 3) as $s) {
       $livre = pi_caixa() - (float)pi_sql("SELECT COALESCE(SUM(qtd*preco),0) FROM ordens WHERE tipo='C'")->fetchColumn();
       $qtd = (int)floor(max(0, min($livre, $pat / PI_VAGAS)) / $s['preco']);
-      $atencao = array_filter($s['noticias'], fn($x) => $x['tom'] === 'atenção');
-      $linhas[] = "OPORTUNIDADE {$s['ticker']} ({$s['regra']}): " . ($qtd ? "$qtd ações a até " : 'sem saldo livre para este preço; referência ') . pi_brl($s['preco']) . ', vender a ' . pi_brl($s['alvo']) . ', sair se cair a ' . pi_brl($s['perda']) . ", prazo {$s['prazo']} pregões." . ($atencao ? ' ATENÇÃO: há notícia negativa, leia antes.' : '');
+      $atencao = $s['fato'] || array_filter($s['noticias'], fn($x) => $x['tom'] === 'atenção');
+      $linhas[] = "OPORTUNIDADE {$s['ticker']} ({$s['regra']}): " . ($qtd ? "$qtd ações a até " : 'sem saldo livre para este preço; referência ') . pi_brl($s['preco']) . ', vender a ' . pi_brl($s['alvo']) . ', sair se cair a ' . pi_brl($s['perda']) . ", prazo {$s['prazo']} pregões." . ($atencao ? ' ATENÇÃO: há fato relevante ou notícia negativa, leia antes.' : '');
     }
     if ($linhas) { pi_enviar($ops ? 'Resumo do dia e oportunidades' : 'Resumo do dia', implode("\n", $linhas)); $feito[] = 'resumo enviado'; }
     pi_set('diario', $hoje);

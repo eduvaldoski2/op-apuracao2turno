@@ -109,6 +109,84 @@ function pi_cdi(): array {
   ksort($novo); file_put_contents($arq, json_encode($novo), LOCK_EX); return $novo;
 }
 
+// ---------- fatos relevantes (CVM, dados abertos; atualização semanal) ----------
+function pi_baixa_arquivo(string $url, string $dest): bool {
+  if (isset($GLOBALS['PI_CVM_TESTE'])) { $b = $GLOBALS['PI_CVM_TESTE']($url); return $b !== null && file_put_contents($dest, $b) !== false; }
+  $f = fopen("$dest.tmp", 'w'); $h = curl_init($url);
+  curl_setopt_array($h, [CURLOPT_FILE => $f, CURLOPT_FOLLOWLOCATION => true, CURLOPT_CONNECTTIMEOUT => 10, CURLOPT_TIMEOUT => 90, CURLOPT_USERAGENT => 'Mozilla/5.0']);
+  curl_exec($h); $ok = curl_getinfo($h, CURLINFO_HTTP_CODE) === 200; curl_close($h); fclose($f);
+  if ($ok) return rename("$dest.tmp", $dest); @unlink("$dest.tmp"); return false;
+}
+// percorre os CSVs de um zip da CVM cujos nomes contêm $filtro, entregando cada linha como [coluna => valor]
+function pi_zip_csv(string $zip, string $filtro, callable $cada): void {
+  $z = new ZipArchive(); if ($z->open($zip) !== true) return;
+  for ($i = 0; $i < $z->numFiles; $i++) {
+    $nome = $z->getNameIndex($i); if (!str_contains($nome, $filtro) || !($s = $z->getStream($nome))) continue;
+    $cab = fgetcsv($s, 0, ';', '"', '');
+    while ($cab && ($l = fgetcsv($s, 0, ';', '"', '')) !== false) if (count($l) === count($cab)) $cada(array_combine($cab, $l));
+    fclose($s);
+  }
+  $z->close();
+}
+// monta dados/fatos.json: ['ate' => última entrega, 't' => [ticker => [data => assunto]]]
+function pi_cvm_atualiza(): bool {
+  if (!class_exists('ZipArchive')) return false;
+  $dir = PI_DADOS . '/cvm'; if (!is_dir($dir)) @mkdir($dir, 0700, true);
+  $ano = (int)date('Y');
+  $pega = function (string $tipo, string $prefixo, int $a) use ($dir, $ano): ?string {
+    $arq = "$dir/{$prefixo}_$a.zip";
+    if (!is_file($arq) || ($a >= $ano - 1 && time() - filemtime($arq) > 5 * 86400)) pi_baixa_arquivo("https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/$tipo/DADOS/{$prefixo}_$a.zip", $arq);
+    return is_file($arq) ? $arq : null;
+  };
+  // código de negociação -> CNPJ (formulário cadastral)
+  $cnpj = [];
+  for ($a = 2018; $a <= $ano; $a++) if ($z = $pega('FCA', 'fca_cia_aberta', $a)) pi_zip_csv($z, 'valor_mobiliario', function ($l) use (&$cnpj) {
+    $t = strtoupper(trim((string)($l['Codigo_Negociacao'] ?? ''))); if ($t !== '' && !empty($l['CNPJ_Companhia'])) $cnpj[$t] = $l['CNPJ_Companhia'];
+  });
+  $porCnpj = [];
+  foreach (array_keys(pi_universo()) as $t) {
+    $c = $cnpj[$t] ?? null;
+    if (!$c) foreach ($cnpj as $k => $v) if (substr((string)$k, 0, 4) === substr($t, 0, 4)) { $c = $v; break; }
+    if ($c) $porCnpj[$c][] = $t;
+  }
+  if (count($porCnpj) < 20) return false;
+  $res = []; $ate = '';
+  for ($a = 2013; $a <= $ano; $a++) if ($z = $pega('IPE', 'ipe_cia_aberta', $a)) pi_zip_csv($z, 'ipe_cia_aberta', function ($l) use (&$res, &$ate, $porCnpj) {
+    if (($l['Categoria'] ?? '') !== 'Fato Relevante') return; $d = substr((string)($l['Data_Entrega'] ?? ''), 0, 10); if (strlen($d) !== 10) return;
+    if ($d > $ate) $ate = $d;
+    foreach ($porCnpj[$l['CNPJ_Companhia'] ?? ''] ?? [] as $t) {
+      $x = (string)($l['Assunto'] ?? ''); if (!mb_check_encoding($x, 'UTF-8')) $x = mb_convert_encoding($x, 'UTF-8', 'ISO-8859-1');
+      $res[$t][$d] = mb_substr(trim($x), 0, 140);
+    }
+  });
+  if (!$res) return false;
+  foreach ($porCnpj as $ts) foreach ($ts as $t) $res[$t] ??= [];
+  file_put_contents(PI_DADOS . '/fatos.json', json_encode(['ate' => $ate, 't' => $res], JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE), LOCK_EX);
+  return true;
+}
+// houve fato relevante nos 5 dias corridos até a data do sinal?
+function pi_teve_fato(array $fatos, string $data): ?string {
+  $d = strtotime($data . ' 12:00'); for ($i = 0; $i <= 5; $i++) { $k = date('Y-m-d', $d - $i * 86400); if (isset($fatos[$k])) return $k; } return null;
+}
+
+// ---------- motores de setor ----------
+const PI_MOTOR = ['Petróleo e gás' => 'BZ=F', 'Mineração e siderurgia' => 'TIO=F', 'Papel e químicos' => 'BRL=X', 'Alimentos e agro' => 'BRL=X', 'Indústria' => 'BRL=X'];
+// variação do motor em 5 observações, na data mais recente até cada pregão da bolsa brasileira
+function pi_motor_ret(string $s, array $datas): array {
+  $h = pi_hist($s); if (!$h) return []; $r = []; $j = 0; $n = count($h['d']);
+  foreach ($datas as $d) { while ($j + 1 < $n && $h['d'][$j + 1] <= $d) $j++; if ($j >= 5 && $h['d'][$j] <= $d) $r[$d] = $h['c'][$j] / $h['c'][$j - 5] - 1; }
+  return $r;
+}
+// tudo o que um sinal pode consultar além do preço da própria ação
+function pi_contexto(array $ibov): array {
+  $motores = []; foreach (array_unique(array_values(PI_MOTOR)) as $s) $motores[$s] = pi_motor_ret($s, $ibov['d']);
+  return ['ib' => pi_ibov_ret($ibov), 'motores' => $motores, 'fatos' => pi_json('fatos')];
+}
+function pi_contexto_acao(array $ctx, string $t): array {
+  $setor = pi_universo()[$t][1] ?? '';
+  return ['ib' => $ctx['ib'], 'motor' => $ctx['motores'][PI_MOTOR[$setor] ?? ''] ?? null, 'fatos' => $ctx['fatos']['t'][$t] ?? null];
+}
+
 // ---------- indicadores e entradas ----------
 function pi_indicadores(array $h): array {
   $c = $h['c']; $n = count($c); $x = ['mm200' => [], 'vol' => [], 'rsi2' => [], 'liq' => [], 'max20' => []];
@@ -133,17 +211,23 @@ function pi_entradas(): array {
     'mercado4' => ['Queda junto com o mercado todo', 'mercado', -0.04], 'mercado6' => ['Queda junto com o mercado todo', 'mercado', -0.06],
     'isolada6' => ['Queda isolada da ação', 'isolada', -0.06], 'isolada10' => ['Queda isolada da ação', 'isolada', -0.10],
     'rompe15' => ['Rompimento com volume', 'rompe', 1.5], 'rompe25' => ['Rompimento com volume', 'rompe', 2.5],
+    'motor4' => ['Setor favorecido, ação atrasada', 'motor', 0.04], 'motor7' => ['Setor favorecido, ação atrasada', 'motor', 0.07],
+    'limpa15' => ['Queda sem fato relevante na empresa', 'limpa', 1.5], 'limpa20' => ['Queda sem fato relevante na empresa', 'limpa', 2.0],
   ];
 }
 // força do sinal no dia $i (null = sem sinal). Quanto maior, mais prioritário. Usa só informação até o fechamento de $i.
-function pi_sinal(array $e, array $h, array $x, int $i, array $ib): ?float {
+function pi_sinal(array $e, array $h, array $x, int $i, array $ctx): ?float {
   if ($i < 200 || $x['liq'][$i] < PI_LIQUIDEZ) return null;
-  $c = $h['c']; [, $tipo, $k] = $e; $alta = $c[$i] > $x['mm200'][$i];
+  $c = $h['c']; [, $tipo, $k] = $e; $alta = $c[$i] > $x['mm200'][$i]; $ib = $ctx['ib'];
   switch ($tipo) {
     case 'queda': $v = $x['vol'][$i]; if (!$alta || !$v) return null; $z = ($c[$i] / $c[$i - 3] - 1) / ($v * sqrt(3)); return $z <= -$k ? -$z : null;
     case 'rsi': return $alta && $x['rsi2'][$i] < $k ? 100 - $x['rsi2'][$i] : null;
     case 'mercado': $m = $ib[$h['d'][$i]] ?? null; if ($m === null || $m[1] > $k) return null; $r = $c[$i] / $c[$i - 5] - 1; return $r <= $m[1] ? -$r : null;
     case 'isolada': $m = $ib[$h['d'][$i]] ?? null; if ($m === null) return null; $r = ($c[$i] / $c[$i - 3] - 1) - $m[0]; return $r <= $k ? -$r : null;
+    case 'motor': $v = $ctx['motor'][$h['d'][$i]] ?? null; if ($v === null || $v < $k) return null; $r = $c[$i] / $c[$i - 5] - 1; return $r <= 0 ? $v - $r : null;
+    case 'limpa':   // queda forte em tendência de alta, e a empresa não publicou nada que a explique
+      if ($ctx['fatos'] === null) return null; $v = $x['vol'][$i]; if (!$alta || !$v) return null; $z = ($c[$i] / $c[$i - 3] - 1) / ($v * sqrt(3));
+      return $z <= -$k && !pi_teve_fato($ctx['fatos'], $h['d'][$i]) ? -$z : null;
     case 'rompe': return $alta && $c[$i] > $x['max20'][$i] && $h['v'][$i] > $k * $x['liq'][$i] ? $h['v'][$i] / $x['liq'][$i] : null;
   }
   return null;
@@ -245,14 +329,19 @@ function pi_contra_acaso(array $sinais, array $dados, array $eleg, float $a, flo
 function pi_testar(float $capital = 8000.0): ?array {
   @ini_set('memory_limit', '768M'); @set_time_limit(0);
   $ibov = pi_hist('^BVSP'); $cdi = pi_cdi(); if (!$ibov || !$cdi) return null;
-  $ib = pi_ibov_ret($ibov); $datas = array_values(array_filter($ibov['d'], fn($d) => $d >= '2013-01-01')); if (count($datas) < 500) return null;
+  $ctx = pi_contexto($ibov); $datas = array_values(array_filter($ibov['d'], fn($d) => $d >= '2013-01-01')); if (count($datas) < 500) return null;
   $corte = $datas[(int)(count($datas) * PI_CORTE)];
   $treino = array_values(array_filter($datas, fn($d) => $d < $corte)); $valida = array_values(array_filter($datas, fn($d) => $d >= $corte));
-  $dados = []; $sinais = []; $eleg = [];
+  $dados = []; $sinais = []; $eleg = []; $estudo = ['com' => [], 'sem' => []];
   foreach (array_keys(pi_universo()) as $t) {
     $h = pi_hist($t); if (!$h || count($h['d']) < 260) continue; $x = pi_indicadores($h); $dados[$t] = ['d' => $h['d'], 'o' => $h['o'], 'h' => $h['h'], 'l' => $h['l'], 'c' => $h['c']];
     for ($i = 200; $i < count($h['d']) - 1; $i++) if ($x['liq'][$i] >= PI_LIQUIDEZ) $eleg[$h['d'][$i]][] = "$t|$i";
-    for ($i = 200; $i < count($h['d']) - 1; $i++) foreach (pi_entradas() as $k => $e) { $f = pi_sinal($e, $h, $x, $i, $ib); if ($f !== null) $sinais[$k][] = [$t, $i, $f]; }
+    $ca = pi_contexto_acao($ctx, $t);
+    for ($i = 200; $i < count($h['d']) - 1; $i++) foreach (pi_entradas() as $k => $e) {
+      $f = pi_sinal($e, $h, $x, $i, $ca); if ($f === null) continue; $sinais[$k][] = [$t, $i, $f];
+      // estudo: depois de uma queda forte, a presença de fato relevante muda o que acontece em 5 pregões?
+      if ($k === 'queda15' && $ca['fatos'] !== null && ($o = pi_operacao_teste($dados[$t], $i, 9.0, 0.99, 5))) $estudo[pi_teve_fato($ca['fatos'], $h['d'][$i]) ? 'com' : 'sem'][] = $o[2];
+    }
   }
   if (count($dados) < 20) return null;
   $roda = function (string $k, float $a, float $p, int $pz, string $ini, string $fim) use (&$sinais, &$dados): array {
@@ -286,7 +375,8 @@ function pi_testar(float $capital = 8000.0): ?array {
   // referência: quanto rendeu simplesmente ficar no Ibovespa na validação
   $fx = []; foreach ($ibov['d'] as $i => $d) if ($d >= $corte) $fx[] = $ibov['c'][$i];
   $bolsa = count($fx) > 1 ? (pow(end($fx) / $fx[0], 252 / count($fx)) - 1) * 100 : null;
-  $res = ['ibov' => $bolsa, 'quando' => date('c'), 'acoes' => count($dados), 'de' => $datas[0], 'corte' => $corte, 'ate' => end($datas), 'capital' => $capital,
+  foreach ($estudo as $k => $r) $estudo[$k] = ['n' => count($r), 'media' => $r ? 100 * array_sum($r) / count($r) : 0, 'acerto' => $r ? 100 * count(array_filter($r, fn($v) => $v > 0)) / count($r) : 0];
+  $res = ['estudo_fatos' => $estudo, 'fatos_ate' => $ctx['fatos']['ate'] ?? null, 'ibov' => $bolsa, 'quando' => date('c'), 'acoes' => count($dados), 'de' => $datas[0], 'corte' => $corte, 'ate' => end($datas), 'capital' => $capital,
     'regras' => array_values($melhor), 'curtas' => array_values($curta)];
   file_put_contents(PI_DADOS . '/modelo.json', json_encode($res, JSON_UNESCAPED_UNICODE), LOCK_EX);
   return $res;
@@ -326,13 +416,14 @@ function pi_tom(string $t): string {
 // sinais do último pregão disponível, só das regras testadas
 function pi_sinais_hoje(): array {
   $mod = pi_modelo(); $ibov = pi_hist('^BVSP'); if (!$mod || !$ibov) return ['data' => null, 'itens' => []];
-  $ib = pi_ibov_ret($ibov); $dia = end($ibov['d']); $ent = pi_entradas(); $itens = [];
+  $ctx = pi_contexto($ibov); $dia = end($ibov['d']); $ent = pi_entradas(); $itens = [];
   // regras de cada família, mais as de meta curta (5% em 2 pregões) que tenham sido aprovadas
   $regras = array_merge($mod['regras'], array_values(array_filter($mod['curtas'], fn($r) => $r['aprovada'])));
   foreach (pi_universo() as $t => [$nome, $setor]) {
     $h = pi_hist($t); if (!$h || count($h['d']) < 260 || end($h['d']) !== $dia) continue; $x = pi_indicadores($h); $i = count($h['d']) - 1;
+    $ca = pi_contexto_acao($ctx, $t);
     foreach ($regras as $r) {
-      $f = pi_sinal($ent[$r['entrada']], $h, $x, $i, $ib); if ($f === null) continue;
+      $f = pi_sinal($ent[$r['entrada']], $h, $x, $i, $ca); if ($f === null) continue;
       $itens[] = ['ticker' => $t, 'nome' => $nome, 'setor' => $setor, 'regra' => $r['nome'], 'entrada' => $r['entrada'], 'aprovada' => $r['aprovada'], 'forca' => $f,
         'preco' => $h['ult'], 'alvo' => round($h['ult'] * (1 + $r['alvo']), 2), 'perda' => round($h['ult'] * (1 - $r['perda']), 2), 'prazo' => $r['prazo'],
         'acerto' => $r['validacao']['acerto'], 'media' => $r['validacao']['media'], 'dy' => pi_dy($h), 'dia' => ($h['c'][$i] / $h['c'][$i - 1] - 1) * 100];
@@ -344,6 +435,7 @@ function pi_sinais_hoje(): array {
   $itens = array_slice($itens, 0, 8);
   foreach ($itens as &$s) {
     $s['noticias'] = pi_noticias('"' . $s['nome'] . '" ações');
+    $fx = $ctx['fatos']['t'][$s['ticker']] ?? []; $d = pi_teve_fato($fx, $dia); $s['fato'] = $d ? [$d, $fx[$d]] : null; $s['fatos_ate'] = $ctx['fatos']['ate'] ?? null;
     $s['fatores'] = []; foreach (pi_fatores_setor($s['setor']) as $fx) if (($v = pi_variacao($fx, 5)) !== null) $s['fatores'][PI_NOMES_FATOR[$fx]] = $v;
   }
   unset($s);
