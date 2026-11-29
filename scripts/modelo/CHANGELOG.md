@@ -30,3 +30,12 @@ Teste final, 2023 a 27/11/2026, `arvores|15_8|20|0.03`: +3,11% ao ano contra +10
 - O período de 2023 em diante foi usado para a família de árvores; um novo teste nele não é mais independente. A confirmação de qualquer versão nova tem de vir de dados daqui para a frente.
 - Pendência: congelar os arquivos de entrada (com hash) antes de qualquer nova comparação.
 - O arquivo ABRIR_TESTE foi removido para que novas execuções não recalculem o período final. Os relatórios das duas execuções estão em `relatorios/`.
+
+## 2.0 (29/11/2026) — rodada 2
+Pedido: testar muitas estratégias e refinar; testar sem dinheiro para o aprendizado. `protocolo2.json` foi gravado e enviado antes do programa (commit `d1560370`).
+- Novo: carteira por colocação (`carteira_ranking.py`), 25 critérios (`sinais.py`) e três colocações aprendidas que reaprendem a cada trimestre (`ranking_ml.py`); 1.512 versões (`rodar2.py`).
+- Contra a sorte: Sharpe deflacionado contando as 198 tentativas da rodada 1, probabilidade de sobreajuste, carteiras ao acaso com as mesmas trocas, outras fases de rebalanceamento.
+- 2023 em diante é segunda barreira (elimina, não aprova). Aprovação só com teste sem dinheiro e autorização.
+- Dados congelados na primeira execução (chave fixa no cache) e SHA-256 de cada arquivo no relatório.
+- Testes: casos da carteira nova, vazamento dos critérios e das previsões, e ponta a ponta com dados artificiais (antes feito à mão).
+- A rodada 1 não é mais recalculada.

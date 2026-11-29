@@ -21,7 +21,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: /tmp/dados/bruto
-          key: dados-publicos-${{ github.run_id }}
+          # chave fixa: depois da primeira execução da rodada 2 os arquivos não mudam mais
+          key: dados-r2-congelado-v1
           restore-keys: dados-publicos-
       - name: Rodar a tarefa indicada em scripts/modelo/tarefa.sh
         continue-on-error: true

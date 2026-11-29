@@ -25,7 +25,7 @@ def _alvos(t, nome):
 
 def custo_por_lado(liq):
     c = P["custos"]
-    desliza = np.full(len(liq), c["escorregamento"][-1][1])
+    desliza = np.full(np.shape(liq), c["escorregamento"][-1][1])
     for minimo, taxa in reversed(c["escorregamento"]):
         desliza = np.where(liq >= minimo, taxa, desliza)
     return c["taxas_b3"] + c["corretagem"] + desliza

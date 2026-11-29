@@ -5,6 +5,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 P = json.loads((AQUI / "protocolo.json").read_text(encoding="utf-8"))
+P2 = json.loads((AQUI / "protocolo2.json").read_text(encoding="utf-8"))     # rodada 2
 _t0 = time.time()
 AVISOS = []
 
