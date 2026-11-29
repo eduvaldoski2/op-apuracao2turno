@@ -247,6 +247,8 @@ def contas_bpa(alvo, sel):
         c, d = l["CD_CONTA"], norm(l["DS_CONTA"])
         if c == "1":
             alvo["ativo"] = valor(l)
+        elif c == "1.01":
+            alvo["ativo_circ"] = valor(l)
         elif c in ("1.01.01", "1.01.02") and (d.startswith("caixa") or d.startswith("aplicacoes financeiras")):
             alvo["caixa"] = (alvo.get("caixa") or 0) + (valor(l) or 0)
 
@@ -262,6 +264,8 @@ def contas_bpp(alvo, sel):
         alvo["minoritarios"] = valor(minor[0]) if minor else 0.0
     for l in sel:
         c, d = l["CD_CONTA"], norm(l["DS_CONTA"])
+        if c == "2.01":
+            alvo["passivo_circ"] = valor(l)
         if c in ("2.01.04", "2.02.01") and d.startswith("emprestimos e financiamentos"):
             alvo["divida"] = (alvo.get("divida") or 0) + (valor(l) or 0)
     if not alvo.get("divida"):
@@ -330,6 +334,89 @@ def numero_acoes(ultimo, flux):
             break
     return {"pelo_lpa": implicitas, "total": round(total * fator), "on": round(on * fator), "pn": round(pn * fator),
             "tesouro": round(tes * fator), "ajuste_escala": fator}
+
+
+# ---------------------------------------------------------------- saúde financeira
+# Mesma conta do estudo (scripts/modelo/empresas.py): metade são testes de melhora em um ano (no espírito do
+# F-Score de Piotroski), metade são níveis mínimos. Vai de 0 a 1. O teste test_saude confere que as duas batem.
+FINANCEIRAS = ("banco", "segur", "intermedia", "previd", "securitiza", "credito")
+
+
+def eh_financeira(setor_cvm):
+    s = norm(setor_cvm).replace("emp. adm. part. - ", "").replace("emp. adm. part.-", "").strip()
+    return any(x in s for x in FINANCEIRAS)
+
+
+def _razao(a, b, teto=None):
+    if a is None or b is None or not b:
+        return None
+    x = a / b
+    return max(-teto, min(teto, x)) if teto else x
+
+
+def _teste(x, y=0.0, maior=True):
+    if x is None or y is None:
+        return None
+    return x > y if maior else x < y
+
+
+def _resumo_periodo(ref, meus, dfps):
+    p = meus[ref]
+    atual = p["atual"]
+    if p["tipo"] == "DFP":
+        ttm = {k: atual.get(k) for k in FLUXOS}
+    else:
+        ini = atual.get("inicio") or ""
+        antes = [r for r in dfps if ini and r < ini and (data(ini) - data(r)).days <= 45]
+        ttm = {k: soma(dfps[max(antes)]["atual"], atual, p["ant"], k) for k in FLUXOS} if antes else {}
+    acoes = numero_acoes(p, [atual])
+    em_circ = acoes["total"] - acoes["tesouro"] if acoes else None
+    return {**{k: atual.get(k) for k in ("ativo", "pl", "minoritarios", "divida", "caixa", "ativo_circ", "passivo_circ")},
+            **{k: ttm.get(k) for k in FLUXOS}, "acoes": em_circ if em_circ and em_circ > 0 else None}
+
+
+def saude(meus, ref, financeira):
+    """(nota de 0 a 1, {nome do teste: passou ou não}) do período ref; nota None quando faltam números."""
+    dfps = {r: p for r, p in meus.items() if p["tipo"] == "DFP"}
+    a = _resumo_periodo(ref, meus, dfps)
+    antes = f"{data(ref).year - 1}-{data(ref).month:02d}"
+    ant = next((_resumo_periodo(r, meus, dfps) for r in sorted(meus) if r[:7] == antes), {})
+    lucro = a["lucro_ctrl"] if a["lucro_ctrl"] is not None else a["lucro"]
+    lucro_a = ant.get("lucro_ctrl") if ant.get("lucro_ctrl") is not None else ant.get("lucro")
+    pl = a["pl"] - (a["minoritarios"] or 0) if a["pl"] is not None else None
+    pl_a = ant["pl"] - (ant.get("minoritarios") or 0) if ant.get("pl") is not None else None
+    divida, caixa = a["divida"] or 0, a["caixa"] or 0
+    ebitda = a["ebit"] + a["da"] if a["ebit"] is not None and a["da"] is not None else a["ebit"]
+    roa, roa_a = _razao(lucro, a["ativo"]), _razao(lucro_a, ant.get("ativo"))
+    roe = _razao(lucro, pl if pl and pl > 0 else None, 2)
+    roe_a = _razao(lucro_a, pl_a if pl_a and pl_a > 0 else None, 2)
+    cap, cap_a = _razao(pl, a["ativo"]), _razao(pl_a, ant.get("ativo"))
+    novas = _teste(_razao(a["acoes"], ant.get("acoes")), 1.02, maior=False)
+    fco = a["fco"]
+    if financeira:   # bancos e seguradoras: caixa operacional e dívida não têm o mesmo sentido
+        melhora = {"dá lucro": _teste(lucro), "rentabilidade melhorou": _teste(roe, roe_a), "lucro cresceu": _teste(lucro, lucro_a),
+                   "capital próprio reforçado": _teste(cap, cap_a), "sem emissão relevante de ações": novas,
+                   "retorno sobre o ativo melhorou": _teste(roa, roa_a)}
+        niveis = {"lucro positivo": _teste(lucro), "rentabilidade acima de 10%": _teste(roe, 0.10),
+                  "capital acima de 6% do ativo": _teste(cap, 0.06), "patrimônio positivo": _teste(pl)}
+    else:
+        liq, liq_a = _razao(a["ativo_circ"], a["passivo_circ"]), _razao(ant.get("ativo_circ"), ant.get("passivo_circ"))
+        alav, alav_a = _razao(divida, a["ativo"]), _razao(ant.get("divida") or 0, ant.get("ativo"))
+        mb, mb_a = _razao(a["bruto"], a["receita"]), _razao(ant.get("bruto"), ant.get("receita"))
+        giro, giro_a = _razao(a["receita"], a["ativo"]), _razao(ant.get("receita"), ant.get("ativo"))
+        melhora = {"dá lucro": _teste(roa), "caixa operacional positivo": _teste(fco), "retorno sobre o ativo melhorou": _teste(roa, roa_a),
+                   "caixa acompanha o lucro": _teste(fco, lucro) if fco is not None else None,
+                   "dívida em relação ao ativo caiu": _teste(alav, alav_a, maior=False), "folga de curto prazo melhorou": _teste(liq, liq_a),
+                   "sem emissão relevante de ações": novas, "margem bruta melhorou": _teste(mb, mb_a), "ativo gerando mais receita": _teste(giro, giro_a)}
+        niveis = {"lucro positivo": _teste(lucro), "rentabilidade acima de 8%": _teste(roe, 0.08),
+                  "dívida líquida abaixo de 3,5 anos de caixa": _teste(_razao(divida - caixa, ebitda if ebitda and ebitda > 0 else None), 3.5, maior=False),
+                  "caixa operacional positivo": _teste(fco), "patrimônio positivo": _teste(pl)}
+    pv = [x for x in melhora.values() if x is not None]
+    nv = [x for x in niveis.values() if x is not None]
+    nota = 0.5 * sum(pv) / len(pv) + 0.5 * sum(nv) / len(nv) if len(nv) >= 3 and len(pv) >= 4 else None
+    lc = None if lucro is None or not lucro_a else max(-3.0, min(3.0, (lucro - lucro_a) / abs(lucro_a)))
+    return {"nota": None if nota is None else round(nota, 4), "melhora": melhora, "niveis": niveis,
+            "cresc_lucro": None if lc is None else round(lc, 4), "patrimonio": pl, "financeira": financeira}
 
 
 def monta(cnpj, periodos):
@@ -424,10 +511,13 @@ def main():
             log(f"sem balanço recente: {t}")
             continue
         g = geral.get(cnpj, {})
+        meus = {ref: p for (c, ref), p in periodos.items() if c == cnpj}
+        m["saude"] = saude(meus, m["ref"], eh_financeira(g.get("setor_cvm")))
         m.update({"cnpj": cnpj, "razao": g.get("razao"), "setor_cvm": g.get("setor_cvm"),
                   "atividade": (g.get("atividade") or "")[:600] or None, "site": g.get("site")})
         empresas[t] = m
     log(f"empresas com fundamentos: {len(empresas)}")
+    log("sem nota de saúde: " + (" ".join(t for t, e in empresas.items() if e["saude"]["nota"] is None) or "-"))
     log("sem 12 meses de receita: " + (" ".join(t for t, e in empresas.items() if e["ttm"].get("receita") is None) or "-"))
     log("12 meses de receita muito fora do último ano: " + (" ".join(
         f"{t}:{e['ttm']['receita'] / e['anos'][-1]['receita']:.2f}" for t, e in empresas.items()

@@ -90,13 +90,32 @@ def _div(a, b, teto=None):
     return float(np.clip(x, -teto, teto)) if teto else x
 
 
+def acoes_pelo_lpa(lucro, lpa, anterior=None):
+    """Número de ações implícito no balanço: lucro dividido pelo lucro por ação publicado.
+
+    A CVM só publica o arquivo de composição do capital a partir de 2020; antes disso esta é a fonte oficial
+    disponível. É a média ponderada do período. anterior (já conhecido) serve para corrigir erro de escala de 1.000."""
+    if lucro is None or not lpa or abs(lpa) < 0.01 or lucro / lpa <= 0:
+        return None
+    n = lucro / lpa
+    if anterior:
+        if 300 < n / anterior < 3000:
+            n /= 1000.0
+        elif 1 / 3000 < n / anterior < 1 / 300:
+            n *= 1000.0
+    return n if 1e7 <= n <= 5e10 else None
+
+
 def tabela(todos, setor):
     """Uma linha por (empresa, período), com os 12 meses acumulados e os indicadores de qualidade."""
     por_empresa = {}
     for (cnpj, ref), p in todos.items():
         por_empresa.setdefault(cnpj, {})[ref] = p
     linhas = []
+    conferencia = []   # ações pelo lucro por ação ÷ composição do capital, onde há as duas
+    sem_capital = [0, 0]
     for cnpj, meus in por_empresa.items():
+        ultima = None
         dfps = {r: p for r, p in meus.items() if p["tipo"] == "DFP"}
         base = {}
         for ref in sorted(meus):
@@ -110,8 +129,18 @@ def tabela(todos, setor):
                 ttm = {k: fc.soma(dfps[max(antes)]["atual"], atual, p["ant"], k) for k in fc.FLUXOS} if antes else {}
             acoes = fc.numero_acoes(p, [atual])
             em_circ = (acoes["total"] - acoes["tesouro"]) if acoes else None
-            base[ref] = {**{k: atual.get(k) for k in ("ativo", "pl", "minoritarios", "divida", "caixa", "ativo_circ", "passivo_circ")},
-                         **{k: ttm.get(k) for k in fc.FLUXOS}, "acoes": em_circ if em_circ and em_circ > 0 else None}
+            em_circ = em_circ if em_circ and em_circ > 0 else None
+            lucro_p = atual.get("lucro_ctrl") if atual.get("lucro_ctrl") is not None else atual.get("lucro")
+            implicitas = acoes_pelo_lpa(lucro_p, atual.get("lpa_on"), em_circ or ultima)
+            if em_circ and implicitas:
+                conferencia.append(implicitas / em_circ)
+            if not em_circ:
+                sem_capital[0] += 1
+                sem_capital[1] += bool(implicitas)
+            ultima = em_circ or implicitas or ultima
+            # "acoes" (só composição do capital) entra na nota de saúde; "acoes_mercado" só no valor de mercado
+            base[ref] = {"acoes_mercado": em_circ or implicitas, **{k: atual.get(k) for k in ("ativo", "pl", "minoritarios", "divida", "caixa", "ativo_circ", "passivo_circ")},
+                         **{k: ttm.get(k) for k in fc.FLUXOS}, "acoes": em_circ}
         financeira = any(x in setor.get(cnpj, "") for x in FINANCEIRAS)
         for ref, a in base.items():
             d = fc.data(ref)
@@ -162,7 +191,12 @@ def tabela(todos, setor):
                 "cresc_lucro": _div((np.nan if lucro is None else lucro) - (np.nan if lucro_a is None else lucro_a), abs(lucro_a) if lucro_a else None, 3),
                 "v_lucro": np.nan if lucro is None else lucro, "v_pl": np.nan if pl is None else pl,
                 "v_ebit": np.nan if a["ebit"] is None or financeira else a["ebit"],
-                "v_divliq": np.nan if financeira else divida - caixa, "v_acoes": a["acoes"] or np.nan})
+                "v_divliq": np.nan if financeira else divida - caixa, "v_acoes": a["acoes_mercado"] or np.nan})
+    if conferencia:
+        r = np.array(conferencia)
+        log(f"ações pelo lucro por ação ÷ composição do capital: {len(r)} balanços; mediana {np.median(r):.3f}; "
+            f"diferença de até 15% em {100 * np.mean(np.abs(r - 1) <= 0.15):.1f}%")
+    log(f"balanços sem composição do capital: {sem_capital[0]}; preenchidos pelo lucro por ação: {sem_capital[1]}")
     t = pd.DataFrame(linhas).dropna(subset=["entrega"]).sort_values(["cnpj", "entrega", "ref"])
     # uma reapresentação tardia de período antigo não pode substituir um período mais novo já conhecido
     t = t[t.ref >= t.groupby("cnpj").ref.cummax()]

@@ -134,7 +134,7 @@ class Fontes:
 
     def fred(self, nome):
         url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={FRED[nome]}&cosd=2009-01-01"
-        arq = self.baixa(url, f"fred_{nome}.csv", 1, tentativas=2, espera=45)
+        arq = self.baixa(url, f"fred_{nome}.csv", 1, tentativas=1, espera=30)
         if arq:
             d = pd.read_csv(arq)
             s = pd.Series(pd.to_numeric(d.iloc[:, 1], errors="coerce").values, index=pd.to_datetime(d.iloc[:, 0]))

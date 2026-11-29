@@ -10,6 +10,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import b3  # noqa: E402
 import carteira  # noqa: E402
+import empresas  # noqa: E402
 import rotulos  # noqa: E402
 from comum import P  # noqa: E402
 
@@ -149,6 +150,16 @@ def test_reserva_risco_e_limite_por_empresa():
     assert r["operacoes"] == 4
     assert max(r["exposicao"], 0) <= 1 - c["reserva_min"] + 0.01
     assert r["excesso_anual"] < 0          # preço parado: só custos
+
+
+def test_acoes_pelo_lucro_por_acao():
+    f = empresas.acoes_pelo_lpa
+    assert f(500e6, 2.0) == 250e6
+    assert f(-500e6, -2.0) == 250e6                      # prejuízo
+    assert f(500e6, -2.0) is None and f(500e6, 0.0) is None and f(None, 2.0) is None
+    assert f(500e6, 0.002, anterior=250e6) is None       # lucro por ação pequeno demais para confiar
+    assert f(500e6, 2000.0, anterior=250e6) == 250e6     # lucro por mil ações
+    assert f(500e6, 1000.0) is None                      # sem referência, escala absurda é descartada
 
 
 if __name__ == "__main__":

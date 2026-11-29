@@ -1,4 +1,6 @@
 """Regras, modelos estatísticos (andando no tempo) e a pontuação de 0 a 100."""
+import warnings
+
 import numpy as np
 import pandas as pd
 from sklearn.impute import SimpleImputer
@@ -10,6 +12,9 @@ from sklearn.preprocessing import FunctionTransformer, StandardScaler
 from comum import P
 from rotulos import ABERTA, ALVO, PERDA, PRAZO
 from variaveis import TODAS
+
+
+warnings.filterwarnings("ignore", message="Unknown solver options")   # aviso inofensivo entre versões, poluía o registro
 
 
 def _novo(nome):

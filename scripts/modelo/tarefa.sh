@@ -7,6 +7,7 @@ pip install --quiet -r "$aqui/requirements.txt" pytest
 python3 -u "$aqui/tests/test_casos.py"
 python3 -u "$aqui/tests/sintetico.py" /tmp/sint 0.025
 python3 -u "$aqui/tests/vazamento.py" /tmp/sint
+python3 -u "$aqui/tests/test_saude.py" /tmp/sint
 opcoes=()
 # o período final só é calculado quando este arquivo existe no repositório
 if [ -f "$aqui/ABRIR_TESTE" ]; then opcoes+=(--abre-teste); fi

@@ -18,6 +18,7 @@ Parâmetros, experimentos e critérios de aprovação estão em `protocolo.json`
 - **Universo**: mediana de 60 pregões de volume de pelo menos R$ 5 milhões, um ano de histórico, lote padrão, uma classe por empresa.
 - **Entrada** na abertura do pregão seguinte, só se abrir até 2% acima do fechamento do sinal. Sem venda no dia da compra. Alvo e limite no mesmo dia contam como limite. Abertura além de um deles sai no preço de abertura.
 - **Treino**: para o ano Y, aprende com resultados terminados antes de Y-1, calibra as probabilidades em Y-1 e prevê Y.
+- **Número de ações** (para o valor de mercado): composição do capital da CVM (2020 em diante); antes, lucro ÷ lucro por ação do mesmo balanço (média ponderada do período; pode diferir em até cerca de 10% quando as preferenciais recebem mais).
 - **Reapresentação de balanço**: o arquivo aberto traz a versão mais recente; ela só passa a valer na data em que foi entregue.
 - **Carteira**: no máximo 6 posições, 20% por empresa, 40% por setor, 25% de reserva, risco de 1% por operação, custos por liquidez, imposto de 15% quando as vendas do mês passam de R$ 20 mil.
 - **Contra a sorte**: 1.000 sorteios de compras ao acaso; intervalo por blocos de meses; probabilidade de sobreajuste da seleção (Bailey e outros).

@@ -146,6 +146,8 @@ def _cvm(bruto, n_papeis, ano_ini, rng):
                                        base("3.03", "Resultado Bruto", 300_000 * f * rng.uniform(0.8, 1.2)),
                                        base("3.05", "Resultado Antes do Resultado Financeiro e dos Tributos", 150_000 * f),
                                        base("3.11", "Lucro/Prejuízo Consolidado do Período", 90_000 * f * rng.uniform(0.5, 1.5))]
+                        lucro = float(dem["DRE"][-1][-1]) * 1000      # reais; o lucro por ação vem sem a escala "MIL"
+                        dem["DRE"].append((c, ref, 1, "UNIDADE", ordem, f"{a}-01-01", f"{a}{ref[4:]}", "3.99.01.01", "ON", f"{lucro / 1e8:.6f}"))
                         dem["DFC_MI"].append(base("6.01", "Caixa Líquido Atividades Operacionais", 120_000 * f * rng.uniform(0.5, 1.5)))
                         dem["BPA"] += [base("1", "Ativo Total", 2_000_000), base("1.01", "Ativo Circulante", 700_000 * rng.uniform(0.8, 1.2)),
                                        base("1.01.01", "Caixa e Equivalentes de Caixa", 200_000)]
@@ -157,6 +159,8 @@ def _cvm(bruto, n_papeis, ano_ini, rng):
                         "CNPJ_CIA", "DT_REFER", "VERSAO", "QT_ACAO_ORDIN_CAP_INTEGR", "QT_ACAO_PREF_CAP_INTEGR", "QT_ACAO_TOTAL_CAP_INTEGR", "QT_ACAO_TOTAL_TESOURO"])}
             for d, ls in dem.items():
                 arqs[f"{pref}_{d}_con_{ano}.csv"] = pd.DataFrame(ls, columns=cols)
+            if ano < 2020:      # como na CVM: a composição do capital só existe a partir de 2020
+                del arqs[f"{pref}_composicao_capital_{ano}.csv"]
             _zip(bruto / f"{pref}_{ano}.zip", arqs)
 
 
