@@ -56,7 +56,7 @@
   aplicarPeriodos(document);
 
   // ---------- carteira se atualiza sozinha durante o pregão ----------
-  if (document.body.dataset.aba === 'inicio') {
+  if (['inicio', 'carteira'].includes(document.body.dataset.aba)) {
     let ultima = Date.now();
     const atualizar = async () => {
       const d = new Date(), hora = Number(new Intl.DateTimeFormat('pt-BR', { hour: 'numeric', hour12: false, timeZone: 'America/Sao_Paulo' }).format(d).replace(/\D/g, ''));

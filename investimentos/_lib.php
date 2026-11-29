@@ -329,6 +329,48 @@ function pi_avaliar(array $cot): array {
   }
   return $novos;
 }
+// o que pede atenção agora, para o Início. Cada item: tom (bom|ruim|aviso|info), ticker, titulo, texto, aba
+function pi_alertas(array $cot, array $noticias = []): array {
+  $a = []; $add = function (string $tom, ?string $t, string $titulo, string $texto, string $aba = 'carteira') use (&$a) { $a[] = ['tom' => $tom, 'ticker' => $t, 'titulo' => $titulo, 'texto' => $texto, 'aba' => $aba]; };
+  $cart = pi_carteira(); $pos = $cart['posicoes']; $hoje = date('Y-m-d', pi_agora()); $mov = (float)pi_get('mov1', '3');
+  $regras = []; foreach (pi_sql('SELECT * FROM regras') as $r) $regras[$r['ticker']] = $r;
+  $ordens = pi_sql('SELECT * FROM ordens')->fetchAll();
+  // 1) o plano de venda ou de compra foi alcançado
+  foreach ($regras as $t => $r) {
+    $p = $cot[$t]['preco'] ?? null; if (!$p) continue;
+    if (isset($pos[$t])) {
+      if (!empty($r['limite']) && $p <= $r['limite']) $add('ruim', $t, "$t caiu ao limite de saída", 'Agora ' . pi_brl($p) . ', limite ' . pi_brl((float)$r['limite']));
+      elseif (!empty($r['alvo']) && $p >= $r['alvo']) $add('bom', $t, "$t chegou ao alvo de venda", 'Agora ' . pi_brl($p) . ', alvo ' . pi_brl((float)$r['alvo']));
+      if (!empty($r['prazo']) && $hoje >= $r['prazo']) $add('aviso', $t, "$t: prazo vencido", 'O plano era vender até ' . date('d/m', strtotime($r['prazo'])));
+    }
+    if (!empty($r['compra']) && $p <= $r['compra']) $add('bom', $t, "$t no seu preço de compra", 'Agora ' . pi_brl($p) . ', você queria até ' . pi_brl((float)$r['compra']));
+  }
+  // 2) ordens confirmadas há pouco e dinheiro
+  foreach (pi_sql('SELECT * FROM ops WHERE auto IS NOT NULL AND auto >= ? ORDER BY auto DESC', [pi_agora() - 3 * 86400]) as $o)
+    $add('info', $o['ticker'], ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . " de {$o['qtd']} {$o['ticker']} executada", 'A ' . pi_brl((float)$o['preco']) . ' em ' . date('d/m H:i', (int)$o['auto']) . ($o['exato'] ? '. O preço só encostou: confira' : ''));
+  if (pi_caixa() < 0) $add('ruim', null, 'Saldo negativo no painel', 'Faltam ' . pi_brl(-pi_caixa()) . '. Confira o aporte antes da liquidação', 'registrar');
+  // 3) movimento forte no dia, no que você tem ou quer comprar
+  $meus = array_unique(array_merge(array_keys($pos), array_column($ordens, 'ticker')));
+  foreach ($meus as $t) { $d = $cot[$t]['dia'] ?? null; if ($mov > 0 && $d !== null && abs($d) >= $mov) $add($d > 0 ? 'bom' : 'ruim', $t, "$t " . ($d > 0 ? 'sobe ' : 'cai ') . number_format(abs($d), 1, ',', '.') . '% no dia', 'Agora ' . pi_brl($cot[$t]['preco'])); }
+  // 4) ordens a até 2% de executar, da mais perto para a mais longe
+  $perto = [];
+  foreach ($ordens as $o) {
+    $p = $cot[$o['ticker']]['preco'] ?? null; if (!$p) continue;
+    $falta = ($o['tipo'] === 'C' ? $p - $o['preco'] : $o['preco'] - $p) / $p * 100;
+    if ($falta <= 2) $perto[] = [$falta, $o, $p];
+  }
+  usort($perto, fn($x, $y) => $x[0] <=> $y[0]);
+  foreach (array_slice($perto, 0, 3) as [$falta, $o, $p]) $add('info', $o['ticker'], "Ordem de {$o['ticker']} perto de executar", ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' a ' . pi_brl((float)$o['preco']) . ', agora ' . pi_brl($p) . ' (falta ' . number_format(max(0, $falta), 1, ',', '.') . '%)');
+  // 5) manchete que merece leitura (triagem por palavras do título)
+  $ler = [];
+  foreach ($meus as $t) foreach ($noticias['acoes'][$t] ?? [] as $n) if ($n['tom'] === 'atenção' && $n['quando'] >= pi_agora() - 4 * 86400) { $ler[$t] = $n['titulo']; break; }
+  if (count($ler) === 1) $add('aviso', array_key_first($ler), array_key_first($ler) . ': notícia para ler', reset($ler), 'oportunidades');
+  elseif ($ler) $add('aviso', array_key_first($ler), 'Notícias para ler em ' . count($ler) . ' ações', implode(', ', array_slice(array_keys($ler), 0, 5)) . (count($ler) > 5 ? ' e outras' : ''), 'oportunidades');
+  $reservado = 0.0; foreach ($ordens as $o) if ($o['tipo'] === 'C') $reservado += $o['qtd'] * $o['preco'];
+  if ($reservado > max(0, pi_caixa())) $add('aviso', null, 'Saldo não cobre todas as ordens', 'Faltam ' . pi_brl($reservado - max(0, pi_caixa())) . ' se todas executarem', 'registrar');
+  return $a;
+}
+
 function pi_enviar(string $titulo, string $texto): array {
   // o texto é gravado antes do sinal, porque o celular o busca no servidor ao recebê-lo
   pi_sql('INSERT INTO envios (criado,titulo,texto,push,email) VALUES (?,?,?,0,0)', [date('c'), $titulo, $texto]); $id = pi_db()->lastInsertId();

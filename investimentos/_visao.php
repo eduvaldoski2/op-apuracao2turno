@@ -141,7 +141,7 @@ function rosca(array $fatias, string $centro): string {
 
 function icone(string $n): string {
   $d = [
-    'inicio' => '<path d="M3 12h4l3-8 4 16 3-8h4"/>', 'oportunidades' => '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
+    'inicio' => '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', 'carteira' => '<path d="M3 12h4l3-8 4 16 3-8h4"/>', 'oportunidades' => '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
     'registrar' => '<path d="M12 5v14M5 12h14"/>', 'desempenho' => '<path d="M5 20V10M12 20V4M19 20v-7"/>', 'avisos' => '<path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
     'modelo' => '<path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/>', 'camera' => '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
     'seta' => '<path d="M6 9l6 6 6-6"/>',

@@ -46,7 +46,7 @@ main{max-width:1152px;margin:0 auto;padding:14px 16px 56px}
   .abas a{flex:1;flex-direction:column;justify-content:center;gap:2px;padding:4px 0;font-size:11px;border:0;margin:0}
   .abas a .ico{display:block;width:21px;height:21px}
   .abas a[aria-current]{color:var(--destaque);font-weight:600}
-  .abas a.a-modelo{display:none}
+  .abas a.a-modelo,.abas a.a-desempenho{display:none}
   .so-celular{display:block}
   main{padding:10px 10px 96px}
 }
@@ -216,6 +216,37 @@ table.ordens form{margin:0}
 .confirmadas li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0}
 .confirmadas li+li{border-top:1px solid var(--linha)}
 .confirmadas form{margin:0}
+
+/* início: oportunidades e alertas */
+.duo.meio{grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.duo.meio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.destaque{border-color:color-mix(in srgb,var(--destaque) 45%,var(--linha))}
+.cartao>.linha h2{margin:0}
+.cartao>.linha a{font-size:12.5px;font-weight:600;text-decoration:none}
+.cartao>.linha{margin-bottom:10px}
+.sinais,.avisos-lista{list-style:none;margin:0;padding:0}
+.sinais li+li,.avisos-lista li+li{border-top:1px solid var(--linha)}
+.sinais a,.avisos-lista a{color:inherit;text-decoration:none}
+.sinais a{display:block;padding:10px 0}
+.sinais a>small{display:block;color:var(--suave)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0 6px}
+.nums>span{background:var(--realce);border-radius:8px;padding:6px 8px;min-width:0}
+.nums small{display:block;color:var(--suave);font-size:11px}
+.nums b{display:block;font-size:13px;white-space:nowrap}
+@media (max-width:420px){.nums>span{padding:5px 6px}.nums b{font-size:12px}.nums small{font-size:10.5px}}
+@media (max-width:350px){.nums{grid-template-columns:1fr 1fr}}
+.avisos-lista{max-height:420px;overflow-y:auto}
+.avisos-lista a{display:flex;gap:10px;align-items:center;padding:9px 0 9px 10px;border-left:3px solid var(--tom,var(--linha))}
+.avisos-lista a>span{min-width:0}
+.avisos-lista b{display:block;font-size:13.5px}
+.avisos-lista small{display:block;color:var(--suave)}
+.avisos-lista .bom{--tom:var(--sobe)}.avisos-lista .ruim{--tom:var(--cai)}.avisos-lista .aviso{--tom:var(--alvo)}.avisos-lista .info{--tom:var(--destaque)}
+span.avatar.sinal{background:var(--outras)}
+.tabela>.topo-tabela{padding:0 16px}
+a.resumo{color:inherit;text-decoration:none;padding-top:10px;padding-bottom:10px;border-top:1px solid var(--linha)}
+a.resumo:hover{background:var(--realce)}
+a.resumo b,a.resumo small{display:block;white-space:nowrap}
+@media (max-width:759px){a.resumo.reg .ativo small{display:none}.tabela>.topo-tabela{padding:0 12px}}
 
 /* oportunidades */
 .oport .linha{margin-bottom:10px}
