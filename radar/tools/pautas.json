@@ -75,10 +75,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-11-29-07h",
+   "verificada": "2026-11-29-11h",
    "fato_novo": true,
-   "ultimo_fato": "28/11: Lula define Camilo Santana na Casa Civil e confirma Trabuco; Valdemar marca reunião no Planalto para 1º/12.",
-   "proximo": "Anúncios de Camilo e Alckmin antes do Mercosul (3 e 4/12); Valdemar com Lula em 1º/12, 16h."
+   "ultimo_fato": "29/11: Alckmin aceita comandar o Ministério da Segurança Pública e acumular a Vice-Presidência; Camilo Santana é indicado para a Casa Civil (O Globo, Extra).",
+   "proximo": "Anúncios de Camilo e Alckmin no início da semana, antes da Cúpula do Mercosul (3 e 4/12)."
   },
   {
    "id": "tse-acoes",
@@ -119,10 +119,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-11-29-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo desde 28/11 sobre o bloqueio das emendas.",
-   "proximo": "Respostas do Senado e de Flávio ao STF (cinco dias a partir de 27/11)."
+   "verificada": "2026-11-29-11h",
+   "fato_novo": true,
+   "ultimo_fato": "27/11: Dino suspende 14 emendas de Flávio Bolsonaro ao Orçamento de 2027 (R$ 79,3 milhões) e dá prazo para Senado e senador se explicarem.",
+   "proximo": "Resposta do Senado e de Flávio dentro do prazo fixado; depois, decisão sobre manter ou liberar a tramitação."
   },
   {
    "id": "congresso-novo",
@@ -219,10 +219,10 @@
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-11-29-07h",
+   "verificada": "2026-11-29-11h",
    "fato_novo": true,
-   "ultimo_fato": "28/11: PEC da maioridade penal segue para a comissão especial; PF prende Augusto Lima por ordem do STF.",
-   "proximo": "Comissão da maioridade em 1º/12, 14h30."
+   "ultimo_fato": "29/11: Alckmin aceita comandar o novo Ministério da Segurança Pública e acumular a Vice; anúncio previsto para o início da semana.",
+   "proximo": "Anúncio oficial, junto com Camilo na Casa Civil, antes da viagem de Lula ao Mercosul."
   },
   {
    "id": "escala-6x1",
