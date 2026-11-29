@@ -21,10 +21,16 @@ header("Content-Security-Policy: default-src 'none'; script-src 'self'; style-sr
 // Acesso: só o dono, conferido pelo login que já existe na hospedagem (e-mail confirmado). Página pessoal, com visual próprio.
 $u = pi_op() ? usuario_atual() : null;
 $auth = pi_e_dono($u);
+if (isset($_GET['logo'])) {   // imagem guardada no servidor, só para o dono
+  $logo = $auth ? pi_logo((string)pi_ticker($_GET['logo'])) : null;
+  if (!$logo) { http_response_code(404); exit; }
+  header('Content-Security-Policy: default-src \'none\'; style-src \'unsafe-inline\'; sandbox'); header('Cache-Control: private, max-age=604800');
+  header('Content-Type: ' . $logo[1]); readfile($logo[0]); exit;
+}
 $abas = ['inicio' => 'Carteira', 'oportunidades' => 'Oportunidades', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Avisos', 'modelo' => 'Modelo'];
 $aba = isset($abas[$_GET['aba'] ?? '']) ? $_GET['aba'] : 'inicio';
 $v = fn(string $a) => $a . '?v=' . (int)@filemtime(__DIR__ . '/' . $a);
-$topo = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0E1726"><meta name="apple-mobile-web-app-title" content="Ações"><title>Minhas ações</title><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-180.png"><link rel="manifest" href="app.webmanifest"><link rel="preload" href="fontes/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="' . $v('app.css') . '"></head>';
+$topo = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121A28" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-title" content="Ações"><title>Minhas ações</title><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-180.png"><link rel="manifest" href="app.webmanifest"><link rel="preload" href="fontes/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="' . $v('app.css') . '"></head>';
 
 if (!$auth) {
   http_response_code($u ? 403 : 200);
@@ -62,6 +68,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       if ($err) { $ok = false; $msg = $err; break; }
       if ($tipo === 'C') pi_sql('UPDATE regras SET alvo=COALESCE(?,alvo), limite=COALESCE(?,limite), prazo=COALESCE(?,prazo) WHERE ticker=?', [pi_num($p('alvo')), pi_num($p('limite')), pi_data($p('prazo')) ?: null, $t]);
       elseif (pi_qtd($t) === 0) pi_sql('UPDATE regras SET alvo=NULL, alvo2=NULL, limite=NULL, prazo=NULL WHERE ticker=?', [$t]);
+      pi_sql('DELETE FROM ordens WHERE id=(SELECT id FROM ordens WHERE tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<0.005 LIMIT 1)', [$tipo, $t, (int)$p('qtd'), pi_num($p('preco'))]);   // se havia a ordem, ela sai
       $msg = ($tipo === 'C' ? 'Compra' : 'Venda') . " de $t registrada."; break;
     case 'del_op':
       $o = pi_sql('SELECT * FROM ops WHERE id=?', [(int)$p('id')])->fetch();
@@ -70,12 +77,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     case 'ordem':
       $t = pi_ticker($p('ticker')); $q = (int)$p('qtd'); $v = pi_num($p('preco'));
       if (!$t || $q < 1 || !$v) { $ok = false; $msg = 'Preencha ação, quantidade e preço.'; break; }
-      pi_sql('INSERT INTO ordens (tipo,ticker,qtd,preco) VALUES (?,?,?,?)', [$p('tipo') === 'V' ? 'V' : 'C', $t, $q, $v]); pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]); $msg = "Ordem de $t anotada."; break;
-    case 'del_ordem': pi_sql('DELETE FROM ordens WHERE id=?', [(int)$p('id')]); $msg = 'Ordem removida do painel (na corretora nada muda).'; break;
-    case 'exec_ordem':
-      $o = pi_sql('SELECT * FROM ordens WHERE id=?', [(int)$p('id')])->fetch(); if (!$o) break;
-      $err = pi_operacao($o['tipo'], $o['ticker'], (int)$o['qtd'], (float)$o['preco'], 0.0, date('Y-m-d'), true);
-      if ($err) { $ok = false; $msg = $err; } else { pi_sql('DELETE FROM ordens WHERE id=?', [$o['id']]); $msg = "Execução de {$o['ticker']} registrada pelo preço da ordem."; } break;
+      pi_nova_ordem($p('tipo'), $t, $q, $v); $msg = "Ordem de $t anotada. O painel confirma quando o preço for atingido."; break;
+    case 'del_ordem': pi_sql('DELETE FROM ordens WHERE id=?', [(int)$p('id')]); $msg = 'Ordem cancelada no painel. Se ela ainda estiver na corretora, cancele lá também.'; break;
+    case 'desfaz': $err = pi_desfaz((int)$p('id')); if ($err) { $ok = false; $msg = $err; } else $msg = 'Desfeito: o saldo voltou e a ordem está de novo em aberto.'; break;
     case 'regra':
       $t = pi_ticker($p('ticker')); if (!$t) { $ok = false; $msg = 'Código de ação inválido.'; break; }
       pi_sql('INSERT INTO regras (ticker,compra,alvo,limite,prazo) VALUES (?,?,?,?,?) ON CONFLICT(ticker) DO UPDATE SET compra=excluded.compra, alvo=excluded.alvo, alvo2=NULL, limite=excluded.limite, prazo=excluded.prazo',
@@ -105,7 +109,18 @@ function noticias(array $l): string {
   return $h . '</ul>';
 }
 
-$cart = pi_carteira(); $tickers = pi_tickers(); $cot = $tickers ? pi_cotacoes($tickers) : []; $series = $tickers ? pi_serie($tickers, '1mo', '1d')['quotes'] : [];
+// séries usadas nos gráficos e na confirmação das ordens (ações acompanhadas mais as indicadas hoje)
+$graf = pi_tickers(); if ($aba === 'oportunidades') $graf = array_values(array_unique(array_merge($graf, array_column(pi_json('sinais')['itens'] ?? [], 'ticker'))));
+$curtas = []; $ano = []; $longo = [];
+if ($graf && in_array($aba, ['inicio', 'oportunidades', 'registrar'], true)) {
+  $curtas = pi_serie($graf, '5d', '5m', 120)['quotes']; $ano = pi_serie($graf, '1y', '1d', 900)['quotes'];
+  if ($aba !== 'registrar') $longo = pi_serie($graf, '5y', '1wk', 21600)['quotes'];
+  // ordens cujo preço foi atingido viram operações
+  $executadas = pi_confere_ordens($curtas, $ano);
+  if ($executadas) pi_enviar(count($executadas) === 1 ? 'Ordem executada' : 'Ordens executadas', implode("\n", $executadas));
+}
+$cart = pi_carteira(); $tickers = pi_tickers(); $cot = $tickers ? pi_cotacoes($tickers) : [];
+$periodos = fn(string $t) => pi_periodos($curtas[$t] ?? [], $ano[$t] ?? [], $longo[$t] ?? [], $cot[$t]['preco'] ?? ($ano[$t]['price'] ?? null));
 $regras = []; foreach (pi_sql('SELECT * FROM regras ORDER BY ticker') as $r) $regras[$r['ticker']] = $r;
 $ordens = pi_sql('SELECT * FROM ordens ORDER BY tipo, ticker, preco DESC')->fetchAll(); $uni = pi_universo(); $caixa = pi_caixa();
 $valorAcoes = 0.0; $custo = 0.0; $hojeRs = 0.0; $baseHoje = 0.0; $horaCot = 0;
@@ -128,66 +143,93 @@ echo $topo; ?>
 <?php if (!$status || time() - strtotime($status['rodou']) > 4 * 86400): ?><p class="alerta"><b>Os avisos e as oportunidades ainda estão desligados.</b> Falta ligar a tarefa automática na hospedagem.</p><?php endif; ?>
 
 <?php if ($aba === 'inicio'):
-  if (!$cart['posicoes'] && !$ordens && $caixa <= 0): ?>
+  if (!$cart['posicoes'] && !$ordens && $caixa <= 0 && !pi_sql('SELECT 1 FROM ops LIMIT 1')->fetch()): ?>
 <section class="comeco"><h1>Comece pelo print</h1><p>Envie as telas da sua corretora com a posição, as ordens e o saldo. O painel lê, você confere e confirma.</p><a class="botao grande" href="./?aba=registrar"><?= icone('camera') ?>Enviar prints</a></section>
-<?php else: ?>
-<section class="heroi">
-  <div class="total"><span>Patrimônio</span><strong><?= pi_brl($pat) ?></strong><em class="<?= cor($hojeRs) ?>"><?= var_brl($hojeRs) ?><?= $baseHoje > 0 ? ' (' . number_format(abs($hojeRs / $baseHoje * 100), 2, ',', '.') . '%)' : '' ?> no último pregão</em></div>
-  <dl><div><dt>Nas ações</dt><dd class="<?= cor($valorAcoes - $custo) ?>"><?= var_brl($valorAcoes - $custo) ?><small><?= $custo > 0 ? var_pct(($valorAcoes / $custo - 1) * 100) : '' ?></small></dd></div>
-  <div><dt>Já realizado</dt><dd class="<?= cor($cart['realizado']) ?>"><?= var_brl($cart['realizado']) ?></dd></div></dl>
-  <?= curva_resultado(array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 120')->fetchAll())) ?>
-</section>
-<section class="dinheiro">
-  <div><span>Saldo na corretora</span><b><?= pi_brl($caixa) ?></b></div>
-  <div><span>Em ordens de compra</span><b><?= pi_brl($reservado) ?></b></div>
-  <div class="<?= $livre < 0 ? 'falta' : '' ?>"><span><?= $livre < 0 ? 'Falta para as ordens' : 'Livre' ?></span><b><?= pi_brl(abs($livre)) ?></b><?php if ($livre < 0): ?><small>se todas executarem: aporte ou cancele ordens</small><?php endif; ?></div>
-  <div><span>Vendido no mês</span><b><?= pi_brl($cart['vendido_mes']) ?></b><svg width="100%" height="6" aria-hidden="true"><rect class="fundo" width="100%" height="6" rx="3"/><rect class="<?= $cart['vendido_mes'] > 20000 ? 'estourou' : 'cheio' ?>" width="<?= round(min(100, $cart['vendido_mes'] / 200), 1) ?>%" height="6" rx="3"/></svg><small class="pontas"><span>R$ 0</span><span>R$ 20 mil</span></small><small><?= $cart['vendido_mes'] > 20000 ? 'passou de R$ 20 mil: há imposto' : 'isento de IR até R$ 20 mil' ?></small></div>
-</section>
-<?php
-  $porAcao = []; $porSetor = []; $conc = [];
-  foreach ($cart['posicoes'] as $t => $p) $porAcao[$t] = ($porAcao[$t] ?? 0) + $p['qtd'] * ($cot[$t]['preco'] ?? $p['custo'] / $p['qtd']);
+<?php else:
+  $ganho = $valorAcoes - $custo;
+  // posições, da maior para a menor; a cor de cada ação segue a ordem em que entrou na carteira
+  $valores = []; foreach ($cart['posicoes'] as $t => $p) $valores[$t] = $p['qtd'] * ($cot[$t]['preco'] ?? $p['custo'] / $p['qtd']); arsort($valores);
+  $cores = []; foreach (pi_sql('SELECT ticker, MIN(id) i FROM ops GROUP BY ticker ORDER BY i') as $o) if (isset($valores[$o['ticker']])) $cores[$o['ticker']] = 'f' . min(count($cores), 4);
+  $fatias = []; $outras = 0.0; $k = 0;
+  foreach ($valores as $t => $val) { if ($k++ < (count($valores) > 5 ? 4 : 5)) $fatias[] = [$t, $val, $cores[$t] ?? 'f0']; else $outras += $val; }
+  if (count($valores) > 5) { $livres = array_values(array_diff(['f0', 'f1', 'f2', 'f3', 'f4'], array_column($fatias, 2))); foreach ($fatias as $n => $f) if (count(array_keys(array_column($fatias, 2), $f[2])) > 1 && $livres) $fatias[$n][2] = array_shift($livres); $fatias[] = ['Outras ações', $outras, 'outras']; }
+  if ($caixa > 0) $fatias[] = ['Saldo em dinheiro', $caixa, 'dinheiro'];
+  $porAcao = $valores; $porSetor = []; $conc = [];
   foreach ($ordens as $o) if ($o['tipo'] === 'C') $porAcao[$o['ticker']] = ($porAcao[$o['ticker']] ?? 0) + $o['qtd'] * $o['preco'];
   if ($pat > 0) {
-    foreach ($porAcao as $t => $val) { if (isset($uni[$t])) $porSetor[$uni[$t][1]] = ($porSetor[$uni[$t][1]] ?? 0) + $val; if ($val / $pat > 0.2) $conc[] = e($t) . ' ' . round(100 * $val / $pat) . '% (sugerido até 20%)'; }
-    foreach ($porSetor as $s => $val) if ($val / $pat > 0.35) $conc[] = e($s) . ' ' . round(100 * $val / $pat) . '% (sugerido até 35%)';
+    foreach ($porAcao as $t => $val) { if (isset($uni[$t])) $porSetor[$uni[$t][1]] = ($porSetor[$uni[$t][1]] ?? 0) + $val; if ($val / $pat > 0.2) $conc[] = $t . ' ' . round(100 * $val / $pat) . '% (até 20%)'; }
+    foreach ($porSetor as $setor => $val) if ($val / $pat > 0.35) $conc[] = $setor . ' ' . round(100 * $val / $pat) . '% (até 35%)';
   }
 ?>
-<?php if ($conc): ?><details class="alerta"><summary>Concentração alta em <?= count($conc) ?> <?= count($conc) === 1 ? 'ponto' : 'pontos' ?></summary><p>Somando posições e ordens, sobre o patrimônio de hoje:</p><ul><?php foreach ($conc as $c) echo "<li>$c</li>"; ?></ul></details><?php endif; ?>
+<h1 class="so-leitor">Carteira</h1>
+<section class="kpis" aria-label="Resumo">
+  <div class="kpi"><span>Patrimônio</span><strong><?= pi_brl($pat) ?></strong><small>Ações <?= pi_brl($valorAcoes) ?></small><small>Saldo <?= pi_brl($caixa) ?></small></div>
+  <div class="kpi"><span>Resultado das ações</span><strong class="<?= cor($ganho) ?>"><?= var_brl($ganho) ?></strong><small><b class="<?= cor($ganho) ?>"><?= $custo > 0 ? var_pct($ganho / $custo * 100) : '—' ?></b> desde a compra</small><small><b class="<?= cor($hojeRs) ?>"><?= var_brl($hojeRs) ?><?= $baseHoje > 0 ? ' (' . number_format(abs($hojeRs / $baseHoje * 100), 2, ',', '.') . '%)' : '' ?></b> no último pregão</small></div>
+  <div class="kpi"><span>Já realizado</span><strong class="<?= cor($cart['realizado']) ?>"><?= var_brl($cart['realizado']) ?></strong><small>Vendido no mês <?= pi_brl($cart['vendido_mes']) ?></small><svg class="medidor" width="100%" height="6" aria-hidden="true"><rect class="fundo" width="100%" height="6" rx="3"/><rect class="<?= $cart['vendido_mes'] > 20000 ? 'estourou' : 'cheio' ?>" width="<?= round(min(100, $cart['vendido_mes'] / 200), 1) ?>%" height="6" rx="3"/></svg><small><?= $cart['vendido_mes'] > 20000 ? 'Passou de R$ 20 mil: há imposto' : 'Isento de IR até R$ 20 mil no mês' ?></small></div>
+  <div class="kpi<?= $livre < 0 ? ' falta' : '' ?>"><span><?= $livre < 0 ? 'Falta para as ordens' : 'Livre para investir' ?></span><strong><?= pi_brl(abs($livre)) ?></strong><small>Em ordens de compra <?= pi_brl($reservado) ?></small><?php if ($livre < 0): ?><small>Se todas executarem, será preciso aportar</small><?php endif; ?></div>
+</section>
 
-<div class="colunas"><div>
-<h2>Em carteira</h2>
-<?php if (!$cart['posicoes']): ?><p class="vazio">Nenhuma ação em carteira.</p><?php endif; ?>
-<?php foreach ($cart['posicoes'] as $t => $p): $q = $cot[$t] ?? null; $medio = $p['custo'] / $p['qtd']; $r = $regras[$t] ?? []; $g = $q ? ($q['preco'] / $medio - 1) * 100 : null; ?>
-<article class="posicao">
-  <div class="topo"><?= selo_acao($t) ?><div class="quem"><h3><?= e($t) ?></h3><span><?= e($uni[$t][0] ?? '') ?></span><span><?= $p['qtd'] ?> <?= $p['qtd'] === 1 ? 'ação' : 'ações' ?></span></div><div class="valor"><b><?= $q ? pi_brl($q['preco'] * $p['qtd']) : '—' ?></b><?php if ($q): ?><span class="<?= cor($g) ?>"><?= var_pct($g) ?></span><?php endif; ?></div></div>
-  <?= grafico_preco($series[$t]['points'] ?? [], ['medio' => $medio, 'alvo' => !empty($r['alvo']) ? (float)$r['alvo'] : null, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null]) ?>
-  <?php if ($q): ?>
-  <p class="detalhe">Ganho <b class="<?= cor($g) ?>"><?= var_brl(($q['preco'] - $medio) * $p['qtd']) ?></b> · hoje <span class="<?= cor($q['dia']) ?>"><?= var_pct($q['dia']) ?></span> · 2 pregões <span class="<?= cor($q['dois']) ?>"><?= var_pct($q['dois']) ?></span><?= !empty($r['alvo']) ? ' · falta ' . pi_pct(($r['alvo'] / $q['preco'] - 1) * 100) . ' para o alvo' : '' ?><?= !empty($r['prazo']) ? ' · vender até ' . date('d/m', strtotime($r['prazo'])) : '' ?><?= $q['cached'] ? ' · preço anterior' : '' ?></p>
-  <?php else: ?><p class="detalhe">Sem cotação no momento. Preço médio <?= pi_brl($medio) ?>.</p><?php endif; ?>
-  <details><summary><?= empty($r['alvo']) ? 'Definir alvo de venda e limite' : 'Editar alvo e limite' ?></summary><?= form('regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><input type="hidden" name="compra" value="<?= e(nbr(isset($r['compra']) ? (float)$r['compra'] : null)) ?>"><div class="campos"><?= campo('Vender em (R$)', 'alvo', nbr(isset($r['alvo']) ? (float)$r['alvo'] : null), 'inputmode="decimal"') ?><?= campo('Sair se cair a (R$)', 'limite', nbr(isset($r['limite']) ? (float)$r['limite'] : null), 'inputmode="decimal"') ?><?= campo('Vender até', 'prazo', $r['prazo'] ?? '', 'type="date"') ?></div><button>Salvar</button></form></details>
-</article>
-<?php endforeach; ?>
-<?php if ($porAcao || $livre > 0): $linhas = [];
-  foreach ($cart['posicoes'] as $t => $p) $linhas[] = [$t, $p['qtd'] * ($cot[$t]['preco'] ?? $p['custo'] / $p['qtd']), 'tem'];
-  usort($linhas, fn($a, $b) => $b[1] <=> $a[1]);
-  if ($reservado > 0) $linhas[] = ['Em ordens', min($reservado, max(0, $caixa)), 'reservado'];   // só até o que há de saldo
-  if ($livre > 0) $linhas[] = ['Livre', $livre, 'livre']; ?>
-<h2>Onde está o dinheiro</h2><section class="cartao"><?= barras($linhas, max(0.01, $pat)) ?></section><?php endif; ?>
-</div><div>
-<h2>Ordens anotadas <span class="conta"><?= count($ordens) ?: '' ?></span></h2>
-<?php if (!$ordens): ?><p class="vazio">Nenhuma ordem anotada.</p><?php else: ?><ul class="ordens">
-<?php foreach ($ordens as $o): $q = $cot[$o['ticker']] ?? null; $dist = $q ? ($o['preco'] / $q['preco'] - 1) * 100 : null; ?>
-<li><?= selo_acao($o['ticker']) ?><div class="quem"><b><?= $o['tipo'] === 'C' ? 'Comprar' : 'Vender' ?> <?= e($o['ticker']) ?></b><span><?= (int)$o['qtd'] ?> × <?= pi_brl((float)$o['preco']) ?> = <?= pi_brl($o['qtd'] * $o['preco']) ?></span>
-<span><?php if ($q): ?>agora <?= pi_brl($q['preco']) ?>, <?= abs($dist) < 0.05 ? 'no preço' : ($dist < 0 ? 'precisa cair ' : 'precisa subir ') . (abs($dist) < 0.05 ? '' : number_format(abs($dist), 1, ',', '.') . '%') ?><?php else: ?>sem cotação<?php endif; ?></span></div>
-<div class="acoes"><?= form('exec_ordem', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="mini" title="Registrar que a ordem executou">Executou</button></form><?= form('del_ordem', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="mini leve" title="Tirar do painel">Tirar</button></form></div></li>
-<?php endforeach; ?></ul><?php endif; ?>
+<div class="duo">
+  <section class="cartao"><h2>Evolução</h2><?= curva_resultado(array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 750')->fetchAll())) ?></section>
+  <section class="cartao"><h2>Distribuição</h2><?= rosca($fatias, 'R$ ' . number_format($pat, 0, ',', '.')) ?>
+  <?php if ($conc): ?><details class="conc" id="concentracao"><summary>Concentração acima do sugerido (<?= count($conc) ?>)</summary><p class="fraco">Somando posições e ordens de compra, sobre o patrimônio de hoje:</p><ul><?php foreach ($conc as $c) echo '<li>' . e($c) . '</li>'; ?></ul></details><?php endif; ?></section>
+</div>
+
+<?php $autos = pi_sql('SELECT * FROM ops WHERE auto IS NOT NULL AND auto >= ? ORDER BY auto DESC', [pi_agora() - 7 * 86400])->fetchAll(); if ($autos): ?>
+<section class="cartao confirmadas"><h2>Confirmadas pelo preço</h2><ul>
+<?php foreach ($autos as $o): ?><li><span><b><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?></b> a <?= pi_brl((float)$o['preco']) ?>, em <?= date('d/m', (int)$o['auto']) ?> às <?= date('H:i', (int)$o['auto']) ?><?php if ($o['exato']): ?> <span class="selo aviso">só encostou no preço: confira</span><?php endif; ?></span><?= form('desfaz', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="mini leve">Não executou</button></form></li><?php endforeach; ?>
+</ul><p class="fraco">A confirmação é pela cotação. Se a corretora mostrar outra coisa, toque em “Não executou” ou envie o print.</p></section>
+<?php endif; ?>
+
+<section class="cartao tabela"><h2>Posições <span class="conta"><?= count($valores) ?: '' ?></span></h2>
+<?php if (!$valores): ?><p class="vazio">Nenhuma ação em carteira.</p><?php else: ?>
+<div class="cab gp" aria-hidden="true"><span>Ativo</span><span>Qtde</span><span>Preço médio</span><span>Preço atual</span><span>Valor</span><span>Resultado</span><span>Carteira</span><span></span></div>
+<?php foreach ($valores as $t => $val): $p = $cart['posicoes'][$t]; $q = $cot[$t] ?? null; $medio = $p['custo'] / $p['qtd']; $r = $regras[$t] ?? []; $gr = $q ? $val - $p['custo'] : null; $gp = $q ? ($val / $p['custo'] - 1) * 100 : null; ?>
+<details class="reg" id="pos-<?= e($t) ?>"<?= count($valores) <= 2 ? ' open' : '' ?>><summary class="gp">
+  <span class="ativo"><?= selo_acao($t) ?><span><b><?= e($t) ?></b><small><?= e($uni[$t][0] ?? '') ?></small></span></span>
+  <span class="d"><?= (int)$p['qtd'] ?></span>
+  <span class="d"><?= pi_brl($medio) ?></span>
+  <span class="d"><?php if ($q): ?><b><?= pi_brl($q['preco']) ?></b><small class="<?= cor($q['dia']) ?>"><?= var_pct($q['dia']) ?> hoje</small><?php else: ?>sem cotação<?php endif; ?></span>
+  <span class="v"><b><?= pi_brl($val) ?></b><small>investido <?= pi_brl($p['custo']) ?></small></span>
+  <span class="g"><?php if ($q): ?><b class="<?= cor($gr) ?>"><?= var_brl($gr) ?></b><small class="<?= cor($gp) ?>"><?= var_pct($gp) ?></small><?php else: ?>—<?php endif; ?></span>
+  <span class="d"><?= $pat > 0 ? round(100 * $val / $pat) . '%' : '—' ?></span>
+  <span class="abre"><?= icone('seta') ?></span>
+</summary><div class="aberto">
+  <?= grafico_preco($t, $periodos($t), ['medio' => $medio, 'alvo' => !empty($r['alvo']) ? (float)$r['alvo'] : null, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null]) ?>
+  <dl class="fatos"><div><dt>Quantidade</dt><dd><?= (int)$p['qtd'] ?></dd></div><div><dt>Preço médio</dt><dd><?= pi_brl($medio) ?></dd></div><?php if ($q): ?><div><dt>Preço atual</dt><dd><?= pi_brl($q['preco']) ?><?= $q['cached'] ? ' (anterior)' : '' ?></dd></div><div><dt>Em 2 pregões</dt><dd class="<?= cor($q['dois']) ?>"><?= var_pct($q['dois']) ?></dd></div><?php if (!empty($r['alvo'])): ?><div><dt>Falta para o alvo</dt><dd><?= pi_pct(($r['alvo'] / $q['preco'] - 1) * 100) ?></dd></div><?php endif; endif; ?><?php if (!empty($r['prazo'])): ?><div><dt>Vender até</dt><dd><?= date('d/m', strtotime($r['prazo'])) ?></dd></div><?php endif; ?></dl>
+  <details class="ajuste" id="plano-<?= e($t) ?>"><summary><?= empty($r['alvo']) ? 'Definir alvo de venda e limite' : 'Editar alvo e limite' ?></summary><?= form('regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><input type="hidden" name="compra" value="<?= e(nbr(isset($r['compra']) ? (float)$r['compra'] : null)) ?>"><div class="campos"><?= campo('Vender em (R$)', 'alvo', nbr(isset($r['alvo']) ? (float)$r['alvo'] : null), 'inputmode="decimal"') ?><?= campo('Sair se cair a (R$)', 'limite', nbr(isset($r['limite']) ? (float)$r['limite'] : null), 'inputmode="decimal"') ?><?= campo('Vender até', 'prazo', $r['prazo'] ?? '', 'type="date"') ?></div><button>Salvar</button></form></details>
+</div></details>
+<?php endforeach; endif; ?>
+</section>
+
+<section class="cartao tabela"><h2>Ordens em aberto <span class="conta"><?= count($ordens) ?: '' ?></span></h2>
+<?php if (!$ordens): ?><p class="vazio">Nenhuma ordem em aberto.</p><?php else:
+  $dist = fn($o) => isset($cot[$o['ticker']]) ? ($o['preco'] / $cot[$o['ticker']]['preco'] - 1) * 100 : null;
+  $lista = $ordens; usort($lista, fn($a, $b) => abs($dist($a) ?? 1e9) <=> abs($dist($b) ?? 1e9)); ?>
+<p class="fraco">As mais perto de executar aparecem primeiro. Quando o preço é atingido, o painel confirma sozinho e avisa.</p>
+<table class="ordens"><thead><tr><th>Ativo</th><th>Lado</th><th>Qtde</th><th>Preço da ordem</th><th>Preço atual</th><th>Falta</th><th>Total</th><th><span class="so-leitor">Ação</span></th></tr></thead><tbody>
+<?php foreach ($lista as $o): $q = $cot[$o['ticker']] ?? null; $d = $dist($o); ?>
+<tr><td class="c-ativo"><span class="ativo"><?= selo_acao($o['ticker']) ?><span><b><?= e($o['ticker']) ?></b><small><?= e($uni[$o['ticker']][0] ?? '') ?></small></span></span></td>
+<td class="c-lado"><span class="selo <?= $o['tipo'] === 'C' ? 'compra' : 'venda' ?>"><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?></span></td>
+<td class="c-qtd" data-l="Qtde"><?= (int)$o['qtd'] ?></td>
+<td class="c-preco" data-l="Ordem"><b><?= pi_brl((float)$o['preco']) ?></b></td>
+<td class="c-atual" data-l="Atual"><?= $q ? pi_brl($q['preco']) : '—' ?></td>
+<td class="c-falta" data-l="Falta"><?php if ($d === null): ?>—<?php elseif (abs($d) < 0.05 || ($o['tipo'] === 'C' ? $d > 0 : $d < 0)): ?>no preço<?php else: ?><?= $d < 0 ? 'cair ' : 'subir ' ?><?= number_format(abs($d), 1, ',', '.') ?>%<?php endif; ?></td>
+<td class="c-total" data-l="Total"><?= pi_brl($o['qtd'] * $o['preco']) ?></td>
+<td class="c-acao"><?= form('del_ordem', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="mini leve">Cancelar</button></form></td></tr>
+<?php endforeach; ?></tbody></table><?php endif; ?>
+</section>
+
 <?php $so = array_diff(array_keys($regras), array_keys($cart['posicoes'])); if ($so): ?>
-<details class="observacao"><summary>Em observação (<?= count($so) ?>)</summary>
-<?php foreach ($so as $t): $r = $regras[$t]; $q = $cot[$t] ?? null; ?><article class="posicao"><div class="topo"><?= selo_acao($t) ?><div class="quem"><h3><?= e($t) ?></h3><span><?= e($uni[$t][0] ?? '') ?></span></div><div class="valor"><?php if ($q): ?><b><?= pi_brl($q['preco']) ?></b><span class="<?= cor($q['dia']) ?>"><?= var_pct($q['dia']) ?></span><?php endif; ?></div></div>
-<?= grafico_preco($series[$t]['points'] ?? [], ['compra' => !empty($r['compra']) ? (float)$r['compra'] : null]) ?>
-<details><summary><?= !empty($r['compra']) ? 'Avisar se chegar a ' . pi_brl((float)$r['compra']) : 'Avisar por preço de compra' ?></summary><?= form('regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><?= campo('Avisar quando chegar a (R$)', 'compra', nbr(isset($r['compra']) ? (float)$r['compra'] : null), 'inputmode="decimal"') ?><button>Salvar</button></form><?= form('del_regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><button class="leve">Deixar de acompanhar</button></form></details></article>
-<?php endforeach; ?></details><?php endif; ?>
-</div></div>
+<section class="cartao tabela"><h2>Acompanhadas, sem posição <span class="conta"><?= count($so) ?></span></h2>
+<div class="cab gw" aria-hidden="true"><span>Ativo</span><span>Preço atual</span><span>No dia</span><span>Seu preço</span><span></span></div>
+<?php foreach ($so as $t): $r = $regras[$t]; $q = $cot[$t] ?? null;
+  $compras = array_column(array_filter($ordens, fn($o) => $o['ticker'] === $t && $o['tipo'] === 'C'), 'preco');
+  $seu = $compras ? (count($compras) > 1 ? count($compras) . ' ordens, até ' : 'ordem a ') . pi_brl((float)max($compras)) : (!empty($r['compra']) ? 'avisar em ' . pi_brl((float)$r['compra']) : '—'); ?>
+<details class="reg" id="obs-<?= e($t) ?>"><summary class="gw"><span class="ativo"><?= selo_acao($t) ?><span><b><?= e($t) ?></b><small><?= e($uni[$t][0] ?? '') ?></small></span></span><span class="v"><b><?= $q ? pi_brl($q['preco']) : '—' ?></b></span><span class="g <?= cor($q['dia'] ?? null) ?>"><?= var_pct($q['dia'] ?? null) ?></span><span class="d"><?= $seu ?></span><span class="abre"><?= icone('seta') ?></span></summary>
+<div class="aberto"><?= grafico_preco($t, $periodos($t), ['compra' => !empty($r['compra']) ? (float)$r['compra'] : null]) ?>
+<div class="dupla"><?= form('regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><?= campo('Avisar quando chegar a (R$)', 'compra', nbr(isset($r['compra']) ? (float)$r['compra'] : null), 'inputmode="decimal"') ?><button>Salvar</button></form><?= form('del_regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><button class="leve">Deixar de acompanhar</button></form></div></div></details>
+<?php endforeach; ?></section><?php endif; ?>
 <?php endif; ?>
 
 <?php elseif ($aba === 'oportunidades'): $sin = pi_json('sinais'); $mod = pi_modelo(); $not = pi_json('noticias');
@@ -197,19 +239,25 @@ echo $topo; ?>
 <p class="fraco">Sinais do fechamento de <?= !empty($sin['data']) ? date('d/m/Y', strtotime($sin['data'])) : '—' ?>. A compra vale para o pregão seguinte.</p>
 <?php if (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="alerta"><b>Nenhuma regra passou no teste.</b> Nos dados históricos, nenhuma superou o CDB com folga depois de custos e imposto. O painel não recomenda compras; veja a aba Modelo.</p>
 <?php elseif (!$boas): ?><div class="card">Nenhuma oportunidade pelas regras aprovadas neste fechamento. Esperar também é uma decisão.</div><?php endif;
-function oportunidade(array $s, float $livre, float $pat, bool $boa): void { $qtd = (int)floor(max(0, min($livre, $pat / PI_VAGAS)) / $s['preco']); ?>
-<div class="card"><div class="linha"><div><h3><?= e($s['ticker']) ?> <span class="fraco"><?= e($s['nome']) ?> · <?= e($s['setor']) ?></span></h3><span class="selo<?= $boa ? ' bom' : '' ?>"><?= e($s['regra']) ?></span></div><span class="<?= cor($s['dia']) ?>"><?= pi_pct($s['dia']) ?></span></div>
-<dl><dt>Preço de referência</dt><dd><?= pi_brl($s['preco']) ?></dd><dt>Comprar na abertura, se abrir até</dt><dd><?= pi_brl($s['preco'] * (1 + PI_GAP_MAX)) ?></dd><?php if ($boa): ?><dt>Quantidade sugerida (até 20%)</dt><dd><?= $qtd ? $qtd . ' ações · ' . pi_brl($qtd * $s['preco']) : 'sem saldo livre (já descontadas as ordens)' ?></dd><?php endif; ?><dt>Vender em</dt><dd><?= pi_brl($s['alvo']) ?> (<?= pi_pct(($s['alvo'] / $s['preco'] - 1) * 100) ?>)</dd><dt>Sair se cair a</dt><dd><?= pi_brl($s['perda']) ?> (<?= pi_pct(($s['perda'] / $s['preco'] - 1) * 100) ?>)</dd><dt>Prazo máximo</dt><dd><?= (int)$s['prazo'] ?> pregões</dd><dt>Ganho para cada 1 arriscado</dt><dd><?= number_format($s['alvo_pct'] / $s['perda_pct'], 2, ',', '.') ?></dd><?php if (isset($s['ficha']['risco'])): ?><dt>Saiu pelo limite de perda</dt><dd><?= round($s['ficha']['risco']) ?>% das vezes</dd><?php endif; ?><dt>No teste de validação</dt><dd><?= round($s['acerto']) ?>% de acerto · média <?= pi_pct($s['media']) ?> por operação</dd><?php if ($s['dy'] !== null): ?><dt>Dividendos em 12 meses</dt><dd><?= number_format($s['dy'], 1, ',', '.') ?>%</dd><?php endif; ?><?php foreach ($s['fatores'] as $n => $v): ?><dt><?= e($n) ?> em 5 pregões</dt><dd class="<?= cor($v) ?>"><?= pi_pct($v) ?></dd><?php endforeach; ?></dl>
-<?php if (!empty($s['fato'])): ?><p class="alerta">Fato relevante à CVM em <?= date('d/m', strtotime($s['fato'][0])) ?>: <?= e($s['fato'][1] ?: 'sem assunto informado') ?></p><?php elseif (!empty($s['fatos_ate'])): ?><p class="fraco">Sem fato relevante nos 5 dias anteriores (base da CVM conferida até <?= date('d/m', strtotime($s['fatos_ate'])) ?>; ela é semanal).</p><?php endif; ?><table><tr><th>Depois de</th><th>No lucro</th><th>Retorno médio</th></tr><?php foreach ($s['ficha']['horizontes'] as $pz => $x): if (!$x) continue; ?><tr><td><?= (int)$pz ?> pregões</td><td><?= round($x['prob']) ?>%</td><td><?= pi_pct($x['media']) ?></td></tr><?php endforeach; ?></table><p class="fraco">Frequências do histórico, ainda não conferidas ao vivo. Nota de 0 a 100 só depois de calibradas.</p>
+function oportunidade(array $s, float $livre, float $pat, bool $boa, array $series, int $n): void { $qtd = (int)floor(max(0, min($livre, $pat / PI_VAGAS)) / $s['preco']); ?>
+<article class="cartao oport"><div class="linha"><span class="ativo"><?= selo_acao($s['ticker']) ?><span><h3><?= e($s['ticker']) ?></h3><small><?= e($s['nome']) ?>, <?= e($s['setor']) ?></small></span></span><span><span class="selo<?= $boa ? ' bom' : '' ?>"><?= e($s['regra']) ?></span> <b class="<?= cor($s['dia']) ?>"><?= var_pct($s['dia']) ?></b></span></div>
+<div class="tiles"><div><span>Comprar até</span><b><?= pi_brl($s['preco'] * (1 + PI_GAP_MAX)) ?></b><small>referência <?= pi_brl($s['preco']) ?></small></div><div><span>Vender em</span><b><?= pi_brl($s['alvo']) ?></b><small class="sobe"><?= pi_pct(($s['alvo'] / $s['preco'] - 1) * 100) ?></small></div><div><span>Sair se cair a</span><b><?= pi_brl($s['perda']) ?></b><small class="cai"><?= pi_pct(($s['perda'] / $s['preco'] - 1) * 100) ?></small></div><div><span>Prazo máximo</span><b><?= (int)$s['prazo'] ?> pregões</b><small><?= number_format($s['alvo_pct'] / $s['perda_pct'], 2, ',', '.') ?> de ganho por 1 de risco</small></div></div>
+<?php if ($boa): ?><p><b>Quantidade sugerida (até 20%):</b> <?= $qtd ? $qtd . ' ações, ' . pi_brl($qtd * $s['preco']) : 'sem saldo livre, já descontadas as ordens' ?></p><?php endif; ?>
+<details class="ajuste mais"<?= $n === 0 ? ' open' : '' ?>><summary>Gráfico, riscos e notícias<?= !empty($s['fato']) ? ' (há fato relevante)' : '' ?></summary>
+<?= grafico_preco($s['ticker'], $series, ['alvo' => (float)$s['alvo'], 'sair' => (float)$s['perda']], "-op$n") ?>
+<?php if (!empty($s['fato'])): ?><p class="alerta">Fato relevante à CVM em <?= date('d/m', strtotime($s['fato'][0])) ?>: <?= e($s['fato'][1] ?: 'sem assunto informado') ?></p><?php elseif (!empty($s['fatos_ate'])): ?><p class="fraco">Sem fato relevante nos 5 dias anteriores (base da CVM conferida até <?= date('d/m', strtotime($s['fatos_ate'])) ?>; ela é semanal).</p><?php endif; ?>
 <p class="fraco"><b>Deixa de valer se:</b> abrir acima do limite de compra; cair até <?= pi_brl($s['perda']) ?>; a empresa publicar fato relevante ruim; passarem <?= (int)$s['prazo'] ?> pregões sem chegar ao alvo.</p>
-<b class="fraco">Notícias recentes (leia antes de comprar)</b><?= noticias($s['noticias']) ?>
-<?php if ($boa): ?><a class="botao leve" href="./?aba=registrar&amp;ticker=<?= e($s['ticker']) ?>&amp;preco=<?= e(nbr((float)$s['preco'])) ?>&amp;qtd=<?= $qtd ?>&amp;alvo=<?= e(nbr((float)$s['alvo'])) ?>&amp;limite=<?= e(nbr((float)$s['perda'])) ?>&amp;n=<?= (int)$s['prazo'] ?>">Comprei: registrar</a><?php endif; ?></div>
+<details class="ajuste"><summary>Números do teste</summary><dl><dt>No teste de validação</dt><dd><?= round($s['acerto']) ?>% de acerto, média <?= pi_pct($s['media']) ?></dd><?php if (isset($s['ficha']['risco'])): ?><dt>Saiu pelo limite de perda</dt><dd><?= round($s['ficha']['risco']) ?>% das vezes</dd><?php endif; ?><?php if ($s['dy'] !== null): ?><dt>Dividendos em 12 meses</dt><dd><?= number_format($s['dy'], 1, ',', '.') ?>%</dd><?php endif; ?><?php foreach ($s['fatores'] as $nome => $v): ?><dt><?= e($nome) ?> em 5 pregões</dt><dd class="<?= cor($v) ?>"><?= pi_pct($v) ?></dd><?php endforeach; ?></dl>
+<table><tr><th>Depois de</th><th>No lucro</th><th>Retorno médio</th></tr><?php foreach ($s['ficha']['horizontes'] as $pz => $x): if (!$x) continue; ?><tr><td><?= (int)$pz ?> pregões</td><td><?= round($x['prob']) ?>%</td><td><?= pi_pct($x['media']) ?></td></tr><?php endforeach; ?></table><p class="fraco">Frequências do histórico, ainda não conferidas ao vivo.</p></details>
+<h4>Notícias recentes (leia antes de comprar)</h4><?= noticias($s['noticias']) ?>
+</details>
+<?php if ($boa): ?><a class="botao" href="./?aba=registrar&amp;ticker=<?= e($s['ticker']) ?>&amp;preco=<?= e(nbr((float)$s['preco'])) ?>&amp;qtd=<?= $qtd ?>&amp;alvo=<?= e(nbr((float)$s['alvo'])) ?>&amp;limite=<?= e(nbr((float)$s['perda'])) ?>&amp;n=<?= (int)$s['prazo'] ?>">Comprei: registrar</a><?php endif; ?></article>
 <?php }
-  foreach ($boas as $s) oportunidade($s, $caixa - $reservado, $pat, true);
-  if ($ruins): ?><details><summary>Sinais de regras reprovadas (<?= count($ruins) ?>) — não são recomendação</summary><?php foreach ($ruins as $s) oportunidade($s, $caixa - $reservado, $pat, false); ?></details><?php endif; endif;
+  $n = 0; foreach ($boas as $s) oportunidade($s, $caixa - $reservado, $pat, true, $periodos($s['ticker']), $n++);
+  if ($ruins): ?><details class="ajuste"><summary>Sinais de regras reprovadas (<?= count($ruins) ?>): não são recomendação</summary><?php foreach ($ruins as $s) oportunidade($s, $caixa - $reservado, $pat, false, $periodos($s['ticker']), $n++); ?></details><?php endif; endif;
   if ($not): ?>
 <h2>Cenário</h2><div class="card"><dl><?php foreach ($not['fatores'] as $n => [$v5, $v1]): ?><dt><?= e($n) ?></dt><dd><span class="<?= cor($v1) ?>"><?= pi_pct($v1) ?></span> no dia · <span class="<?= cor($v5) ?>"><?= pi_pct($v5) ?></span> em 5</dd><?php endforeach; ?></dl><?= noticias($not['geral']) ?></div>
-<h2>Notícias das suas ações</h2><?php foreach ($not['acoes'] as $t => $l): ?><div class="card"><b><?= e($t) ?></b><?= noticias($l) ?></div><?php endforeach; ?><p class="fraco">Atualizado em <?= date('d/m H:i', strtotime($not['quando'])) ?>. A marca “atenção/favorável” é uma triagem por palavras do título e pode errar.</p><?php endif; ?>
+<h2>Notícias das suas ações</h2><div class="card lista"><?php foreach ($not['acoes'] as $t => $l): $at = count(array_filter($l, fn($x) => $x['tom'] === 'atenção')); ?><details><summary><span class="ativo"><?= selo_acao($t) ?><span><b><?= e($t) ?></b><small><?= count($l) ?> <?= count($l) === 1 ? 'manchete' : 'manchetes' ?></small></span></span><?php if ($at): ?><span class="selo ruim">atenção</span><?php endif; ?></summary><?= noticias($l) ?></details><?php endforeach; ?></div><p class="fraco">Atualizado em <?= date('d/m H:i', strtotime($not['quando'])) ?>. A marca “atenção/favorável” é uma triagem por palavras do título e pode errar.</p><?php endif; ?>
 
 <p class="so-celular"><a href="./?aba=modelo">Como o modelo decide</a></p>
 <?php elseif ($aba === 'desempenho'): $des = pi_desempenho((float)pi_get('sim_capital', '8000')); $a = $des['aprovadas']; $pc = fn($v) => $v === null ? '—' : round($v) . '%'; ?>
@@ -225,8 +273,9 @@ function oportunidade(array $s, float $livre, float $pat, bool $boa): void { $qt
   $prazo = ''; if ((int)$g('n') > 0) { $d = time(); for ($i = 0; $i < min(60, (int)$g('n'));) { $d += 86400; if (date('N', $d) <= 5) $i++; } $prazo = date('Y-m-d', $d); } ?>
 <?php $conhecidos = array_values(array_unique(array_merge(array_keys($uni), $tickers)));
 $jaOrdens = array_map(fn($o) => $o['tipo'] . '|' . $o['ticker'] . '|' . (int)$o['qtd'] . '|' . number_format((float)$o['preco'], 2, '.', ''), $ordens);
-$jaPos = []; foreach ($cart['posicoes'] as $t => $p) $jaPos[$t] = $p['qtd']; ?>
-<section class="print" id="print" data-conhecidos="<?= e(json_encode($conhecidos)) ?>" data-ordens="<?= e(json_encode($jaOrdens)) ?>" data-posicoes="<?= e(json_encode((object)$jaPos)) ?>">
+$jaPos = []; foreach ($cart['posicoes'] as $t => $p) $jaPos[$t] = $p['qtd'];
+$feitas = array_map(fn($o) => $o['tipo'] . '|' . $o['ticker'] . '|' . (int)$o['qtd'] . '|' . number_format((float)$o['preco'], 2, '.', ''), pi_sql('SELECT * FROM ops WHERE auto IS NOT NULL')->fetchAll()); ?>
+<section class="print" id="print" data-conhecidos="<?= e(json_encode($conhecidos)) ?>" data-ordens="<?= e(json_encode($jaOrdens)) ?>" data-posicoes="<?= e(json_encode((object)$jaPos)) ?>" data-feitas="<?= e(json_encode($feitas)) ?>">
 <h1>Enviar print da corretora</h1><p>Boleta, ordens, posição ou saldo. A leitura acontece no seu aparelho: a imagem não é enviada a lugar nenhum.</p>
 <label class="soltar" id="soltar"><?= icone('camera') ?><b>Escolher imagens</b><span>ou arraste para cá, ou cole com Ctrl+V</span><input type="file" id="arquivos" accept="image/*" multiple></label>
 <p id="andamento" role="status" aria-live="polite"></p>
@@ -238,7 +287,7 @@ $jaPos = []; foreach ($cart['posicoes'] as $t => $p) $jaPos[$t] = $p['qtd']; ?>
 <details class="cartao"><summary>Saldo</summary><?= form('deposito', 'inicio') ?><?= campo('Somar um aporte (R$)', 'valor', '', 'inputmode="decimal"') ?><button>Somar</button></form><?= form('caixa', 'inicio') ?><?= campo('Ou corrigir o saldo total (R$)', 'valor', nbr($caixa), 'inputmode="decimal"') ?><button class="leve">Corrigir</button></form></details>
 <details class="cartao"><summary>Acompanhar uma ação</summary><?= form('regra', 'inicio') ?><div class="campos"><?= campo('Ação', 'ticker', '', 'required maxlength="7" autocapitalize="characters"') ?><?= campo('Avisar se chegar a (opcional)', 'compra', '', 'inputmode="decimal"') ?></div><button>Acompanhar</button></form></details>
 <details class="cartao"><summary>Importar várias linhas</summary><?= form('importar', 'registrar') ?><label>Uma por linha<textarea name="texto" placeholder="SALDO;1000,00&#10;COMPRA;VALE3;10;50,00&#10;ORDEM;COMPRA;ITUB4;10;40,00"></textarea></label><label><input type="checkbox" name="substituir" value="1">Apagar antes todos os lançamentos e ordens</label><button>Importar</button></form></details>
-<h2>Últimos lançamentos</h2><?php foreach (pi_sql('SELECT * FROM ops ORDER BY id DESC LIMIT 30') as $o): ?><div class="card"><div class="linha"><span><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> <b><?= e($o['ticker']) ?></b> · <?= (int)$o['qtd'] ?> a <?= pi_brl((float)$o['preco']) ?> <span class="fraco"><?= $o['data'] ? date('d/m/Y', strtotime($o['data'])) : 'sem data' ?></span></span><?= form('del_op', 'registrar') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="leve">Excluir</button></form></div></div><?php endforeach; ?>
+<h2>Últimos lançamentos</h2><?php foreach (pi_sql('SELECT * FROM ops ORDER BY id DESC LIMIT 30') as $o): ?><div class="card"><div class="linha"><span><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> <b><?= e($o['ticker']) ?></b> · <?= (int)$o['qtd'] ?> a <?= pi_brl((float)$o['preco']) ?> <span class="fraco"><?= $o['data'] ? date('d/m/Y', strtotime($o['data'])) : 'sem data' ?></span><?php if ($o['auto']): ?> <span class="selo aviso">confirmada pelo preço</span><?php endif; ?></span><?php if ($o['auto']): ?><?= form('desfaz', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="leve">Não executou</button></form><?php endif; ?><?= form('del_op', 'registrar') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="leve">Excluir</button></form></div></div><?php endforeach; ?>
 
 <?php elseif ($aba === 'avisos'): [, $vapid] = pi_vapid(); $n = (int)pi_sql('SELECT COUNT(*) FROM subs')->fetchColumn(); ?>
 <div class="card"><h3>Notificação no celular</h3><p class="fraco"><?= $n ?> aparelho(s) ativado(s). Abra este painel no celular e toque no botão. No iPhone, só funciona pelo app instalado na tela inicial.</p><div class="linha"><button id="ativar" data-chave="<?= e($vapid) ?>" data-csrf="<?= e($csrf) ?>">Ativar neste aparelho</button><?= form('testar', 'avisos') ?><button class="leve">Enviar teste</button></form></div><p id="estado" class="fraco" role="status"></p></div>

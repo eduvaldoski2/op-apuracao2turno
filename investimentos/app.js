@@ -46,17 +46,31 @@
     const mira = svg.querySelector('.mira'); mira.setAttribute('x1', p[0]); mira.setAttribute('x2', p[0]); fig.querySelector('.dica').textContent = p[2];
   });
 
+  // ---------- período escolhido em cada gráfico fica lembrado neste aparelho ----------
+  const guardado = () => { try { return JSON.parse(localStorage.getItem('periodos')) || {}; } catch (_) { return {}; } };
+  const aplicarPeriodos = raiz => { for (const [nome, valor] of Object.entries(guardado())) { const r = raiz.querySelector(`input[type=radio][name="${CSS.escape(nome)}"][value="${CSS.escape(valor)}"]`); if (r) r.checked = true; } };
+  document.addEventListener('change', ev => {
+    const r = ev.target; if (!r.matches || !r.matches('.periodos>input')) return;
+    try { localStorage.setItem('periodos', JSON.stringify(Object.assign(guardado(), { [r.name]: r.value }))); } catch (_) { /* sem armazenamento: vale só nesta visita */ }
+  });
+  aplicarPeriodos(document);
+
   // ---------- carteira se atualiza sozinha durante o pregão ----------
   if (document.body.dataset.aba === 'inicio') {
     let ultima = Date.now();
     const atualizar = async () => {
       const d = new Date(), hora = Number(new Intl.DateTimeFormat('pt-BR', { hour: 'numeric', hour12: false, timeZone: 'America/Sao_Paulo' }).format(d).replace(/\D/g, ''));
       if (document.hidden || d.getDay() % 6 === 0 || hora < 10 || hora > 18 || Date.now() - ultima < 55000) return;
-      const vivo = $('#vivo'); if (!vivo || vivo.querySelector('details[open]') || vivo.contains(document.activeElement) && document.activeElement !== document.body) return;
+      // só espera quando há alguém digitando; o que estava aberto e o período escolhido são mantidos
+      const vivo = $('#vivo'), foco = document.activeElement; if (!vivo || foco && vivo.contains(foco) && foco.matches('input:not([type=radio]),select,textarea')) return;
       ultima = Date.now();
       try {
         const r = await fetch(location.href, { cache: 'no-store', credentials: 'same-origin' }); if (!r.ok) return;
-        const novo = new DOMParser().parseFromString(await r.text(), 'text/html').querySelector('#vivo'); if (novo) vivo.replaceWith(document.adoptNode(novo));
+        const novo = new DOMParser().parseFromString(await r.text(), 'text/html').querySelector('#vivo'); if (!novo) return;
+        for (const det of vivo.querySelectorAll('details[id]')) { const n = novo.querySelector('#' + CSS.escape(det.id)); if (n) n.open = det.open; }
+        aplicarPeriodos(novo);
+        for (const m of vivo.querySelectorAll('.periodos>input:checked')) { const n = novo.querySelector('#' + CSS.escape(m.id)); if (n) n.checked = true; }
+        const y = window.scrollY; vivo.replaceWith(document.adoptNode(novo)); window.scrollTo(0, y);
       } catch (_) { /* tenta de novo no próximo ciclo */ }
     };
     setInterval(atualizar, 60000); document.addEventListener('visibilitychange', atualizar);
@@ -64,7 +78,7 @@
 
   // ---------- envio de print ----------
   const area = $('#print'); if (!area) return;
-  const conhecidos = JSON.parse(area.dataset.conhecidos), jaOrdens = JSON.parse(area.dataset.ordens), jaPos = JSON.parse(area.dataset.posicoes);
+  const conhecidos = JSON.parse(area.dataset.conhecidos), jaOrdens = JSON.parse(area.dataset.ordens), jaPos = JSON.parse(area.dataset.posicoes), feitas = JSON.parse(area.dataset.feitas);
   const andamento = $('#andamento'), form = $('#conferir'), lidos = $('#lidos'), mexe = $('#mexe'), soltar = $('#soltar');
   const itens = []; let motor = null, fila = Promise.resolve(), contador = 0, rotulo = '';
 
@@ -111,6 +125,7 @@
       let motivo = '';
       const i = it.tipo === 'ordem' ? restantes.indexOf(chaveOrdem(it)) : -1;
       if (i >= 0) { restantes.splice(i, 1); motivo = 'já está no painel'; }
+      else if (it.tipo === 'ordem' && feitas.includes(chaveOrdem(it))) motivo = 'o painel já confirmou esta como executada';
       else if (it.tipo === 'posicao' && jaPos[it.ticker] === it.qtd) motivo = 'já está no painel';
       else if (anteriores.has(it.tipo + '|' + chaveOrdem(it))) motivo = 'também aparece em outra imagem';
       if (motivo) { it.marcar = false; if (!it.nota.includes(motivo)) it.nota.push(motivo); }

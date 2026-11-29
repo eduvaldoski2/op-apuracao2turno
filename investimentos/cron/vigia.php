@@ -7,7 +7,7 @@
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 date_default_timezone_set('America/Sao_Paulo');
 require dirname(__DIR__) . '/_lib.php';
-$agora = $GLOBALS['PI_AGORA_TESTE'] ?? time();
+$agora = pi_agora();
 $trava = fopen(PI_DADOS . '/vigia.lock', 'c'); if (!$trava || !flock($trava, LOCK_EX | LOCK_NB)) exit(0);
 function pi_fim(string $msg): void { file_put_contents(PI_DADOS . '/vigia_status.json', json_encode(['rodou' => date('c'), 'resultado' => $msg], JSON_UNESCAPED_UNICODE)); echo $msg, "\n"; exit(0); }
 pi_db();
@@ -20,7 +20,8 @@ if ($util && $h >= 10 && $h <= 18) {
   $cot = pi_cotacoes(pi_tickers());
   if (!$cot && pi_tickers()) $feito[] = 'a fonte de cotações não respondeu';
   else {
-    $novos = pi_avaliar($cot); $feito[] = count($cot) . ' ações conferidas'; pi_foto($cot);
+    $executadas = pi_confere_ordens(pi_serie(pi_tickers(), '5d', '5m')['quotes'], pi_serie(pi_tickers(), '1y', '1d', 900)['quotes']);
+    $novos = array_merge($executadas, pi_avaliar($cot)); $feito[] = count($cot) . ' ações conferidas'; pi_foto($cot);
     if ($novos) { $r = pi_enviar(count($novos) === 1 ? 'Aviso do painel' : count($novos) . ' avisos do painel', implode("\n", $novos)); $feito[] = count($novos) . " aviso(s); celular: {$r['push']}; e-mail: " . ($r['email'] ? 'sim' : 'não'); }
   }
 }
