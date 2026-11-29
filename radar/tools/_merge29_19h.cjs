@@ -2,7 +2,7 @@ const fs=require('fs');let src=fs.readFileSync('radar/_edicao.php','utf8');
 const d='radar/tools/_frag29_19/';
 const mark="\n/* ---- Edição 19h 29/11 ---- */";
 const i0=src.lastIndexOf(mark); if(i0>=0) src=src.slice(0,i0);
-let code=mark+"\nfunction _UO(i,o){ if(S[i]) _U(i,o); else _N(i,o); }\nEDICAO = {hora:'19h', data:'Domingo, 29 de novembro de 2026'};\n";
+let code=mark+"\nfunction _UO(i,o){ if(o.fundo===undefined){ if(S[i]){ Object.keys(o).forEach(function(k){S[i][k]=o[k];}); } return; } if(S[i]) _U(i,o); else _N(i,o); }\nEDICAO = {hora:'19h', data:'Domingo, 29 de novembro de 2026'};\n";
 const ord={politica:[],economia:[],mundo:[],regioes:[]};const novas={},todos=[],tipo={};
 for(const f of fs.readdirSync(d).filter(f=>f.endsWith('.js')).sort()){
  const t=fs.readFileSync(d+f,'utf8');const ed=(t.match(/\/\/ ED: (\w+)/)||[])[1];
