@@ -1,5 +1,5 @@
 // ED: regioes
-_N('ba_casal_faccao_morto_to_29', {ed:'regioes', reg:'ne', k:'Nordeste · Bahia · Segurança', hora:'27/11',
+_N('ba_casal_faccao_morto_to_29', {ed:'regioes', reg:'ne', k:'Nordeste · Bahia · Segurança', hora:'28/11',
 t:'Casal apontado como chefe de facção em Salvador morre em ação policial durante fuga pelo Tocantins',
 sub:'Segundo a polícia, os dois desobedeceram à ordem de parada e houve troca de tiros; foram apreendidas duas armas, munições e maconha.',
 dado:{n:'3',l:'bairros de Salvador sob comando do casal, segundo a Polícia Civil'},

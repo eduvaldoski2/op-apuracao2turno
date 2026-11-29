@@ -1,5 +1,5 @@
 // ED: regioes
-_N('ms_sarna_surto_44_cidades_29', {ed:'regioes', reg:'co', k:'Centro-Oeste · Mato Grosso do Sul · Saúde', hora:'26/11',
+_N('ms_sarna_surto_44_cidades_29', {ed:'regioes', reg:'co', k:'Centro-Oeste · Mato Grosso do Sul · Saúde', hora:'28/11',
 t:'Surto de sarna chega a 1,3 mil casos em Mato Grosso do Sul e suspende aulas em creches e escolas',
 sub:'Secretarias municipais contam 31 surtos formalizados em 12 cidades; a doença não é de notificação obrigatória, e o total real pode ser maior.',
 dado:{n:'1.302',l:'casos de sarna humana em 44 municípios sul-mato-grossenses'},

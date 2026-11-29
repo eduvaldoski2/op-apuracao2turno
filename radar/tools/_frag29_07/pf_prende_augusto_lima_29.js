@@ -10,17 +10,25 @@ O motivo é o suposto descumprimento de medidas cautelares, restrições aplicad
 
 A investigação trata de possíveis crimes de organização criminosa, lavagem de dinheiro e contra o Sistema Financeiro Nacional. São suspeitas, sem condenação. Procurada, a defesa do empresário não quis comentar.
 
+O Credcesta ocupa o centro da suspeita. O produto teria dado origem a carteiras falsas de crédito no Master, isto é, conjuntos de empréstimos sem lastro verdadeiro registrados como ativos do banco, de acordo com a linha de investigação relatada pelo portal ND Mais. A suspeita de que Lima seguiu no comando desses negócios por vias indiretas, apesar da proibição, está na origem da nova prisão.
+
 ## Uma ida incomum ao plenário
 
 Fachin ocupa temporariamente a relatoria dos procedimentos e agiu a pedido da Procuradoria-Geral da República (PGR). Em nota, o STF informou que as medidas buscam preservar provas e garantir o andamento das investigações.
 
 O ministro vai submeter a decisão ao referendo do plenário, formado por todos os integrantes da Corte. O caminho é incomum, porque os processos do Master vinham sendo julgados pela Segunda Turma, um colegiado de cinco ministros. A remessa é pontual, apurou o Valor, e não transfere o caso inteiro, mas indica que o presidente do STF pode repetir o procedimento.
 
+## Versões em conflito
+
+Ex-sócios, Lima e Vorcaro divergem sobre quem respondia pela operação de consignados. O banqueiro afirmou em depoimento que o antigo parceiro era o responsável pelo Credcesta. Lima disse à PF que discorda dessa versão e que Vorcaro tinha “pleno conhecimento” da estrutura, informou o Estadão. Nenhuma das duas versões foi examinada em julgamento.
+
 ## De correspondente bancário a sócio
 
-Conhecido como Guga Lima, o empresário é baiano e começou no mercado de crédito consignado, em que a parcela é descontada do salário. O Credcesta surgiu em 2018, depois da privatização da Ebal, estatal baiana que administrava os supermercados Cesta do Povo, e se espalhou por 24 estados e 176 municípios em parceria com o Master. Lima virou sócio do banco em 2020 e, mais tarde, passou a controlar o Banco Pleno, liquidado pelo Banco Central, como o Master.
+Conhecido como Guga Lima, o empresário é baiano e começou no mercado de crédito consignado, em que a parcela é descontada do salário. Em 2001, fundou na Bahia a Terra Firme, e manteve ligação próxima com a Reag, gestora de recursos depois liquidada pelo Banco Central. O Credcesta surgiu em 2018, depois da privatização da Ebal, estatal baiana que administrava os supermercados Cesta do Povo, e se espalhou por 24 estados e 176 municípios em parceria com o Master. Lima virou sócio do banco em maio de 2020 e, mais tarde, passou a controlar o Banco Pleno, liquidado pelo Banco Central, como o Master.
 
-Esta é a segunda prisão. A primeira ocorreu na fase inicial da operação, em novembro de 2025, e ele foi solto por decisão do TRF-1 com restrições. Em junho deste ano, voltou a ser alvo de busca.
+## A segunda prisão
+
+Esta é a segunda vez que o empresário vai para a cadeia no caso. A primeira ocorreu na fase inicial da operação, em novembro de 2025, e ele foi solto por decisão do TRF-1 com restrições. Em junho deste ano, voltou a ser alvo da PF, na nona fase da Compliance Zero. O fundamento da prisão de agora é o descumprimento das restrições fixadas há quase um ano. Preventiva é a prisão decretada antes de julgamento, sem prazo fixo, para proteger a investigação ou impedir a repetição de condutas.
 
 ## O elo com o PT baiano
 
