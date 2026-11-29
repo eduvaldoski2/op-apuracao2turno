@@ -46,6 +46,84 @@
     const mira = svg.querySelector('.mira'); mira.setAttribute('x1', p[0]); mira.setAttribute('x2', p[0]); fig.querySelector('.dica').textContent = p[2];
   });
 
+  // ---------- logo que não veio: ficam as iniciais da ação ----------
+  const semLogo = img => { const s = el('span', { className: img.className.replace('logo', img.dataset.tom || '') }, img.dataset.ini || ''); s.setAttribute('aria-hidden', 'true'); img.replaceWith(s); };
+  document.addEventListener('error', ev => { if (ev.target.matches && ev.target.matches('img.avatar.logo')) semLogo(ev.target); }, true);
+  const revisarLogos = raiz => { for (const img of raiz.querySelectorAll('img.avatar.logo')) if (img.complete && !img.naturalWidth && img.loading !== 'lazy') semLogo(img); };
+  revisarLogos(document);
+
+  // ---------- empresas: procura por nome, código ou setor ----------
+  const semAcento = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const filtrar = () => {
+    const campo = $('#procura'), cat = $('#catalogo'); if (!campo || !cat) return;
+    const q = semAcento(campo.value.trim()); let achou = 0; const vistos = new Set();
+    cat.hidden = !q; $('#visao').hidden = !!q; $('#filtros').hidden = !!q;
+    for (const grupo of cat.querySelectorAll('[data-grupo]')) {
+      let n = 0;
+      for (const li of grupo.querySelectorAll('li[data-busca]')) {
+        const href = li.querySelector('a').getAttribute('href');
+        const bate = !q || semAcento(li.dataset.busca).includes(q), vale = bate && !(q && vistos.has(href));
+        li.hidden = !vale; if (vale) { n++; if (q) vistos.add(href); }
+      }
+      grupo.hidden = !n; achou += n;
+    }
+    const codigo = /^[a-z][a-z0-9]{3}\d{1,2}f?$/.test(q) ? q.toUpperCase().replace(/F$/, '') : '', abrir = $('#abrir-codigo');
+    $('#nada').hidden = !q || achou > 0 || !!codigo; abrir.hidden = !(codigo && !achou);
+    if (!abrir.hidden) { const a = abrir.querySelector('a'); a.textContent = 'Abrir ' + codigo; a.href = './?aba=empresa&t=' + codigo; }
+  };
+  document.addEventListener('input', ev => { if (ev.target.id === 'procura') filtrar(); });
+  document.addEventListener('keydown', ev => {
+    if (ev.key !== 'Enter' || ev.target.id !== 'procura') return; ev.preventDefault();
+    const a = document.querySelector('#abrir-codigo:not([hidden]) a, #catalogo:not([hidden]) [data-grupo]:not([hidden]) li:not([hidden]) a'); if (a) location.href = a.getAttribute('href');
+  });
+  filtrar();
+
+  // ---------- empresas no computador: filtros, setor, procura e ordenação ----------
+  const tab = $('#tabela-empresas');
+  if (tab) {
+    const corpo = tab.querySelector('tbody'), linhas = [...corpo.rows], setor = $('#setor-pc'), busca = $('#procura-pc'), botoes = [...tab.querySelectorAll('[data-filtro]')];
+    let filtro = tab.dataset.inicial || 'todas';
+    const mostrar = () => {
+      const q = semAcento(busca.value.trim()); let n = 0;
+      for (const tr of linhas) {
+        const dia = tr.dataset.dia === '' ? null : Number(tr.dataset.dia);
+        const vale = (!q || semAcento(tr.dataset.busca).includes(q)) && (!setor.value || tr.dataset.setor === setor.value)
+          && (filtro === 'todas' || (filtro === 'suas' && 'minha' in tr.dataset) || (filtro === 'quedas' && dia < 0) || (filtro === 'altas' && dia > 0));
+        tr.hidden = !vale; if (vale) n++;
+      }
+      for (const b of botoes) b.setAttribute('aria-pressed', String(b.dataset.filtro === filtro));
+      $('#nada-pc').hidden = n > 0;
+    };
+    const ordenar = (th, sentido) => {
+      const i = th.cellIndex, num = th.dataset.ordem === 'num';
+      const valor = tr => tr.cells[i].dataset.v;
+      linhas.sort((a, b) => {
+        const x = valor(a), y = valor(b);
+        if (x === '' || y === '') return x === y ? 0 : x === '' ? 1 : -1;   // sem dado fica no fim
+        return sentido * (num ? Number(x) - Number(y) : x.localeCompare(y, 'pt-BR'));
+      });
+      corpo.append(...linhas);
+      for (const h of tab.querySelectorAll('th')) h.removeAttribute('aria-sort');
+      th.setAttribute('aria-sort', sentido > 0 ? 'ascending' : 'descending');
+    };
+    for (const b of botoes) b.addEventListener('click', () => { filtro = b.dataset.filtro; mostrar(); });
+    for (const th of tab.querySelectorAll('th[data-ordem]')) th.querySelector('button').addEventListener('click', () => {
+      const atual = th.getAttribute('aria-sort'); ordenar(th, atual === 'ascending' ? -1 : atual === 'descending' ? 1 : th.dataset.ordem === 'num' ? -1 : 1);
+    });
+    if (filtro === 'altas') ordenar(tab.querySelectorAll('th')[3], -1);
+    setor.addEventListener('change', mostrar); busca.addEventListener('input', mostrar);
+    busca.addEventListener('keydown', ev => {
+      if (ev.key !== 'Enter') return; ev.preventDefault();
+      const q = busca.value.trim().toUpperCase().replace(/F$/, ''), tr = linhas.find(l => !l.hidden);
+      if (/^[A-Z][A-Z0-9]{3}\d{1,2}$/.test(q)) location.href = './?aba=empresa&t=' + q; else if (tr) location.href = tr.querySelector('a').getAttribute('href');
+    });
+    mostrar();
+  }
+
+  // ---------- quem chega por um atalho vê a seção aberta ----------
+  const alvo = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (alvo && alvo.tagName === 'DETAILS') { alvo.open = true; alvo.scrollIntoView({ block: 'center' }); }
+
   // ---------- período escolhido em cada gráfico fica lembrado neste aparelho ----------
   const guardado = () => { try { return JSON.parse(localStorage.getItem('periodos')) || {}; } catch (_) { return {}; } };
   const aplicarPeriodos = raiz => { for (const [nome, valor] of Object.entries(guardado())) { const r = raiz.querySelector(`input[type=radio][name="${CSS.escape(nome)}"][value="${CSS.escape(valor)}"]`); if (r) r.checked = true; } };
@@ -56,7 +134,7 @@
   aplicarPeriodos(document);
 
   // ---------- carteira se atualiza sozinha durante o pregão ----------
-  if (['inicio', 'carteira'].includes(document.body.dataset.aba)) {
+  if (['inicio', 'carteira', 'empresa'].includes(document.body.dataset.aba)) {
     let ultima = Date.now();
     const atualizar = async () => {
       const d = new Date(), hora = Number(new Intl.DateTimeFormat('pt-BR', { hour: 'numeric', hour12: false, timeZone: 'America/Sao_Paulo' }).format(d).replace(/\D/g, ''));
@@ -70,7 +148,7 @@
         for (const det of vivo.querySelectorAll('details[id]')) { const n = novo.querySelector('#' + CSS.escape(det.id)); if (n) n.open = det.open; }
         aplicarPeriodos(novo);
         for (const m of vivo.querySelectorAll('.periodos>input:checked')) { const n = novo.querySelector('#' + CSS.escape(m.id)); if (n) n.checked = true; }
-        const y = window.scrollY; vivo.replaceWith(document.adoptNode(novo)); window.scrollTo(0, y);
+        const y = window.scrollY; vivo.replaceWith(document.adoptNode(novo)); window.scrollTo(0, y); revisarLogos(document);
       } catch (_) { /* tenta de novo no próximo ciclo */ }
     };
     setInterval(atualizar, 60000); document.addEventListener('visibilitychange', atualizar);
@@ -78,7 +156,7 @@
 
   // ---------- envio de print ----------
   const area = $('#print'); if (!area) return;
-  const conhecidos = JSON.parse(area.dataset.conhecidos), jaOrdens = JSON.parse(area.dataset.ordens), jaPos = JSON.parse(area.dataset.posicoes), feitas = JSON.parse(area.dataset.feitas);
+  const nomes = JSON.parse(area.dataset.nomes || '{}'), conhecidos = JSON.parse(area.dataset.conhecidos), jaOrdens = JSON.parse(area.dataset.ordens), jaPos = JSON.parse(area.dataset.posicoes), feitas = JSON.parse(area.dataset.feitas);
   const andamento = $('#andamento'), form = $('#conferir'), lidos = $('#lidos'), mexe = $('#mexe'), soltar = $('#soltar');
   const itens = []; let motor = null, fila = Promise.resolve(), contador = 0, rotulo = '';
 
@@ -136,7 +214,7 @@
   function seletor(opcoes, valor) { const s = el('select', {}); for (const [v, t] of opcoes) s.append(el('option', { value: v }, t)); s.value = valor; return s; }
   function cartaoItem(it) {
     const n = it.tipo === 'saldo' ? 0 : ++contador, caixa = el('input', { type: 'checkbox', checked: it.marcar });
-    const cab = el('label', { className: 'cab' }, caixa, el('span', {}, it.tipo === 'saldo' ? 'Saldo na corretora' : `${n}. ${it.ticker}`));
+    const cab = el('label', { className: 'cab' }, caixa, el('span', {}, it.tipo === 'saldo' ? 'Saldo na corretora' : `${n}. ${nomes[it.ticker] && nomes[it.ticker] !== it.ticker ? nomes[it.ticker] + ' (' + it.ticker + ')' : it.ticker}`));
     const grade = el('div', { className: 'grade' + (it.tipo === 'saldo' ? ' so' : '') }), no = el('div', { className: 'item' + (it.marcar ? '' : ' fora') }, cab, grade);
     const campo = (nome, controle) => grade.append(el('label', {}, nome, controle));
     const c = {};

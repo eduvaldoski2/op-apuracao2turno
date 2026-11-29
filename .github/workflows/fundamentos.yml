@@ -1,0 +1,35 @@
+name: Fundamentos das empresas (CVM, dados abertos)
+# Baixa as demonstrações oficiais (DFP/ITR/FCA) e grava investimentos/_fundamentos.json, usado pelo painel pessoal.
+# Só dados públicos de companhias abertas. Roda sob demanda (botão "Run workflow"); não há agendamento.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [fundamentos-dev]
+    paths: ['scripts/fundamentos_cvm.py', '.github/workflows/fundamentos.yml']
+permissions:
+  contents: write
+concurrency: { group: fundamentos, cancel-in-progress: true }
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar
+        id: gerar
+        continue-on-error: true
+        run: python3 -u scripts/fundamentos_cvm.py --pasta /tmp/cvm 2>&1 | tee /tmp/fundamentos.log; exit ${PIPESTATUS[0]}
+      - name: Guardar o relatório no branch fundamentos-log
+        run: |
+          rm -rf /tmp/rep && mkdir /tmp/rep && cp /tmp/fundamentos.log /tmp/rep/ && cd /tmp/rep && git init -q -b fundamentos-log
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add -A && git commit -q -m "relatório $(date -u +%FT%TZ)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:fundamentos-log
+      - name: Publicar o arquivo
+        if: steps.gerar.outcome == 'success'
+        run: |
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add investimentos/_fundamentos.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Fundamentos das empresas (CVM) $(date -u +%F)"
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME"

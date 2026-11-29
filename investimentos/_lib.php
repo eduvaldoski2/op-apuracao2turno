@@ -158,8 +158,9 @@ function pi_importar(string $texto, bool $substituir): array {
 function pi_baixa(array $tickers, string $range, string $interval): array {
   if (isset($GLOBALS['PI_FONTE_TESTE'])) return $GLOBALS['PI_FONTE_TESTE']($tickers, $range, $interval);   // só em testes locais
   $raw = []; $m = curl_multi_init(); $hs = [];
+  curl_multi_setopt($m, CURLMOPT_MAX_TOTAL_CONNECTIONS, 12);   // a lista de empresas pede mais de cem de uma vez
   foreach ($tickers as $t) {
-    $h = curl_init('https://query1.finance.yahoo.com/v8/finance/chart/' . rawurlencode($t) . '.SA?' . http_build_query(['range' => $range, 'interval' => $interval, 'includePrePost' => 'false']));
+    $h = curl_init('https://query1.finance.yahoo.com/v8/finance/chart/' . rawurlencode(preg_match('/^[A-Z][A-Z0-9]{3}\d{1,2}$/', $t) ? "$t.SA" : $t) . '?' . http_build_query(['range' => $range, 'interval' => $interval, 'includePrePost' => 'false']));
     curl_setopt_array($h, [CURLOPT_RETURNTRANSFER => true, CURLOPT_CONNECTTIMEOUT => 5, CURLOPT_TIMEOUT => 12, CURLOPT_USERAGENT => 'Mozilla/5.0', CURLOPT_HTTPHEADER => ['Accept: application/json']]);
     curl_multi_add_handle($m, $h); $hs[$t] = $h;
   }
@@ -183,10 +184,11 @@ function pi_baixa(array $tickers, string $range, string $interval): array {
   return $out;
 }
 // série com cache em arquivo; se a fonte falhar, devolve o último dado marcado como "cached"
-function pi_serie(array $tickers, string $range, string $interval, int $validade = 120): array {
+function pi_serie(array $tickers, string $range, string $interval, int $validade = 120, string $nome = ''): array {
   sort($tickers); if (!$tickers) return ['fetched' => time(), 'quotes' => []];
   if (!is_dir(PI_DADOS)) @mkdir(PI_DADOS, 0700, true);
-  $arq = PI_DADOS . "/cot-$range.json"; $lock = fopen(PI_DADOS . "/cot-$range.lock", 'c'); if ($lock) flock($lock, LOCK_EX);
+  $nome = preg_replace('/[^A-Za-z0-9-]/', '', $nome !== '' ? $nome : $range);   // consultas avulsas não apagam o cache da carteira
+  $arq = PI_DADOS . "/cot-$nome.json"; $lock = fopen(PI_DADOS . "/cot-$nome.lock", 'c'); if ($lock) flock($lock, LOCK_EX);
   $old = is_file($arq) ? json_decode((string)file_get_contents($arq), true) : null;
   if ($old && time() - ($old['fetched'] ?? 0) < $validade && ($old['pedidos'] ?? []) === $tickers) { if ($lock) fclose($lock); return $old; }
   $novo = pi_baixa($tickers, $range, $interval); $res = ['fetched' => time(), 'pedidos' => $tickers, 'quotes' => []];
@@ -331,7 +333,8 @@ function pi_avaliar(array $cot): array {
 }
 // o que pede atenção agora, para o Início. Cada item: tom (bom|ruim|aviso|info), ticker, titulo, texto, aba
 function pi_alertas(array $cot, array $noticias = []): array {
-  $a = []; $add = function (string $tom, ?string $t, string $titulo, string $texto, string $aba = 'carteira') use (&$a) { $a[] = ['tom' => $tom, 'ticker' => $t, 'titulo' => $titulo, 'texto' => $texto, 'aba' => $aba]; };
+  $a = []; $add = function (string $tom, ?string $t, string $titulo, string $texto, string $aba = 'carteira', string $ic = 'alvo') use (&$a) { $a[] = ['tom' => $tom, 'ticker' => $t, 'titulo' => $titulo, 'texto' => $texto, 'aba' => $aba, 'ic' => $ic]; };
+  $nm = fn(string $t) => function_exists('pi_nome') ? pi_nome($t) : $t;   // na tela, o nome da empresa vem antes do código
   $cart = pi_carteira(); $pos = $cart['posicoes']; $hoje = date('Y-m-d', pi_agora()); $mov = (float)pi_get('mov1', '3');
   $regras = []; foreach (pi_sql('SELECT * FROM regras') as $r) $regras[$r['ticker']] = $r;
   $ordens = pi_sql('SELECT * FROM ordens')->fetchAll();
@@ -339,19 +342,19 @@ function pi_alertas(array $cot, array $noticias = []): array {
   foreach ($regras as $t => $r) {
     $p = $cot[$t]['preco'] ?? null; if (!$p) continue;
     if (isset($pos[$t])) {
-      if (!empty($r['limite']) && $p <= $r['limite']) $add('ruim', $t, "$t caiu ao limite de saída", 'Agora ' . pi_brl($p) . ', limite ' . pi_brl((float)$r['limite']));
-      elseif (!empty($r['alvo']) && $p >= $r['alvo']) $add('bom', $t, "$t chegou ao alvo de venda", 'Agora ' . pi_brl($p) . ', alvo ' . pi_brl((float)$r['alvo']));
-      if (!empty($r['prazo']) && $hoje >= $r['prazo']) $add('aviso', $t, "$t: prazo vencido", 'O plano era vender até ' . date('d/m', strtotime($r['prazo'])));
+      if (!empty($r['limite']) && $p <= $r['limite']) $add('ruim', $t, $nm($t) . ' caiu ao limite de saída', 'Agora ' . pi_brl($p) . ', limite ' . pi_brl((float)$r['limite']));
+      elseif (!empty($r['alvo']) && $p >= $r['alvo']) $add('bom', $t, $nm($t) . ' chegou ao alvo de venda', 'Agora ' . pi_brl($p) . ', alvo ' . pi_brl((float)$r['alvo']));
+      if (!empty($r['prazo']) && $hoje >= $r['prazo']) $add('aviso', $t, $nm($t) . ': prazo vencido', 'O plano era vender até ' . date('d/m', strtotime($r['prazo'])));
     }
-    if (!empty($r['compra']) && $p <= $r['compra']) $add('bom', $t, "$t no seu preço de compra", 'Agora ' . pi_brl($p) . ', você queria até ' . pi_brl((float)$r['compra']));
+    if (!empty($r['compra']) && $p <= $r['compra']) $add('bom', $t, $nm($t) . ' no seu preço de compra', 'Agora ' . pi_brl($p) . ', você queria até ' . pi_brl((float)$r['compra']));
   }
   // 2) ordens confirmadas há pouco e dinheiro
   foreach (pi_sql('SELECT * FROM ops WHERE auto IS NOT NULL AND auto >= ? ORDER BY auto DESC', [pi_agora() - 3 * 86400]) as $o)
-    $add('info', $o['ticker'], ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . " de {$o['qtd']} {$o['ticker']} executada", 'A ' . pi_brl((float)$o['preco']) . ' em ' . date('d/m H:i', (int)$o['auto']) . ($o['exato'] ? '. O preço só encostou: confira' : ''));
-  if (pi_caixa() < 0) $add('ruim', null, 'Saldo negativo no painel', 'Faltam ' . pi_brl(-pi_caixa()) . '. Confira o aporte antes da liquidação', 'registrar');
+    $add('info', $o['ticker'], ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . $nm($o['ticker']) . ' executada', $o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) . ' em ' . date('d/m H:i', (int)$o['auto']) . ($o['exato'] ? '. O preço só encostou: confira' : ''), 'historico', 'ok');
+  if (pi_caixa() < 0) $add('ruim', null, 'Saldo negativo no painel', 'Faltam ' . pi_brl(-pi_caixa()) . '. Confira o aporte antes da liquidação', 'saldo', 'saldo');
   // 3) movimento forte no dia, no que você tem ou quer comprar
   $meus = array_unique(array_merge(array_keys($pos), array_column($ordens, 'ticker')));
-  foreach ($meus as $t) { $d = $cot[$t]['dia'] ?? null; if ($mov > 0 && $d !== null && abs($d) >= $mov) $add($d > 0 ? 'bom' : 'ruim', $t, "$t " . ($d > 0 ? 'sobe ' : 'cai ') . number_format(abs($d), 1, ',', '.') . '% no dia', 'Agora ' . pi_brl($cot[$t]['preco'])); }
+  foreach ($meus as $t) { $d = $cot[$t]['dia'] ?? null; if ($mov > 0 && $d !== null && abs($d) >= $mov) $add($d > 0 ? 'bom' : 'ruim', $t, $nm($t) . ($d > 0 ? ' sobe ' : ' cai ') . number_format(abs($d), 1, ',', '.') . '% no dia', $t . ' a ' . pi_brl($cot[$t]['preco']), 'empresa', $d > 0 ? 'subiu' : 'caiu'); }
   // 4) ordens a até 2% de executar, da mais perto para a mais longe
   $perto = [];
   foreach ($ordens as $o) {
@@ -360,14 +363,18 @@ function pi_alertas(array $cot, array $noticias = []): array {
     if ($falta <= 2) $perto[] = [$falta, $o, $p];
   }
   usort($perto, fn($x, $y) => $x[0] <=> $y[0]);
-  foreach (array_slice($perto, 0, 3) as [$falta, $o, $p]) $add('info', $o['ticker'], "Ordem de {$o['ticker']} perto de executar", ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' a ' . pi_brl((float)$o['preco']) . ', agora ' . pi_brl($p) . ' (falta ' . number_format(max(0, $falta), 1, ',', '.') . '%)');
+  foreach (array_slice($perto, 0, 3) as [$falta, $o, $p]) {
+    $verbo = $o['tipo'] === 'C' ? 'comprar' : 'vender';
+    $titulo = $falta < 0.05 ? $nm($o['ticker']) . ' está no preço da sua ordem' : 'Falta ' . number_format($falta, 1, ',', '.') . '% para ' . $verbo . ' ' . $nm($o['ticker']);
+    $add('info', $o['ticker'], $titulo, ($o['tipo'] === 'C' ? 'Compra de ' : 'Venda de ') . $o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) . ', agora ' . pi_brl($p), 'ordens', 'relogio');
+  }
   // 5) manchete que merece leitura (triagem por palavras do título)
   $ler = [];
   foreach ($meus as $t) foreach ($noticias['acoes'][$t] ?? [] as $n) if ($n['tom'] === 'atenção' && $n['quando'] >= pi_agora() - 4 * 86400) { $ler[$t] = $n['titulo']; break; }
-  if (count($ler) === 1) $add('aviso', array_key_first($ler), array_key_first($ler) . ': notícia para ler', reset($ler), 'oportunidades');
-  elseif ($ler) $add('aviso', array_key_first($ler), 'Notícias para ler em ' . count($ler) . ' ações', implode(', ', array_slice(array_keys($ler), 0, 5)) . (count($ler) > 5 ? ' e outras' : ''), 'oportunidades');
+  if (count($ler) === 1) $add('aviso', array_key_first($ler), $nm(array_key_first($ler)) . ': notícia para ler', reset($ler), 'empresa', 'noticia');
+  elseif ($ler) $add('aviso', array_key_first($ler), 'Notícias para ler em ' . count($ler) . ' ações', implode(', ', array_map($nm, array_slice(array_keys($ler), 0, 5))) . (count($ler) > 5 ? ' e outras' : ''), 'oportunidades', 'noticia');
   $reservado = 0.0; foreach ($ordens as $o) if ($o['tipo'] === 'C') $reservado += $o['qtd'] * $o['preco'];
-  if ($reservado > max(0, pi_caixa())) $add('aviso', null, 'Saldo não cobre todas as ordens', 'Faltam ' . pi_brl($reservado - max(0, pi_caixa())) . ' se todas executarem', 'registrar');
+  if ($reservado > max(0, pi_caixa())) $add('aviso', null, 'Faltam ' . pi_brl($reservado - max(0, pi_caixa())) . ' para as ordens', 'O saldo não cobre se todas executarem', 'saldo', 'saldo');
   return $a;
 }
 
