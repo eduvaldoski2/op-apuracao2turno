@@ -1,0 +1,40 @@
+name: Modelo de ações (conjuntura ação por ação)
+# Estudo descritivo com dados públicos de mercado: a que cada ação é sensível e como reagiu aos episódios recentes.
+# Nada da carteira de ninguém. Resultado no branch modelo-conjuntura. Sem agendamento.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [modelo-dev]
+    paths: ['scripts/modelo/conjuntura.py', '.github/workflows/modelo-conjuntura.yml']
+permissions:
+  contents: write
+concurrency: { group: modelo-conjuntura, cancel-in-progress: true }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Reaproveitar os arquivos públicos já baixados
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/dados/bruto
+          key: conjuntura-${{ github.run_id }}
+          restore-keys: |
+            papel-
+            dados-r2-congelado-
+      - name: Conferir o programa e rodar o estudo
+        run: |
+          set -o pipefail
+          mkdir -p /tmp/rep
+          pip install --quiet -r scripts/modelo/requirements.txt
+          { python3 scripts/modelo/tests/test_conjuntura.py && python3 -u scripts/modelo/conjuntura.py --dados /tmp/dados --saida /tmp/rep; } 2>&1 | tee /tmp/rep/log.txt
+      - name: Guardar o resultado no branch modelo-conjuntura
+        if: always()
+        run: |
+          cd /tmp/rep && git init -q -b modelo-conjuntura
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add -A && git commit -q -m "conjuntura $(date -u +%FT%TZ)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:modelo-conjuntura
