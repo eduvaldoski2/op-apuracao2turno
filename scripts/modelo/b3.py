@@ -75,7 +75,9 @@ def ajusta(df):
     mudou = (df.dist != g.dist.shift(1)) & ant.notna()
     r = razao.fillna(1.0).to_numpy()
     inv = np.where(r < 1, 1 / r, r)
-    parecido = (np.abs(inv[:, None] / FRACOES[None, :] - 1).min(axis=1) < 0.06) & ((r < 0.55) | (r > 1.8))
+    # para baixo a tolerância é curta: apagar um tombo verdadeiro embelezaria os resultados
+    distancia = np.abs(inv[:, None] / FRACOES[None, :] - 1).min(axis=1)
+    parecido = ((r < 0.55) & (distancia < 0.02)) | ((r > 1.8) & (distancia < 0.06))
     desdobro_sem_marca = parecido & ~mudou.to_numpy() & ant.notna().to_numpy()
     evento = mudou | desdobro_sem_marca
     passo = pd.Series(np.where(evento, np.log(r), 0.0), index=df.index)
@@ -85,6 +87,7 @@ def ajusta(df):
     df["provento"] = np.where(mudou & (r < 1) & (r > 0.85), 1 - r, 0.0)
     grande = evento & ((r < 0.7) | (r > 1.4))
     df["desdobro"] = np.exp(pd.Series(np.where(grande, -np.log(r), 0.0), index=df.index).groupby(df.ticker).cumsum())
+    df["sem_marca"] = np.where(desdobro_sem_marca, r, np.nan)
     log(f"eventos ajustados: {int(evento.sum())}; desdobramentos sem marca: {int(desdobro_sem_marca.sum())}")
     return df
 
@@ -107,4 +110,8 @@ def universo(df, liquidez=None):
     melhor = df[dentro].sort_values("liq", ascending=False).drop_duplicates(["data", "raiz"]).index
     df["no_universo"] = False
     df.loc[melhor, "no_universo"] = True
+    if "sem_marca" in df:   # conferência: ajustes sem marca da bolsa em papéis líquidos
+        x = df[df.sem_marca.notna() & (df.liq >= liquidez)]
+        log(f"desdobramentos sem marca em papéis líquidos: {len(x)}: " + "; ".join(
+            f"{a.ticker} {a.data:%Y-%m-%d} {a.sem_marca:.3f}" for a in x.head(60).itertuples()))
     return df

@@ -11,7 +11,7 @@ import requests
 
 from comum import aviso, log
 
-UA = {"User-Agent": "Mozilla/5.0 (pesquisa pessoal)", "Cache-Control": "no-cache"}
+UA = {"User-Agent": "Mozilla/5.0 (pesquisa pessoal)"}
 B3 = "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A{ano}.ZIP"
 CVM = "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/{tipo}/DADOS/{pref}_cia_aberta_{ano}.zip"
 SGS = {"cdi": 12, "selic": 432, "dolar": 1, "ipca": 433, "ibcbr": 24364, "inad": 21082}
@@ -20,6 +20,7 @@ OLINDA = "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/
 TESOURO = ("https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/"
            "resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv")
 FRED = {"brent": "DCOILBRENTEU", "vix": "VIXCLS", "sp500": "SP500", "us10": "DGS10", "minerio": "PIORECRUSDM"}
+RESERVA = {"brent": "BZ=F", "vix": "^VIX", "sp500": "^GSPC", "us10": "^TNX", "minerio": "TIO=F"}
 
 
 class Fontes:
@@ -34,7 +35,7 @@ class Fontes:
     def bruto(self):
         return self.pasta / "bruto"
 
-    def baixa(self, url, nome, validade_dias=None, params=None, zipado=False, tentativas=4):
+    def baixa(self, url, nome, validade_dias=None, params=None, zipado=False, tentativas=4, espera=300):
         destino = self.bruto / nome
         if destino.exists() and (self.offline or validade_dias is None or time.time() - destino.stat().st_mtime < validade_dias * 86400):
             return destino
@@ -43,7 +44,8 @@ class Fontes:
         erro = ""
         for i in range(tentativas):
             try:
-                with requests.get(url, headers=UA, params=params, timeout=300, stream=True) as r:
+                cab = UA if i == 0 else {**UA, "Cache-Control": "no-cache"}
+                with requests.get(url, headers=cab, params=params, timeout=(30, espera), stream=True) as r:
                     if r.status_code == 404:
                         erro = "404"
                         break
@@ -61,6 +63,7 @@ class Fontes:
                 erro = str(e)[:200]
                 time.sleep(5 * (i + 1))
         self.falhas.append(f"{url}: {erro}")
+        log(f"falha: {nome}: {erro}")
         return destino if destino.exists() else None
 
     def cotahist(self, ano):
@@ -87,7 +90,7 @@ class Fontes:
             fim = min(self.hoje, dt.date(ini.year + 7, 12, 31))
             url = (f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{SGS[nome]}/dados?formato=json"
                    f"&dataInicial={ini:%d/%m/%Y}&dataFinal={fim:%d/%m/%Y}")
-            arq = self.baixa(url, f"sgs_{nome}_{n}.json", 1 if fim >= self.hoje else None)
+            arq = self.baixa(url, f"sgs_{nome}_{n}.json", 1 if fim >= self.hoje else None, tentativas=3, espera=90)
             if arq:
                 try:
                     partes += json.loads(arq.read_text())
@@ -105,7 +108,7 @@ class Fontes:
         """Mediana das expectativas anuais: DataFrame (data, ano de referência, mediana)."""
         q = (f"?$filter=Indicador%20eq%20'{requests.utils.quote(FOCUS[nome])}'%20and%20baseCalculo%20eq%200"
              "&$select=Data,DataReferencia,Mediana&$format=json&$top=200000")
-        arq = self.baixa(OLINDA + q, f"focus_{nome}.json", 1)
+        arq = self.baixa(OLINDA + q, f"focus_{nome}.json", 1, tentativas=3, espera=120)
         try:
             v = json.loads(arq.read_text(encoding="utf-8"))["value"]
             d = pd.DataFrame(v)
@@ -116,7 +119,7 @@ class Fontes:
 
     def prefixado(self, anos_alvo=3):
         """Taxa do Tesouro Prefixado com vencimento mais próximo de anos_alvo: aproximação da curva de juros."""
-        arq = self.baixa(TESOURO, "tesouro.csv", 1)
+        arq = self.baixa(TESOURO, "tesouro.csv", 1, tentativas=3, espera=90)
         if not arq:
             aviso("Tesouro Direto indisponível")
             return pd.Series(dtype=float)
@@ -130,19 +133,23 @@ class Fontes:
         return pd.Series(x.taxa.values, index=x.data.values).sort_index()
 
     def fred(self, nome):
-        arq = self.baixa(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={FRED[nome]}", f"fred_{nome}.csv", 1)
-        if not arq:
-            aviso(f"FRED indisponível: {nome}")
-            return pd.Series(dtype=float)
-        d = pd.read_csv(arq)
-        s = pd.Series(pd.to_numeric(d.iloc[:, 1], errors="coerce").values, index=pd.to_datetime(d.iloc[:, 0]))
-        return s.dropna().sort_index()
+        url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={FRED[nome]}&cosd=2009-01-01"
+        arq = self.baixa(url, f"fred_{nome}.csv", 1, tentativas=2, espera=45)
+        if arq:
+            d = pd.read_csv(arq)
+            s = pd.Series(pd.to_numeric(d.iloc[:, 1], errors="coerce").values, index=pd.to_datetime(d.iloc[:, 0]))
+            return s.dropna().sort_index()
+        s = self.yahoo(RESERVA[nome], 2009)
+        aviso(f"FRED indisponível para {nome}; " + ("usado o Yahoo como reserva" if len(s) else "sem reserva"))
+        if nome == "minerio" and len(s):
+            s = s.resample("MS").mean()
+        return s
 
     def yahoo(self, simbolo, ano_ini, ajustado=False):
         p1 = int(dt.datetime(ano_ini, 1, 1).timestamp())
         p2 = int(dt.datetime.combine(self.hoje, dt.time(23, 59)).timestamp())
         url = f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(simbolo)}?period1={p1}&period2={p2}&interval=1d"
-        arq = self.baixa(url, f"yahoo_{simbolo.replace('^', '_')}.json", 1)
+        arq = self.baixa(url, f"yahoo_{simbolo.replace('^', '_')}.json", 1, tentativas=2, espera=60)
         if not arq:
             return pd.Series(dtype=float)
         try:
