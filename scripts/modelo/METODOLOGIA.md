@@ -14,7 +14,7 @@ Parâmetros, experimentos e critérios de aprovação estão em `protocolo.json`
 | Ibovespa e conferência do ajuste de preços | Yahoo | não é a fonte principal de preços |
 
 ## Decisões
-- **Ajuste de preços** feito só com o arquivo da B3: nos dias "ex" o salto de abertura é anulado. A conferência com o Yahoo sai no relatório.
+- **Ajuste de preços** feito só com o arquivo da B3: nos dias "ex" o salto de abertura é anulado, descontado o salto mediano do mercado no mesmo dia. Salto sem marca da bolsa só é tratado como desdobramento em dia de abertura normal. A conferência com o Yahoo sai no relatório.
 - **Universo**: mediana de 60 pregões de volume de pelo menos R$ 5 milhões, um ano de histórico, lote padrão, uma classe por empresa.
 - **Entrada** na abertura do pregão seguinte, só se abrir até 2% acima do fechamento do sinal. Sem venda no dia da compra. Alvo e limite no mesmo dia contam como limite. Abertura além de um deles sai no preço de abertura.
 - **Treino**: para o ano Y, aprende com resultados terminados antes de Y-1, calibra as probabilidades em Y-1 e prevê Y.

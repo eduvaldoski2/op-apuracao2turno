@@ -108,6 +108,29 @@ def test_queda_real_permanece():
     perto(d.aj_fechamento.iloc[1] / d.aj_fechamento.iloc[0], 0.8)
 
 
+def _mercado(abertura_dia2, dist_primeiro=("1", "1", "1")):
+    partes = []
+    for k, preco in enumerate(abertura_dia2):
+        d = _linhas(f"B{k:02d}3", [100.0, preco, preco], list(dist_primeiro) if k == 0 else ["1", "1", "1"])
+        d["volume"] = 5e6
+        partes.append(d)
+    return b3.ajusta(pd.concat(partes, ignore_index=True))
+
+
+def test_tombo_do_mercado_nao_vira_desdobramento():
+    d = _mercado([50.0] * 4 + [85.0] * 11)          # dia de queda geral: quatro papéis perdem metade
+    p = d[d.ticker == "B003"]
+    perto(p.aj_fechamento.iloc[1] / p.aj_fechamento.iloc[0], 0.5)
+    perto(p.desdobro.iloc[-1], 1.0)
+
+
+def test_evento_em_dia_de_queda_geral_preserva_a_queda_do_mercado():
+    d = _mercado([83.3] + [85.0] * 14, dist_primeiro=("1", "2", "2"))     # abre "ex" em 2% e o mercado cai 15%
+    p = d[d.ticker == "B003"]
+    perto(p.aj_fechamento.iloc[1] / p.aj_fechamento.iloc[0], 0.85)
+    perto(p.provento.iloc[1], 1 - 0.833 / 0.85)
+
+
 def test_reserva_risco_e_limite_por_empresa():
     datas = pd.bdate_range("2020-01-02", periods=60)
     partes = []

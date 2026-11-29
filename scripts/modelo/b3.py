@@ -62,33 +62,53 @@ def carrega(fontes, ano_ini, ano_fim):
     return df.sort_values(["ticker", "data"]).drop_duplicates(["ticker", "data"], keep="last").reset_index(drop=True)
 
 
+def salto_do_mercado(df, razao, mudou):
+    """Mediana do salto de abertura, em cada pregão, dos papéis negociados sem evento (volume anterior >= R$ 1 milhão).
+
+    Serve para separar o que é evento societário do que é o mercado inteiro abrindo em queda ou em alta."""
+    if "volume" not in df:
+        return np.ones(len(df))
+    vale = razao.notna() & ~mudou & (df.groupby("ticker", sort=False).volume.shift(1) >= 1e6)
+    x = razao.where(vale).groupby(df.data)
+    mediana = x.median().where(x.count() >= 10, 1.0)
+    return df.data.map(mediana).fillna(1.0).to_numpy()
+
+
 def ajusta(df):
     """Série de retorno total aproximada, só com o arquivo da B3.
 
     Quando o papel passa a negociar "ex" (muda o número de distribuição), o salto entre o fechamento anterior
-    e a abertura é efeito do evento e é anulado. Saltos grandes muito próximos de uma fração de desdobramento,
-    mesmo sem mudança de distribuição, recebem o mesmo tratamento. Quedas reais permanecem."""
+    e a abertura, descontado o salto do mercado no mesmo dia, é efeito do evento e é anulado. Saltos muito
+    próximos de uma fração de desdobramento, mesmo sem mudança de distribuição, recebem o mesmo tratamento,
+    mas só em dia de abertura normal do mercado. Quedas reais permanecem."""
     df = df.reset_index(drop=True).copy()
     g = df.groupby("ticker", sort=False)
     ant = g.fechamento.shift(1)
     razao = (df.abertura / ant).where(ant > 0)
     mudou = (df.dist != g.dist.shift(1)) & ant.notna()
+    mercado = salto_do_mercado(df, razao, mudou)
     r = razao.fillna(1.0).to_numpy()
     inv = np.where(r < 1, 1 / r, r)
     # para baixo a tolerância é curta: apagar um tombo verdadeiro embelezaria os resultados
     distancia = np.abs(inv[:, None] / FRACOES[None, :] - 1).min(axis=1)
     parecido = ((r < 0.55) & (distancia < 0.02)) | ((r > 1.8) & (distancia < 0.06))
-    desdobro_sem_marca = parecido & ~mudou.to_numpy() & ant.notna().to_numpy()
-    evento = mudou | desdobro_sem_marca
-    passo = pd.Series(np.where(evento, np.log(r), 0.0), index=df.index)
+    mercado_normal = np.abs(mercado - 1) < 0.03
+    desdobro_sem_marca = parecido & mercado_normal & ~mudou.to_numpy() & ant.notna().to_numpy()
+    evento = mudou.to_numpy() | desdobro_sem_marca
+    do_evento = r / mercado
+    passo = pd.Series(np.where(evento, np.log(do_evento), 0.0), index=df.index)
     fator = np.exp(passo.groupby(df.ticker).transform("sum") - passo.groupby(df.ticker).cumsum())
     for c in ("abertura", "maxima", "minima", "fechamento"):
         df["aj_" + c] = df[c] * fator
-    df["provento"] = np.where(mudou & (r < 1) & (r > 0.85), 1 - r, 0.0)
-    grande = evento & ((r < 0.7) | (r > 1.4))
-    df["desdobro"] = np.exp(pd.Series(np.where(grande, -np.log(r), 0.0), index=df.index).groupby(df.ticker).cumsum())
+    df["provento"] = np.where(mudou.to_numpy() & (do_evento < 1) & (do_evento > 0.85), 1 - do_evento, 0.0)
+    grande = evento & ((do_evento < 0.7) | (do_evento > 1.4))
+    df["desdobro"] = np.exp(pd.Series(np.where(grande, -np.log(do_evento), 0.0), index=df.index).groupby(df.ticker).cumsum())
     df["sem_marca"] = np.where(desdobro_sem_marca, r, np.nan)
+    amplo = ~mercado_normal
     log(f"eventos ajustados: {int(evento.sum())}; desdobramentos sem marca: {int(desdobro_sem_marca.sum())}")
+    dias = sorted(set(df.data[amplo]))
+    log(f"pregões com abertura geral fora do normal: {len(dias)}: " + "; ".join(f"{d:%Y-%m-%d}" for d in dias[:60]))
+    log(f"  eventos marcados nesses pregões: {int((amplo & mudou.to_numpy()).sum())}; saltos parecidos com desdobramento mantidos como queda ou alta: {int((amplo & parecido & ~mudou.to_numpy()).sum())}")
     return df
 
 
