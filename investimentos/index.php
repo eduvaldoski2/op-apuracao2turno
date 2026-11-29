@@ -50,12 +50,32 @@ ini_set('session.use_strict_mode', '1'); ini_set('session.use_only_cookies', '1'
 session_name('PAINELB3SID'); session_set_cookie_params(['lifetime' => 0, 'path' => '/investimentos/', 'secure' => true, 'httponly' => true, 'samesite' => 'Strict']); session_start();
 if (empty($_SESSION['csrf']) || ($_SESSION['uid'] ?? null) !== (int)$u['id']) { $_SESSION['csrf'] = bin2hex(random_bytes(24)); $_SESSION['uid'] = (int)$u['id']; }
 if (pi_get('email') === '' && pi_get('email_inicial') !== '1') { pi_set('email', (string)$u['contato']); pi_set('email_inicial', '1'); }   // avisos vão para o e-mail da conta
+// ---------- andamento do cálculo das oportunidades ----------
+if (isset($_GET['estado'])) {
+  session_write_close();
+  $trava = fopen(PI_DADOS . '/vigia.lock', 'c'); $livre = $trava && flock($trava, LOCK_EX | LOCK_NB); if ($livre) flock($trava, LOCK_UN);
+  $a = pi_json('atualiza') ?? [];
+  responde(['pronto' => pi_get('calculado_para') === pi_ultimo_fechamento(pi_agora()), 'rodando' => !$livre, 'fase' => $a['fase'] ?? '', 'erro' => $a['erro'] ?? null]);
+}
 // ---------- ações ----------
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   if (!hash_equals($_SESSION['csrf'], (string)($_POST['csrf'] ?? ''))) { http_response_code(403); exit('Solicitação inválida.'); }
   $p = fn(string $k) => trim((string)($_POST[$k] ?? ''));
   $acao = $p('acao'); $msg = ''; $ok = true; $volta = isset($abas[$p('volta')]) ? $p('volta') : 'carteira';
   switch ($acao) {
+    case 'atualizar':   // responde na hora e continua calculando no servidor
+      session_write_close();
+      $trava = fopen(PI_DADOS . '/vigia.lock', 'c'); if (!$trava || !flock($trava, LOCK_EX | LOCK_NB)) responde(['rodando' => true]);
+      $grava = fn(array $x) => file_put_contents(PI_DADOS . '/atualiza.json', json_encode($x + ['quando' => time()], JSON_UNESCAPED_UNICODE), LOCK_EX);
+      pi_set('tentou', (string)time()); $grava(['fase' => 'Começando']);
+      ignore_user_abort(true); @set_time_limit(900); @ini_set('memory_limit', '768M');
+      $r = '{"rodando":true}'; header('Content-Type: application/json'); header('Content-Length: ' . strlen($r)); echo $r;
+      if (function_exists('litespeed_finish_request')) litespeed_finish_request(); elseif (function_exists('fastcgi_finish_request')) fastcgi_finish_request(); else flush();
+      try {
+        [$sin, $feito] = pi_atualiza_modelo(fn(string $f) => $grava(['fase' => $f]));
+        $grava($sin === null ? ['erro' => implode('; ', $feito)] : ['fase' => 'Pronto']);
+      } catch (Throwable $e) { error_log('painel: ' . $e->getMessage()); $grava(['erro' => 'o cálculo parou no meio']); }
+      exit;
     case 'sub':
       if (!pi_endpoint_ok($p('endpoint'))) responde(['erro' => 'serviço de notificação não reconhecido'], 400);
       pi_sql('INSERT OR IGNORE INTO subs (endpoint,criado) VALUES (?,?)', [$p('endpoint'), date('c')]); responde(['ok' => true]);
@@ -117,6 +137,13 @@ function noticias(array $l): string {
   if (!$l) return '<p class="vazio">Sem manchetes recentes encontradas.</p>'; $h = '<ul class="noticias">';
   foreach ($l as $n) $h .= '<li><a href="' . e($n['url']) . '" target="_blank" rel="noopener noreferrer">' . e($n['titulo']) . '</a><small>' . ($n['quando'] ? date('d/m', $n['quando']) : '') . ($n['tom'] !== 'neutro' ? ' <span class="selo ' . ($n['tom'] === 'atenção' ? 'ruim' : 'bom') . '">' . e($n['tom']) . '</span>' : '') . '</small></li>';
   return $h . '</ul>';
+}
+// aviso flutuante: aparece enquanto as oportunidades do último fechamento não foram calculadas
+function calculo(): string {
+  global $csrf;
+  if (pi_get('calculado_para') === pi_ultimo_fechamento(pi_agora())) return '';
+  $auto = time() - (int)pi_get('tentou') > 1800;
+  return '<div class="calculo" id="calculo" data-csrf="' . e($csrf) . '" data-auto="' . ($auto ? '1' : '0') . '"><p><b>Atualizando as oportunidades</b><span role="status" id="calculo-fase">' . ($auto ? 'Começando' : 'A última tentativa não terminou') . '</span></p><button type="button" class="botao"' . ($auto ? ' hidden' : '') . '>Tentar de novo</button></div>';
 }
 // estado do pregão, junto do número principal
 function mercado(): string {
@@ -207,6 +234,7 @@ echo $topo; ?>
 <?php if ($flash && $flash[1] !== ''): ?><p class="recado<?= $flash[0] ? '' : ' nao' ?>" role="status"><?= e($flash[1]) ?></p><?php endif; ?>
 <?php require __DIR__ . "/_tela_$aba.php"; ?>
 </main>
+<?php if (in_array($aba, ['inicio', 'oportunidades', 'desempenho', 'modelo'], true)) echo calculo(); ?>
 <?php if ($aba === 'registrar'): ?><script src="ocr/tesseract.min.js?v=5.1.1"></script><script src="<?= $ver('ler.js') ?>"></script><?php endif; ?>
 </div>
 <script src="<?= $ver('app.js') ?>"></script>

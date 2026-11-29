@@ -65,6 +65,19 @@ function pi_hist_converte(array $r): array {
   foreach (($r['events']['dividends'] ?? []) as $e) $h['div'][] = [gmdate('Y-m-d', (int)$e['date']), (float)$e['amount']];
   return $h;
 }
+// último fechamento que já deveria estar disponível (dias úteis, a partir das 18h30; feriados não são conhecidos)
+function pi_ultimo_fechamento(int $agora): string {
+  if ((int)date('N', $agora) <= 5 && (int)date('Hi', $agora) >= 1830) return date('Y-m-d', $agora);
+  do { $agora -= 86400; } while ((int)date('N', $agora) > 5);
+  return date('Y-m-d', $agora);
+}
+function pi_pregao_em_andamento(int $agora): bool { return (int)date('N', $agora) <= 5 && (int)date('Hi', $agora) >= 1000 && (int)date('Hi', $agora) < 1830; }
+// tira o dia que ainda não fechou
+function pi_sem_candle_aberto(array $h): array {
+  if (!$h['d'] || end($h['d']) <= pi_ultimo_fechamento(pi_agora())) return $h;
+  foreach (['d', 'o', 'h', 'l', 'c', 'v'] as $k) array_pop($h[$k]);
+  $h['ult'] = (float)end($h['c']); return $h;
+}
 function pi_hist_baixa(array $simbolos): int {
   if (!is_dir(PI_DADOS . '/hist')) @mkdir(PI_DADOS . '/hist', 0700, true);
   $n = 0;
@@ -87,7 +100,7 @@ function pi_hist_baixa(array $simbolos): int {
       }
       curl_multi_close($m); usleep(700000);
     }
-    foreach ($res as $s => $h) if (count($h['d']) > 30) { file_put_contents(pi_hist_arquivo($s), gzencode(json_encode($h), 5), LOCK_EX); $n++; }
+    foreach ($res as $s => $h) if (count($h['d']) > 30) { $h = pi_sem_candle_aberto($h); file_put_contents(pi_hist_arquivo($s), gzencode(json_encode($h), 5), LOCK_EX); $n++; }
   }
   return $n;
 }
@@ -430,36 +443,75 @@ function pi_tom(string $t): string {
   return 'neutro';
 }
 
-// sinais do último pregão disponível, só das regras testadas
+// sinais dos três últimos pregões que ainda fazem sentido para o próximo, só das regras testadas
+const PI_PREGOES_SINAL = 3;
 function pi_sinais_hoje(): array {
-  $mod = pi_modelo(); $ibov = pi_hist('^BVSP'); if (!$mod || !$ibov) return ['data' => null, 'itens' => []];
-  $ctx = pi_contexto($ibov); $dia = end($ibov['d']); $ent = pi_entradas(); $itens = [];
+  $mod = pi_modelo(); $ibov = pi_hist('^BVSP'); if (!$mod || !$ibov) return ['data' => null, 'itens' => [], 'quedas' => []];
+  $ctx = pi_contexto($ibov); $dia = end($ibov['d']); $ent = pi_entradas(); $itens = []; $quedas = [];
+  $ni = count($ibov['c']); $ibov5 = $ni > 5 ? $ibov['c'][$ni - 1] / $ibov['c'][$ni - 6] - 1 : 0.0;
   // regras de cada família, mais as de meta curta (5% em 2 pregões) que tenham sido aprovadas
   $regras = array_merge($mod['regras'], array_values(array_filter($mod['curtas'], fn($r) => $r['aprovada'])));
   foreach (pi_universo() as $t => [$nome, $setor]) {
-    $h = pi_hist($t); if (!$h || count($h['d']) < 260 || end($h['d']) !== $dia) continue; $x = pi_indicadores($h); $i = count($h['d']) - 1;
+    $h = pi_hist($t); if (!$h || count($h['d']) < 260 || end($h['d']) !== $dia) continue; $x = pi_indicadores($h); $u = count($h['d']) - 1; $c = $h['c'];
     $ca = pi_contexto_acao($ctx, $t);
-    foreach ($regras as $r) {
-      $f = pi_sinal($ent[$r['entrada']], $h, $x, $i, $ca); if ($f === null) continue;
-      $itens[] = ['ticker' => $t, 'nome' => $nome, 'setor' => $setor, 'regra' => $r['nome'], 'entrada' => $r['entrada'], 'aprovada' => $r['aprovada'], 'forca' => $f,
-        'preco' => $h['ult'], 'alvo' => round($h['ult'] * (1 + $r['alvo']), 2), 'perda' => round($h['ult'] * (1 - $r['perda']), 2), 'prazo' => $r['prazo'],
-        'ficha' => ['horizontes' => $r['horizontes'], 'risco' => $r['risco']], 'alvo_pct' => $r['alvo'], 'perda_pct' => $r['perda'],
-        'acerto' => $r['validacao']['acerto'], 'media' => $r['validacao']['media'], 'dy' => pi_dy($h), 'dia' => ($h['c'][$i] / $h['c'][$i - 1] - 1) * 100];
+    // o que mais caiu (só fato, não é sinal)
+    if ($x['liq'][$u] >= PI_LIQUIDEZ && ($r5 = $c[$u] / $c[$u - 5] - 1) < 0) $quedas[] = ['ticker' => $t, 'preco' => $h['ult'], 'cinco' => $r5 * 100, 'topo' => ($c[$u] / max(array_slice($c, -252)) - 1) * 100];
+    for ($k = 0; $k < PI_PREGOES_SINAL; $k++) {
+      $i = $u - $k;
+      foreach ($regras as $r) {
+        $f = pi_sinal($ent[$r['entrada']], $h, $x, $i, $ca); if ($f === null) continue;
+        $ref = $k ? $c[$i] : $h['ult'];
+        // sinal de pregão anterior só continua valendo se o prazo não acabou, o preço não fugiu e nem alvo nem perda foram tocados
+        if ($k && ($k >= $r['prazo'] || $c[$u] > $c[$i] * (1 + PI_GAP_MAX) || min(array_slice($h['l'], $i + 1)) <= $c[$i] * (1 - $r['perda']) || max(array_slice($h['h'], $i + 1)) >= $c[$i] * (1 + $r['alvo']))) continue;
+        $itens[] = ['ticker' => $t, 'nome' => $nome, 'setor' => $setor, 'regra' => $r['nome'], 'entrada' => $r['entrada'], 'aprovada' => $r['aprovada'], 'forca' => $f,
+          'data' => $h['d'][$i], 'idade' => $k, 'preco' => $ref, 'fechou' => $h['ult'], 'alvo' => round($ref * (1 + $r['alvo']), 2), 'perda' => round($ref * (1 - $r['perda']), 2), 'prazo' => $r['prazo'],
+          'ficha' => ['horizontes' => $r['horizontes'], 'risco' => $r['risco']], 'alvo_pct' => $r['alvo'], 'perda_pct' => $r['perda'],
+          'acerto' => $r['validacao']['acerto'], 'media' => $r['validacao']['media'], 'dy' => pi_dy($h), 'dia' => ($c[$u] / $c[$u - 1] - 1) * 100];
+      }
     }
   }
-  // aprovadas primeiro; depois quem rendeu mais por pregão (prazo curto vale mais) e, no empate, quem paga mais dividendos
-  usort($itens, fn($a, $b) => [$b['aprovada'], $b['media'] / $b['prazo'], $b['dy'] ?? 0] <=> [$a['aprovada'], $a['media'] / $a['prazo'], $a['dy'] ?? 0]);
+  // aprovadas primeiro, depois o sinal mais novo, depois quem rendeu mais por pregão (prazo curto vale mais) e, no empate, quem paga mais dividendos
+  usort($itens, fn($a, $b) => [$b['aprovada'], -$b['idade'], $b['media'] / $b['prazo'], $b['dy'] ?? 0] <=> [$a['aprovada'], -$a['idade'], $a['media'] / $a['prazo'], $a['dy'] ?? 0]);
   $vistos = []; $itens = array_values(array_filter($itens, function ($s) use (&$vistos) { if (isset($vistos[$s['ticker']])) return false; return $vistos[$s['ticker']] = true; }));
-  $itens = array_slice($itens, 0, 8);
+  $itens = array_slice($itens, 0, 10);
   foreach ($itens as &$s) {
     $s['noticias'] = pi_noticias('"' . $s['nome'] . '" ações');
     $fx = $ctx['fatos']['t'][$s['ticker']] ?? []; $d = pi_teve_fato($fx, $dia); $s['fato'] = $d ? [$d, $fx[$d]] : null; $s['fatos_ate'] = $ctx['fatos']['ate'] ?? null;
     $s['fatores'] = []; foreach (pi_fatores_setor($s['setor']) as $fx) if (($v = pi_variacao($fx, 5)) !== null) $s['fatores'][PI_NOMES_FATOR[$fx]] = $v;
   }
   unset($s);
-  $res = ['data' => $dia, 'quando' => date('c'), 'itens' => $itens];
+  usort($quedas, fn($a, $b) => $a['cinco'] <=> $b['cinco']);
+  $res = ['data' => $dia, 'quando' => date('c'), 'itens' => $itens, 'quedas' => array_slice($quedas, 0, 8), 'ibov5' => $ibov5 * 100];
   file_put_contents(PI_DADOS . '/sinais.json', json_encode($res, JSON_UNESCAPED_UNICODE), LOCK_EX);
   return $res;
+}
+
+// baixa o que falta, testa as regras (uma vez por semana) e calcula as oportunidades do último fechamento.
+// Usada pela tarefa automática e, quando ela não rodou, pelo próprio painel ao ser aberto.
+function pi_atualiza_modelo(callable $fase): array {
+  $feito = []; $alvo = pi_ultimo_fechamento(pi_agora());
+  if (pi_get('hist_para') !== $alvo) {
+    $fase('Baixando os preços até o último fechamento'); $n = pi_hist_baixa(pi_simbolos()); $feito[] = "histórico de $n séries";
+    if ($n < 20) return [null, array_merge($feito, ['histórico incompleto: a fonte de preços não respondeu'])];
+    pi_set('hist_para', $alvo);
+  }
+  $fatos = PI_DADOS . '/fatos.json';
+  if (!is_file($fatos) || time() - filemtime($fatos) > 5 * 86400) { $fase('Lendo os fatos relevantes na CVM'); if (!pi_cvm_atualiza()) $feito[] = 'fatos relevantes da CVM indisponíveis'; }
+  $mod = pi_modelo(); $tk = pi_tickers(); $cot = $tk ? pi_cotacoes($tk) : [];
+  $pat = pi_caixa(); foreach (pi_carteira()['posicoes'] as $t => $p) $pat += $p['qtd'] * ($cot[$t]['preco'] ?? $p['custo'] / $p['qtd']);
+  if (!$mod || pi_agora() - strtotime($mod['quando']) > 6 * 86400) {
+    $fase('Testando as regras no histórico'); $mod = pi_testar($pat > 1000 ? $pat : 8000); $feito[] = $mod ? 'teste das regras refeito' : 'teste das regras falhou (CDI ou histórico)';
+    if (!$mod) return [null, $feito];
+  }
+  $fase('Procurando oportunidades'); pi_confere_recs(); $sin = pi_sinais_hoje(); pi_atualiza_noticias(pi_tickers());
+  // a carteira simulada só registra o que foi calculado com o pregão seguinte ainda por abrir
+  if (!pi_pregao_em_andamento(pi_agora())) {
+    $novas = pi_registra_recs($sin);
+    if ($novas) { $feito[] = "$novas recomendações registradas"; if (pi_get('sim_capital') === '') pi_set('sim_capital', (string)round($pat > 1000 ? $pat : 8000, 2)); pi_confere_recs(); }
+  }
+  $n = pi_radar_guarda(); if ($n) $feito[] = "$n manchetes do Radar guardadas";
+  pi_set('calculado_para', $alvo);
+  return [$sin, $feito];
 }
 // notícias das ações que o usuário tem ou acompanha + panorama
 function pi_atualiza_noticias(array $tickers): void {
@@ -474,7 +526,7 @@ function pi_simbolos(): array { return array_merge(array_keys(pi_universo()), ar
 // ---------- registro das recomendações e carteira simulada ----------
 function pi_registra_recs(array $sin): int {
   $n = 0; if (empty($sin['data'])) return 0;
-  foreach ($sin['itens'] as $s) $n += pi_sql('INSERT OR IGNORE INTO recs (data,ticker,entrada,nome,aprovada,preco,alvo,perda,prazo,prob,esperado) VALUES (?,?,?,?,?,?,?,?,?,?,?)',
+  foreach ($sin['itens'] as $s) if (empty($s['idade'])) $n += pi_sql('INSERT OR IGNORE INTO recs (data,ticker,entrada,nome,aprovada,preco,alvo,perda,prazo,prob,esperado) VALUES (?,?,?,?,?,?,?,?,?,?,?)',
     [$sin['data'], $s['ticker'], $s['entrada'], $s['regra'], (int)$s['aprovada'], $s['preco'], $s['alvo_pct'], $s['perda_pct'], $s['prazo'], $s['acerto'], $s['media']])->rowCount();
   return $n;
 }

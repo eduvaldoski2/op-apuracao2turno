@@ -46,6 +46,29 @@
     const mira = svg.querySelector('.mira'); mira.setAttribute('x1', p[0]); mira.setAttribute('x2', p[0]); fig.querySelector('.dica').textContent = p[2];
   });
 
+  // ---------- oportunidades desatualizadas: pede o cálculo e acompanha ----------
+  const calc = $('#calculo');
+  if (calc) {
+    const fase = $('#calculo-fase'), repetir = calc.querySelector('button'), titulo = calc.querySelector('b'); let paradas = 0;
+    const falhou = erro => { titulo.textContent = 'Não consegui atualizar as oportunidades'; fase.textContent = erro || 'O cálculo parou antes de terminar.'; repetir.hidden = false; };
+    const olhar = async () => {
+      try {
+        const r = await fetch('./?estado=1', { cache: 'no-store', credentials: 'same-origin' }), j = await r.json();
+        if (j.pronto) { location.reload(); return; }
+        if (j.rodando) { paradas = 0; if (j.fase) fase.textContent = j.fase; }
+        else if (j.erro || ++paradas > 3) { falhou(j.erro); return; }
+      } catch (_) { if (++paradas > 6) { falhou('Sem resposta do servidor.'); return; } }
+      setTimeout(olhar, 4000);
+    };
+    const comecar = () => {
+      paradas = 0; repetir.hidden = true; titulo.textContent = 'Atualizando as oportunidades'; fase.textContent = 'Começando';
+      fetch('./', { method: 'POST', credentials: 'same-origin', body: new URLSearchParams({ acao: 'atualizar', csrf: calc.dataset.csrf }) }).catch(() => {});
+      setTimeout(olhar, 2500);
+    };
+    repetir.addEventListener('click', comecar);
+    if (calc.dataset.auto === '1') comecar(); else olhar();
+  }
+
   // ---------- logo que não veio: ficam as iniciais da ação ----------
   const semLogo = img => { const s = el('span', { className: img.className.replace('logo', img.dataset.tom || '') }, img.dataset.ini || ''); s.setAttribute('aria-hidden', 'true'); img.replaceWith(s); };
   document.addEventListener('error', ev => { if (ev.target.matches && ev.target.matches('img.avatar.logo')) semLogo(ev.target); }, true);

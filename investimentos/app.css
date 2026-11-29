@@ -55,6 +55,7 @@ main{max-width:640px;margin:0 auto;padding:0 12px calc(104px + env(safe-area-ins
 .heroi .valor i{font-style:normal;font-size:.62em;color:var(--mute);letter-spacing:-.02em}
 .heroi .variacao{font-size:14px;color:var(--mute);margin-top:4px}
 .heroi .variacao b{font-weight:600}
+.heroi>.fraco{margin-top:6px}
 main>.aviso+.heroi{padding-top:20px}
 .mercado{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mute);margin-top:10px}
 .mercado i{width:6px;height:6px;border-radius:50%;background:#A6ADB8;flex:none}
@@ -65,6 +66,12 @@ main>.aviso+.heroi{padding-top:20px}
 
 /* ---------- painéis ---------- */
 .cartao{background:var(--panel);border-radius:18px;padding:4px 16px;margin-top:12px;min-width:0}
+.calculo{position:fixed;z-index:12;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:14px;background:var(--panel);border:1px solid var(--line);box-shadow:0 8px 28px rgba(10,15,25,.18)}
+.calculo p{margin:0;font-size:14px;line-height:1.4}
+.calculo p span{display:block;font-size:13px;opacity:.7}
+.calculo button{flex:none}
+.calculo button[hidden]{display:none}
+.quedas>p.fraco{margin:0 0 4px}
 .cartao.folga{padding-top:14px;padding-bottom:14px}
 .titulo{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0 4px}
 .titulo a{font-size:13px;font-weight:500;white-space:nowrap}
@@ -385,6 +392,7 @@ tr:last-child td{border-bottom:0}
   h2{font-size:15px}
 
   /* menu lateral */
+  .calculo{left:auto;right:24px;bottom:24px;width:380px}
   .menu{position:fixed;inset:0 auto 0 0;width:224px;flex-direction:column;gap:16px;padding:20px 14px 16px;background:var(--panel);border-right:1px solid var(--borda);overflow-y:auto;z-index:9}
   .menu .marca{font-size:16px;letter-spacing:-.02em;padding:0 10px}
   .menu .registrar{margin:0;min-height:40px;border-radius:10px}

@@ -54,10 +54,10 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
   <section class="cartao perto so-pc o4"><div class="titulo"><h2>Ordens mais perto de executar</h2><a href="./?aba=carteira&amp;v=ordens">Ver <?= count($ordens) === 1 ? 'a ordem' : 'as ' . count($ordens) . ' ordens' ?></a></div><div class="rolagem"><?= pi_tabela_ordens(array_slice($perto, 0, 6), $cot, '', true) ?></div></section>
   <?php endif; ?>
 
-  <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Sinais de hoje<?php if ($boas): ?><span class="conta"><?= count($boas) ?></span><?php endif; ?></h2><a href="./?aba=oportunidades"><?= $boas ? 'Ver detalhes' : 'Como funcionam' ?></a></div>
-  <?php if (!$mod): ?><p class="vazio">Os sinais começam quando a tarefa automática for ligada: é ela que testa as regras e calcula as oportunidades.</p>
-  <?php elseif (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="vazio">Nenhuma regra passou no teste com dados históricos. O painel não recomenda compras agora.</p>
-  <?php elseif (!$boas): ?><p class="vazio">Nenhuma oportunidade no fechamento<?= !empty($sin['data']) ? ' de ' . date('d/m', strtotime($sin['data'])) : '' ?>. Esperar também é uma decisão.</p>
+  <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Oportunidades<?php if ($boas): ?><span class="conta"><?= count($boas) ?></span><?php endif; ?></h2><a href="./?aba=oportunidades"><?= $boas ? 'Ver detalhes' : 'Como funcionam' ?></a></div>
+  <?php if (!$mod): ?><p class="vazio">Calculando as oportunidades pela primeira vez.</p>
+  <?php elseif (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="vazio">Nenhuma regra passou no teste com dados históricos, então não há recomendação de compra. Em Sinais há o que observar.</p>
+  <?php elseif (!$boas): ?><p class="vazio">Nenhuma oportunidade com os fechamentos até <?= !empty($sin['data']) ? date('d/m', strtotime($sin['data'])) : '—' ?>. Esperar também é uma decisão.</p>
   <?php else: if ($emTeste): ?><p class="aviso"><b>Em teste: não use dinheiro real.</b> As indicações ainda estão sendo conferidas numa carteira simulada.</p><?php endif; ?>
   <ul class="lista"><?php foreach (array_slice($boas, 0, 3) as $x): ?>
     <li><a class="linha-acao" href="./?aba=oportunidades"><span class="ativo"><?= selo_acao($x['ticker']) ?><span><b><?= e(pi_nome($x['ticker'])) ?></b><small>Comprar até <?= pi_brl($x['preco'] * (1 + PI_GAP_MAX)) ?></small></span></span><span class="meio"></span><span class="fim"><b class="sobe"><?= pi_brl($x['alvo']) ?></b><small>vender em</small></span></a></li>
