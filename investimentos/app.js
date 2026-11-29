@@ -3,7 +3,7 @@
   const $ = s => document.querySelector(s);
   const el = (tag, attrs, ...filhos) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(attrs || {})) { if (k in n && k !== 'list') n[k] = v; else n.setAttribute(k, v); } n.append(...filhos); return n; };
 
-  // ---------- conta da Oficina Política ----------
+  // ---------- login ----------
   const conta = async corpo => {
     const r = await fetch('/api/conta.php', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) });
     return r.json();

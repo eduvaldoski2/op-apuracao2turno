@@ -9,6 +9,6 @@ self.addEventListener('push', e => e.waitUntil((async () => {
     const r = await fetch('./?push=1', { method: 'POST', cache: 'no-store', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: s.endpoint }) });
     if (r.ok) { const j = await r.json(); if (j.titulo) { titulo = j.titulo; texto = j.texto; } }
   } catch (_) { /* sem rede: mostra o texto genérico */ }
-  await self.registration.showNotification(titulo, { body: texto, icon: '/img/icon-192.png', tag: 'painel-acoes', renotify: true });
+  await self.registration.showNotification(titulo, { body: texto, icon: 'icone-192.png', tag: 'painel-acoes', renotify: true });
 })()));
 self.addEventListener('notificationclick', e => { e.notification.close(); e.waitUntil(self.clients.openWindow(self.registration.scope)); });

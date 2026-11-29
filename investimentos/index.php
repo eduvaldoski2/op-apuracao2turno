@@ -18,22 +18,22 @@ if (isset($_GET['push'])) {
 
 header("Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self' data: blob:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
 
-// Acesso: só a conta da Oficina Política do dono (e-mail confirmado). Não há senha própria do painel.
+// Acesso: só o dono, conferido pelo login que já existe na hospedagem (e-mail confirmado). Página pessoal, com visual próprio.
 $u = pi_op() ? usuario_atual() : null;
 $auth = pi_e_dono($u);
 $abas = ['inicio' => 'Carteira', 'oportunidades' => 'Oportunidades', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Avisos', 'modelo' => 'Modelo'];
 $aba = isset($abas[$_GET['aba'] ?? '']) ? $_GET['aba'] : 'inicio';
 $v = fn(string $a) => $a . '?v=' . (int)@filemtime(__DIR__ . '/' . $a);
-$topo = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#2A2260"><title>Minhas ações</title><link rel="icon" href="/img/favicon.svg"><link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="' . $v('app.css') . '"></head>';
+$topo = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0E1726"><meta name="apple-mobile-web-app-title" content="Ações"><title>Minhas ações</title><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-180.png"><link rel="manifest" href="app.webmanifest"><link rel="preload" href="fontes/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="' . $v('app.css') . '"></head>';
 
 if (!$auth) {
   http_response_code($u ? 403 : 200);
   echo $topo; ?>
-<body class="porta"><main class="entrada"><img src="/img/icone.svg" width="56" height="56" alt="Oficina Política"><h1>Minhas ações</h1>
+<body class="porta"><main class="entrada"><img src="icone.svg" width="56" height="56" alt=""><h1>Minhas ações</h1>
 <?php if ($u): ?><p>Esta área não está liberada para a sua conta.</p><button type="button" id="sair-op">Entrar com outra conta</button>
-<?php else: ?><p>Entre com a sua conta da Oficina Política.</p>
-<form id="entrar"><label>E-mail do cadastro<input name="contato" type="email" required autocomplete="username"></label><label>Senha<input name="senha" type="password" required autocomplete="current-password"></label><button>Entrar</button><p class="cai" id="erro" role="alert"></p></form>
-<p class="fraco"><a href="/conta.html">Entrar com o Google, criar ou recuperar a senha</a>. Depois volte para esta página.</p><?php endif; ?></main>
+<?php else: ?><p>Página pessoal. Entre para continuar.</p>
+<form id="entrar"><label>E-mail<input name="contato" type="email" required autocomplete="username"></label><label>Senha<input name="senha" type="password" required autocomplete="current-password"></label><button>Entrar</button><p class="cai" id="erro" role="alert"></p></form>
+<p class="fraco"><a href="/conta.html">Entrar com o Google ou recuperar a senha</a>. Depois volte para esta página.</p><?php endif; ?></main>
 <?php if ($aba === 'registrar'): ?><script src="ocr/tesseract.min.js?v=5.1.1"></script><script src="<?= $v('ler.js') ?>"></script><?php endif; ?>
 <script src="<?= $v('app.js') ?>"></script></body></html>
 <?php exit; }
@@ -120,7 +120,7 @@ $agora = time(); $aberto = (int)date('N', $agora) <= 5 && (int)date('Hi', $agora
 if ($aba === 'inicio') pi_foto($cot);
 echo $topo; ?>
 <body data-aba="<?= e($aba) ?>">
-<header class="barra"><a class="marca" href="./"><img src="/img/icone.svg" width="34" height="34" alt=""><span>Minhas ações</span></a>
+<header class="barra"><a class="marca" href="./"><img src="icone.svg" width="30" height="30" alt=""><span>Minhas ações</span></a>
 <nav class="abas"><?php foreach ($abas as $k => $n): ?><a class="a-<?= $k ?>" href="./?aba=<?= $k ?>"<?= $k === $aba ? ' aria-current="page"' : '' ?>><?= icone($k) ?><span><?= $n ?></span></a><?php endforeach; ?></nav></header>
 <main id="vivo">
 <p class="mercado<?= $aberto ? ' aberto' : '' ?>"><i></i><?= $aberto ? 'Pregão aberto' : 'Pregão fechado' ?><span><?= $horaCot ? 'preços de ' . date('d/m H:i', $horaCot) . ', com cerca de 15 min de atraso' : 'sem cotações no momento' ?></span></p>
@@ -245,7 +245,7 @@ $jaPos = []; foreach ($cart['posicoes'] as $t => $p) $jaPos[$t] = $p['qtd']; ?>
 <div class="card"><h3>E-mail e sensibilidade</h3><?= form('config', 'avisos') ?><?= campo('E-mail que recebe os avisos', 'email', pi_get('email'), 'type="email"') ?><div class="campos"><?= campo('Avisar se mexer no dia (%)', 'mov1', pi_get('mov1', '3'), 'inputmode="decimal"') ?><?= campo('Avisar se mexer em 2 pregões (%)', 'mov2', pi_get('mov2', '5'), 'inputmode="decimal"') ?></div><button>Salvar</button></form></div>
 <h2>Enviados</h2><?php foreach (pi_sql('SELECT * FROM envios ORDER BY id DESC LIMIT 20') as $x): ?><div class="card"><div class="linha"><b><?= e($x['titulo']) ?></b><span class="fraco"><?= date('d/m H:i', strtotime($x['criado'])) ?> · celular <?= (int)$x['push'] ?> · e-mail <?= $x['email'] ? 'sim' : 'não' ?></span></div><p class="fraco"><?= nl2br(e($x['texto'])) ?></p></div><?php endforeach; ?>
 <p class="fraco">Vigia: <?= $status ? 'rodou em ' . date('d/m H:i', strtotime($status['rodou'])) . ' — ' . e($status['resultado']) : 'ainda não rodou' ?></p>
-<p class="fraco">Acesso pela sua conta da Oficina Política (<?= e($u['contato']) ?>). <a href="/conta.html">Minha conta</a></p>
+<p class="fraco">Acesso restrito a <?= e($u['contato']) ?>. <a href="/conta.html">Trocar a senha</a></p>
 <button type="button" class="leve" id="sair-op">Sair da conta</button>
 
 <?php else: $mod = pi_modelo(); ?>

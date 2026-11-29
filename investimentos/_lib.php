@@ -248,7 +248,17 @@ function pi_email(string $titulo, string $texto): bool {
   $para = pi_get('email'); if ($para === '') return false;
   if (isset($GLOBALS['PI_EMAIL_TESTE'])) return $GLOBALS['PI_EMAIL_TESTE']($para, $titulo, $texto);
   if (!pi_op()) return false;
-  return (bool)envia_aviso($para, $titulo, $texto . "\n\nPainel: https://oficinapolitica.com.br/investimentos/\nCotações gratuitas, com atraso. Confira na corretora antes de negociar.");
+  return pi_manda($para, $titulo, $texto . "\n\nPainel: https://oficinapolitica.com.br/investimentos/\nCotações gratuitas, com atraso. Confira na corretora antes de negociar.");
+}
+// usa a caixa de envio da hospedagem, mas assina como o painel (página pessoal, sem a identidade do site)
+function pi_manda(string $para, string $titulo, string $texto): bool {
+  $c = cfg('CONTA', []); $de = $c['email_de'] ?? 'contato@oficinapolitica.com.br';
+  if (!filter_var($de, FILTER_VALIDATE_EMAIL) || !filter_var($para, FILTER_VALIDATE_EMAIL)) return false;
+  if (!empty($c['teste'])) return true;
+  $h = 'From: ' . mb_encode_mimeheader('Minhas ações', 'UTF-8', 'B') . " <$de>\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\nX-Auto-Response-Suppress: All\r\n";
+  $assunto = mb_encode_mimeheader($titulo, 'UTF-8', 'B', "\r\n"); $sm = $c['smtp'] ?? [];
+  if (!empty($sm['host']) && !empty($sm['user']) && !empty($sm['pass'])) return smtp_envia($sm, $de, $para, $assunto, $h, $texto);
+  return @mail($para, $assunto, $texto, $h, '-f' . $de);
 }
 
 // ---------- notificação no celular (Web Push com VAPID, sem corpo) ----------
