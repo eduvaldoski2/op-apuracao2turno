@@ -16,3 +16,4 @@ $des = pi_desempenho((float)pi_get('sim_capital', '8000')); $a = $des['aprovadas
 <section class="cartao"><div class="titulo"><h2>Últimas recomendações</h2></div><ul class="lista"><?php foreach ($des['recs'] as $r): ?><li class="lanc"><a class="ativo" href="<?= link_empresa($r['ticker']) ?>"><?= selo_acao($r['ticker']) ?><span><b><?= e(pi_nome($r['ticker'])) ?></b><small><?= e($r['ticker']) ?>, <?= date('d/m', strtotime($r['data'])) ?>, <?= e($r['nome']) ?></small></span></a><span class="fim"><b class="<?= $r['resultado'] !== null ? cor((float)$r['resultado']) : 'zero' ?>"><?= $r['resultado'] !== null ? pi_pct((float)$r['resultado']) : e($r['status']) ?></b><small><?= $r['aprovada'] ? 'aprovada' : 'reprovada' ?><?= $r['resultado'] !== null ? ', ' . e($r['status']) : '' ?></small></span></li><?php endforeach; ?></ul></section>
 </div>
 <?php endif; ?>
+<?php require __DIR__ . '/_quadro_papel.php';

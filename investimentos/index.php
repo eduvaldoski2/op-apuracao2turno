@@ -5,7 +5,7 @@ date_default_timezone_set('America/Sao_Paulo');
 $https = (!empty($_SERVER['HTTPS']) && strtolower((string)$_SERVER['HTTPS']) !== 'off') || ($_SERVER['SERVER_PORT'] ?? '') === '443';
 header('Cache-Control: private, no-store'); header('X-Robots-Tag: noindex, nofollow'); header('X-Content-Type-Options: nosniff'); header('X-Frame-Options: DENY'); header('Referrer-Policy: no-referrer');
 if (!$https) { http_response_code(403); exit('Acesse pelo HTTPS.'); }
-require __DIR__ . '/_lib.php'; require __DIR__ . '/_modelo.php'; require __DIR__ . '/_empresas.php'; require __DIR__ . '/_ficha.php'; require __DIR__ . '/_visao.php'; require __DIR__ . '/_tabelas.php';
+require __DIR__ . '/_lib.php'; require __DIR__ . '/_modelo.php'; require __DIR__ . '/_empresas.php'; require __DIR__ . '/_ficha.php'; require __DIR__ . '/_visao.php'; require __DIR__ . '/_tabelas.php'; require __DIR__ . '/_papel.php';
 
 function responde($v, int $cod = 200) { http_response_code($cod); header('Content-Type: application/json; charset=utf-8'); echo json_encode($v, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE); exit; }
 

@@ -602,3 +602,13 @@ tr:last-child td{border-bottom:0}
 }
 @media (min-width:1024px) and (prefers-color-scheme:dark){:root{--canvas:#0B0D10;--borda:#242932}}
 
+
+/* ---------- teste sem dinheiro ---------- */
+.lista.papel>li{padding:12px 0}
+.papel-topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.papel-topo h3{margin:0;font-size:15px;font-weight:600;line-height:1.35}
+.papel-topo b{white-space:nowrap}
+.papel p{margin:3px 0 0;max-width:80ch}
+.papel-lista{font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
+.papel-regra{border-top:1px solid var(--line);padding:12px 0;margin:0}
+@media (max-width:359px){.seg a{font-size:12px;padding-left:2px;padding-right:2px}}
