@@ -1,0 +1,29 @@
+{
+  "versao": "1.0-referencia",
+  "registrado_em": "2026-11-29",
+  "especificacao": "Modelo de indicações de ações, versão 1.2 (documento do responsável, não versionado aqui)",
+  "dados": {"ano_inicial": 2010, "liquidez_min_mediana_60": 5000000, "liquidez_sensibilidade": 1000000, "historico_min_pregoes": 252,
+            "bdi_compravel": ["02"], "saude_minima": 0.55},
+  "periodos": {"primeiro_ano_testado": 2015, "desenvolvimento_ate": "2022-12-31", "teste_final_de": "2023-01-01", "reavaliar_a_cada": "ano"},
+  "carteira": {"capital": 10000, "reserva_min": 0.25, "risco_por_operacao": 0.01, "max_empresa": 0.20, "max_setor": 0.40, "max_posicoes": 6,
+               "gap_max": 0.02},
+  "custos": {"taxas_b3": 0.000325, "corretagem": 0.0, "escorregamento": [[50000000, 0.0010], [10000000, 0.0020], [0, 0.0040]]},
+  "tributos": {"ir_acoes": 0.15, "isencao_vendas_mes": 20000, "ir_renda_fixa": 0.175},
+  "saidas": {
+    "horizontes_pregoes": [10, 20, 40, 60],
+    "pares_alvo_perda": [[0.05, 0.05], [0.10, 0.05], [0.10, 0.08], [0.15, 0.08], [0.20, 0.10], [0.25, 0.10]],
+    "atr": {"alvo_x": 5.0, "perda_x": 2.5, "alvo_lim": [0.05, 0.30], "perda_lim": [0.03, 0.12]}
+  },
+  "experimentos": {
+    "queda_simples": {"retorno_5_max": -0.10, "todas_as_saidas": true},
+    "queda_com_fundamentos": {"retorno_5_max": -0.10, "todas_as_saidas": true},
+    "pontuacao_documento": {"cortes": [65, 75], "saidas": [["10_8", 40], ["15_8", 60], ["20_10", 60]]},
+    "logistica": {"todas_as_saidas": true, "C": 0.05, "cortes_excesso": [0.005, 0.01, 0.02, 0.03]},
+    "arvores": {"saidas": [["10_8", 20], ["10_8", 60], ["15_8", 20], ["15_8", 60], ["atr", 20], ["atr", 60]]}
+  },
+  "pesos_documento": {"saude": 25, "desconto": 20, "probabilidade": 20, "retorno_risco": 15, "catalisadores": 10, "dividendos": 5, "liquidez": 5},
+  "selecao": "no desenvolvimento, entre experimentos com 100 operações ou mais e queda máxima até 25%, o de maior excesso anual sobre o CDI líquido; se nenhum cumprir, o de maior excesso é testado e já consta como reprovado nesse critério",
+  "aprovacao": {"excesso_anual_min": 0.02, "operacoes_min": 100, "queda_max": 0.25, "p_acaso_max": 0.05,
+                "positivo_sem_melhor_acao": true, "positivo_sem_melhor_ano": true, "positivo_com_custo_dobrado": true},
+  "sorteios": 1000, "semente": 7
+}
