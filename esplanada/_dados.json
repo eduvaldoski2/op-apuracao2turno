@@ -1,0 +1,768 @@
+{
+ "atualizado": "28/11/2026",
+ "edicao": "19h",
+ "pastas_hoje": 38,
+ "pastas_previsto": 40,
+ "grupos": [
+  {
+   "nome": "Núcleo da Presidência",
+   "pastas": [
+    {
+     "nome": "Casa Civil",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Camilo Santana",
+       "status": "rumor",
+       "partido": "PT-CE",
+       "obs": "Escolha encaminhada: teria aceitado o convite, segundo a Band (27/11). O anúncio oficial é esperado antes de 3/12. Fernando Haddad, que disse só aceitar esta pasta, deve ficar fora do governo.",
+       "fonte": "Band, Folha, Estadão, O Globo"
+      }
+     ]
+    },
+    {
+     "nome": "Secretaria de Relações Institucionais",
+     "hoje": "José Guimarães",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Silvio Costa Filho",
+       "status": "rumor",
+       "partido": "Republicanos-PE",
+       "obs": "Citado por petistas para entregar a articulação política a um nome do Centrão.",
+       "fonte": "Radar, 10/11"
+      },
+      {
+       "nome": "Dr. Luizinho",
+       "status": "rumor",
+       "partido": "PP-RJ",
+       "obs": "Citado na mesma lista de nomes do Centrão para a articulação política.",
+       "fonte": "Radar, 10/11"
+      },
+      {
+       "nome": "Antônio Brito",
+       "status": "rumor",
+       "partido": "PSD-BA",
+       "obs": "Citado na mesma lista de nomes do Centrão para a articulação política.",
+       "fonte": "Radar, 10/11"
+      },
+      {
+       "nome": "João Paulo Cunha",
+       "status": "rumor",
+       "partido": "PT-SP",
+       "obs": "Aparece entre os nomes para a pasta.",
+       "fonte": "Revista Oeste"
+      },
+      {
+       "nome": "Gleisi Hoffmann",
+       "status": "rumor",
+       "partido": "PT-PR",
+       "obs": "Está entre as opções para voltar ao primeiro escalão, sem pasta definida.",
+       "fonte": "O Tempo"
+      }
+     ]
+    },
+    {
+     "nome": "Secretaria de Comunicação Social (Secom)",
+     "hoje": "Sidônio Palmeira",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Gleisi Hoffmann",
+       "status": "rumor",
+       "partido": "PT-PR",
+       "obs": "Cotada, em discussão e sem decisão. Substituiria Sidônio Palmeira.",
+       "fonte": "Revista Fórum, 27/11"
+      }
+     ]
+    },
+    {
+     "nome": "Secretaria-Geral da Presidência",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Guilherme Boulos",
+       "status": "rumor",
+       "partido": "PSOL-SP",
+       "obs": "Tratado como possível permanência.",
+       "fonte": "Transmissão Política"
+      },
+      {
+       "nome": "Gleisi Hoffmann",
+       "status": "rumor",
+       "partido": "PT-PR",
+       "obs": "Uma das opções citadas para ela.",
+       "fonte": "O Tempo"
+      }
+     ]
+    },
+    {
+     "nome": "Gabinete de Segurança Institucional",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Controladoria-Geral da União",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Advocacia-Geral da União",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    }
+   ]
+  },
+  {
+   "nome": "Economia e gestão",
+   "pastas": [
+    {
+     "nome": "Fazenda",
+     "hoje": "Dario Durigan",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Luiz Carlos Trabuco",
+       "status": "confirmado",
+       "partido": "",
+       "obs": "Presidente do Conselho do Bradesco. Aceitou o convite em 26/11 e Lula o confirmou; é o primeiro ministro definido do quarto mandato. A transição com a equipe de Dario Durigan começa na próxima semana.",
+       "fonte": "Presidência, Bradesco, Radar"
+      }
+     ]
+    },
+    {
+     "nome": "Planejamento e Orçamento",
+     "hoje": "Bruno Moretti",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Bruno Moretti",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Deve continuar no cargo, segundo a Band e o Estadão.",
+       "fonte": "Band, Estadão, Valor"
+      },
+      {
+       "nome": "Miriam Belchior",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Citada como alternativa em levantamento de meados de novembro.",
+       "fonte": "ND Mais"
+      },
+      {
+       "nome": "Aloizio Mercadante",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Citado como alternativa em levantamento de meados de novembro.",
+       "fonte": "ND Mais"
+      }
+     ]
+    },
+    {
+     "nome": "Gestão e Inovação em Serviços Públicos",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Esther Dweck",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Tratada como possível permanência.",
+       "fonte": "Transmissão Política"
+      }
+     ]
+    },
+    {
+     "nome": "Desenvolvimento, Indústria, Comércio e Serviços",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Empreendedorismo, Microempresa e Pequena Empresa",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    }
+   ]
+  },
+  {
+   "nome": "Infraestrutura e energia",
+   "pastas": [
+    {
+     "nome": "Transportes",
+     "hoje": "",
+     "nova": false,
+     "nota": "Fusão com Portos e Aeroportos em estudo; o Centrão resiste (O Globo, 19/11).",
+     "nomes": [
+      {
+       "nome": "Renan Filho",
+       "status": "rumor",
+       "partido": "MDB-AL",
+       "obs": "Cotado para a pasta.",
+       "fonte": "Transmissão Política, Revista Oeste"
+      }
+     ]
+    },
+    {
+     "nome": "Portos e Aeroportos",
+     "hoje": "",
+     "nova": false,
+     "nota": "Pode ser fundido a Transportes; o Centrão tem interesse em manter as pastas separadas (O Globo, 19/11).",
+     "nomes": []
+    },
+    {
+     "nome": "Cidades",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Gilberto Kassab",
+       "status": "rumor",
+       "partido": "PSD-SP",
+       "obs": "Cotado para a pasta.",
+       "fonte": "Transmissão Política, Revista Oeste"
+      }
+     ]
+    },
+    {
+     "nome": "Minas e Energia",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Rui Costa",
+       "status": "rumor",
+       "partido": "PT-BA",
+       "obs": "Esperado na pasta, segundo relatos de 27/11.",
+       "fonte": "Transmissão Política, Radar"
+      }
+     ]
+    },
+    {
+     "nome": "Integração e Desenvolvimento Regional",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Comunicações",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    }
+   ]
+  },
+  {
+   "nome": "Campo e meio ambiente",
+   "pastas": [
+    {
+     "nome": "Agricultura e Pecuária",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "André de Paula",
+       "status": "rumor",
+       "partido": "PSD-PE",
+       "obs": "Cotado; o PSD quer manter a pasta.",
+       "fonte": "Transmissão Política, Revista Oeste"
+      }
+     ]
+    },
+    {
+     "nome": "Desenvolvimento Agrário e Agricultura Familiar",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Pesca e Aquicultura",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Meio Ambiente e Mudança do Clima",
+     "hoje": "Marina Silva",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Marina Silva",
+       "status": "rumor",
+       "partido": "Rede-SP",
+       "obs": "Deve permanecer.",
+       "fonte": "ND Mais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Social, educação e cultura",
+   "pastas": [
+    {
+     "nome": "Saúde",
+     "hoje": "Alexandre Padilha",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Alexandre Padilha",
+       "status": "rumor",
+       "partido": "PT-SP",
+       "obs": "Dado como mantido no cargo, segundo a Band; o Correio Braziliense já apontava a continuidade em 15/11.",
+       "fonte": "Band, Correio Braziliense"
+      },
+      {
+       "nome": "Aguinaldo Ribeiro",
+       "status": "rumor",
+       "partido": "PP-PB",
+       "obs": "O PP defende o nome do deputado para a pasta.",
+       "fonte": "Rede Onda Digital"
+      }
+     ]
+    },
+    {
+     "nome": "Educação",
+     "hoje": "Leonardo Barchini",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Leonardo Barchini",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Tratado como possível permanência.",
+       "fonte": "Transmissão Política"
+      },
+      {
+       "nome": "Izolda Cela",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Avaliada para a pasta.",
+       "fonte": "ND Mais"
+      },
+      {
+       "nome": "Cid Gomes",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Avaliado para a pasta.",
+       "fonte": "ND Mais"
+      },
+      {
+       "nome": "Luizianne Lins",
+       "status": "rumor",
+       "partido": "PT-CE",
+       "obs": "Avaliada para a pasta.",
+       "fonte": "ND Mais"
+      }
+     ]
+    },
+    {
+     "nome": "Desenvolvimento e Assistência Social",
+     "hoje": "Wellington Dias",
+     "nova": false,
+     "nota": "Wellington Dias deve deixar a pasta em 2027 e é cotado para liderar o governo no Senado. O PT quer manter o ministério; o PP também pede espaço nele.",
+     "nomes": [
+      {
+       "nome": "Gleisi Hoffmann",
+       "status": "rumor",
+       "partido": "PT-PR",
+       "obs": "Citada em outubro para comandar a pasta do Bolsa Família.",
+       "fonte": "Ric.com.br"
+      }
+     ]
+    },
+    {
+     "nome": "Previdência Social",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Trabalho e Emprego",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Cultura",
+     "hoje": "Margareth Menezes",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Margareth Menezes",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Deve seguir no cargo.",
+       "fonte": "ND Mais"
+      }
+     ]
+    },
+    {
+     "nome": "Esporte",
+     "hoje": "",
+     "nova": false,
+     "nota": "Hoje nas mãos do PP. Hugo Motta pode pedir a pasta, que ganha peso com a Copa do Mundo Feminina de 2027 (Veja).",
+     "nomes": []
+    },
+    {
+     "nome": "Turismo",
+     "hoje": "Gustavo Feliciano",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Gustavo Feliciano",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Hugo Motta quer manter o nome que levou a Lula.",
+       "fonte": "Veja, Radar"
+      }
+     ]
+    },
+    {
+     "nome": "Mulheres",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Igualdade Racial",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Povos Indígenas",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": []
+    },
+    {
+     "nome": "Direitos Humanos e Cidadania",
+     "hoje": "",
+     "nova": false,
+     "nota": "Governo avalia incorporar a área ao Ministério da Justiça (O Globo, 19/11).",
+     "nomes": []
+    },
+    {
+     "nome": "Ministério do Idoso (nome em debate)",
+     "hoje": "",
+     "nova": true,
+     "nota": "Lula anunciou que haverá uma pasta para a população idosa. O formato (ministério ou supersecretaria) e o nome, que pode incluir \"longevidade\", seguem em estudo.",
+     "nomes": [
+      {
+       "nome": "Paulo Paim",
+       "status": "rumor",
+       "partido": "PT-RS",
+       "obs": "Apontado como favorito pelo site Viva; ele nega disputa, mas não fecha a porta.",
+       "fonte": "Viva, NC News"
+      },
+      {
+       "nome": "Benedita da Silva",
+       "status": "rumor",
+       "partido": "PT-RJ",
+       "obs": "Cotada para a pasta.",
+       "fonte": "Transmissão Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Justiça, segurança, defesa e relações exteriores",
+   "pastas": [
+    {
+     "nome": "Ministério da Segurança Pública",
+     "hoje": "",
+     "nova": true,
+     "nota": "A pasta só existe se o Congresso promulgar a PEC da Segurança Pública. Fernando Haddad teria recusado o convite.",
+     "nomes": [
+      {
+       "nome": "Geraldo Alckmin",
+       "status": "rumor",
+       "partido": "PSB",
+       "obs": "Escolhido segundo fontes ouvidas pela Reuters e pelo Estadão, sem anúncio oficial. Experiência à frente de polícias é o critério de Lula, segundo auxiliares.",
+       "fonte": "Reuters, Estadão, Valor"
+      },
+      {
+       "nome": "Lincoln Gakiya",
+       "status": "rumor",
+       "partido": "",
+       "obs": "O promotor de Justiça foi citado entre as opções.",
+       "fonte": "Folha"
+      }
+     ]
+    },
+    {
+     "nome": "Justiça e Segurança Pública",
+     "hoje": "",
+     "nova": false,
+     "nota": "Perde atribuições com a nova pasta da Segurança; pode absorver Direitos Humanos.",
+     "nomes": []
+    },
+    {
+     "nome": "Defesa",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Márcio Elias Rosa",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Cotado para a pasta.",
+       "fonte": "Transmissão Política"
+      }
+     ]
+    },
+    {
+     "nome": "Relações Exteriores",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "Mauro Vieira",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Tratado como possível permanência.",
+       "fonte": "Transmissão Política"
+      }
+     ]
+    },
+    {
+     "nome": "Ciência, Tecnologia e Inovação",
+     "hoje": "",
+     "nova": false,
+     "nota": "",
+     "nomes": [
+      {
+       "nome": "João Campos",
+       "status": "rumor",
+       "partido": "PSB-PE",
+       "obs": "Cotado; o presidente do PSB aparece como nome certo no governo, segundo integrantes do partido.",
+       "fonte": "Transmissão Política, Estadão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Nomes sem pasta definida",
+   "pastas": [
+    {
+     "nome": "Negociações em curso",
+     "hoje": "",
+     "nova": false,
+     "nota": "O União Brasil de Davi Alcolumbre pede três ministérios; PP, Republicanos, PSD e MDB também disputam espaço. Lula quer fechar os ministérios estratégicos antes de abrir a conta do Centrão.",
+     "nomes": [
+      {
+       "nome": "Antonio Carlos Rodrigues",
+       "status": "rumor",
+       "partido": "SP",
+       "obs": "Indicado pelo Podemos, que pede um ministério de médio porte para o deputado, que não se reelegeu, além de cargos na Geap e na Caixa.",
+       "fonte": "Folha (Painel)"
+      },
+      {
+       "nome": "Simone Tebet",
+       "status": "rumor",
+       "partido": "PSB",
+       "obs": "Cotada para o STF, para o TCU ou para um ministério; Lula só decide depois de fechar a Fazenda.",
+       "fonte": "Estadão"
+      },
+      {
+       "nome": "Márcio França",
+       "status": "rumor",
+       "partido": "PSB-SP",
+       "obs": "Há dúvidas sobre seu espaço; o PSB não enviou lista de cargos a Lula.",
+       "fonte": "Estadão"
+      },
+      {
+       "nome": "Fernando Haddad",
+       "status": "rumor",
+       "partido": "PT-SP",
+       "obs": "Disse a Lula que só aceitaria a Casa Civil e que pretende voltar a dar aulas na USP em 2027.",
+       "fonte": "O Globo, Radar"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "atualizacoes": [
+  {
+   "data": "28/11",
+   "edicao": "19h",
+   "t": "Trabuco recusou de início e só aceitou a Fazenda depois de três horas de conversa com Lula",
+   "fina": "Coluna do Estadão diz que o banqueiro ofereceu ajudar de outro modo e que o presidente não aceitou o não. A transição na Fazenda começa na próxima semana.",
+   "materia": "bastidor_trabuco_sim_28b"
+  },
+  {
+   "data": "28/11",
+   "edicao": "19h",
+   "t": "Trabuco divide a esquerda: PSOL questiona o banqueiro, e aliados de Lula pedem voto de confiança",
+   "fina": "Janones e o próprio presidente defendem o nome; Lula diz que, sem maioria no Congresso, precisa construir alianças.",
+   "materia": "esquerda_trabuco_psol_28b"
+  },
+  {
+   "data": "28/11",
+   "edicao": "19h",
+   "t": "Lula quer garantir as pastas estratégicas antes de abrir a conta do Centrão; Motta mira Turismo e Esporte",
+   "fina": "Fazenda tem dono, a Casa Civil está encaminhada e Alckmin deve ficar com a Segurança. Só depois vem a negociação com os partidos.",
+   "materia": "motta_cargos_esplanada_28b"
+  },
+  {
+   "data": "28/11",
+   "edicao": "19h",
+   "t": "Podemos negocia entrada no governo e quer ministério para Antonio Carlos Rodrigues",
+   "fina": "O partido, que apoiou Flávio Bolsonaro no 2º turno, também quer manter a Geap e uma vice-presidência da Caixa.",
+   "materia": "podemos_emissarios_lula_ministerio_28b"
+  },
+  {
+   "data": "28/11",
+   "edicao": "15h",
+   "t": "Trabuco aceita comandar a Fazenda, e o dólar cai 3,97% em um dia, para R$ 5,51",
+   "fina": "Lula defende o escolhido em live; Camilo e Alckmin devem ser anunciados antes da viagem ao Mercosul.",
+   "materia": "trabuco_fazenda_26"
+  },
+  {
+   "data": "28/11",
+   "edicao": "11h",
+   "t": "Lula escolhe Camilo Santana para a Casa Civil e confirma Trabuco na Fazenda",
+   "fina": "O senador coordenou a campanha de reeleição no 2º turno; o anúncio oficial deve sair antes de 3 de dezembro.",
+   "materia": "haddad_casa_civil_disputa_25"
+  },
+  {
+   "data": "28/11",
+   "edicao": "7h",
+   "t": "Camilo na Casa Civil e Alckmin na Segurança: Moretti e Padilha devem ficar, e Rui Costa é esperado em Minas e Energia",
+   "fina": "Anúncios são aguardados antes da viagem de Lula a Montevidéu, nos dias 3 e 4 de dezembro.",
+   "materia": "haddad_casa_civil_disputa_25"
+  },
+  {
+   "data": "26/11",
+   "edicao": "15h",
+   "t": "Trabuco é cotado para a Fazenda, e o Ibovespa dispara 3%",
+   "fina": "O presidente do Conselho do Bradesco ganha força; a Bolsa reage também ao IPCA-15 abaixo do esperado. Na quinta, ele aceita o convite.",
+   "materia": "trabuco_fazenda_26"
+  },
+  {
+   "data": "26/11",
+   "edicao": "15h",
+   "t": "Alckmin ganha força para o Ministério da Segurança Pública",
+   "fina": "A pasta só será criada se o Congresso promulgar a PEC da Segurança; Lula escolhe pela experiência à frente de polícias.",
+   "materia": "lula_sem_pressa_ministros_20"
+  },
+  {
+   "data": "26/11",
+   "edicao": "11h",
+   "t": "Haddad diz a Lula que só aceitaria a Casa Civil e que não deve integrar o novo governo",
+   "fina": "No encontro de terça (24), no Alvorada, Lula não fez convite; o ex-ministro planeja voltar às aulas na USP em 2027.",
+   "materia": "haddad_casa_civil_disputa_25"
+  },
+  {
+   "data": "25/11",
+   "edicao": "15h",
+   "t": "Lula reúne ex-ministros da Justiça para desenhar a Segurança Pública, e Trabuco surge como opção para a Fazenda",
+   "fina": "O governo prevê anunciar a nova pasta e os nomes da Fazenda e da Casa Civil até 5 de dezembro, segundo o Correio Braziliense.",
+   "materia": "lula_sem_pressa_ministros_20"
+  },
+  {
+   "data": "25/11",
+   "edicao": "7h",
+   "t": "Wellington Dias é cotado para liderar o governo no Senado ao deixar o ministério em 2027",
+   "fina": "Segundo a coluna de Milena Teixeira, no Metrópoles, o petista recebe sinais positivos de líderes da Casa; o Planalto não confirmou.",
+   "materia": "wellington_dias_lider_governo_senado_25"
+  },
+  {
+   "data": "24/11",
+   "edicao": "7h",
+   "t": "Lula sinaliza que pode anunciar até 2 de dezembro os ministros da Fazenda e da Segurança Pública",
+   "fina": "Aliados pedem um nome forte para a Fazenda; Rafael Fonteles e Alckmin seguiam favoritos, e a Segurança teria sido recusada por Haddad.",
+   "materia": "lula_sem_pressa_ministros_20"
+  },
+  {
+   "data": "22/11",
+   "edicao": "19h",
+   "t": "Lula diz que escolhe ministros \"na hora que quiser\"; Alcolumbre pede três ministérios para o União Brasil",
+   "fina": "O encontro previsto entre os dois ainda não aconteceu; o presidente do Senado também insiste em Rodrigo Pacheco para o STF.",
+   "materia": "lula_sem_pressa_ministros_20"
+  },
+  {
+   "data": "20/11",
+   "edicao": "11h",
+   "t": "Governo estuda pasta para a população idosa, e Paulo Paim é citado como favorito",
+   "fina": "Lula avalia ministério ou supersecretaria; o nome em estudo inclui a palavra \"longevidade\". Paim nega disputa.",
+   "materia": "ministerio_idoso_20"
+  },
+  {
+   "data": "20/11",
+   "edicao": "7h",
+   "t": "Lula diz que o próximo governo terá ministério voltado à população idosa",
+   "fina": "O presidente anunciou a intenção e deixou em aberto o formato e o nome da pasta.",
+   "materia": "ministerio_idoso_lula_20"
+  },
+  {
+   "data": "19/11",
+   "edicao": "11h",
+   "t": "Governo avalia unir Direitos Humanos ao Ministério da Justiça",
+   "fina": "A criação da Segurança Pública esvazia a pasta; a fusão de Transportes com Portos e Aeroportos enfrenta resistência do Centrão.",
+   "materia": "esplanada_direitos_humanos_19"
+  },
+  {
+   "data": "18/11",
+   "edicao": "11h",
+   "t": "Risco de derrota no ajuste fiscal empurra Lula a ceder mais espaço ao Centrão",
+   "fina": "Aliados defendem dar mais cadeiras a partidos do Centrão e da Frente Ampla; nenhum nome foi anunciado.",
+   "materia": "lula_ministerios_centrao_18"
+  },
+  {
+   "data": "17/11",
+   "edicao": "19h",
+   "t": "Lula recebe Camilo, Rui Costa e Rafael Fonteles no Alvorada para começar a montar o ministério",
+   "fina": "O PSB tem ao menos quatro cotados para poucas vagas e não enviará lista de cargos; Edinho Silva negocia com os demais partidos.",
+   "materia": "lula_ministerio_psb_vagas_17_11"
+  },
+  {
+   "data": "15/11",
+   "edicao": "11h",
+   "t": "Lula quer anunciar os primeiros ministros até a primeira semana de dezembro",
+   "fina": "Fazenda, Planejamento, Educação e Desenvolvimento Social são prioridade; com Segurança Pública e Idosos, o governo pode passar de 39 pastas.",
+   "materia": "esplanada_lula4_centrao_sri_15_11"
+  }
+ ]
+}

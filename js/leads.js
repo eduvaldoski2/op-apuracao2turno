@@ -1,8 +1,8 @@
 // Captação de contatos (leads) com consentimento específico. Os dados vão para o endpoint configurado (api/lead.php na hospedagem).
-import { CONFIG } from './config.js?v=7d17f2f9';
-import { esc } from './ui.js?v=7d17f2f9';
-import { evento } from './metricas.js?v=7d17f2f9';
-import { conversaoLead, marketingOk } from './consentimento.js?v=7d17f2f9';
+import { CONFIG } from './config.js?v=a0230260';
+import { esc } from './ui.js?v=a0230260';
+import { evento } from './metricas.js?v=a0230260';
+import { conversaoLead, marketingOk } from './consentimento.js?v=a0230260';
 
 const L = CONFIG.leads || {};
 export const leadsAtivos = () => !!L.endpoint;

@@ -1,15 +1,15 @@
 // Telas do painel (Apuração, Projeção, ranking por candidato, UF com municípios, método).
-import { CAND, UF_NOME, REGIOES, UF_REGIAO, UF_IDS, fInt, fPct, fNum, fCompact, fDelta, sigla, corDoPct, corTexto, clamp, mix } from './util.js?v=7d17f2f9';
-import { listaMunicipios, rankingUfs } from './model.js?v=7d17f2f9';
-import { projetarMunicipios } from './proj.js?v=7d17f2f9';
-import { esc, dlt, grw, pcel, vcel, entenda, tabela, sem } from './ui.js?v=7d17f2f9';
-import { graficoPlacar } from './charts.js?v=7d17f2f9';
-import { criarMapa, legendaMapa } from './map.js?v=7d17f2f9';
-import { criarMapaMun } from './mapamun.js?v=7d17f2f9';
-import { getJSON } from './tse.js?v=7d17f2f9';
-import { govPainel, govResumo } from './governador.js?v=7d17f2f9';
-import { soConta } from './eleicao.js?v=7d17f2f9';
-import { secaoRegioesUf, montarRegioesUf } from './regioes_uf.js?v=7d17f2f9';
+import { CAND, UF_NOME, REGIOES, UF_REGIAO, UF_IDS, fInt, fPct, fNum, fCompact, fDelta, sigla, corDoPct, corTexto, clamp, mix } from './util.js?v=a0230260';
+import { listaMunicipios, rankingUfs } from './model.js?v=a0230260';
+import { projetarMunicipios } from './proj.js?v=a0230260';
+import { esc, dlt, grw, pcel, vcel, entenda, tabela, sem } from './ui.js?v=a0230260';
+import { graficoPlacar } from './charts.js?v=a0230260';
+import { criarMapa, legendaMapa } from './map.js?v=a0230260';
+import { criarMapaMun } from './mapamun.js?v=a0230260';
+import { getJSON } from './tse.js?v=a0230260';
+import { govPainel, govResumo } from './governador.js?v=a0230260';
+import { soConta } from './eleicao.js?v=a0230260';
+import { secaoRegioesUf, montarRegioesUf } from './regioes_uf.js?v=a0230260';
 
 const KS = ['L', 'F'];
 const pc = (a, b) => (b ? 100 * a / b : NaN);

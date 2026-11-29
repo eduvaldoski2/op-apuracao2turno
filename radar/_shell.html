@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#3E347E"><title>Radar da Oficina Política</title><link rel="icon" type="image/svg+xml" href="/img/favicon.svg"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=7"><link rel="manifest" href="/manifest.webmanifest?v=6"><meta name="application-name" content="Oficina Política"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Oficina Política"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preload" href="/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/consent.css?v=7d17f2f9">
+<link rel="stylesheet" href="/css/consent.css?v=a0230260">
 <style>
 @font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-serif-display-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dm-serif-display-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -98,6 +98,7 @@ main{padding-block:26px 56px;display:flex;flex-direction:column;gap:44px}
 .tile{background:var(--tile);color:#FBF9F5;padding:18px 20px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:flex-end}
 .tile .n{font-family:var(--serif);font-size:clamp(44px,8vw,76px);line-height:1}
 .tile .l{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;max-width:34ch;opacity:.92}
+.esp{display:flex;align-items:center;gap:16px;background:#2A2260;color:#FBF9F5;text-decoration:none;border-radius:12px;padding:12px 18px 12px 12px}.esp img{width:120px;height:auto;border-radius:8px;flex:none}.esp .et{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.esp b{font-family:var(--serif);font-size:24px;font-weight:400;line-height:1.1}.esp .et span{font-size:14px;opacity:.9}.esp i{font-style:normal;font-size:13px;font-weight:600;color:#F28C28;white-space:nowrap}.esp:hover i{text-decoration:underline}@media (max-width:560px){.esp i{display:none}.esp img{width:88px}.esp b{font-size:20px}}
 .row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;border-top:1px solid var(--line);padding-top:18px}
 .row3 .hl{font-size:23px}
 .row3 .sub,.ed .sub{font-size:15px}
@@ -356,7 +357,7 @@ function amanhaBox(){
 function homeView(){
   var L=S[HOME_LEAD];
   var more=(ORDER.politica||[]).filter(function(id){return id!==HOME_LEAD&&HOME_ROW.indexOf(id)<0}).slice(0,6);
-  var h='<div class="top"><div class="lead"><div class="kk"><span class="kicker">'+esc(L.k)+'</span>'+flag(HOME_LEAD)+'</div><h1 class="hl"><a href="'+href(HOME_LEAD)+'">'+esc(L.t)+'</a></h1><p class="sub">'+esc(L.sub)+'</p>'+dadoTile(L.dado)+'<div class="row3">'+HOME_ROW.map(function(id){return item(id)}).join('')+'</div>'+(more.length?'<div class="row3 more">'+more.map(function(id){return item(id)}).join('')+'</div>':'')+'</div>';
+  var h='<div class="top"><div class="lead"><div class="kk"><span class="kicker">'+esc(L.k)+'</span>'+flag(HOME_LEAD)+'</div><h1 class="hl"><a href="'+href(HOME_LEAD)+'">'+esc(L.t)+'</a></h1><p class="sub">'+esc(L.sub)+'</p>'+dadoTile(L.dado)+'<a class="esp" href="/esplanada/"><img src="/img/esplanada.svg" alt="" width="120" height="70"><span class="et"><b>A nova Esplanada</b><span>Os rumores e os confirmados no ministério de Lula 4</span></span><i>Acompanhe →</i></a><div class="row3">'+HOME_ROW.map(function(id){return item(id)}).join('')+'</div>'+(more.length?'<div class="row3 more">'+more.map(function(id){return item(id)}).join('')+'</div>':'')+'</div>';
   h+='<aside class="rail">'+giroBox()+trendsBox()+'</aside></div>';
   var used=[HOME_LEAD].concat(HOME_ROW).concat(more);
   ED.forEach(function(e){
@@ -689,7 +690,7 @@ document.addEventListener('click',function(e){
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal()}});
 window.addEventListener('hashchange',route);
-(async function(){try{var c=await import('/js/consentimento.js?v=7d17f2f9');window.__op=c;c.iniciarConsentimento();route2ga();var mm=location.hash.match(/^#materia-(.+)$/);if(mm&&S[mm[1]]){lidaId='';lerMateria(mm[1])}if(typeof CONV_NOVA!=='undefined'&&CONV_NOVA)gaEv('sign_up',{method:'link_compartilhado'},{meta:'CompleteRegistration',ads:'cadastro'})}catch(e){}})();
+(async function(){try{var c=await import('/js/consentimento.js?v=a0230260');window.__op=c;c.iniciarConsentimento();route2ga();var mm=location.hash.match(/^#materia-(.+)$/);if(mm&&S[mm[1]]){lidaId='';lerMateria(mm[1])}if(typeof CONV_NOVA!=='undefined'&&CONV_NOVA)gaEv('sign_up',{method:'link_compartilhado'},{meta:'CompleteRegistration',ads:'cadastro'})}catch(e){}})();
 function route2ga(){try{window.__op.rastrearTela('/radar/'+location.hash,document.title)}catch(e){}}
 function sizeHdr(){var h=document.getElementById('hdr');document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')}
 window.addEventListener('scroll',function(){var h=document.getElementById('hdr'),app=document.getElementById('app'),was=h.classList.contains('compact'),y=window.scrollY;var c=was?y>40:y>120;if(c!==was){var h0=h.offsetHeight;h.classList.toggle('compact',c);var h1=h.offsetHeight;app.style.marginTop=c?(h0-h1)+'px':'';sizeHdr()}},{passive:true});
@@ -699,6 +700,6 @@ route();sizeHdr();
 if(window.ResizeObserver)new ResizeObserver(sizeHdr).observe(document.getElementById('hdr'));
 </script>
 <script>(function(){var el=document.getElementById('opmc');if(!el)return;function sai(){fetch('/api/conta.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({acao:'sair'})}).then(function(){location.reload()},function(){location.reload()})}
-fetch('/api/conta.php',{credentials:'same-origin',headers:{Accept:'application/json'},cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(!j||!j.logado)return;import('/js/menuconta.js?v=7d17f2f9').then(function(m){m.montarMenuConta(el,{tema:'claro',contaUrl:'/conta.html',aoSair:sai}).atualizar(j.usuario)})}).catch(function(){})})();</script>
+fetch('/api/conta.php',{credentials:'same-origin',headers:{Accept:'application/json'},cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(!j||!j.logado)return;import('/js/menuconta.js?v=a0230260').then(function(m){m.montarMenuConta(el,{tema:'claro',contaUrl:'/conta.html',aoSair:sai}).atualizar(j.usuario)})}).catch(function(){})})();</script>
 <script>document.addEventListener("click",function(e){var a=e.target.closest("#sair,#sair-topo");if(!a)return;e.preventDefault();fetch("/api/conta.php",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({acao:"sair"})}).then(function(){location.reload()},function(){location.reload()})});</script>
 </body></html>

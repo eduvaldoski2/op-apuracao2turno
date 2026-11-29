@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-label="Esplanada dos Ministérios, em Brasília">
+<defs>
+<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2260"/><stop offset="1" stop-color="#5B4FA8"/></linearGradient>
+<pattern id="jan" width="11" height="4" patternUnits="userSpaceOnUse"><rect width="11" height="4" fill="#FBF9F5"/><rect x="1.5" y="1.2" width="8" height="1.6" fill="#3E347E" opacity=".55"/></pattern>
+<pattern id="jt" width="9" height="5" patternUnits="userSpaceOnUse"><rect width="9" height="5" fill="#FBF9F5"/><rect x="2" y="1.6" width="5" height="1.8" fill="#3E347E" opacity=".5"/></pattern>
+</defs>
+<rect width="240" height="140" fill="url(#ceu)"/>
+<circle cx="120" cy="86" r="36" fill="#F08A24"/>
+<circle cx="120" cy="86" r="36" fill="none" stroke="#F5A855" stroke-width="2" opacity=".6"/>
+<rect y="112" width="240" height="28" fill="#2A2260"/>
+<polygon points="102,112 138,112 170,140 70,140" fill="#6C60BA" opacity=".55"/>
+<g fill="#FBF9F5" opacity=".28"><rect x="108" y="116" width="24" height="1.6"/><rect x="100" y="122" width="40" height="1.6"/><rect x="90" y="129" width="60" height="1.6"/><rect x="80" y="136" width="80" height="1.6"/></g>
+
+<rect x="8" y="68" width="10" height="44" rx="1" fill="url(#jan)"/><rect x="20" y="72" width="10" height="40" rx="1" fill="url(#jan)"/><rect x="32" y="76" width="10" height="36" rx="1" fill="url(#jan)"/><rect x="44" y="80" width="10" height="32" rx="1" fill="url(#jan)"/><rect x="56" y="84" width="10" height="28" rx="1" fill="url(#jan)"/><rect x="222" y="68" width="10" height="44" rx="1" fill="url(#jan)"/><rect x="210" y="72" width="10" height="40" rx="1" fill="url(#jan)"/><rect x="198" y="76" width="10" height="36" rx="1" fill="url(#jan)"/><rect x="186" y="80" width="10" height="32" rx="1" fill="url(#jan)"/><rect x="174" y="84" width="10" height="28" rx="1" fill="url(#jan)"/><rect x="70" y="104" width="100" height="8" fill="#FBF9F5"/>
+<path d="M80 104a15 15 0 0 1 30 0z" fill="#FBF9F5"/>
+<path d="M133 89h30a15 15 0 0 1-30 0z" fill="#FBF9F5" transform="translate(0 0)"/><rect x="136" y="98" width="24" height="7" fill="#FBF9F5"/>
+<rect x="111" y="40" width="7" height="64" rx="1" fill="url(#jt)"/>
+<rect x="122" y="40" width="7" height="64" rx="1" fill="url(#jt)"/>
+<rect x="118" y="68" width="4" height="3" fill="#FBF9F5"/>
+</svg>
