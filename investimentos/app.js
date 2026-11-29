@@ -38,10 +38,10 @@
     } catch (x) { est.textContent = x.message; }
   });
 
-  // ---------- gráfico do resultado: leitura ponto a ponto ----------
+  // ---------- gráficos: leitura ponto a ponto ----------
   document.addEventListener('pointermove', ev => {
-    const svg = ev.target.closest && ev.target.closest('.curva svg'); if (!svg) return;
-    const fig = svg.parentElement, pts = JSON.parse(fig.dataset.pontos), r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * 600;
+    const svg = ev.target.closest && ev.target.closest('.grafico .plano'); if (!svg) return;
+    const fig = svg.closest('figure'), pts = JSON.parse(fig.dataset.pontos), r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * 600;
     const p = pts.reduce((a, b) => Math.abs(b[0] - x) < Math.abs(a[0] - x) ? b : a);
     const mira = svg.querySelector('.mira'); mira.setAttribute('x1', p[0]); mira.setAttribute('x2', p[0]); fig.querySelector('.dica').textContent = p[2];
   });

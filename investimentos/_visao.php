@@ -11,51 +11,73 @@ function var_brl(float $v): string { return seta($v) . 'R$ ' . number_format(abs
 // marca da ação: iniciais sobre um tom fixo por código
 function selo_acao(string $t): string { return '<span class="avatar t' . (crc32(substr($t, 0, 4)) % 6) . '" aria-hidden="true">' . e(substr($t, 0, 2)) . '</span>'; }
 
-function faisca(array $pontos): string {
-  $v = array_column($pontos, 1); if (count($v) < 3) return '<span class="faisca"></span>';
-  $min = min($v); $amp = (max($v) - $min) ?: 1; $n = count($v) - 1; $d = [];
-  foreach ($v as $i => $y) $d[] = round($i / $n * 94 + 3, 1) . ',' . round(31 - ($y - $min) / $amp * 28, 1);
-  [$x, $y] = explode(',', end($d));
-  return '<svg class="faisca ' . (end($v) >= $v[0] ? 'sobe' : 'cai') . '" viewBox="0 0 100 34" role="img" aria-label="Preço no último mês: ' . var_pct((end($v) / $v[0] - 1) * 100) . '"><polyline points="' . implode(' ', $d) . '"/><circle cx="' . $x . '" cy="' . $y . '" r="2.6"/></svg>';
+// divisões "redondas" para o eixo de valores
+function marcas(float $min, float $max): array {
+  if ($max - $min < 1e-9) { $f = max(1, abs($max) * 0.05); $min -= $f; $max += $f; }
+  $bruto = ($max - $min) / 3; $base = 10 ** floor(log10($bruto)); $passo = 10 * $base;
+  foreach ([1, 2, 2.5, 5] as $m) if ($m * $base >= $bruto) { $passo = $m * $base; break; }
+  $t = []; $fim = ceil($max / $passo - 1e-9) * $passo;
+  for ($v = floor($min / $passo + 1e-9) * $passo; $v <= $fim + $passo / 2; $v += $passo) $t[] = round($v, 6);
+  return $t;
+}
+function rotulo_brl(float $v, float $passo): string { return ($v < -1e-9 ? '−' : '') . 'R$ ' . number_format(abs($v), abs($passo - round($passo)) > 1e-9 ? 2 : 0, ',', '.'); }
+
+// gráfico de linha com eixo de valores à esquerda e eixo de datas embaixo
+// $datas: timestamps; $refs: [classe => valor] viram linhas horizontais; $dica(valor) é o texto de leitura
+function grafico(array $datas, array $valores, array $refs, callable $dica, string $titulo, int $alt, bool $area = false): string {
+  $n = count($valores) - 1; $todos = array_merge($valores, array_values($refs)); $t = marcas((float)min($todos), (float)max($todos));
+  $lo = $t[0]; $hi = end($t); $passo = $t[1] - $t[0];
+  $y = fn(float $x) => round(8 + ($hi - $x) / ($hi - $lo) * ($alt - 16), 1);
+  $px = fn(int $i) => round($i / max(1, $n) * 596 + 2, 1);
+  $d = []; $pts = [];
+  foreach ($valores as $i => $x) { $d[] = $px($i) . ',' . $y((float)$x); $pts[] = [$px($i), $y((float)$x), date('d/m', $datas[$i]) . ' · ' . $dica((float)$x)]; }
+  $ultimo = end($pts)[2];
+  $h = '<figure class="grafico" data-pontos="' . e(json_encode($pts, JSON_UNESCAPED_UNICODE)) . '"><figcaption><span>' . e($titulo) . '</span><b class="dica">' . e($ultimo) . '</b></figcaption><div class="quadro">';
+  $h .= '<svg class="eixo-y" width="64" height="' . $alt . '" aria-hidden="true">';
+  foreach ($t as $m) $h .= '<text x="58" y="' . ($y($m) + 4) . '" text-anchor="end">' . e(rotulo_brl($m, $passo)) . '</text>';
+  $h .= '</svg><svg class="plano" viewBox="0 0 600 ' . $alt . '" width="100%" height="' . $alt . '" preserveAspectRatio="none" role="img" aria-label="' . e($titulo . ', de ' . date('d/m', $datas[0]) . ' a ' . date('d/m', end($datas)) . '. Último: ' . $ultimo) . '">';
+  foreach ($t as $m) $h .= '<line class="grade' . (abs($m) < 1e-9 ? ' zero-g' : '') . '" x1="0" x2="600" y1="' . $y($m) . '" y2="' . $y($m) . '"/>';
+  if ($area) $h .= '<polygon class="area" points="2,' . $y(max($lo, min($hi, 0))) . ' ' . implode(' ', $d) . ' ' . $px($n) . ',' . $y(max($lo, min($hi, 0))) . '"/>';
+  foreach ($refs as $c => $x) $h .= '<line class="ref ' . $c . '" x1="0" x2="600" y1="' . $y((float)$x) . '" y2="' . $y((float)$x) . '"/>';
+  $fx = $px($n); $fy = $y((float)end($valores));
+  $h .= '<polyline points="' . implode(' ', $d) . '"/><line class="ponto" x1="' . $fx . '" x2="' . $fx . '" y1="' . $fy . '" y2="' . $fy . '"/><line class="mira" x1="-9" x2="-9" y1="0" y2="' . $alt . '"/></svg>';
+  // datas: no máximo quatro, nas posições reais
+  $k = min(4, $n + 1); $h .= '<span></span><svg class="eixo-x" width="100%" height="18" aria-hidden="true">'; $feitos = [];
+  for ($j = 0; $j < $k; $j++) {
+    $i = $k > 1 ? (int)round($j * $n / ($k - 1)) : 0; if (isset($feitos[$i])) continue; $feitos[$i] = 1;
+    $h .= '<text x="' . round($px($i) / 6, 2) . '%" y="13" text-anchor="' . ($i === 0 ? 'start' : ($i === $n ? 'end' : 'middle')) . '">' . date('d/m', $datas[$i]) . '</text>';
+  }
+  return $h . '</svg></div></figure>';
 }
 
-// A régua: onde o preço de agora está entre o limite de saída, o preço médio e o alvo.
-function regua(float $medio, float $agora, ?float $sair, ?float $alvo): string {
-  $v = array_filter([$medio, $agora, $sair, $alvo]); $min = min($v); $max = max($v); $folga = ($max - $min) * 0.07 ?: $medio * 0.05; $min -= $folga; $max += $folga;
-  $x = fn(float $p) => round(($p - $min) / ($max - $min) * 100, 2) . '%';
-  $a = min($medio, $agora); $b = max($medio, $agora); $larg = round(($b - $a) / ($max - $min) * 100, 2);
-  $s = '<svg class="regua" width="100%" height="22" role="img" aria-label="Preço médio ' . e(pi_brl($medio)) . ', agora ' . e(pi_brl($agora)) . ($sair ? ', sair em ' . e(pi_brl($sair)) : '') . ($alvo ? ', alvo ' . e(pi_brl($alvo)) : '') . '">';
-  $s .= '<line class="trilho" x1="1%" x2="99%" y1="11" y2="11"/><rect class="' . ($agora >= $medio ? 'ganho' : 'perda') . '" x="' . $x($a) . '" y="8" width="' . $larg . '%" height="6" rx="3"/>';
-  if ($sair) $s .= '<line class="sair" x1="' . $x($sair) . '" x2="' . $x($sair) . '" y1="3" y2="19"/>';
-  if ($alvo) $s .= '<line class="alvo" x1="' . $x($alvo) . '" x2="' . $x($alvo) . '" y1="3" y2="19"/>';
-  $s .= '<line class="medio" x1="' . $x($medio) . '" x2="' . $x($medio) . '" y1="4" y2="18"/><circle class="agora" cx="' . $x($agora) . '" cy="11" r="6"/></svg><div class="legenda">';
-  if ($sair) $s .= '<span><i class="k sair"></i>Sair ' . pi_brl($sair) . '</span>';
-  $s .= '<span><i class="k medio"></i>Médio ' . pi_brl($medio) . '</span><span><i class="k agora"></i>Agora ' . pi_brl($agora) . '</span>';
-  $s .= $alvo ? '<span><i class="k alvo"></i>Alvo ' . pi_brl($alvo) . '</span>' : '<span class="fraco">sem alvo definido</span>';
-  return $s . '</div>';
+// preço do último mês, com o preço médio, o alvo e o limite (ou o preço de compra desejado) como linhas
+function grafico_preco(array $pontos, array $refs): string {
+  if (count($pontos) < 2) return '<p class="fraco">Ainda sem histórico de preço para o gráfico.</p>';
+  $refs = array_filter($refs); $nomes = ['medio' => 'Seu preço médio', 'alvo' => 'Alvo de venda', 'sair' => 'Sair se cair a', 'compra' => 'Comprar se chegar a'];
+  $h = grafico(array_column($pontos, 0), array_map('floatval', array_column($pontos, 1)), $refs, fn($x) => pi_brl($x), 'Preço no último mês', 136);
+  $h .= '<div class="legenda"><span><i class="k preco"></i>Preço</span>';
+  foreach ($refs as $c => $x) $h .= '<span><i class="k ' . $c . '"></i>' . $nomes[$c] . ' ' . pi_brl((float)$x) . '</span>';
+  return $h . '</div>';
 }
 
-// resultado acumulado dia a dia (uma linha; o zero é a referência)
+// resultado acumulado dia a dia (o zero é a referência)
 function curva_resultado(array $h): string {
   if (count($h) < 2) return '<p class="curva-vazia">O gráfico do resultado aparece a partir do segundo dia com posições registradas.</p>';
-  $v = array_map(fn($l) => (float)$l['resultado'], $h); $min = min(0, min($v)); $max = max(0, max($v)); $amp = ($max - $min) ?: 1; $n = count($v) - 1; $d = []; $pts = [];
-  foreach ($v as $i => $y) {
-    $px = round($i / $n * 596 + 2, 1); $py = round(112 - ($y - $min) / $amp * 104, 1); $d[] = "$px,$py";
-    $pts[] = [$px, $py, date('d/m', strtotime($h[$i]['data'])) . ' · ' . var_brl($y)];
-  }
-  $zero = round(112 - (0 - $min) / $amp * 104, 1);
-  return '<figure class="curva" data-pontos="' . e(json_encode($pts, JSON_UNESCAPED_UNICODE)) . '"><figcaption>Resultado desde ' . date('d/m', strtotime($h[0]['data'])) . ' <b class="dica">' . var_brl(end($v)) . '</b></figcaption>'
-    . '<svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Resultado acumulado, hoje ' . e(var_brl(end($v))) . '"><line class="zero" x1="0" x2="600" y1="' . $zero . '" y2="' . $zero . '"/>'
-    . '<polygon class="area" points="2,' . $zero . ' ' . implode(' ', $d) . ' 598,' . $zero . '"/><polyline points="' . implode(' ', $d) . '"/><line class="mira" x1="-9" x2="-9" y1="0" y2="120"/></svg></figure>';
+  return grafico(array_map(fn($l) => strtotime($l['data'] . ' 12:00'), $h), array_map(fn($l) => (float)$l['resultado'], $h), [], fn($x) => var_brl($x), 'Resultado acumulado (ganhos e perdas)', 150, true);
 }
 
-// barras horizontais "onde está o dinheiro" (uma só cor: é quantidade)
+// onde está o dinheiro: barras sobre uma escala de 0 a 100% do patrimônio (uma só cor: é quantidade)
 function barras(array $linhas, float $total): string {
-  if ($total <= 0 || !$linhas) return ''; $max = max(array_column($linhas, 1)) ?: 1; $h = '<ul class="barras">';
+  if ($total <= 0 || !$linhas) return ''; $h = '<ul class="barras">';
   foreach ($linhas as [$nome, $v, $tipo]) {
-    $h .= '<li title="' . e($nome . ': ' . pi_brl($v)) . '"><span class="nome">' . e($nome) . '</span><svg width="100%" height="10" aria-hidden="true"><rect class="' . $tipo . '" x="0" y="0" height="10" rx="3" width="' . round(max(0.8, $v / $max * 100), 1) . '%"/></svg><span class="val">' . round(100 * $v / $total) . '%</span></li>';
+    $p = max(0, min(100, 100 * $v / $total));
+    $h .= '<li><span class="nome">' . e($nome) . '</span><svg width="100%" height="22" aria-hidden="true">';
+    foreach ([0, 25, 50, 75, 100] as $m) $h .= '<line class="grade" x1="' . $m . '%" x2="' . $m . '%" y1="0" y2="22"/>';
+    $h .= '<rect class="' . $tipo . '" x="0" y="6" height="10" rx="3" width="' . round(max(0.8, $p), 1) . '%"/></svg><span class="val">' . pi_brl((float)$v) . '<small>' . round($p) . '%</small></span></li>';
   }
-  return $h . '</ul>';
+  $h .= '<li class="escala" aria-hidden="true"><span></span><svg width="100%" height="16">';
+  foreach ([0, 25, 50, 75, 100] as $m) $h .= '<text x="' . $m . '%" y="12" text-anchor="' . ($m === 0 ? 'start' : ($m === 100 ? 'end' : 'middle')) . '">' . $m . '%</text>';
+  return $h . '</svg><span></span></li></ul>';
 }
 
 function icone(string $n): string {

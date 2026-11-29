@@ -141,7 +141,7 @@ echo $topo; ?>
   <div><span>Saldo na corretora</span><b><?= pi_brl($caixa) ?></b></div>
   <div><span>Em ordens de compra</span><b><?= pi_brl($reservado) ?></b></div>
   <div class="<?= $livre < 0 ? 'falta' : '' ?>"><span><?= $livre < 0 ? 'Falta para as ordens' : 'Livre' ?></span><b><?= pi_brl(abs($livre)) ?></b><?php if ($livre < 0): ?><small>se todas executarem: aporte ou cancele ordens</small><?php endif; ?></div>
-  <div><span>Vendido no mês</span><b><?= pi_brl($cart['vendido_mes']) ?></b><svg width="100%" height="6" aria-hidden="true"><rect class="fundo" width="100%" height="6" rx="3"/><rect class="<?= $cart['vendido_mes'] > 20000 ? 'estourou' : 'cheio' ?>" width="<?= round(min(100, $cart['vendido_mes'] / 200), 1) ?>%" height="6" rx="3"/></svg><small><?= $cart['vendido_mes'] > 20000 ? 'passou de R$ 20 mil: há imposto' : 'isento de IR até R$ 20 mil' ?></small></div>
+  <div><span>Vendido no mês</span><b><?= pi_brl($cart['vendido_mes']) ?></b><svg width="100%" height="6" aria-hidden="true"><rect class="fundo" width="100%" height="6" rx="3"/><rect class="<?= $cart['vendido_mes'] > 20000 ? 'estourou' : 'cheio' ?>" width="<?= round(min(100, $cart['vendido_mes'] / 200), 1) ?>%" height="6" rx="3"/></svg><small class="pontas"><span>R$ 0</span><span>R$ 20 mil</span></small><small><?= $cart['vendido_mes'] > 20000 ? 'passou de R$ 20 mil: há imposto' : 'isento de IR até R$ 20 mil' ?></small></div>
 </section>
 <?php
   $porAcao = []; $porSetor = []; $conc = [];
@@ -159,9 +159,9 @@ echo $topo; ?>
 <?php if (!$cart['posicoes']): ?><p class="vazio">Nenhuma ação em carteira.</p><?php endif; ?>
 <?php foreach ($cart['posicoes'] as $t => $p): $q = $cot[$t] ?? null; $medio = $p['custo'] / $p['qtd']; $r = $regras[$t] ?? []; $g = $q ? ($q['preco'] / $medio - 1) * 100 : null; ?>
 <article class="posicao">
-  <div class="topo"><?= selo_acao($t) ?><div class="quem"><h3><?= e($t) ?></h3><span><?= e($uni[$t][0] ?? '') ?></span><span><?= $p['qtd'] ?> <?= $p['qtd'] === 1 ? 'ação' : 'ações' ?></span></div><?= faisca($series[$t]['points'] ?? []) ?>
-  <div class="valor"><b><?= $q ? pi_brl($q['preco'] * $p['qtd']) : '—' ?></b><?php if ($q): ?><span class="<?= cor($g) ?>"><?= var_pct($g) ?></span><?php endif; ?></div></div>
-  <?php if ($q): ?><?= regua($medio, (float)$q['preco'], !empty($r['limite']) ? (float)$r['limite'] : null, !empty($r['alvo']) ? (float)$r['alvo'] : null) ?>
+  <div class="topo"><?= selo_acao($t) ?><div class="quem"><h3><?= e($t) ?></h3><span><?= e($uni[$t][0] ?? '') ?></span><span><?= $p['qtd'] ?> <?= $p['qtd'] === 1 ? 'ação' : 'ações' ?></span></div><div class="valor"><b><?= $q ? pi_brl($q['preco'] * $p['qtd']) : '—' ?></b><?php if ($q): ?><span class="<?= cor($g) ?>"><?= var_pct($g) ?></span><?php endif; ?></div></div>
+  <?= grafico_preco($series[$t]['points'] ?? [], ['medio' => $medio, 'alvo' => !empty($r['alvo']) ? (float)$r['alvo'] : null, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null]) ?>
+  <?php if ($q): ?>
   <p class="detalhe">Ganho <b class="<?= cor($g) ?>"><?= var_brl(($q['preco'] - $medio) * $p['qtd']) ?></b> · hoje <span class="<?= cor($q['dia']) ?>"><?= var_pct($q['dia']) ?></span> · 2 pregões <span class="<?= cor($q['dois']) ?>"><?= var_pct($q['dois']) ?></span><?= !empty($r['alvo']) ? ' · falta ' . pi_pct(($r['alvo'] / $q['preco'] - 1) * 100) . ' para o alvo' : '' ?><?= !empty($r['prazo']) ? ' · vender até ' . date('d/m', strtotime($r['prazo'])) : '' ?><?= $q['cached'] ? ' · preço anterior' : '' ?></p>
   <?php else: ?><p class="detalhe">Sem cotação no momento. Preço médio <?= pi_brl($medio) ?>.</p><?php endif; ?>
   <details><summary><?= empty($r['alvo']) ? 'Definir alvo de venda e limite' : 'Editar alvo e limite' ?></summary><?= form('regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><input type="hidden" name="compra" value="<?= e(nbr(isset($r['compra']) ? (float)$r['compra'] : null)) ?>"><div class="campos"><?= campo('Vender em (R$)', 'alvo', nbr(isset($r['alvo']) ? (float)$r['alvo'] : null), 'inputmode="decimal"') ?><?= campo('Sair se cair a (R$)', 'limite', nbr(isset($r['limite']) ? (float)$r['limite'] : null), 'inputmode="decimal"') ?><?= campo('Vender até', 'prazo', $r['prazo'] ?? '', 'type="date"') ?></div><button>Salvar</button></form></details>
@@ -176,15 +176,15 @@ echo $topo; ?>
 </div><div>
 <h2>Ordens anotadas <span class="conta"><?= count($ordens) ?: '' ?></span></h2>
 <?php if (!$ordens): ?><p class="vazio">Nenhuma ordem anotada.</p><?php else: ?><ul class="ordens">
-<?php foreach ($ordens as $o): $q = $cot[$o['ticker']] ?? null; $dist = $q ? ($o['preco'] / $q['preco'] - 1) * 100 : null; $perto = $dist === null ? 0 : max(0, 100 - min(100, abs($dist) * 10)); ?>
+<?php foreach ($ordens as $o): $q = $cot[$o['ticker']] ?? null; $dist = $q ? ($o['preco'] / $q['preco'] - 1) * 100 : null; ?>
 <li><?= selo_acao($o['ticker']) ?><div class="quem"><b><?= $o['tipo'] === 'C' ? 'Comprar' : 'Vender' ?> <?= e($o['ticker']) ?></b><span><?= (int)$o['qtd'] ?> × <?= pi_brl((float)$o['preco']) ?> = <?= pi_brl($o['qtd'] * $o['preco']) ?></span>
-<span><?php if ($q): ?>agora <?= pi_brl($q['preco']) ?>, <?= abs($dist) < 0.05 ? 'no preço' : ($dist < 0 ? 'precisa cair ' : 'precisa subir ') . (abs($dist) < 0.05 ? '' : number_format(abs($dist), 1, ',', '.') . '%') ?><?php else: ?>sem cotação<?php endif; ?></span>
-<svg width="100%" height="4" aria-hidden="true"><rect class="fundo" width="100%" height="4" rx="2"/><rect class="cheio" width="<?= round($perto) ?>%" height="4" rx="2"/></svg></div>
+<span><?php if ($q): ?>agora <?= pi_brl($q['preco']) ?>, <?= abs($dist) < 0.05 ? 'no preço' : ($dist < 0 ? 'precisa cair ' : 'precisa subir ') . (abs($dist) < 0.05 ? '' : number_format(abs($dist), 1, ',', '.') . '%') ?><?php else: ?>sem cotação<?php endif; ?></span></div>
 <div class="acoes"><?= form('exec_ordem', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="mini" title="Registrar que a ordem executou">Executou</button></form><?= form('del_ordem', 'inicio') ?><input type="hidden" name="id" value="<?= (int)$o['id'] ?>"><button class="mini leve" title="Tirar do painel">Tirar</button></form></div></li>
 <?php endforeach; ?></ul><?php endif; ?>
 <?php $so = array_diff(array_keys($regras), array_keys($cart['posicoes'])); if ($so): ?>
 <details class="observacao"><summary>Em observação (<?= count($so) ?>)</summary>
-<?php foreach ($so as $t): $r = $regras[$t]; $q = $cot[$t] ?? null; ?><article class="posicao"><div class="topo"><?= selo_acao($t) ?><div class="quem"><h3><?= e($t) ?></h3><span><?= e($uni[$t][0] ?? '') ?></span></div><?= faisca($series[$t]['points'] ?? []) ?><div class="valor"><?php if ($q): ?><b><?= pi_brl($q['preco']) ?></b><span class="<?= cor($q['dia']) ?>"><?= var_pct($q['dia']) ?></span><?php endif; ?></div></div>
+<?php foreach ($so as $t): $r = $regras[$t]; $q = $cot[$t] ?? null; ?><article class="posicao"><div class="topo"><?= selo_acao($t) ?><div class="quem"><h3><?= e($t) ?></h3><span><?= e($uni[$t][0] ?? '') ?></span></div><div class="valor"><?php if ($q): ?><b><?= pi_brl($q['preco']) ?></b><span class="<?= cor($q['dia']) ?>"><?= var_pct($q['dia']) ?></span><?php endif; ?></div></div>
+<?= grafico_preco($series[$t]['points'] ?? [], ['compra' => !empty($r['compra']) ? (float)$r['compra'] : null]) ?>
 <details><summary><?= !empty($r['compra']) ? 'Avisar se chegar a ' . pi_brl((float)$r['compra']) : 'Avisar por preço de compra' ?></summary><?= form('regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><?= campo('Avisar quando chegar a (R$)', 'compra', nbr(isset($r['compra']) ? (float)$r['compra'] : null), 'inputmode="decimal"') ?><button>Salvar</button></form><?= form('del_regra', 'inicio') ?><input type="hidden" name="ticker" value="<?= e($t) ?>"><button class="leve">Deixar de acompanhar</button></form></details></article>
 <?php endforeach; ?></details><?php endif; ?>
 </div></div>
