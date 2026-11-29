@@ -20,7 +20,7 @@ if ($util && $h >= 10 && $h <= 18) {
   $cot = pi_cotacoes(pi_tickers());
   if (!$cot && pi_tickers()) $feito[] = 'a fonte de cotações não respondeu';
   else {
-    $novos = pi_avaliar($cot); $feito[] = count($cot) . ' ações conferidas';
+    $novos = pi_avaliar($cot); $feito[] = count($cot) . ' ações conferidas'; pi_foto($cot);
     if ($novos) { $r = pi_enviar(count($novos) === 1 ? 'Aviso do painel' : count($novos) . ' avisos do painel', implode("\n", $novos)); $feito[] = count($novos) . " aviso(s); celular: {$r['push']}; e-mail: " . ($r['email'] ? 'sim' : 'não'); }
   }
 }

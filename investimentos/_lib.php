@@ -13,6 +13,7 @@ function pi_db(): PDO {
   // registro permanente de tudo o que o modelo indicou, com o que aconteceu depois
   $db->exec("CREATE TABLE IF NOT EXISTS recs (id INTEGER PRIMARY KEY, data TEXT, ticker TEXT, entrada TEXT, nome TEXT, aprovada INTEGER, preco REAL, alvo REAL, perda REAL, prazo INTEGER, prob REAL, esperado REAL, status TEXT DEFAULT 'aguardando', compra_em TEXT, venda_em TEXT, resultado REAL, UNIQUE(data, ticker))");
   $db->exec('CREATE TABLE IF NOT EXISTS noticias (data TEXT, ticker TEXT, titulo TEXT, url TEXT, tom TEXT, UNIQUE(ticker, url))');
+  $db->exec('CREATE TABLE IF NOT EXISTS historico (data TEXT PRIMARY KEY, patrimonio REAL, resultado REAL)');
   $db->exec('CREATE TABLE IF NOT EXISTS ops (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, data TEXT, qtd INTEGER, preco REAL, taxas REAL DEFAULT 0)');
   $db->exec('CREATE TABLE IF NOT EXISTS ordens (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, qtd INTEGER, preco REAL)');
   $db->exec('CREATE TABLE IF NOT EXISTS regras (ticker TEXT PRIMARY KEY, compra REAL, alvo REAL, alvo2 REAL, limite REAL, prazo TEXT)');
@@ -141,6 +142,47 @@ function pi_cotacoes(array $tickers): array {
   }
   return $out;
 }
+// guarda o patrimônio e o resultado (realizado + não realizado) do dia; só quando todas as posições têm cotação
+function pi_foto(array $cot): void {
+  $c = pi_carteira(); $valor = 0.0; $custo = 0.0; $hora = 0;
+  foreach ($c['posicoes'] as $t => $p) { if (!isset($cot[$t]) || !empty($cot[$t]['cached'])) return; $valor += $p['qtd'] * $cot[$t]['preco']; $custo += $p['custo']; $hora = max($hora, (int)($cot[$t]['hora'] ?? 0)); }
+  if (!$c['posicoes'] && !pi_sql('SELECT 1 FROM ops LIMIT 1')->fetch()) return;
+  $hora = $hora ?: time(); if ((int)date('N', $hora) > 5) return;   // o dia é o do último negócio, não o de quem abriu a página
+  pi_sql('INSERT INTO historico (data,patrimonio,resultado) VALUES (?,?,?) ON CONFLICT(data) DO UPDATE SET patrimonio=excluded.patrimonio, resultado=excluded.resultado',
+    [date('Y-m-d', $hora), round($valor + pi_caixa(), 2), round($c['realizado'] + $valor - $custo, 2)]);
+}
+
+// itens conferidos na tela depois da leitura de um print: tudo ou nada
+function pi_importar_print(array $itens, bool $mexeCaixa): array {
+  if (!$itens || count($itens) > 200) return [false, 'Nada para registrar.'];
+  $db = pi_db(); $db->beginTransaction(); $n = 0; $repetidos = 0; $saldo = null;
+  try {
+    // compras, vendas, posições, ordens e, por último, o saldo: a ordem em que os prints chegam não muda o resultado
+    $peso = fn($x) => match (is_array($x) ? ($x['tipo'] ?? '') : '') { 'operacao' => ($x['lado'] ?? '') === 'V' ? 1 : 0, 'posicao' => 2, 'ordem' => 3, default => 4 };
+    usort($itens, fn($a, $b) => $peso($a) <=> $peso($b));
+    foreach ($itens as $x) {
+      if (!is_array($x)) throw new RuntimeException('item inválido');
+      $tipo = (string)($x['tipo'] ?? ''); $lado = ($x['lado'] ?? '') === 'V' ? 'V' : 'C'; $t = pi_ticker($x['ticker'] ?? '');
+      $q = (int)($x['qtd'] ?? 0); $p = pi_num((string)($x['preco'] ?? '')); $d = pi_data((string)($x['data'] ?? '')) ?: date('Y-m-d');
+      if ($tipo === 'saldo') { if ($p === null) throw new RuntimeException('saldo inválido'); $saldo = $p; continue; }
+      if (!$t || $q < 1 || $q > 1000000 || !$p) throw new RuntimeException('Confira código, quantidade e preço de ' . ($t ?: 'um dos itens') . '.');
+      if ($tipo === 'ordem') {
+        pi_sql('INSERT INTO ordens (tipo,ticker,qtd,preco) VALUES (?,?,?,?)', [$lado, $t, $q, $p]); pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]);
+      } elseif ($tipo === 'operacao') {
+        $err = pi_operacao($lado, $t, $q, $p, 0.0, $d, $mexeCaixa); if ($err) throw new RuntimeException($err);
+        pi_sql('DELETE FROM ordens WHERE id = (SELECT id FROM ordens WHERE tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<0.005 LIMIT 1)', [$lado, $t, $q, $p]);   // a ordem executada sai da lista
+      } elseif ($tipo === 'posicao') {
+        $tem = pi_qtd($t); if ($tem === $q) { $repetidos++; continue; }
+        if ($tem > 0) throw new RuntimeException("$t já tem $tem ações registradas e o print mostra $q. Registre a compra ou venda que faltou.");
+        $err = pi_operacao('C', $t, $q, $p, 0.0, '', false); if ($err) throw new RuntimeException($err);
+      } else throw new RuntimeException('tipo desconhecido');
+      $n++;
+    }
+    if ($saldo !== null) { pi_set('caixa', (string)round($saldo, 2)); $n++; }
+    $db->commit(); return [true, $n . ($n === 1 ? ' item registrado.' : ' itens registrados.') . ($repetidos ? " $repetidos já estavam." : '')];
+  } catch (RuntimeException $e) { $db->rollBack(); return [false, $e->getMessage() . ' Nada foi registrado.']; }
+}
+
 function pi_tickers(): array {
   $t = [];
   foreach (['SELECT ticker FROM regras', 'SELECT ticker FROM ordens'] as $s) foreach (pi_sql($s) as $r) $t[$r['ticker']] = 1;
@@ -189,13 +231,23 @@ function pi_enviar(string $titulo, string $texto): array {
   pi_sql('UPDATE envios SET push=?, email=? WHERE id=?', [$push, (int)$email, $id]);
   return ['push' => $push, 'email' => $email];
 }
-function pi_email(string $titulo, string $texto): bool {
-  $para = pi_get('email'); if ($para === '') return false;
-  if (isset($GLOBALS['PI_EMAIL_TESTE'])) return $GLOBALS['PI_EMAIL_TESTE']($para, $titulo, $texto);
-  $cfg = dirname(__DIR__) . '/api/config.php'; if (!is_file($cfg)) return false;
+// carrega a configuração e a biblioteca de contas da Oficina Política (api/); false se o site não estiver configurado
+function pi_op(): bool {
+  static $ok = null; if ($ok !== null) return $ok;
+  $cfg = dirname(__DIR__) . '/api/config.php'; if (!is_file($cfg)) return $ok = false;
   // config.php define variáveis soltas; aqui elas precisam virar globais para cfg() enxergar
   (static function ($arq) { require $arq; foreach (get_defined_vars() as $k => $v) if ($k !== 'arq') $GLOBALS[$k] = $v; })($cfg);
   require_once dirname(__DIR__) . '/api/_conta.php';
+  return $ok = true;
+}
+// O painel é de uma pessoa só: a conta da OP cujo e-mail CONFIRMADO tem este resumo (sha256).
+const PI_DONO = '08570006fb29d7f99a7a417679744ec4a2d053a21ec2b1928b597a44ca960c78';
+function pi_e_dono(?array $u): bool { return $u && ($u['canal'] ?? '') === 'email' && hash_equals(PI_DONO, hash('sha256', strtolower(trim((string)($u['contato'] ?? ''))))); }
+
+function pi_email(string $titulo, string $texto): bool {
+  $para = pi_get('email'); if ($para === '') return false;
+  if (isset($GLOBALS['PI_EMAIL_TESTE'])) return $GLOBALS['PI_EMAIL_TESTE']($para, $titulo, $texto);
+  if (!pi_op()) return false;
   return (bool)envia_aviso($para, $titulo, $texto . "\n\nPainel: https://oficinapolitica.com.br/investimentos/\nCotações gratuitas, com atraso. Confira na corretora antes de negociar.");
 }
 
