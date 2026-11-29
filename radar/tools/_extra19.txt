@@ -1,0 +1,6 @@
+AMANHA = [
+ ['Seg, 30/11 · 9h', 'justica', 'TJRJ escolhe presidente para 2027 e 2028', 'Elton Leme e Cláudio Brandão disputam o comando do Judiciário fluminense; a mesma sessão define corregedor e vice-presidentes.', 'https://agendadopoder.com.br/tjrj-elege-nova-administracao-para-o-bienio-2027-2028-na-segunda-feira/', 'rj_tjrj_eleicao_29'],
+ ['Ter, 1/12', 'congresso', 'Senado vota projeto sobre agências reguladoras', 'A relatora, Eliziane Gama (PT-MA), mantém a quarentena de 36 meses para estatais e flexibiliza indicações a agências.', 'https://newsrondonia.com.br/politica/2026/11/27/relatorio-no-senado-mantem-quarentena-para-estatais-mas-flexibiliza-indicacoes-em-agencias-reguladoras', 'senado_quarentena_agencias_29'],
+ ['Dom, 6/12', 'mundo', 'Prazo para Eisenkot apresentar governo em Israel', 'Sem acordo com Netanyahu, o prazo pode ser prorrogado por 14 dias.', 'https://www.otempo.com.br/mundo/2026/11/29/eisenkot-esfria-perspectiva-de-governo-de-unidade-com-netanyahu-em-israel', 'israel_eisenkot_netanyahu_sem_acordo_29'],
+ ['Sex, 18/12', 'economia', 'Leilão das BRs 116 e 324, na Bahia', 'Primeiro teste concreto da meta do governo de investimento acima de 20% do PIB.', 'https://boca.com.br/politica/rui-costa-anuncia-meta-de-investimento-de-20-do-pib-no-quarto-mandato', 'lula_investimento_20pib'],
+];
