@@ -39,3 +39,20 @@ Pedido: testar muitas estratégias e refinar; testar sem dinheiro para o aprendi
 - Dados congelados na primeira execução (chave fixa no cache) e SHA-256 de cada arquivo no relatório.
 - Testes: casos da carteira nova, vazamento dos critérios e das previsões, e ponta a ponta com dados artificiais (antes feito à mão).
 - A rodada 1 não é mais recalculada.
+
+## Resultado da rodada 2 (29/11/2026): nenhuma aprovada
+Execução com o código de `15cb08fb`, dados até 27/11/2026, congelados nesta execução. Relatórios em `relatorios/2026-11-29-rodada2.*`.
+- 1.512 versões; 1.710 tentativas acumuladas. No desenvolvimento (2015–2022), 1.162 ficaram acima do CDI líquido (mediana +3,1 pontos ao ano) e 9 foram selecionadas, uma por família.
+- Probabilidade de sobreajuste (PBO): 0,69. Escolher a melhor do passado tende a dar resultado abaixo da mediana fora dele.
+- Sharpe deflacionado das selecionadas: de 0,07 a 0,61 (a régua é 0,95).
+- Segunda barreira (2023 em diante): CDI líquido +10,71% ao ano. Das 9, três ficaram 2 pontos ou mais acima (depois do balanço +5,9; saudável em alta +4,6; lucro/preço +3,7), nenhuma passou nas carteiras ao acaso (p até 0,0056) e no Sharpe deflacionado. A média das nove ficou 2,4 pontos abaixo do CDI.
+- Candidata da rodada 1 (`logistica|atr|10|0.03`): −1,2 ponto na barreira, 48 operações, 2% do tempo investida. Reprovada.
+- Limites: 2023 em diante já tinha sido visto; os dados congelados dependem do cache do GitHub (o relatório guarda o SHA-256 de cada arquivo); sem revisão independente.
+- Nada muda no painel.
+
+## Teste sem dinheiro (29/11/2026)
+- `papel.py` grava cada decisão antes da abertura (`decisoes.jsonl`, só acréscimo, branch `modelo-papel`) e recalcula o resultado a partir do registro. Decisão gravada depois da abertura não conta.
+- Entram (`liga.json`): as 9 selecionadas, a candidata da rodada 1 e, só como referência, a árvore reprovada. Todas já reprovadas no passado: o teste mede se alguma se comporta diferente daqui para a frente.
+- **Emenda 2.1, antes da primeira decisão:** o p contra as carteiras ao acaso passa de 0,05 para 0,05 dividido pelo número de concorrentes (10). Regra mais dura, nunca mais frouxa.
+- Os arquivos diários da B3 completam o anual. Em janeiro, o arquivo do ano anterior ainda é atualizado.
+- Sem horário automático até aprovação: cada gravação depende de um envio ao branch.

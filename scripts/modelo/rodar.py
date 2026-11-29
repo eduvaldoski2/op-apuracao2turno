@@ -133,6 +133,7 @@ def exame(t, M, R, nome, var, di_ini, di_fim):
     k, linhas, ordem = var
     r = carteira.simula(M, R, k, linhas, ordem, di_ini, di_fim, detalhe=True)
     ops = r.pop("ops")
+    r.pop("abertas", None)
     curva, cdi_curva = r.pop("curva"), r.pop("cdi_curva")
     # só entram nas estatísticas por operação as que terminam dentro do período
     no_periodo = (t.di.to_numpy() >= di_ini) & (R["saidas"][k]["saida"] <= di_fim)

@@ -57,8 +57,9 @@
   "teste_sem_dinheiro": {
     "quem_entra": "todas as selecionadas, mesmo as reprovadas na barreira; a candidata da rodada 1; a árvore reprovada, como referência",
     "registro": "a decisão é gravada antes da abertura em que valeria; decisão gravada depois não conta",
-    "para_virar_aprovada": "pelo menos 126 pregões e 40 operações, acima do CDI líquido, melhor que 95% das carteiras ao acaso equivalentes, queda máxima até 25%, e autorização do responsável",
-    "limite_conhecido": "seis meses só detectam vantagens grandes; passar não garante resultado futuro"
+    "para_virar_aprovada": "pelo menos 126 pregões e 40 operações, acima do CDI líquido, resultado que a sorte quase não explique (p até 0,05 dividido pelo número de concorrentes), queda máxima até 25%, e autorização do responsável",
+    "limite_conhecido": "seis meses só detectam vantagens grandes; passar não garante resultado futuro",
+    "emenda_2_1": "29/11/2026, antes da primeira decisão gravada: no lugar de melhor que 95%, o p contra as carteiras ao acaso precisa ser até 0,05 dividido pelo número de concorrentes (a referência não concorre). Motivo: com dez concorrentes, a chance de alguma passar de 95% só por sorte é alta"
   },
   "sorteios": 1000,
   "semente": 7

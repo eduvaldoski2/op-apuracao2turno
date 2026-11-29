@@ -5,7 +5,8 @@ on:
   workflow_dispatch: {}
   push:
     branches: [modelo-dev]
-    paths: ['scripts/modelo/**', '.github/workflows/modelo.yml']
+    # os arquivos do teste sem dinheiro têm a tarefa própria (modelo-papel.yml) e não refazem o estudo
+    paths: ['scripts/modelo/**', '!scripts/modelo/papel.py', '!scripts/modelo/liga.json', '!scripts/modelo/tests/test_papel.py', '.github/workflows/modelo.yml']
 permissions:
   contents: write
 concurrency: { group: modelo-acoes, cancel-in-progress: true }

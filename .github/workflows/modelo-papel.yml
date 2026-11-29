@@ -1,0 +1,48 @@
+name: Modelo de ações (teste sem dinheiro)
+# Grava o que cada estratégia decidiria, antes de a bolsa abrir, e confere depois. Só dados públicos de mercado;
+# nada da carteira de ninguém. O registro fica no branch modelo-papel e nunca é reescrito.
+# Aqui não há agendamento: um horário diário só vale em arquivo do branch principal e depende de aprovação.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [modelo-dev]
+    paths: ['scripts/modelo/papel.py', 'scripts/modelo/liga.json', '.github/workflows/modelo-papel.yml']
+permissions:
+  contents: write
+concurrency: { group: modelo-papel, cancel-in-progress: false }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: modelo-dev }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Reaproveitar os arquivos públicos já baixados
+        uses: actions/cache@v4
+        with:
+          path: /tmp/dados/bruto
+          key: papel-${{ github.run_id }}
+          restore-keys: |
+            papel-
+            dados-r2-congelado-
+      - name: Recuperar o registro
+        run: |
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" modelo-papel > /dev/null; then
+            git clone -q --branch modelo-papel "$url" /tmp/registro
+          else
+            git init -q -b modelo-papel /tmp/registro && git -C /tmp/registro remote add origin "$url"
+          fi
+      - name: Decidir e conferir
+        run: |
+          set -o pipefail
+          pip install --quiet -r scripts/modelo/requirements.txt
+          python3 -u scripts/modelo/papel.py --dados /tmp/dados --registro /tmp/registro 2>&1 | tee /tmp/registro/log.txt
+      - name: Guardar o registro (só acrescenta)
+        run: |
+          cd /tmp/registro
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add -A && git commit -q -m "registro $(date -u +%FT%TZ)"
+          git push -q origin HEAD:modelo-papel

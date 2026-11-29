@@ -67,7 +67,13 @@ class Fontes:
         return destino if destino.exists() else None
 
     def cotahist(self, ano):
-        return self.baixa(B3.format(ano=ano), f"cotahist_{ano}.zip", 1 if ano >= self.hoje.year else None, zipado=True)
+        # em janeiro o ano anterior ainda é revisto: senão os últimos pregões de dezembro podem faltar
+        aberto = ano >= self.hoje.year - (1 if self.hoje.month == 1 else 0)
+        return self.baixa(B3.format(ano=ano), f"cotahist_{ano}.zip", 1 if aberto else None, zipado=True)
+
+    def cotahist_dia(self, dia):
+        url = f"https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D{dia:%d%m%Y}.ZIP"
+        return self.baixa(url, f"cotahist_d{dia:%Y%m%d}.zip", None, zipado=True, tentativas=2, espera=60)
 
     def cvm(self, tipo, ano):
         pref = tipo.lower()

@@ -166,7 +166,9 @@ def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=No
         caixa = float(dinheiro[-1])
         impostos(mes_de[fim - 1])
 
-    return resume(M, curva, ops, investido_soma / len(curva), di_ini, di_fim), trocas
+    r = resume(M, curva, ops, investido_soma / len(curva), di_ini, di_fim)
+    r["abertas"] = list(pos)
+    return r, trocas
 
 
 def resume(M, curva, ops, exposicao, di_ini, di_fim):

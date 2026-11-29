@@ -82,7 +82,10 @@ def simula(M, R, k, linhas, ordem, di_ini, di_fim, custo_x=1.0, detalhe=False):
         patr = caixa + investido
         expo += investido / patr if patr > 0 else 0
         curva[i] = patr
-    return _resume(M, curva, ops, expo / len(curva), di_ini, di_fim, detalhe)
+    out = _resume(M, curva, ops, expo / len(curva), di_ini, di_fim, detalhe)
+    if detalhe:
+        out["abertas"] = [a["l"] for a in abertas]
+    return out
 
 
 def _resume(M, curva, ops, expo, di_ini, di_fim, detalhe):

@@ -38,6 +38,21 @@ def le_linhas(linhas):
     return df
 
 
+def diarios(fontes, ultima):
+    """Arquivos de um dia só, publicados no fim de cada pregão, para o que falta depois de `ultima`."""
+    out = []
+    for d in pd.bdate_range(ultima + pd.Timedelta(days=1), pd.Timestamp(fontes.hoje)):
+        arq = fontes.cotahist_dia(d.date())
+        if arq is None:
+            continue                       # feriado ou ainda não publicado
+        with zipfile.ZipFile(arq) as z:
+            with z.open(z.namelist()[0]) as f:
+                df = le_linhas(io.BufferedReader(f, 1 << 20))
+        out.append(df)
+        log(f"B3 {d:%d/%m/%Y} (arquivo do dia): {len(df)} linhas")
+    return out
+
+
 def carrega(fontes, ano_ini, ano_fim):
     partes = []
     for ano in range(ano_ini, ano_fim + 1):
@@ -58,6 +73,8 @@ def carrega(fontes, ano_ini, ano_fim):
     if not partes:
         raise SystemExit("nenhum arquivo da B3: " + "; ".join(fontes.falhas[:5]))
     df = pd.concat(partes, ignore_index=True)
+    if getattr(fontes, "complementa", False):
+        df = pd.concat([df] + diarios(fontes, df.data.max()), ignore_index=True)
     df = df[(df.fechamento > 0) & (df.abertura > 0) & (df.data <= pd.Timestamp(fontes.hoje))]
     return df.sort_values(["ticker", "data"]).drop_duplicates(["ticker", "data"], keep="last").reset_index(drop=True)
 

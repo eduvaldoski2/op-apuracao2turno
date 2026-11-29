@@ -92,6 +92,7 @@ class Estudo:
     def exame(self, v, i0, f0, ops_min, p_max):
         r, trocas = self.roda(v, i0, f0)
         ops, mensal = r.pop("ops"), r.pop("mensal")
+        r.pop("abertas")
         curva = pd.Series(r.pop("curva"), index=self.M.datas[i0:f0 + 1])
         r["sharpe_ano"] = sharpe_mensal(mensal) * np.sqrt(12)
         r["intervalo_90"] = avaliacao.intervalo(mensal)
