@@ -1,0 +1,30 @@
+name: Modelo de ações (pesquisa com dados públicos)
+# Só dados públicos de mercado (B3, CVM, Banco Central, Tesouro, FRED). Sem agendamento:
+# roda quando o branch modelo-dev recebe um envio. Os dados brutos não são gravados no repositório.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [modelo-dev]
+    paths: ['scripts/modelo/**', '.github/workflows/modelo.yml']
+permissions:
+  contents: write
+concurrency: { group: modelo-acoes, cancel-in-progress: true }
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Rodar a tarefa indicada em scripts/modelo/tarefa.sh
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/rep
+          bash scripts/modelo/tarefa.sh /tmp/rep 2>&1 | tee /tmp/rep/log.txt
+      - name: Guardar o relatório no branch modelo-log
+        run: |
+          cd /tmp/rep && git init -q -b modelo-log
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add -A && git commit -q -m "relatório $(date -u +%FT%TZ)"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:modelo-log
