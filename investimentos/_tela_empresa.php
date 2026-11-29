@@ -116,6 +116,7 @@ $max52 = !empty($c1['barras']) ? max(array_column($c1['barras'], 2)) : null; $mi
 <div class="colunas">
 <div class="principal">
   <section class="cartao folga o1"><?= grafico_preco($t, $series, ['medio' => $pos ? $pos['custo'] / $pos['qtd'] : null, 'alvo' => !empty($r['alvo']) ? (float)$r['alvo'] : null, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null, 'compra' => $compras ? (float)max($compras) : (!empty($r['compra']) ? (float)$r['compra'] : null)], '-emp') ?></section>
+  <?php require __DIR__ . '/_nota_empresa.php'; ?>
   <section class="cartao folga o5"><h2 class="so-leitor">Sobre os números</h2><?= periodos("emp-$t", ['resumo' => ['Resumo', $resumo], 'ind' => ['Indicadores', $ind], 'res' => ['Resultados', $res], 'not' => ['Notícias', $not]], 'resumo', 'segmentado') ?></section>
 </div>
 <div class="lateral">

@@ -5,7 +5,7 @@ date_default_timezone_set('America/Sao_Paulo');
 $https = (!empty($_SERVER['HTTPS']) && strtolower((string)$_SERVER['HTTPS']) !== 'off') || ($_SERVER['SERVER_PORT'] ?? '') === '443';
 header('Cache-Control: private, no-store'); header('X-Robots-Tag: noindex, nofollow'); header('X-Content-Type-Options: nosniff'); header('X-Frame-Options: DENY'); header('Referrer-Policy: no-referrer');
 if (!$https) { http_response_code(403); exit('Acesse pelo HTTPS.'); }
-require __DIR__ . '/_lib.php'; require __DIR__ . '/_modelo.php'; require __DIR__ . '/_empresas.php'; require __DIR__ . '/_visao.php'; require __DIR__ . '/_tabelas.php';
+require __DIR__ . '/_lib.php'; require __DIR__ . '/_modelo.php'; require __DIR__ . '/_empresas.php'; require __DIR__ . '/_ficha.php'; require __DIR__ . '/_visao.php'; require __DIR__ . '/_tabelas.php';
 
 function responde($v, int $cod = 200) { http_response_code($cod); header('Content-Type: application/json; charset=utf-8'); echo json_encode($v, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE); exit; }
 
@@ -27,7 +27,7 @@ if (isset($_GET['logo'])) {   // imagem guardada no servidor, só para o dono
   header('Content-Security-Policy: default-src \'none\'; style-src \'unsafe-inline\'; sandbox'); header('Cache-Control: private, max-age=604800');
   header('Content-Type: ' . $logo[1]); readfile($logo[0]); exit;
 }
-$abas = ['inicio' => 'Início', 'carteira' => 'Carteira', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Ajustes', 'modelo' => 'Como decide'];
+$abas = ['inicio' => 'Início', 'carteira' => 'Carteira', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Ajustes', 'modelo' => 'Como decide', 'fichas' => 'Notas'];
 $aba = isset($abas[$_GET['aba'] ?? '']) ? $_GET['aba'] : 'inicio';
 // página de uma empresa: ?aba=empresa&t=XXXX3
 $emp = ($_GET['aba'] ?? '') === 'empresa' ? pi_ticker($_GET['t'] ?? '') : null; if ($emp) $aba = 'empresa';
@@ -195,8 +195,12 @@ $pat = $valorAcoes + $caixa; $reservado = 0.0; foreach ($ordens as $o) if ($o['t
 $livre = $caixa - $reservado; $status = pi_json('vigia_status');
 $agora = time(); $aberto = (int)date('N', $agora) <= 5 && (int)date('Hi', $agora) >= 1000 && (int)date('Hi', $agora) < 1815;
 if ($aba === 'inicio' || $aba === 'carteira') pi_foto($cot);
-$ativa = match ($aba) { 'empresa' => 'empresas', 'desempenho', 'modelo' => 'oportunidades', default => $aba };
+$ativa = match ($aba) { 'empresa' => 'empresas', 'desempenho', 'modelo', 'fichas' => 'oportunidades', default => $aba };
 $desligado = !$status || time() - strtotime($status['rodou']) > 4 * 86400;   // a tarefa automática da hospedagem não está rodando
+if ($aba === 'fichas' && ($_GET['formato'] ?? '') === 'json') {   // fichas no formato do documento do método
+  $saida = []; foreach (array_keys($uni) as $t) if ($f = pi_ficha_acao($t, $cart, $regras, $cot[$t]['preco'] ?? null)) $saida[] = pi_ficha_exporta($f);
+  responde($saida);
+}
 $seguir = '';   // na página da empresa: estrela para acompanhar
 if ($aba === 'empresa' && empty($cart['posicoes'][$emp]) && !array_filter($ordens, fn($o) => $o['ticker'] === $emp)) {
   $segue = isset($regras[$emp]);
@@ -234,7 +238,7 @@ echo $topo; ?>
 <?php if ($flash && $flash[1] !== ''): ?><p class="recado<?= $flash[0] ? '' : ' nao' ?>" role="status"><?= e($flash[1]) ?></p><?php endif; ?>
 <?php require __DIR__ . "/_tela_$aba.php"; ?>
 </main>
-<?php if (in_array($aba, ['inicio', 'oportunidades', 'desempenho', 'modelo'], true)) echo calculo(); ?>
+<?php if (in_array($aba, ['inicio', 'oportunidades', 'desempenho', 'modelo', 'fichas'], true)) echo calculo(); ?>
 <?php if ($aba === 'registrar'): ?><script src="ocr/tesseract.min.js?v=5.1.1"></script><script src="<?= $ver('ler.js') ?>"></script><?php endif; ?>
 </div>
 <script src="<?= $ver('app.js') ?>"></script>

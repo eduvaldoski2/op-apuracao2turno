@@ -286,6 +286,22 @@ button.mini,.botao.mini{min-height:34px;padding:0 12px;font-size:13px;font-weigh
 .frases li{padding:12px 0;line-height:1.55}
 .frases li+li{border-top:1px solid var(--line)}
 .sub{font-size:15px;margin:18px 0 4px}
+/* nota do método */
+.nota-total{font-size:14px;color:var(--mute);margin:10px 0 4px}
+.nota-total b{font-size:34px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
+.partes{margin:8px 0;font-size:14px}
+.partes>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0}
+.partes dt{color:var(--mute);min-width:0}
+.partes dd{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.partes dd span{min-width:58px;text-align:right}
+.nota-metodo{padding-bottom:14px}
+.tela-fichas .linha-acao{grid-template-columns:minmax(0,1fr) auto}.tela-fichas .ativo small{white-space:normal}
+@media (min-width:1024px){.tela-fichas ul.grade-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-content:start}.tela-fichas ul.grade-2>li{border-top:1px solid var(--line)}}
+.partes meter{width:96px;height:8px;border:0;border-radius:99px;background:var(--soft)}
+.partes meter::-webkit-meter-bar{height:8px;border:0;border-radius:99px;background:var(--soft)}
+.partes meter::-webkit-meter-optimum-value{border-radius:99px;background:var(--blue)}
+.partes meter::-moz-meter-bar{border-radius:99px;background:var(--blue)}
+.partes .sem dd{color:var(--mute);font-size:13px;white-space:normal;text-align:right}
 dl.indicadores>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 12px;padding:11px 0;border-top:1px solid var(--line)}
 dl.indicadores dt{font-weight:500}
 dl.indicadores dd{font-weight:600;font-size:17px;letter-spacing:-.012em}
