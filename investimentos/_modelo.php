@@ -3,6 +3,9 @@
 // Roda no servidor. Nenhum dado pessoal neste arquivo.
 declare(strict_types=1);
 
+const PI_GAP_MAX = 0.02;         // se a ação abrir mais que isto acima do fechamento do sinal, não se compra
+const PI_MIN_OPS = 40;           // critério de parada: operações simuladas concluídas antes de pensar em dinheiro real
+const PI_MIN_DIAS = 63;          // ... e pelo menos três meses de pregões
 const PI_CUSTO = 0.001;          // taxas + diferença de preço, por compra e por venda
 const PI_IR_ACOES = 0.15;        // operações comuns, quando as vendas do mês passam de R$ 20 mil
 const PI_IR_CDB = 0.175;         // referência de renda fixa líquida
@@ -241,7 +244,7 @@ function pi_ibov_ret(array $h): array {
 // A venda só vale a partir do dia seguinte à compra (vender no mesmo dia é day trade, com imposto maior).
 // Se alvo e limite são tocados no mesmo dia, vale o limite (hipótese desfavorável). Devolve null se faltam dias.
 function pi_operacao_teste(array $h, int $i, float $alvo, float $perda, int $prazo): ?array {
-  $n = count($h['c']); $e = $i + 1; if ($e >= $n) return null; $pc = $h['o'][$e]; if ($pc <= 0) return null;
+  $n = count($h['c']); $e = $i + 1; if ($e >= $n) return null; $pc = $h['o'][$e]; if ($pc <= 0 || $pc > $h['c'][$i] * (1 + PI_GAP_MAX)) return null;
   $pa = $pc * (1 + $alvo); $pp = $pc * (1 - $perda); $cam = [];
   for ($j = $e; $j < $n && $j < $e + $prazo; $j++) {
     if ($j > $e) {
@@ -292,7 +295,7 @@ function pi_simula(array $ops, array $datas, array $cdi, float $capital): array 
   if ($ganho > 0 && $vendas > 20000) $pat -= max(0, $ganho - $prej) * PI_IR_ACOES;
   $fator = 1.0; foreach ($datas as $d) $fator *= 1 + ($cdi[$d] ?? 0) * (1 - PI_IR_CDB);
   $anos = max(1 / 252, count($datas) / 252); $n = count($rets); $g = count(array_filter($rets, fn($r) => $r > 0));
-  return ['anual' => (pow(max(0.01, $pat / $capital), 1 / $anos) - 1) * 100, 'cdb' => (pow($fator, 1 / $anos) - 1) * 100,
+  return ['total' => ($pat / $capital - 1) * 100, 'cdb_total' => ($fator - 1) * 100, 'anual' => (pow(max(0.01, $pat / $capital), 1 / $anos) - 1) * 100, 'cdb' => (pow($fator, 1 / $anos) - 1) * 100,
     'queda' => $queda * 100, 'n' => $n, 'acerto' => $n ? 100 * $g / $n : 0, 'media' => $n ? 100 * array_sum($rets) / $n : 0,
     'vendas_mes' => $meses ? $vendasTot / $meses : 0];
 }
@@ -323,6 +326,19 @@ function pi_contra_acaso(array $sinais, array $dados, array $eleg, float $a, flo
   }
   mt_srand();
   return ($melhores + 1) / (PI_SORTEIOS + 1);
+}
+
+// Para a ficha: na validação, com que frequência os sinais da regra estavam no lucro após 2, 5, 10 e 20 pregões,
+// e quantas vezes a saída foi pelo limite de perda.
+function pi_ficha(array $sinais, array $dados, array $c, string $ini): array {
+  $h = [2 => [], 5 => [], 10 => [], 20 => []]; $stop = 0; $n = 0;
+  foreach ($sinais as [$t, $i, $f]) {
+    if ($dados[$t]['d'][$i] < $ini) continue;
+    foreach ($h as $pz => $x) if ($o = pi_operacao_teste($dados[$t], $i, 9.0, 0.99, $pz)) $h[$pz][] = $o[2] - 2 * PI_CUSTO;
+    if ($o = pi_operacao_teste($dados[$t], $i, $c['alvo'], $c['perda'], $c['prazo'])) { $n++; if ($o[2] <= -$c['perda'] + 1e-9) $stop++; }
+  }
+  foreach ($h as $pz => $r) $h[$pz] = $r ? ['prob' => 100 * count(array_filter($r, fn($v) => $v > 0)) / count($r), 'media' => 100 * array_sum($r) / count($r)] : null;
+  return ['horizontes' => $h, 'risco' => $n ? 100 * $stop / $n : null];
 }
 
 // Testa todas as combinações, escolhe a melhor de cada família no período de TREINO e confere no período de VALIDAÇÃO.
@@ -368,6 +384,7 @@ function pi_testar(float $capital = 8000.0): ?array {
       $c['aprovada'] = $v['n'] >= 30 && $v['media'] > 0 && $v['anual'] > $v['cdb'] + 2 && $t['anual'] > $t['cdb'] && $v['queda'] < 35;
       $c['acaso'] = $c['aprovada'] ? pi_contra_acaso($sinais[$c['entrada']] ?? [], $dados, $eleg, $c['alvo'], $c['perda'], $c['prazo'], $corte, '9999') : null;
       if ($c['aprovada'] && $c['acaso'] > PI_P_MAX) $c['aprovada'] = false;
+      $c += pi_ficha($sinais[$c['entrada']] ?? [], $dados, $c, $corte);
     }
     unset($c);
   }
@@ -426,6 +443,7 @@ function pi_sinais_hoje(): array {
       $f = pi_sinal($ent[$r['entrada']], $h, $x, $i, $ca); if ($f === null) continue;
       $itens[] = ['ticker' => $t, 'nome' => $nome, 'setor' => $setor, 'regra' => $r['nome'], 'entrada' => $r['entrada'], 'aprovada' => $r['aprovada'], 'forca' => $f,
         'preco' => $h['ult'], 'alvo' => round($h['ult'] * (1 + $r['alvo']), 2), 'perda' => round($h['ult'] * (1 - $r['perda']), 2), 'prazo' => $r['prazo'],
+        'ficha' => ['horizontes' => $r['horizontes'], 'risco' => $r['risco']], 'alvo_pct' => $r['alvo'], 'perda_pct' => $r['perda'],
         'acerto' => $r['validacao']['acerto'], 'media' => $r['validacao']['media'], 'dy' => pi_dy($h), 'dia' => ($h['c'][$i] / $h['c'][$i - 1] - 1) * 100];
     }
   }
@@ -452,3 +470,81 @@ function pi_atualiza_noticias(array $tickers): void {
 }
 function pi_json(string $nome): ?array { $a = PI_DADOS . "/$nome.json"; return is_file($a) ? json_decode((string)file_get_contents($a), true) : null; }
 function pi_simbolos(): array { return array_merge(array_keys(pi_universo()), array_keys(PI_NOMES_FATOR)); }
+
+// ---------- registro das recomendações e carteira simulada ----------
+function pi_registra_recs(array $sin): int {
+  $n = 0; if (empty($sin['data'])) return 0;
+  foreach ($sin['itens'] as $s) $n += pi_sql('INSERT OR IGNORE INTO recs (data,ticker,entrada,nome,aprovada,preco,alvo,perda,prazo,prob,esperado) VALUES (?,?,?,?,?,?,?,?,?,?,?)',
+    [$sin['data'], $s['ticker'], $s['entrada'], $s['regra'], (int)$s['aprovada'], $s['preco'], $s['alvo_pct'], $s['perda_pct'], $s['prazo'], $s['acerto'], $s['media']])->rowCount();
+  return $n;
+}
+// o que aconteceu com uma recomendação, pelas mesmas regras do teste: [situação, data da compra, data da venda, retorno bruto, caminho]
+function pi_desfecho(array $r, array $h): array {
+  $i = array_search($r['data'], $h['d'], true); $n = count($h['d']);
+  if ($i === false || $i + 1 >= $n) return ['aguardando', null, null, null, []];
+  $pc = $h['o'][$i + 1]; if ($pc > $h['c'][$i] * (1 + PI_GAP_MAX)) return ['não executada', null, null, null, []];
+  $o = pi_operacao_teste($h, $i, (float)$r['alvo'], (float)$r['perda'], (int)$r['prazo']);
+  if ($o) return ['encerrada', $h['d'][$o[0]], $h['d'][$o[1]], $o[2], $o[3]];
+  $cam = []; for ($j = $i + 1; $j < $n; $j++) $cam[$h['d'][$j]] = $h['c'][$j] / $pc - 1;
+  return ['aberta', $h['d'][$i + 1], null, end($cam), $cam];
+}
+function pi_confere_recs(): void {
+  $cache = [];
+  foreach (pi_sql("SELECT * FROM recs WHERE status IN ('aguardando','aberta')")->fetchAll() as $r) {
+    $h = $cache[$r['ticker']] ??= pi_hist($r['ticker']); if (!$h) continue;
+    [$st, $c, $vd, $ret] = pi_desfecho($r, $h);
+    pi_sql('UPDATE recs SET status=?, compra_em=?, venda_em=?, resultado=? WHERE id=?', [$st, $c, $vd, $ret === null ? null : $ret * 100, $r['id']]);
+  }
+}
+// carteira simulada (segue só as recomendações de regras aprovadas), números de desempenho e critério para liberar dinheiro real
+function pi_desempenho(float $capital): array {
+  $recs = pi_sql('SELECT * FROM recs ORDER BY data, id')->fetchAll();
+  $grupo = function (array $l): array {
+    $f = array_values(array_filter($l, fn($r) => $r['status'] === 'encerrada')); $liq = array_map(fn($r) => $r['resultado'] - 200 * PI_CUSTO, $f); $g = array_filter($liq, fn($v) => $v > 0); $p = array_filter($liq, fn($v) => $v <= 0); $n = count($f);
+    return ['total' => count($l), 'encerradas' => $n, 'acerto' => $n ? 100 * count($g) / $n : null, 'media' => $n ? array_sum($liq) / $n : null,
+      'ganho_medio' => $g ? array_sum($g) / count($g) : null, 'perda_media' => $p ? array_sum($p) / count($p) : null];
+  };
+  $apr = array_values(array_filter($recs, fn($r) => $r['aprovada'])); $rep = array_values(array_filter($recs, fn($r) => !$r['aprovada']));
+  // calibração: o que foi prometido x o que aconteceu, por faixa de frequência histórica
+  $faixas = [];
+  foreach ($recs as $r) { if ($r['status'] !== 'encerrada') continue; $k = $r['prob'] < 50 ? 'abaixo de 50%' : ($r['prob'] < 60 ? '50 a 60%' : ($r['prob'] < 70 ? '60 a 70%' : '70% ou mais'));
+    $faixas[$k] ??= ['n' => 0, 'prometido' => 0.0, 'acertos' => 0]; $faixas[$k]['n']++; $faixas[$k]['prometido'] += $r['prob']; if ($r['resultado'] - 200 * PI_CUSTO > 0) $faixas[$k]['acertos']++; }
+  foreach ($faixas as &$x) { $x['prometido'] /= $x['n']; $x['real'] = 100 * $x['acertos'] / $x['n']; } unset($x);
+  $sim = null; $dias = 0; $ibovTotal = null; $ibov = pi_hist('^BVSP'); $cdi = pi_cdi();
+  if ($recs && $ibov && $cdi) {
+    $ini = $recs[0]['data']; $datas = []; $fx = [];
+    foreach ($ibov['d'] as $i => $d) if ($d >= $ini) { $fx[] = $ibov['c'][$i]; if ($d > $ini) $datas[] = $d; }
+    $dias = count($datas);
+    if ($datas) {
+      $ops = []; $cache = [];
+      foreach ($apr as $r) {
+        $h = $cache[$r['ticker']] ??= pi_hist($r['ticker']); if (!$h) continue; [$st, $c, $vd, $ret, $cam] = pi_desfecho($r, $h);
+        if ($c === null) continue; $ops[$c][] = [(float)$r['esperado'], $r['ticker'], $vd ?? '9999-12-31', (float)$ret, $cam];
+      }
+      $sim = pi_simula($ops, $datas, $cdi, $capital); $ibovTotal = (end($fx) / $fx[0] - 1) * 100;
+    }
+  }
+  $a = $grupo($apr);
+  $liberado = $sim && $a['encerradas'] >= PI_MIN_OPS && $dias >= PI_MIN_DIAS && $a['media'] > 0 && $sim['total'] > $sim['cdb_total'];
+  return ['aprovadas' => $a, 'reprovadas' => $grupo($rep), 'faixas' => $faixas, 'sim' => $sim, 'dias' => $dias, 'ibov' => $ibovTotal, 'inicio' => $recs[0]['data'] ?? null, 'liberado' => $liberado, 'recs' => array_reverse(array_slice($recs, -40))];
+}
+
+// manchetes coletadas pelo Radar da OP (ramo público "manchetes"): guarda as que citam ações, para estudo futuro
+function pi_radar_guarda(): int {
+  if (isset($GLOBALS['PI_RADAR_TESTE'])) $body = $GLOBALS['PI_RADAR_TESTE']();
+  else {
+    $h = curl_init('https://raw.githubusercontent.com/eduvaldoski2/op-apuracao2turno/manchetes/manchetes.json');
+    curl_setopt_array($h, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20]); $body = (string)curl_exec($h); if (curl_getinfo($h, CURLINFO_HTTP_CODE) !== 200) $body = ''; curl_close($h);
+  }
+  $j = json_decode($body, true); if (!is_array($j)) return 0;
+  // nomes que também são palavras comuns só contam precedidos de artigo ou preposição ("ações da Vale")
+  $ambiguos = ['Vale', 'Rumo', 'Vivo', 'Natura', 'Motiva', 'Vamos', 'Cury', 'Auren', 'Vibra', 'Simpar'];
+  $padroes = [];
+  foreach (pi_universo() as $t => [$nome]) $padroes[$t] = '/\b' . $t . '\b|' . (in_array($nome, $ambiguos, true) ? '\b(?:da|na|a) ' : '\b') . preg_quote($nome, '/') . '\b/u';
+  $n = 0; $hoje = date('Y-m-d');
+  foreach ($j['fontes'] ?? [] as $f) foreach ($f['itens'] ?? [] as $it) {
+    $titulo = (string)($it['t'] ?? ''); $url = (string)($it['url'] ?? ''); if ($titulo === '' || !str_starts_with($url, 'https://')) continue;
+    foreach ($padroes as $t => $re) if (preg_match($re, $titulo)) $n += pi_sql('INSERT OR IGNORE INTO noticias (data,ticker,titulo,url,tom) VALUES (?,?,?,?,?)', [$hoje, $t, mb_substr($titulo, 0, 200), $url, pi_tom($titulo)])->rowCount();
+  }
+  return $n;
+}

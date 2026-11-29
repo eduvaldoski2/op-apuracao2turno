@@ -10,6 +10,9 @@ function pi_db(): PDO {
   if (!is_file(PI_DADOS . '/.htaccess')) @file_put_contents(PI_DADOS . '/.htaccess', "Require all denied\n");
   $db = new PDO('sqlite:' . PI_DADOS . '/painel.sqlite', null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
   $db->exec('PRAGMA busy_timeout=5000');
+  // registro permanente de tudo o que o modelo indicou, com o que aconteceu depois
+  $db->exec("CREATE TABLE IF NOT EXISTS recs (id INTEGER PRIMARY KEY, data TEXT, ticker TEXT, entrada TEXT, nome TEXT, aprovada INTEGER, preco REAL, alvo REAL, perda REAL, prazo INTEGER, prob REAL, esperado REAL, status TEXT DEFAULT 'aguardando', compra_em TEXT, venda_em TEXT, resultado REAL, UNIQUE(data, ticker))");
+  $db->exec('CREATE TABLE IF NOT EXISTS noticias (data TEXT, ticker TEXT, titulo TEXT, url TEXT, tom TEXT, UNIQUE(ticker, url))');
   $db->exec('CREATE TABLE IF NOT EXISTS ops (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, data TEXT, qtd INTEGER, preco REAL, taxas REAL DEFAULT 0)');
   $db->exec('CREATE TABLE IF NOT EXISTS ordens (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, qtd INTEGER, preco REAL)');
   $db->exec('CREATE TABLE IF NOT EXISTS regras (ticker TEXT PRIMARY KEY, compra REAL, alvo REAL, alvo2 REAL, limite REAL, prazo TEXT)');
