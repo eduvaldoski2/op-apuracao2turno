@@ -1,0 +1,242 @@
+<?php
+// Biblioteca do painel pessoal de ações. Usada por index.php e cron/vigia.php. Nenhum dado pessoal neste arquivo.
+declare(strict_types=1);
+
+const PI_DADOS = __DIR__ . '/dados';
+
+function pi_db(): PDO {
+  static $db = null; if ($db) return $db;
+  if (!is_dir(PI_DADOS)) @mkdir(PI_DADOS, 0700, true);
+  if (!is_file(PI_DADOS . '/.htaccess')) @file_put_contents(PI_DADOS . '/.htaccess', "Require all denied\n");
+  $db = new PDO('sqlite:' . PI_DADOS . '/painel.sqlite', null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
+  $db->exec('PRAGMA busy_timeout=5000');
+  $db->exec('CREATE TABLE IF NOT EXISTS ops (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, data TEXT, qtd INTEGER, preco REAL, taxas REAL DEFAULT 0)');
+  $db->exec('CREATE TABLE IF NOT EXISTS ordens (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, qtd INTEGER, preco REAL)');
+  $db->exec('CREATE TABLE IF NOT EXISTS regras (ticker TEXT PRIMARY KEY, compra REAL, alvo REAL, alvo2 REAL, limite REAL, prazo TEXT)');
+  $db->exec('CREATE TABLE IF NOT EXISTS config (k TEXT PRIMARY KEY, v TEXT)');
+  $db->exec('CREATE TABLE IF NOT EXISTS subs (endpoint TEXT PRIMARY KEY, criado TEXT)');
+  $db->exec('CREATE TABLE IF NOT EXISTS avisos (id INTEGER PRIMARY KEY, chave TEXT UNIQUE, criado TEXT, texto TEXT)');
+  $db->exec('CREATE TABLE IF NOT EXISTS envios (id INTEGER PRIMARY KEY, criado TEXT, titulo TEXT, texto TEXT, push INTEGER, email INTEGER)');
+  return $db;
+}
+function pi_sql(string $sql, array $p = []): PDOStatement { $s = pi_db()->prepare($sql); $s->execute($p); return $s; }
+function pi_get(string $k, string $pad = ''): string { $v = pi_sql('SELECT v FROM config WHERE k=?', [$k])->fetchColumn(); return $v === false ? $pad : (string)$v; }
+function pi_set(string $k, string $v): void { pi_sql('INSERT INTO config (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', [$k, $v]); }
+function pi_caixa(): float { return (float)pi_get('caixa', '0'); }
+
+// "1.535,46" ou "1535.46" -> 1535.46; vazio/inválido -> null
+function pi_num($s): ?float {
+  $s = trim(str_replace(['R$', ' '], '', (string)$s)); if ($s === '') return null;
+  if (str_contains($s, ',')) $s = str_replace(',', '.', str_replace('.', '', $s));
+  return is_numeric($s) && is_finite((float)$s) && (float)$s >= 0 ? (float)$s : null;
+}
+// aceita o código do fracionário (VALE3F -> VALE3)
+function pi_ticker($s): ?string {
+  $t = strtoupper(trim((string)$s)); if (preg_match('/^([A-Z][A-Z0-9]{3}\d{1,2})F?$/', $t, $m)) return $m[1]; return null;
+}
+function pi_data($s): ?string {
+  $s = trim((string)$s); if ($s === '') return '';
+  if (preg_match('#^(\d{2})/(\d{2})/(\d{4})$#', $s, $m)) $s = "$m[3]-$m[2]-$m[1]";
+  return preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $s, $m) && checkdate((int)$m[2], (int)$m[3], (int)$m[1]) ? $s : null;
+}
+
+// posições por preço médio; ganho realizado; vendas do mês
+function pi_carteira(): array {
+  $pos = []; $realizado = 0.0; $vendidoMes = 0.0; $mes = date('Y-m');
+  foreach (pi_sql('SELECT * FROM ops ORDER BY data, id') as $o) {
+    $t = $o['ticker']; $pos[$t] ??= ['qtd' => 0, 'custo' => 0.0]; $q = (int)$o['qtd']; $v = $q * (float)$o['preco'];
+    if ($o['tipo'] === 'C') { $pos[$t]['qtd'] += $q; $pos[$t]['custo'] += $v + (float)$o['taxas']; continue; }
+    $medio = $pos[$t]['qtd'] > 0 ? $pos[$t]['custo'] / $pos[$t]['qtd'] : 0;
+    $realizado += $v - (float)$o['taxas'] - $medio * $q; $pos[$t]['qtd'] -= $q; $pos[$t]['custo'] -= $medio * $q;
+    if (str_starts_with((string)$o['data'], $mes)) $vendidoMes += $v;
+  }
+  $abertas = array_filter($pos, fn($p) => $p['qtd'] > 0); ksort($abertas);
+  return ['posicoes' => $abertas, 'realizado' => $realizado, 'vendido_mes' => $vendidoMes];
+}
+function pi_qtd(string $t): int { return (int)pi_sql("SELECT COALESCE(SUM(CASE WHEN tipo='C' THEN qtd ELSE -qtd END),0) FROM ops WHERE ticker=?", [$t])->fetchColumn(); }
+
+// registra compra/venda; $mexeCaixa ajusta o saldo. Devolve mensagem de erro ou null.
+function pi_operacao(string $tipo, ?string $t, ?int $q, ?float $preco, float $taxas, ?string $data, bool $mexeCaixa): ?string {
+  if (!in_array($tipo, ['C', 'V'], true) || !$t || !$q || $q < 1 || !$preco || $data === null) return 'Dados da operação incompletos ou inválidos.';
+  if ($tipo === 'V' && $q > pi_qtd($t)) return "Venda de $t maior que a posição registrada.";
+  pi_sql('INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas) VALUES (?,?,?,?,?,?)', [$tipo, $t, $data, $q, $preco, $taxas]);
+  if ($mexeCaixa) pi_set('caixa', (string)round(pi_caixa() + ($tipo === 'C' ? -($q * $preco + $taxas) : $q * $preco - $taxas), 2));
+  pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]);
+  return null;
+}
+
+// importação por texto: tudo ou nada
+function pi_importar(string $texto, bool $substituir): array {
+  $db = pi_db(); $db->beginTransaction(); $n = 0;
+  try {
+    if ($substituir) { $db->exec('DELETE FROM ops'); $db->exec('DELETE FROM ordens'); }
+    foreach (preg_split('/\R/', $texto) as $i => $linha) {
+      $linha = trim($linha); if ($linha === '' || $linha[0] === '#') continue;
+      $c = array_map('trim', explode(';', $linha)); $tipo = strtoupper($c[0]); $erro = null;
+      if ($tipo === 'SALDO') { $v = pi_num($c[1] ?? ''); if ($v === null) $erro = 'saldo inválido'; else pi_set('caixa', (string)$v); }
+      elseif ($tipo === 'COMPRA' || $tipo === 'VENDA') {
+        $erro = pi_operacao($tipo[0], pi_ticker($c[1] ?? ''), (int)($c[2] ?? 0), pi_num($c[3] ?? ''), 0.0, pi_data($c[4] ?? ''), false);
+      } elseif ($tipo === 'ORDEM') {
+        $o = strtoupper($c[1] ?? ''); $t = pi_ticker($c[2] ?? ''); $q = (int)($c[3] ?? 0); $p = pi_num($c[4] ?? '');
+        if (!in_array($o, ['COMPRA', 'VENDA'], true) || !$t || $q < 1 || !$p) $erro = 'ordem inválida';
+        else { pi_sql('INSERT INTO ordens (tipo,ticker,qtd,preco) VALUES (?,?,?,?)', [$o[0], $t, $q, $p]); pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]); }
+      } else $erro = 'comando desconhecido';
+      if ($erro) throw new RuntimeException('Linha ' . ($i + 1) . ': ' . $erro);
+      $n++;
+    }
+    $db->commit(); return [true, "$n linhas importadas."];
+  } catch (RuntimeException $e) { $db->rollBack(); return [false, $e->getMessage() . ' Nada foi importado.']; }
+}
+
+// ---------- cotações (Yahoo Finance, gratuito, não oficial e com atraso) ----------
+function pi_baixa(array $tickers, string $range, string $interval): array {
+  if (isset($GLOBALS['PI_FONTE_TESTE'])) return $GLOBALS['PI_FONTE_TESTE']($tickers, $range, $interval);   // só em testes locais
+  $raw = []; $m = curl_multi_init(); $hs = [];
+  foreach ($tickers as $t) {
+    $h = curl_init('https://query1.finance.yahoo.com/v8/finance/chart/' . rawurlencode($t) . '.SA?' . http_build_query(['range' => $range, 'interval' => $interval, 'includePrePost' => 'false']));
+    curl_setopt_array($h, [CURLOPT_RETURNTRANSFER => true, CURLOPT_CONNECTTIMEOUT => 5, CURLOPT_TIMEOUT => 12, CURLOPT_USERAGENT => 'Mozilla/5.0', CURLOPT_HTTPHEADER => ['Accept: application/json']]);
+    curl_multi_add_handle($m, $h); $hs[$t] = $h;
+  }
+  do { $st = curl_multi_exec($m, $rodando); if ($rodando && curl_multi_select($m, 1) === -1) usleep(10000); } while ($rodando && $st === CURLM_OK);
+  foreach ($hs as $t => $h) { $raw[$t] = curl_getinfo($h, CURLINFO_HTTP_CODE) === 200 ? curl_multi_getcontent($h) : false; curl_multi_remove_handle($m, $h); curl_close($h); }
+  curl_multi_close($m);
+  $out = [];
+  foreach ($raw as $t => $body) {
+    $j = $body ? json_decode($body, true) : null; $r = $j['chart']['result'][0] ?? null; if (!$r) continue;
+    $meta = $r['meta'] ?? []; $pts = []; $cl = $r['indicators']['quote'][0]['close'] ?? [];
+    foreach (($r['timestamp'] ?? []) as $i => $ts) { $v = $cl[$i] ?? null; if (is_numeric($v) && $v > 0) $pts[] = [(int)$ts, (float)$v]; }
+    $preco = $meta['regularMarketPrice'] ?? null; if (!is_numeric($preco) || $preco <= 0) continue;
+    $prev = $meta['previousClose'] ?? ($range === '1d' ? ($meta['chartPreviousClose'] ?? null) : null);
+    $out[$t] = ['price' => (float)$preco, 'time' => (int)($meta['regularMarketTime'] ?? 0), 'prev' => is_numeric($prev) ? (float)$prev : null, 'points' => $pts];
+  }
+  return $out;
+}
+// série com cache em arquivo; se a fonte falhar, devolve o último dado marcado como "cached"
+function pi_serie(array $tickers, string $range, string $interval, int $validade = 120): array {
+  sort($tickers); if (!$tickers) return ['fetched' => time(), 'quotes' => []];
+  if (!is_dir(PI_DADOS)) @mkdir(PI_DADOS, 0700, true);
+  $arq = PI_DADOS . "/cot-$range.json"; $lock = fopen(PI_DADOS . "/cot-$range.lock", 'c'); if ($lock) flock($lock, LOCK_EX);
+  $old = is_file($arq) ? json_decode((string)file_get_contents($arq), true) : null;
+  if ($old && time() - ($old['fetched'] ?? 0) < $validade && ($old['pedidos'] ?? []) === $tickers) { if ($lock) fclose($lock); return $old; }
+  $novo = pi_baixa($tickers, $range, $interval); $res = ['fetched' => time(), 'pedidos' => $tickers, 'quotes' => []];
+  foreach ($tickers as $t) {
+    if (isset($novo[$t])) $res['quotes'][$t] = $novo[$t] + ['cached' => false];
+    elseif (isset($old['quotes'][$t])) $res['quotes'][$t] = array_merge($old['quotes'][$t], ['cached' => true]);
+  }
+  file_put_contents($arq, json_encode($res), LOCK_EX); if ($lock) fclose($lock); return $res;
+}
+// preço atual e variação no dia e em dois pregões
+function pi_cotacoes(array $tickers): array {
+  $out = [];
+  foreach (pi_serie($tickers, '1mo', '1d')['quotes'] as $t => $q) {
+    $dia = date('Y-m-d', $q['time'] ?: time()); $ant = [];
+    foreach ($q['points'] as [$ts, $v]) if (date('Y-m-d', $ts) < $dia) $ant[] = $v;
+    $n = count($ant);
+    $out[$t] = ['preco' => $q['price'], 'hora' => $q['time'], 'cached' => $q['cached'],
+      'dia' => $n >= 1 ? ($q['price'] / $ant[$n - 1] - 1) * 100 : null,
+      'dois' => $n >= 2 ? ($q['price'] / $ant[$n - 2] - 1) * 100 : null];
+  }
+  return $out;
+}
+function pi_tickers(): array {
+  $t = [];
+  foreach (['SELECT ticker FROM regras', 'SELECT ticker FROM ordens'] as $s) foreach (pi_sql($s) as $r) $t[$r['ticker']] = 1;
+  foreach (array_keys(pi_carteira()['posicoes']) as $k) $t[$k] = 1;
+  $t = array_keys($t); sort($t); return array_slice($t, 0, 40);
+}
+
+function pi_brl(float $v): string { return ($v < 0 ? '−' : '') . 'R$ ' . number_format(abs($v), 2, ',', '.'); }
+function pi_pct(?float $v): string { return $v === null ? '—' : ($v > 0 ? '+' : ($v < 0 ? '−' : '')) . number_format(abs($v), 2, ',', '.') . '%'; }
+
+// ---------- avisos ----------
+// Compara cotações com as regras. Cada (ação, tipo) avisa no máximo uma vez por dia. Devolve os textos novos.
+function pi_avaliar(array $cot): array {
+  $hoje = date('Y-m-d'); $pos = pi_carteira()['posicoes']; $lim1 = (float)pi_get('mov1', '3'); $lim2 = (float)pi_get('mov2', '5'); $novos = [];
+  $regras = []; foreach (pi_sql('SELECT * FROM regras') as $r) $regras[$r['ticker']] = $r;
+  $ordens = pi_sql('SELECT * FROM ordens')->fetchAll();
+  $avisa = function (string $chave, string $texto) use ($hoje, &$novos) {
+    $s = pi_sql('INSERT OR IGNORE INTO avisos (chave,criado,texto) VALUES (?,?,?)', ["$chave|$hoje", date('c'), $texto]);
+    if ($s->rowCount()) $novos[] = $texto;
+  };
+  foreach ($cot as $t => $q) {
+    if (date('Y-m-d', $q['hora']) !== $hoje || $q['cached']) continue;   // sem negócio hoje (feriado, fim de semana) ou dado velho
+    $p = $q['preco']; $r = $regras[$t] ?? []; $tem = isset($pos[$t]); $agora = pi_brl($p);
+    if ($tem && !empty($r['alvo']) && $p >= $r['alvo']) $avisa("$t|alvo", "$t chegou ao alvo de venda: $agora (alvo " . pi_brl((float)$r['alvo']) . ')');
+    if ($tem && !empty($r['alvo2']) && $p >= $r['alvo2']) $avisa("$t|alvo2", "$t chegou ao segundo alvo: $agora (alvo " . pi_brl((float)$r['alvo2']) . ')');
+    if ($tem && !empty($r['limite']) && $p <= $r['limite']) $avisa("$t|limite", "$t caiu ao limite de revisão: $agora (limite " . pi_brl((float)$r['limite']) . ')');
+    if ($tem && !empty($r['prazo']) && $hoje >= $r['prazo']) $avisa("$t|prazo", "$t: o prazo planejado venceu em " . date('d/m', strtotime($r['prazo'])) . ". Preço agora: $agora. Venda ou refaça o plano.");
+    if (!empty($r['compra']) && $p <= $r['compra']) $avisa("$t|compra", "$t está no seu preço de compra: $agora (até " . pi_brl((float)$r['compra']) . ')');
+    foreach ($ordens as $o) if ($o['ticker'] === $t && ($o['tipo'] === 'C' ? $p <= $o['preco'] : $p >= $o['preco']))
+      $avisa("$t|ordem{$o['id']}", "$t atingiu o preço da sua ordem de " . ($o['tipo'] === 'C' ? 'compra' : 'venda') . ' (' . pi_brl((float)$o['preco']) . '). Confira na corretora se executou.');
+    // movimento forte: uma linha por ação, juntando o dia e os dois pregões
+    $m1 = $lim1 > 0 && $q['dia'] !== null && abs($q['dia']) >= $lim1; $m2 = $lim2 > 0 && $q['dois'] !== null && abs($q['dois']) >= $lim2;
+    if ($m1 || $m2) {
+      $f = fn(float $v) => ($v > 0 ? 'sobe ' : 'cai ') . number_format(abs($v), 1, ',', '.') . '%';
+      $partes = []; if ($m1) $partes[] = $f($q['dia']) . ' hoje'; if ($m2) $partes[] = $f($q['dois']) . ' em 2 pregões';
+      $sinal = ($m1 ? ($q['dia'] > 0 ? 'd+' : 'd-') : '') . ($m2 ? ($q['dois'] > 0 ? 'p+' : 'p-') : '');
+      $avisa("$t|mov$sinal", "$t " . implode(' e ', $partes) . ": $agora");
+    }
+  }
+  return $novos;
+}
+function pi_enviar(string $titulo, string $texto): array {
+  // o texto é gravado antes do sinal, porque o celular o busca no servidor ao recebê-lo
+  pi_sql('INSERT INTO envios (criado,titulo,texto,push,email) VALUES (?,?,?,0,0)', [date('c'), $titulo, $texto]); $id = pi_db()->lastInsertId();
+  $push = pi_push_todos(); $email = pi_email($titulo, $texto);
+  pi_sql('UPDATE envios SET push=?, email=? WHERE id=?', [$push, (int)$email, $id]);
+  return ['push' => $push, 'email' => $email];
+}
+function pi_email(string $titulo, string $texto): bool {
+  $para = pi_get('email'); if ($para === '') return false;
+  if (isset($GLOBALS['PI_EMAIL_TESTE'])) return $GLOBALS['PI_EMAIL_TESTE']($para, $titulo, $texto);
+  $cfg = dirname(__DIR__) . '/api/config.php'; if (!is_file($cfg)) return false;
+  // config.php define variáveis soltas; aqui elas precisam virar globais para cfg() enxergar
+  (static function ($arq) { require $arq; foreach (get_defined_vars() as $k => $v) if ($k !== 'arq') $GLOBALS[$k] = $v; })($cfg);
+  require_once dirname(__DIR__) . '/api/_conta.php';
+  return (bool)envia_aviso($para, $titulo, $texto . "\n\nPainel: https://oficinapolitica.com.br/investimentos/\nCotações gratuitas, com atraso. Confira na corretora antes de negociar.");
+}
+
+// ---------- notificação no celular (Web Push com VAPID, sem corpo) ----------
+function pi_b64(string $b): string { return rtrim(strtr(base64_encode($b), '+/', '-_'), '='); }
+function pi_vapid(): array {
+  $pem = pi_get('vapid_pem'); $pub = pi_get('vapid_pub');
+  if ($pem === '' || $pub === '') {
+    $k = openssl_pkey_new(['curve_name' => 'prime256v1', 'private_key_type' => OPENSSL_KEYTYPE_EC]);
+    if (!$k || !openssl_pkey_export($k, $pem)) { error_log('painel: não foi possível gerar a chave de notificação'); return ['', '']; }
+    $d = openssl_pkey_get_details($k)['ec'];
+    $pub = pi_b64("\x04" . str_pad($d['x'], 32, "\0", STR_PAD_LEFT) . str_pad($d['y'], 32, "\0", STR_PAD_LEFT));
+    pi_set('vapid_pem', $pem); pi_set('vapid_pub', $pub);
+  }
+  return [$pem, $pub];
+}
+// só serviços de push conhecidos (impede que o servidor seja usado para chamar outros endereços)
+function pi_endpoint_ok(string $url): bool {
+  $p = parse_url($url); if (($p['scheme'] ?? '') !== 'https' || isset($p['user']) || isset($p['port']) || strlen($url) > 800) return false;
+  return (bool)preg_match('/(^|\.)(fcm\.googleapis\.com|push\.apple\.com|push\.services\.mozilla\.com|notify\.windows\.com)$/', $p['host'] ?? '');
+}
+function pi_jwt(string $endpoint, string $pem): string {
+  $p = parse_url($endpoint);
+  $msg = pi_b64(json_encode(['typ' => 'JWT', 'alg' => 'ES256'])) . '.' . pi_b64(json_encode(['aud' => $p['scheme'] . '://' . $p['host'], 'exp' => time() + 43200, 'sub' => 'mailto:contato@oficinapolitica.com.br'], JSON_UNESCAPED_SLASHES));
+  openssl_sign($msg, $der, $pem, OPENSSL_ALGO_SHA256);
+  // assinatura DER -> r||s (64 bytes)
+  $i = (ord($der[1]) & 0x80) ? 2 + (ord($der[1]) & 0x7f) : 2; $raw = '';
+  for ($n = 0; $n < 2; $n++) { $len = ord($der[$i + 1]); $v = ltrim(substr($der, $i + 2, $len), "\0"); $raw .= str_pad($v, 32, "\0", STR_PAD_LEFT); $i += 2 + $len; }
+  return $msg . '.' . pi_b64($raw);
+}
+function pi_push_todos(): int {
+  [$pem, $pub] = pi_vapid(); $ok = 0; if ($pub === '') return 0;
+  foreach (pi_sql('SELECT endpoint FROM subs')->fetchAll() as $s) {
+    $url = $s['endpoint']; if (!pi_endpoint_ok($url)) continue;
+    if (isset($GLOBALS['PI_PUSH_TESTE'])) { $cod = $GLOBALS['PI_PUSH_TESTE']($url, pi_jwt($url, $pem), $pub); }
+    else {
+      $h = curl_init($url);
+      curl_setopt_array($h, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => '', CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 15,
+        CURLOPT_HTTPHEADER => ['TTL: 43200', 'Urgency: high', 'Content-Length: 0', 'Authorization: vapid t=' . pi_jwt($url, $pem) . ', k=' . $pub]]);
+      curl_exec($h); $cod = (int)curl_getinfo($h, CURLINFO_HTTP_CODE); curl_close($h);
+    }
+    if ($cod >= 200 && $cod < 300) $ok++;
+    elseif ($cod === 404 || $cod === 410) pi_sql('DELETE FROM subs WHERE endpoint=?', [$url]);
+    else error_log("painel: push respondeu $cod");
+  }
+  return $ok;
+}

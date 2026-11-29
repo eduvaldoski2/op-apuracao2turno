@@ -17,3 +17,7 @@ radar/tools/_artigos.json
 # Radar do Gabinete Tatiana Roque: dados gerados/sincronizados no servidor (banco, edições vindas do GitHub, logs). A implantação apaga o que não é rastreado nem ignorado.
 gabinetetatianaroque/dados/*
 !gabinetetatianaroque/dados/.htaccess
+
+# Painel pessoal de ações (carteira, avisos, chaves): só existe no servidor. Ignorar preserva na implantação e impede publicar.
+investimentos/dados/*
+!investimentos/dados/.htaccess

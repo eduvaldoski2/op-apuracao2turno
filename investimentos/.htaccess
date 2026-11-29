@@ -1,0 +1,9 @@
+Options -Indexes
+<FilesMatch "^_">
+Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+<FilesMatch "^sw\.js$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
