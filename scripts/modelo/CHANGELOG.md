@@ -20,3 +20,13 @@ Desenvolvimento (2015–2022), 198 versões, PBO 0,17:
 - `logistica|5_5|40|0.01` cumpriu os sete critérios no desenvolvimento (+6,37 pontos), mas **não** é a escolhida pela regra. Ela não é calculada no teste final; seu período de 2023 em diante continua sem uso.
 
 A regra de seleção não foi alterada depois de ver os resultados.
+
+## Teste final: reprovado (29/11/2026)
+**Correção do registro acima.** Os dados não estavam congelados entre as duas execuções: o Tesouro Direto, que recusou a conexão na primeira, respondeu na segunda e preencheu `juro3a`, `juro3a_d20` e `inclinacao`. Com isso a regra de seleção escolheu `arvores|15_8|20|0.03`, e não a `arvores|10_8|20|0.03` anotada em ABRIR_TESTE. O período final foi calculado só para a `15_8`.
+
+Teste final, 2023 a 27/11/2026, `arvores|15_8|20|0.03`: +3,11% ao ano contra +10,71% do CDI líquido (excesso de −7,59 pontos; intervalo de 90% de −14,0 a −0,5); queda máxima 24,2%; 160 operações; acerto 36%. **REPROVADA** (5 de 7 critérios).
+
+- Nenhuma estratégia é aprovada. Nada muda no painel.
+- O período de 2023 em diante foi usado para a família de árvores; um novo teste nele não é mais independente. A confirmação de qualquer versão nova tem de vir de dados daqui para a frente.
+- Pendência: congelar os arquivos de entrada (com hash) antes de qualquer nova comparação.
+- O arquivo ABRIR_TESTE foi removido para que novas execuções não recalculem o período final. Os relatórios das duas execuções estão em `relatorios/`.
