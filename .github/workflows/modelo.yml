@@ -6,7 +6,7 @@ on:
   push:
     branches: [modelo-dev]
     # os arquivos do teste sem dinheiro têm a tarefa própria (modelo-papel.yml) e não refazem o estudo
-    paths: ['scripts/modelo/**', '!scripts/modelo/papel.py', '!scripts/modelo/liga.json', '!scripts/modelo/tests/test_papel.py', '.github/workflows/modelo.yml']
+    paths: ['scripts/modelo/**', '!scripts/modelo/papel.py', '!scripts/modelo/liga.json', '!scripts/modelo/tests/test_papel.py', '!scripts/modelo/conjuntura.py', '!scripts/modelo/tests/test_conjuntura.py', '.github/workflows/modelo.yml']
 permissions:
   contents: write
 concurrency: { group: modelo-acoes, cancel-in-progress: true }
