@@ -1,0 +1,23 @@
+// ED: politica
+_UO('senado_quarentena_agencias_29', {ed:'politica', k:'Política', hora:'29/11',
+ t:'Mais de cem entidades pressionam Senado contra fim da quarentena em agências, com voto previsto para terça',
+ sub:'Fiesp, Firjan e associações de energia e infraestrutura pedem rejeição ou retirada da urgência; projeto permite que políticos sejam indicados sem esperar três anos.',
+ dado:{n:'36 meses', l:'quarentena hoje exigida de dirigentes de partido e de campanha para chegar a uma agência'},
+ resumo:'O Senado tem na pauta de terça-feira (1º) o projeto que dispensa a quarentena de três anos para que dirigentes partidários e integrantes de campanhas assumam agências reguladoras. Um manifesto de mais de 100 entidades pede a rejeição ou, ao menos, a retirada da urgência. A semana no Congresso começa também com o velório do deputado Eunício Oliveira.',
+ fundo:[
+  ['p','O Senado deve votar na terça-feira (1º), em Brasília, o Projeto de Lei 2.896/2022, que abre as diretorias das agências reguladoras a políticos sem a quarentena de 36 meses. O texto chega ao plenário sob pressão de um manifesto assinado por mais de cem entidades empresariais e setoriais, que pedem a rejeição ou, no mínimo, a retirada da urgência para que a proposta passe pelas comissões.'],
+  ['p','Agências como a Aneel (energia), a Anatel (telecomunicações), a ANP (petróleo) e a Anvisa (vigilância sanitária) definem tarifas, regras e contratos de setores inteiros. Hoje, quem disputou eleição, trabalhou em campanha ou integrou a direção de um partido precisa esperar três anos antes de ser indicado a uma diretoria, e parlamentares não podem ser indicados durante o mandato.'],
+  ['h','O que muda e quem reclama'],
+  ['p','A relatora, senadora Eliziane Gama (PT-MA), apresentou um substitutivo que mantém as vedações da Lei das Estatais e limita a flexibilização às agências. Nesses órgãos, o afastamento das funções partidárias passaria a ser exigido só na posse, e não na indicação. Continuam a exigência de experiência profissional, a sabatina no Senado e a quarentena de seis meses depois de deixar o cargo. Para a relatora, as regras atuais criam formalismo excessivo e afastam bons quadros.'],
+  ['p','O manifesto, intitulado "Regulação é função de Estado, não de governo", discorda. Para os signatários, a quarentena protege a independência das agências, finalidade que o Supremo Tribunal Federal já reconheceu, e a sabatina não substitui as regras de impedimento. Aderiram associações de petróleo, gás, eletricidade, mineração, indústria, saúde, telecomunicações, transportes, saneamento e construção civil. A Fiesp, em nota assinada por Paulo Skaf, falou em repúdio ao aparelhamento político, e a Abdib, que reúne empresas de infraestrutura, alertou para risco ao ciclo de investimentos.'],
+  ['h','Calendário e interesses'],
+  ['p','A urgência foi aprovada na quarta-feira (25) em votação simbólica, com apoio do governo e do bloco formado por PP e Republicanos. Os senadores Rogério Marinho (PL-RN) e Hamilton Mourão (Republicanos-RS) votaram contra. O momento importa: políticos derrotados em outubro ficam sem mandato em fevereiro e poderiam ocupar vagas já abertas ou que se abrirão no próximo governo, inclusive onde há substitutos, como na ANP e na Aneel.'],
+  ['p','A votação foi anunciada pelo presidente do Senado, Davi Alcolumbre (União-AP), que busca a reeleição ao comando da Casa em fevereiro de 2027, e colunas relacionam a pressa a essa campanha. A semana começa também em clima de luto, com três dias decretados pela morte do ex-presidente do Senado e deputado Eunício Oliveira (MDB-CE), velado no Salão Negro do Congresso.'],
+  ['p','O que vem agora: o plenário analisa o mérito na terça. Como o texto da Câmara, aprovado em 2022, foi alterado, uma aprovação no Senado devolve o projeto aos deputados.']],
+ fontes:[
+  ['Eixos (manifesto das entidades)','https://eixos.com.br/newsletters/comece-seu-dia/setores-regulados-se-juntam-contra-o-fim-da-quarentena-para-politicos-nas-agencias/'],
+  ['News Rondônia (parecer da relatora)','https://newsrondonia.com.br/politica/2026/11/27/relatorio-no-senado-mantem-quarentena-para-estatais-mas-flexibiliza-indicacoes-em-agencias-reguladoras'],
+  ['Metrópoles (votação acelerada)','https://www.metropoles.com/brasil/senado-acelera-votacao-da-reducao-da-quarentena-para-estatais-e-reguladoras'],
+  ['Tribuna do Norte (luto no Senado)','https://tribunadonorte.com.br/brasil/ex-presidente-do-senado-eunicio-oliveira-morre-aos-74-anos/']],
+ upd:'Mais de cem entidades, entre elas Fiesp e Firjan, passaram a pedir a rejeição do projeto ou a retirada da urgência antes da votação de terça.'
+});

@@ -1,0 +1,23 @@
+// ED: mundo
+_UO('israel_pena_de_morte_primeiro_pedido_30', {ed:'mundo', k:'Mundo · Israel · Palestina', hora:'29/11',
+ t:'Promotoria militar de Israel vai pedir pena de morte a palestino pela primeira vez sob nova lei',
+ sub:'Acusado de matar um colono franco-israelense em setembro, na Cisjordânia ocupada, pode ser o primeiro condenado pela regra criticada como discriminatória.',
+ dado:{n:'62 a 48',l:'placar da votação no Knesset, em 30 de março, que aprovou a lei da pena de morte'},
+ resumo:'A promotoria militar de Israel informou no domingo (29) que pedirá a pena de morte contra um palestino acusado de matar o colono franco-israelense Netanel Shukrun, em setembro, na Cisjordânia ocupada. É a primeira acusação do tipo desde a mudança na lei. A norma torna a execução a sentença padrão para palestinos julgados em cortes militares e é criticada por grupos de direitos humanos.',
+ fundo:[
+  ['p','A promotoria militar de Israel anunciou no domingo (29) que vai pedir a pena de morte contra um palestino acusado de matar um colono franco-israelense na Cisjordânia ocupada. É a primeira vez que a nova lei de pena capital, aprovada neste ano, é acionada numa acusação contra um palestino do território. Uma eventual condenação ainda depende de julgamento em corte militar.'],
+  ['p','O Exército informou à família de Netanel Shukrun, a vítima, que pretende apresentar a denúncia contra Qadri Samara pelo ataque a tiros de setembro, ocorrido perto de Ramallah, principal cidade palestina da Cisjordânia. Samara, de 37 anos, foi preso com vida, segundo o site The New Arab, e esse detalhe esteve no centro da pressão política que se seguiu.'],
+  ['p','O ministro da Segurança Nacional, Itamar Ben-Gvir, líder de um partido de extrema direita e principal defensor da lei, cobrou a execução logo depois da prisão, com o argumento de que a norma se aplicava ao caso. Ele levou o assunto ao gabinete de segurança. Na reunião, representantes militares teriam dito que não havia obstáculo jurídico em princípio, e o premiê Benjamin Netanyahu, do Likud, partido de direita, respondeu que o tema seria levado adiante para nova discussão, segundo a emissora pública israelense Kan.'],
+  ['h','O que diz a lei'],
+  ['p','O Knesset, o Parlamento israelense, aprovou o texto em 30 de março por 62 votos a 48, com uma abstenção. A regra faz da morte a pena padrão para palestinos da Cisjordânia que as cortes militares condenarem por matar intencionalmente em ataque classificado como terrorismo. Os juízes só podem trocar a execução por prisão perpétua se reconhecerem circunstâncias excepcionais.'],
+  ['p','A execução deve ser por enforcamento, em até 90 dias depois da sentença definitiva, sem possibilidade de clemência para os condenados pela Justiça militar. Cidadãos e residentes israelenses que vivem na própria Cisjordânia, caso dos colonos, ficam de fora. Os palestinos do território, ocupado desde 1967, respondem a tribunais militares, enquanto os israelenses são julgados pela Justiça civil.'],
+  ['h','As críticas'],
+  ['p','É essa diferença que sustenta a principal crítica. A Anistia Internacional afirma que os dispositivos aplicados pelas cortes militares miram palestinos e excluem israelenses, e aponta riscos ao devido processo e a um julgamento justo. Organizações de direitos humanos sustentam que a lei é discriminatória e consolida um sistema jurídico de duas categorias. O advogado Khaled Mahajneh avaliou que o caso de Samara parece preencher os critérios, mas alertou que a redação é ampla e pouco clara.'],
+  ['p','O alcance pode ir além da Cisjordânia. Uma legislação separada criou um tribunal especial para os acusados de participar dos ataques do Hamas de 7 de outubro de 2023, também com a pena capital entre as sentenças possíveis. Mahajneh estima que de 300 a 400 palestinos de Gaza detidos desde o começo da guerra possam enfrentar esse risco.'],
+  ['p','A decisão da promotoria sai em meio à disputa pela formação do novo governo israelense, depois da eleição do mês passado, em que Netanyahu segue como premiê interino.'],
+  ['p','O que vem agora: a promotoria precisa formalizar a denúncia na Justiça militar, que julgará Samara; mesmo em caso de condenação à morte, caberá à Corte definir se há circunstâncias que justifiquem outra pena.']],
+ fontes:[
+  ['DW Brasil (promotoria pedirá pena de morte)','https://www.dw.com/pt-br/pela-1ª-vez-promotoria-de-israel-pedirá-pena-de-morte-para-um-palestino-com-base-nova-lei/a-80092640?maca=bra-rss-br-all-1030-rdf'],
+  ['The New Arab (o caso e a lei)','https://www.newarab.com/news/israel-eyes-first-use-death-penalty-law-against-palestinian']],
+ upd:'Promotoria militar comunicou no domingo que apresentará a primeira acusação com pedido de pena de morte sob a nova lei.'
+});

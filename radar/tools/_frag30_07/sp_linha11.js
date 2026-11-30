@@ -1,0 +1,18 @@
+// ED: regioes
+_UO('sp_linha11_curto_bras_30', {ed:'regioes', reg:'sp', k:'São Paulo', hora:'29/11',
+ t:'Curto-circuito perto do Brás para a Linha 11-Coral e leva passageiros a caminhar nos trilhos',
+ sub:'Ocorrência na noite de domingo envolveu um cabo da Linha 10-Turquesa, segundo a CPTM, e afetou também o Expresso Aeroporto; não há registro de feridos.',
+ dado:{n:'1h22', l:'tempo de interrupção entre Brás e Tatuapé, das 19h35 às 20h57, segundo a concessionária'},
+ resumo:'Um curto-circuito nas proximidades da estação Brás interrompeu a Linha 11-Coral na noite de domingo (29), em São Paulo. Passageiros deixaram um trem e andaram sobre os trilhos. A CPTM informou que o caso envolveu um cabo da Linha 10-Turquesa e que não houve feridos. A TriviaTrens, que opera a 11-Coral, registrou paralisação entre Brás e Tatuapé das 19h35 às 20h57.',
+ fundo:[
+  ['p','Um curto-circuito perto da estação Brás, na região central de São Paulo, interrompeu a circulação da Linha 11-Coral na noite de domingo (29). Imagens publicadas em redes sociais mostram o clarão da explosão, e passageiros precisaram desembarcar e seguir a pé pelos trilhos.'],
+  ['p','O incidente ocorreu por volta das 19h38, segundo o portal Metrópoles, e o curto-circuito se deu junto a uma oficina da Companhia Paulista de Trens Metropolitanos (CPTM), a empresa estadual de trens. Uma pessoa também acionou o botão de emergência de uma composição, o que parou a viagem. A CPTM informou que a ocorrência envolveu um cabo da Linha 10-Turquesa e que não há registro de feridos, de acordo com a Folha de S.Paulo.'],
+  ['p','A Linha 11-Coral liga o centro de São Paulo à zona leste e a municípios da região metropolitana, até a estação Estudantes. Durante o problema, o site da TriviaTrens, concessionária responsável pela 11-Coral, indicava paralisação entre Corinthians-Itaquera e Palmeiras-Barra Funda. O Expresso Aeroporto, serviço que leva ao terminal de Guarulhos, também foi afetado.'],
+  ['p','Segundo a empresa, a operação ficou parada das 19h35 às 20h57 entre as estações Brás e Tatuapé. Por volta das 21h29, o site da concessionária já informava circulação normalizada.'],
+  ['h','Semana de transição na operação'],
+  ['p','A falha chega em um momento sensível para a linha. A TriviaTrens voltou a operar sozinha, sem a supervisão direta da CPTM, na quinta-feira (26). Dois dias depois, na madrugada de sábado (28), um trem vazio descarrilou em área de pátio entre Luz e Palmeiras-Barra Funda. Ninguém se feriu, a empresa atribuiu o caso a uma falha em equipamento da via e a circulação foi normalizada antes das 6h.'],
+  ['p','São episódios de natureza diferente: o descarrilamento envolveu a via da 11-Coral, enquanto o curto de domingo, pela versão da CPTM, partiu de um cabo de outra linha. Para o passageiro, porém, o efeito se acumula em poucos dias, com interrupções em um eixo usado diariamente por moradores da zona leste e de municípios vizinhos para chegar ao centro. A normalização no mesmo dia evitou que o problema avançasse sobre o pico da manhã desta segunda-feira.'],
+  ['p','O que vem agora: com a circulação restabelecida, falta a apuração das causas do curto e da responsabilidade pelo cabo que provocou a parada.']],
+ fontes:[['Metrópoles (explosão no Brás)','https://www.metropoles.com/sao-paulo/explosao-proxima-a-estacao-bras-faz-passageiros-andarem-sobre-os-trilhos'],['Folha de S.Paulo (CPTM)','https://www1.folha.uol.com.br/cotidiano/2026/11/curto-circuito-afeta-linha-11-coral-no-bras-em-sp-videos-mostram-fuga-de-passageiros.shtml']],
+ upd:'Curto-circuito na noite de domingo interrompeu a Linha 11-Coral por mais de uma hora.'
+});

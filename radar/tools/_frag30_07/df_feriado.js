@@ -1,0 +1,18 @@
+// ED: regioes
+_UO('df_dia_evangelico_28b', {ed:'regioes', reg:'co', k:'Centro-Oeste', hora:'30/11',
+ t:'DF para nesta segunda no Dia do Evangélico, com postos fechados, urgências abertas e ônibus de graça',
+ sub:'Feriado distrital fecha postos de saúde, Na Hora e agências do BRB, mas não alcança a administração federal; segmento reúne 29,2% dos moradores.',
+ dado:{n:'29,2%', l:'moradores do DF com 10 anos ou mais que se declaram evangélicos, segundo o Censo 2022'},
+ resumo:'O Distrito Federal tem feriado nesta segunda (30), Dia do Evangélico. Unidades básicas de saúde, salas de vacinação, postos do Na Hora, atendimento presencial do Detran e agências do BRB fecham. Hospitais de emergência, UPAs e Samu funcionam 24 horas, e ônibus e metrô circulam sem tarifa. O expediente federal é normal. A data é feriado na capital desde 1995, e 29,2% dos moradores se declaram evangélicos.',
+ fundo:[
+  ['p','O Distrito Federal funciona em ritmo de feriado nesta segunda-feira (30), Dia do Evangélico. Parte dos serviços públicos locais fecha ou opera em plantão, mas os ministérios e demais órgãos da União mantêm o expediente, porque a folga vale apenas para a esfera distrital e não alcança servidores federais.'],
+  ['p','Na saúde, não abrem as unidades básicas, ambulatórios, policlínicas e salas de vacinação, que voltam na terça-feira (1º). Seguem 24 horas o Samu, pelo telefone 192, as emergências dos hospitais, as Unidades de Pronto Atendimento (UPAs) e os Centros de Atenção Psicossocial do tipo III. Para urgências odontológicas há plantão no Hospital Regional da Asa Norte, informa o Jornal de Brasília.'],
+  ['p','Também ficam fechados os postos do Na Hora, os guichês presenciais do Departamento de Trânsito, as agências do Banco de Brasília (BRB), o atendimento presencial da Caesb, companhia de água e esgoto, e unidades de assistência social como os Cras. Os canais digitais continuam no ar.'],
+  ['p','Ônibus e metrô circulam sem cobrança pelo programa Vai de Graça. Como há divergência sobre o horário dos trens, das 5h30 às 23h30 segundo o Brasil de Fato ou das 7h às 19h segundo o Jornal de Brasília, vale conferir antes de sair. A coleta de lixo segue normal, e 17 restaurantes comunitários abrem. Municípios goianos do Entorno, como Valparaíso e Águas Lindas, não têm o feriado.'],
+  ['h','O peso de um segmento'],
+  ['p','A data virou feriado na capital em 1995. Hoje, 29,2% dos moradores do DF com 10 anos ou mais se declaram evangélicos, cerca de 720 mil pessoas, segundo o Censo 2022 do IBGE citado pelo Jornal de Brasília. O crescimento aparece nas regiões administrativas, em cultos, shows de música gospel e ações sociais nas comunidades, e também no peso cultural e político do grupo.'],
+  ['p','Para quem tem compromisso marcado, a recomendação prática é separar o que é distrital do que é federal: uma perícia ou um atendimento em órgão da União segue de pé, enquanto uma vacina no posto do bairro fica para terça.'],
+  ['p','O que vem agora: os serviços distritais voltam ao funcionamento normal na terça-feira, 1º de dezembro.']],
+ fontes:[['Jornal de Brasília (o segmento)','https://jornaldebrasilia.com.br/brasilia/dia-do-evangelico-reflete-avanco-e-atuacao-social-na-capital/'],['Jornal de Brasília (o que abre e fecha)','https://jornaldebrasilia.com.br/brasilia/dia-do-evangelico-veja-o-que-abre-e-fecha-no-df-na-proxima-segunda-feira/'],['Brasil de Fato (serviços)','https://www.brasildefato.com.br/2026/11/27/dia-do-evangelico-confira-o-que-abre-e-fecha-no-df-nesta-segunda-feira-30/']],
+ upd:'O feriado vale nesta segunda: veja o que fecha e o que segue aberto no DF.'
+});

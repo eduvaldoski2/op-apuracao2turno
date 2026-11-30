@@ -1,0 +1,25 @@
+// ED: mundo
+_UO('equador_eleicoes_locais_29', {ed:'mundo', k:'Mundo · Equador · Eleições', hora:'30/11',
+ t:'Correísmo caminha para manter Quito, e partido de Noboa disputa Guayaquil voto a voto no Equador',
+ sub:'Prefeito Pabel Muñoz abre vantagem larga na capital; na maior cidade do país, menos de um ponto separa Cynthia Viteri de Fiorella Ycaza.',
+ dado:{n:'0,25 ponto',l:'diferença entre Viteri (36,29%) e Ycaza (36,04%) em Guayaquil com 85,64% das atas apuradas'},
+ resumo:'A apuração das eleições locais de domingo (29) no Equador aponta o prefeito de Quito, Pabel Muñoz, aliado do ex-presidente Rafael Correa, bem à frente na capital. Em Guayaquil, Cynthia Viteri, do partido do presidente Daniel Noboa, tinha 36,29% contra 36,04% de Fiorella Ycaza, com 85,64% das atas. O comparecimento passou de 80%, segundo a autoridade eleitoral.',
+ fundo:[
+  ['p','O Equador amanheceu nesta segunda-feira (30) com dois sinais opostos das urnas. Em Quito, a capital, o prefeito Pabel Muñoz, aliado do correísmo, abriu vantagem larga para se reeleger. Em Guayaquil, a maior cidade do país, a candidata do partido do presidente Daniel Noboa, Cynthia Viteri, aparecia à frente de Fiorella Ycaza por uma margem mínima, com a apuração ainda em andamento.'],
+  ['p','No último balanço registrado pelo jornal Extra antes da meia-noite local, com 85,64% das atas apuradas, Viteri, que já governou Guayaquil de 2019 a 2023, tinha 36,29%, contra 36,04% de Ycaza. Menos de 3 mil votos separavam as duas. Ycaza é casada com o atual prefeito, Aquiles Alvarez, preso desde janeiro. A vantagem encolheu ao longo da noite: com 35% das atas, era de 37,08% a 35,38%.'],
+  ['p','Em Quito, com 46,54% das atas processadas, Muñoz somava 39,35%, ante 22,08% de Harold Burbano, nome do governo, numa diferença de mais de 113 mil votos. Em Cuenca, terceira maior cidade, Juan Cristóbal Lloret, também ligado ao campo correísta, liderava com cerca de 40% perto das 22h locais, quase o dobro do segundo colocado, segundo o portal Confirmado.'],
+  ['h','O mapa para Noboa'],
+  ['p','Noboa, de direita, não estava na cédula, mas a eleição de meio de mandato testava a força da Ação Democrática Nacional (ADN), sua legenda, um ano depois de o eleitorado rejeitar as quatro propostas do presidente num referendo. Os dados parciais mostram a ADN competitiva fora da capital: Andrés Guschmer liderava o governo da província de Guayas, onde fica Guayaquil, e Marcos Zambrano estava à frente em Manabí, com 43,14% contra 40,19% de Agustín Casanova.'],
+  ['p','Na província de Pichincha, que inclui Quito, o candidato apoiado pelo correísmo, Alexandro Tonello, tinha 34,97%, contra 31,58% de Giovanna Ubidia, da ADN, com cerca de 42% das atas. São disputas estreitas, que podem mudar com o avanço da contagem.'],
+  ['p','O resultado do correísmo chama atenção porque a Revolução Cidadã, movimento de esquerda do ex-presidente Rafael Correa, está suspensa e teve de abrigar seus candidatos em listas de outras siglas. A presidente da legenda, Luisa González, está presa desde outubro sob acusação de lavagem de dinheiro e ficou fora da disputa. O movimento fala em perseguição, e o governo associa o partido ao crime organizado.'],
+  ['h','Apagões, chuva e queixas'],
+  ['p','O presidente do Conselho Nacional Eleitoral (CNE), José Cabrera, disse que o comparecimento passou de 80%, em linha com o histórico do país. O órgão abriu mão da contagem rápida por entender que amostras incompletas poderiam gerar informação imprecisa, o que deixa a definição das corridas apertadas para a apuração oficial.'],
+  ['p','A noite teve incidentes. Ycaza e outro candidato em Guayaquil, Andrés Roche, relataram cortes de energia nos hotéis onde acompanhavam a contagem; Cabrera respondeu que o centro de processamento de Guayas tem gerador e que as quedas não interromperiam o trabalho. Chuvas fortes obrigaram a transferir 34 locais de votação, e em Esmeraldas um candidato denunciou irregularidades, como a expulsão de delegados, e pediu observação internacional.'],
+  ['p','O que vem agora: o CNE segue a apuração, que decidirá Guayaquil e as disputas provinciais apertadas. Os eleitos tomam posse em maio de 2027.']],
+ fontes:[
+  ['Extra, do Equador (apuração em Guayaquil)','https://www.extra.ec/noticia/politica/resultados-alcaldia-guayaquil-2026-vivo-conteo-votos-ganando-hoy-169339.html'],
+  ['Vistazo (comparecimento e incidentes)','https://www.vistazo.com/politica/2026-11-29-en-vivo-resultados-elecciones-seccionales-ecuador-alcades-prefectos-cpccs-oficiales-conteo-votos-cne-IH11343128'],
+  ['Confirmado (correísmo e ADN)','https://confirmado.net/resultados-preliminares-elecciones-ecuador-2026-correismo-adn/'],
+  ['Primicias (Guayaquil e a prisão de Alvarez)','https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-guayaquil-alcalde-alcaldia-29noviembre-candidatos-138179/']],
+ upd:'Apuração da noite põe o prefeito de Quito bem à frente e deixa Guayaquil indefinida entre a governista Viteri e Ycaza.'
+});
