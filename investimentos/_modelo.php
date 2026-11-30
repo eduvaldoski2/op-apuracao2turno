@@ -394,9 +394,11 @@ function pi_testar(float $capital = 8000.0): ?array {
     foreach ($grupo as &$c) {
       $c['validacao'] = pi_simula($roda($c['entrada'], $c['alvo'], $c['perda'], $c['prazo'], $corte, '9999'), $valida, $cdi, $capital);
       $v = $c['validacao']; $t = $c['treino'];
-      $c['aprovada'] = $v['n'] >= 30 && $v['media'] > 0 && $v['anual'] > $v['cdb'] + 2 && $t['anual'] > $t['cdb'] && $v['queda'] < 35;
-      $c['acaso'] = $c['aprovada'] ? pi_contra_acaso($sinais[$c['entrada']] ?? [], $dados, $eleg, $c['alvo'], $c['perda'], $c['prazo'], $corte, '9999') : null;
-      if ($c['aprovada'] && $c['acaso'] > PI_P_MAX) $c['aprovada'] = false;
+      // passar no teste só torna a regra candidata; aprovação é um ato separado, feito por uma pessoa (tabela aprovacoes)
+      $c['candidata'] = $v['n'] >= 30 && $v['media'] > 0 && $v['anual'] > $v['cdb'] + 2 && $t['anual'] > $t['cdb'] && $v['queda'] < 35;
+      $c['acaso'] = $c['candidata'] ? pi_contra_acaso($sinais[$c['entrada']] ?? [], $dados, $eleg, $c['alvo'], $c['perda'], $c['prazo'], $corte, '9999') : null;
+      if ($c['candidata'] && $c['acaso'] > PI_P_MAX) $c['candidata'] = false;
+      $c['aprovada'] = pi_regra_aprovada($c);
       $c += pi_ficha($sinais[$c['entrada']] ?? [], $dados, $c, $corte);
     }
     unset($c);
@@ -411,7 +413,24 @@ function pi_testar(float $capital = 8000.0): ?array {
   file_put_contents(PI_DADOS . '/modelo.json', json_encode($res, JSON_UNESCAPED_UNICODE), LOCK_EX);
   return $res;
 }
-function pi_modelo(): ?array { $a = PI_DADOS . '/modelo.json'; return is_file($a) ? json_decode((string)file_get_contents($a), true) : null; }
+// identifica a regra exatamente: mudou qualquer parâmetro, a aprovação não vale mais
+// (no sinal, "alvo" e "perda" são preços e as porcentagens vêm em alvo_pct e perda_pct)
+function pi_regra_chave(array $r): string { return hash('sha256', json_encode([(string)($r['entrada'] ?? ''), round((float)($r['alvo_pct'] ?? $r['alvo'] ?? 0), 4), round((float)($r['perda_pct'] ?? $r['perda'] ?? 0), 4), (int)($r['prazo'] ?? 0)])); }
+function pi_aprovacoes_ativas(): array {
+  static $mem = null, $quando = null; $q = [pi_hoje(), (int)pi_sql('SELECT COUNT(*) + COALESCE(SUM(revogada IS NOT NULL),0) FROM aprovacoes')->fetchColumn()];
+  if ($mem === null || $quando !== $q) { $quando = $q; $mem = array_flip(pi_sql('SELECT chave FROM aprovacoes WHERE revogada IS NULL AND (validade IS NULL OR validade >= ?)', [pi_hoje()])->fetchAll(PDO::FETCH_COLUMN)); }
+  return $mem;
+}
+function pi_regra_aprovada(array $r): bool { return isset(pi_aprovacoes_ativas()[pi_regra_chave($r)]); }
+// o que está gravado em arquivo nunca decide sozinho: "aprovada" é recalculado a cada leitura
+function pi_modelo(): ?array {
+  $a = PI_DADOS . '/modelo.json'; $m = is_file($a) ? json_decode((string)file_get_contents($a), true) : null; if (!is_array($m)) return null;
+  foreach (['regras', 'curtas'] as $g) foreach ($m[$g] ?? [] as $i => $r) {
+    $m[$g][$i]['candidata'] = (bool)($r['candidata'] ?? $r['aprovada'] ?? false);
+    $m[$g][$i]['aprovada'] = pi_regra_aprovada($r);
+  }
+  return $m;
+}
 
 // ---------- contexto: fatores externos, dividendos e notícias ----------
 function pi_variacao(string $s, int $n): ?float { $h = pi_hist($s); if (!$h || count($h['c']) <= $n) return null; $c = $h['c']; $u = count($c) - 1; return ($c[$u] / $c[$u - $n] - 1) * 100; }
@@ -520,7 +539,11 @@ function pi_atualiza_noticias(array $tickers): void {
   foreach (PI_NOMES_FATOR as $s => $n) if (($v = pi_variacao($s, 5)) !== null) $res['fatores'][$n] = [$v, pi_variacao($s, 1)];
   file_put_contents(PI_DADOS . '/noticias.json', json_encode($res, JSON_UNESCAPED_UNICODE), LOCK_EX);
 }
-function pi_json(string $nome): ?array { $a = PI_DADOS . "/$nome.json"; return is_file($a) ? json_decode((string)file_get_contents($a), true) : null; }
+function pi_json(string $nome): ?array {
+  $a = PI_DADOS . "/$nome.json"; $j = is_file($a) ? json_decode((string)file_get_contents($a), true) : null;
+  if ($nome === 'sinais' && is_array($j)) foreach ($j['itens'] ?? [] as $i => $s) $j['itens'][$i]['aprovada'] = pi_regra_aprovada($s);
+  return $j;
+}
 function pi_simbolos(): array { return array_merge(array_keys(pi_universo()), array_keys(PI_NOMES_FATOR)); }
 
 // ---------- registro das recomendações e carteira simulada ----------
@@ -577,7 +600,7 @@ function pi_desempenho(float $capital): array {
     }
   }
   $a = $grupo($apr);
-  $liberado = $sim && $a['encerradas'] >= PI_MIN_OPS && $dias >= PI_MIN_DIAS && $a['media'] > 0 && $sim['total'] > $sim['cdb_total'];
+  $liberado = pi_aprovacoes_ativas() && $sim && $a['encerradas'] >= PI_MIN_OPS && $dias >= PI_MIN_DIAS && $a['media'] > 0 && $sim['total'] > $sim['cdb_total'];
   return ['aprovadas' => $a, 'reprovadas' => $grupo($rep), 'faixas' => $faixas, 'sim' => $sim, 'dias' => $dias, 'ibov' => $ibovTotal, 'inicio' => $recs[0]['data'] ?? null, 'liberado' => $liberado, 'recs' => array_reverse(array_slice($recs, -40))];
 }
 

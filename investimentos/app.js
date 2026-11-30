@@ -226,7 +226,7 @@
       let motivo = '';
       const i = it.tipo === 'ordem' ? restantes.indexOf(chaveOrdem(it)) : -1;
       if (i >= 0) { restantes.splice(i, 1); motivo = 'já está no painel'; }
-      else if (it.tipo === 'ordem' && feitas.includes(chaveOrdem(it))) motivo = 'o painel já confirmou esta como executada';
+      else if (it.tipo === 'ordem' && feitas.includes(chaveOrdem(it))) motivo = 'o painel já lançou esta como executada: confira na Carteira';
       else if (it.tipo === 'posicao' && jaPos[it.ticker] === it.qtd) motivo = 'já está no painel';
       else if (anteriores.has(it.tipo + '|' + chaveOrdem(it))) motivo = 'também aparece em outra imagem';
       if (motivo) { it.marcar = false; if (!it.nota.includes(motivo)) it.nota.push(motivo); }

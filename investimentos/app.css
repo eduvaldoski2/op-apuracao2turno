@@ -612,3 +612,12 @@ tr:last-child td{border-bottom:0}
 .papel-lista{font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
 .papel-regra{border-top:1px solid var(--line);padding:12px 0;margin:0}
 @media (max-width:359px){.seg a{font-size:12px;padding-left:2px;padding-right:2px}}
+
+/* ordens a confirmar e lançamentos estornados */
+.bloco{display:block}
+li.confirma{display:block;padding:12px 0}
+li.confirma .ajuste{margin:8px 0}
+li.confirma .botoes{justify-content:flex-start}
+tr.estornado td,li.estornado>.ativo{opacity:.55}
+tr.estornado td:nth-child(4),tr.estornado td:nth-child(5),tr.estornado td:nth-child(6),li.estornado b{text-decoration:line-through}
+li.confirma .ativo small,li.ordem .nm small{white-space:normal}

@@ -155,6 +155,11 @@ function alocacao(array $fatias): string {
   return $h . '</ul>';
 }
 
+// validade de uma ordem, como o dono a informou
+function validade_texto(array $o): string {
+  return match ($o['validade_tipo'] ?? '') { 'data' => 'vale até ' . date('d/m', strtotime($o['validade'])), 'cancelar' => 'vale até cancelar', default => 'validade não informada' };
+}
+function selo_ordem(array $o): string { return ($o['estado'] ?? '') === 'provavel' ? '<span class="selo atencao">provável: confirme</span>' : (($o['validade_tipo'] ?? '') === 'desconhecida' ? '<span class="selo atencao">sem validade</span>' : ''); }
 // distância até uma ordem executar, em % do preço de agora (0 = no preço ou já passou)
 function falta_ordem(array $o, ?float $preco): ?float {
   if (!$preco) return null;

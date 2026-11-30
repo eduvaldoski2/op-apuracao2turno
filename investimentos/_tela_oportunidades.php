@@ -12,10 +12,10 @@ if (!$mod): ?><section class="cartao"><p class="vazio folga">O primeiro cálculo
   <p class="rotulo">Oportunidades para <?= $emPregao ? 'o pregão de hoje' : 'o próximo pregão' ?></p>
   <p class="valor"><?= count($boas) ?></p>
   <p class="variacao">Calculadas com os fechamentos até <?= !empty($sin['data']) ? date('d/m', strtotime($sin['data'])) : '—' ?>. A compra vale a partir da abertura.</p>
-  <?php if ($desligado): ?><p class="fraco">O cálculo é feito quando você abre o painel. Para receber o aviso antes da abertura, falta ligar a tarefa automática.</p><?php endif; ?>
+  <?php if ($desligado): ?><p class="fraco">O cálculo é feito quando você abre o painel. Para receber o aviso antes da abertura, a tarefa automática precisa estar rodando.</p><?php endif; ?>
 </section>
 <?php if (!$des['liberado']): ?><p class="aviso"><b>Em teste: não use dinheiro real.</b> As indicações estão numa carteira simulada (<?= (int)$des['aprovadas']['encerradas'] ?> de <?= PI_MIN_OPS ?> operações concluídas, <?= (int)$des['dias'] ?> de <?= PI_MIN_DIAS ?> pregões).</p><?php endif; ?>
-<?php if (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><section class="cartao"><p class="vazio folga"><b>Nenhuma regra passou no teste.</b> Nos dados históricos, nenhuma superou o CDB com folga depois de custos e imposto. O painel não recomenda compras.</p></section>
+<?php if (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><section class="cartao"><p class="vazio folga"><b>Nenhuma regra está aprovada.</b> O painel não recomenda compras. Uma regra só passa a recomendar depois de superar os testes e de você aprová-la.</p></section>
 <?php elseif (!$boas): ?><section class="cartao"><p class="vazio folga">Nenhuma oportunidade pelas regras aprovadas nos últimos pregões. Esperar também é uma decisão.</p></section><?php endif;
 $cartaoSinal = function (array $s, bool $boa, array $series, int $n) use ($caixa, $reservado, $pat, $ano): void { $qtd = (int)floor(max(0, min($caixa - $reservado, $pat / PI_VAGAS)) / $s['preco']); ?>
 <section class="cartao">
@@ -39,7 +39,7 @@ $cartaoSinal = function (array $s, bool $boa, array $series, int $n) use ($caixa
 $n = 0; if ($boas): if ($caixa - $reservado <= 0): ?><p class="aviso"><b>Sem saldo livre.</b> As ordens em aberto já usam todo o dinheiro registrado. Para comprar uma indicação, é preciso aportar ou cancelar alguma ordem.</p><?php endif; ?>
 <div class="duas"><?php foreach (array_slice($boas, 0, PI_VAGAS) as $s) $cartaoSinal($s, true, $periodos($s['ticker']), $n++); ?></div>
 <?php if (count($boas) > PI_VAGAS): ?><details class="ajuste" id="mais-sinais"><summary>Ver mais <?= count($boas) - PI_VAGAS ?></summary><div class="duas"><?php foreach (array_slice($boas, PI_VAGAS) as $s) $cartaoSinal($s, true, $periodos($s['ticker']), $n++); ?></div></details><?php endif; endif;
-if ($ruins): ?><details class="ajuste" id="reprovadas"<?= $boas ? '' : ' open' ?>><summary>Só para observar (<?= count($ruins) ?>): sinais de regras que não passaram no teste</summary><div class="duas"><?php foreach ($ruins as $s) $cartaoSinal($s, false, $periodos($s['ticker']), $n++); ?></div></details><?php endif;
+if ($ruins): ?><details class="ajuste" id="reprovadas"<?= $boas ? '' : ' open' ?>><summary>Só para observar (<?= count($ruins) ?>): sinais de regras sem aprovação</summary><div class="duas"><?php foreach ($ruins as $s) $cartaoSinal($s, false, $periodos($s['ticker']), $n++); ?></div></details><?php endif;
 if (!empty($sin['quedas'])): ?>
 <section class="cartao quedas"><div class="titulo"><h2>O que mais caiu em 5 pregões</h2><span class="fraco">Ibovespa <?= pi_pct($sin['ibov5']) ?></span></div>
 <p class="fraco">Só o que aconteceu, até <?= date('d/m', strtotime($sin['data'])) ?>. Queda sozinha não é motivo de compra.</p>
