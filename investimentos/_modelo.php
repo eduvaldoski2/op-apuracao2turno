@@ -17,6 +17,7 @@ const PI_P_MAX = 0.01;         // a regra precisa bater 99% delas (rigor extra p
 
 // ticker => [nome para busca de notícias, setor]
 function pi_universo(): array {
+  if (isset($GLOBALS['PI_UNIVERSO_TESTE'])) return $GLOBALS['PI_UNIVERSO_TESTE'];   // só em testes: ações inventadas
   $g = [
     'Petróleo e gás' => 'PETR3:Petrobras PETR4:Petrobras PRIO3:PRIO BRAV3:Brava_Energia RECV3:PetroReconcavo',
     'Combustíveis' => 'UGPA3:Ultrapar VBBR3:Vibra CSAN3:Cosan RAIZ4:Raízen',

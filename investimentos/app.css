@@ -621,3 +621,9 @@ li.confirma .botoes{justify-content:flex-start}
 tr.estornado td,li.estornado>.ativo{opacity:.55}
 tr.estornado td:nth-child(4),tr.estornado td:nth-child(5),tr.estornado td:nth-child(6),li.estornado b{text-decoration:line-through}
 li.confirma .ativo small,li.ordem .nm small{white-space:normal}
+
+/* Automação: respiro entre os blocos do cartão */
+.tela-automacao .cartao h2{margin-bottom:6px}
+.tela-automacao .cartao.folga>p,.tela-automacao .cartao.folga>dl,.tela-automacao .cartao.folga>form,.tela-automacao .cartao.folga>.botoes{margin-top:12px}
+.tela-automacao .cartao.folga>.botoes{display:flex;flex-wrap:wrap;gap:8px}
+.tela-automacao .cartao.folga>form>button.mini.cheio{min-height:44px}

@@ -51,6 +51,15 @@ if ($util && $h >= 10 && $h <= 18) {
   }
 }
 
+// 1b) Operação simulada (carteiras B e C), só se o dono preparou. Uma falha aqui não derruba o resto.
+if ($util && $h >= 10 && $h <= 18 && is_file(PI_DADOS . '/paper.sqlite')) {
+  try {
+    require_once dirname(__DIR__) . '/_piloto.php';
+    $novas = pi_piloto(pi_piloto_mercado()); $feito[] = 'simulação conferida';
+    if ($novas) pi_enviar('Simulação', implode("\n", $novas));
+  } catch (Throwable $e) { error_log('painel: simulação: ' . $e->getMessage()); $certo = false; $feito[] = 'a simulação parou com erro'; pi_falha('simulacao', 'A simulação automática parou com erro. Nada real foi afetado.'); }
+}
+
 // 2) Fora do pregão: calcula as oportunidades do último fechamento. Resumo depois das 18h30 e outro antes da abertura (8h30 às 9h59).
 $primeira = !pi_modelo();
 $noite = $util && $min >= 18 * 60 + 30 && pi_get('diario') !== $hoje;

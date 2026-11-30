@@ -285,7 +285,7 @@ function pi_baixa(array $tickers, string $range, string $interval): array {
     $barras = []; $q = $r['indicators']['quote'][0] ?? [];
     foreach (($r['timestamp'] ?? []) as $i => $ts) {
       $b = [$q['open'][$i] ?? null, $q['high'][$i] ?? null, $q['low'][$i] ?? null, $q['close'][$i] ?? null];
-      if (count(array_filter($b, fn($v) => is_numeric($v) && $v > 0)) === 4) $barras[] = [(int)$ts, (float)$b[0], (float)$b[1], (float)$b[2], (float)$b[3]];
+      if (count(array_filter($b, fn($v) => is_numeric($v) && $v > 0)) === 4) $barras[] = [(int)$ts, (float)$b[0], (float)$b[1], (float)$b[2], (float)$b[3], isset($q['volume'][$i]) ? (int)$q['volume'][$i] : null];   // hora, abertura, máxima, mínima, fechamento, volume
     }
     $preco = $meta['regularMarketPrice'] ?? null; if (!is_numeric($preco) || $preco <= 0) continue;
     $prev = $meta['previousClose'] ?? ($range === '1d' ? ($meta['chartPreviousClose'] ?? null) : null);

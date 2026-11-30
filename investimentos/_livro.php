@@ -3,6 +3,7 @@
 // O livro só cresce: erro se corrige com estorno. Cada evento fecha (débitos = créditos).
 // Contas: caixa, acoes (com quantidade), taxas, proventos e, de fora para dentro, aporte, ajuste, abertura, externo.
 declare(strict_types=1);
+require_once __DIR__ . '/_calendario.php';
 
 const PI_CARTEIRAS = ['A' => 'Consultiva', 'B' => 'Automática controlada', 'C' => 'Automática adaptativa', 'S' => 'Sombra (virtual)'];
 const PI_REAIS = ['A', 'B', 'C'];                    // S é virtual: nunca entra em soma de dinheiro
@@ -108,9 +109,9 @@ function pi_transfere(string $para, int $centavos, string $ator): ?string {
   });
 }
 
-// dias úteis para trás (sem considerar feriados)
+// pregões para trás (fora do calendário conferido, conta os dias de semana)
 function pi_dias_uteis_atras(int $n): string {
-  $d = pi_agora(); for ($i = 0; $i < $n;) { $d -= 86400; if ((int)date('N', $d) <= 5) $i++; } return date('Y-m-d', $d);
+  $d = pi_agora(); for ($i = 0; $i < $n;) { $d -= 86400; if (pi_pregao(date('Y-m-d', $d)) ?? (int)date('N', $d) <= 5) $i++; } return date('Y-m-d', $d);
 }
 // quanto do saldo ainda vai entrar ou sair pela liquidação em dois pregões (D+2)
 function pi_a_liquidar(string $carteira = 'A'): int {

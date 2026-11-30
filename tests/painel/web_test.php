@@ -39,7 +39,7 @@ caso('T02: abrir todas as páginas não muda ordens, saldo, histórico nem envia
 foreach ($cab as $l) if (preg_match('/^Set-Cookie: (PAINELB3SID=[^;]+)/i', $l, $m)) $sessao = $m[1];
 ok($sessao !== '', 'sessão criada');
 $antes = $foto();
-$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas'];
+$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas', '?aba=automacao'];
 foreach ($urls as $u) {
   [$cod, $html] = pede("/investimentos/$u", ['cookies' => ['teste_login=dono', $sessao]]);
   igual($cod, 200, "página $u");
@@ -103,4 +103,30 @@ $n1 = (int)$db()->query("SELECT COUNT(*) FROM envios WHERE titulo='Falha no pain
 shell_exec('php -r ' . escapeshellarg($vig2) . ' 2>&1'); shell_exec('php -r ' . escapeshellarg($vig2) . ' 2>&1');
 $st = json_decode((string)file_get_contents("$dados/vigia_status.json"), true); igual($st['ok'], false, 'batimento marca falha');
 igual((int)$db()->query("SELECT COUNT(*) FROM envios WHERE titulo='Falha no painel'")->fetchColumn(), $n1 + 1, 'um aviso só');
+caso('Automação: abrir não cria nada; preparar, ligar, pausar e desligar só pelo formulário com o código');
+ok(!is_file("$dados/paper.sqlite"), 'nenhuma visita criou o banco da simulação');
+[$cod] = pede('/investimentos/', ['cookies' => ['teste_login=dono', $sessao], 'post' => ['acao' => 'sim_preparar']]); igual($cod, 403, 'sem o código');
+ok(!is_file("$dados/paper.sqlite"), 'continua sem banco');
+$posta(['acao' => 'sim_preparar', 'volta' => 'automacao']);
+$sim = fn(string $sql) => pi_abre_arquivo("$dados/paper.sqlite")->query($sql)->fetchColumn();
+ok(is_file("$dados/paper.sqlite"), 'preparada');
+igual($sim("SELECT state FROM kill_switch WHERE scope='global'"), 'OFF', 'preparada fica desligada');
+$caixaReal = $caixa();
+$posta(['acao' => 'sim_ligar', 'carteira' => 'B']); igual($sim("SELECT state FROM kill_switch WHERE scope='B'"), 'PAPER', 'B ligada em simulação');
+igual($sim("SELECT state FROM kill_switch WHERE scope='C'"), 'OFF', 'C continua desligada');
+$posta(['acao' => 'sim_ligar', 'carteira' => 'A']); igual((int)$sim("SELECT COUNT(*) FROM kill_switch WHERE scope='A'"), 0, 'a carteira A não tem automação');
+$posta(['acao' => 'sim_pausar', 'carteira' => 'B']); igual($sim("SELECT state FROM kill_switch WHERE scope='B'"), 'PAUSED_NEW_RISK', 'pausada');
+$posta(['acao' => 'sim_limites', 'max_valor' => '1000,00', 'max_ordens' => '3', 'max_giro' => '3000,00', 'max_perda' => '2', 'motivo' => '']); igual((int)$sim('SELECT COUNT(*) FROM risk_policies'), 2, 'sem motivo, nada muda');
+$posta(['acao' => 'sim_limites', 'max_valor' => '1000,00', 'max_ordens' => '3', 'max_giro' => '3000,00', 'max_perda' => '2', 'motivo' => 'teste']); igual((int)$sim('SELECT COUNT(*) FROM risk_policies'), 4, 'nova versão para B e C');
+$posta(['acao' => 'sim_desligar', 'carteira' => 'global']); igual($sim("SELECT state FROM kill_switch WHERE scope='global'"), 'OFF', 'desligar tudo');
+$posta(['acao' => 'sim_ligar', 'carteira' => 'B']);
+[$cod, $html] = pede('/investimentos/?aba=automacao', ['cookies' => ['teste_login=dono', $sessao]]);
+ok(str_contains($html, 'Só simulação') && str_contains($html, 'Desligar tudo') && !preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), 'tela sem erro');
+ok(!str_contains($html, (string)trim((string)file_get_contents("$dados/chave_risco_paper"))), 'a chave de assinatura não aparece');
+$c1 = shell_exec(escapeshellarg(PHP_BINARY) . ' -r ' . escapeshellarg('define("PI_DADOS", ' . var_export($dados, true) . '); $GLOBALS["PI_FONTE_TESTE"]=fn($t,$r,$i)=>[]; $GLOBALS["PI_PUSH_TESTE"]=fn()=>201; $GLOBALS["PI_EMAIL_TESTE"]=fn()=>true; date_default_timezone_set("America/Sao_Paulo"); $GLOBALS["PI_AGORA_TESTE"]=strtotime("2026-12-01 11:00"); require ' . var_export("$site/investimentos/_lib.php", true) . '; require_once ' . var_export("$site/investimentos/_piloto.php", true) . '; pi_piloto(pi_piloto_mercado()); echo "rodou";'));
+ok(str_contains((string)$c1, 'rodou'), 'o piloto roda sobre o banco criado pela tela: ' . $c1);
+igual($sim('SELECT reason FROM decisions ORDER BY id LIMIT 1'), 'nenhuma versão aprovada', 'abstém-se e registra');
+igual($sim("SELECT state FROM kill_switch WHERE scope='B'"), 'PAPER', 'sem divergência com a corretora simulada');
+igual($caixa(), $caixaReal, 'a simulação não toca no saldo real');
+
 fim();

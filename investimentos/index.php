@@ -28,7 +28,7 @@ if (isset($_GET['logo'])) {   // imagem guardada no servidor, só para o dono
   header('Content-Security-Policy: default-src \'none\'; style-src \'unsafe-inline\'; sandbox'); header('Cache-Control: private, max-age=604800');
   header('Content-Type: ' . $logo[1]); readfile($logo[0]); exit;
 }
-$abas = ['inicio' => 'Início', 'carteira' => 'Carteira', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Ajustes', 'modelo' => 'Como decide', 'fichas' => 'Notas'];
+$abas = ['inicio' => 'Início', 'carteira' => 'Carteira', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Ajustes', 'modelo' => 'Como decide', 'fichas' => 'Notas', 'automacao' => 'Automação'];
 $aba = isset($abas[$_GET['aba'] ?? '']) ? $_GET['aba'] : 'inicio';
 // página de uma empresa: ?aba=empresa&t=XXXX3
 $emp = ($_GET['aba'] ?? '') === 'empresa' ? pi_ticker($_GET['t'] ?? '') : null; if ($emp) $aba = 'empresa';
@@ -125,6 +125,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     case 'config':
       $m = $p('email'); if ($m !== '' && !filter_var($m, FILTER_VALIDATE_EMAIL)) { $ok = false; $msg = 'E-mail inválido.'; break; }
       pi_set('email', $m); pi_set('email_inicial', '1'); pi_set('mov1', (string)(pi_num($p('mov1')) ?? 0)); pi_set('mov2', (string)(pi_num($p('mov2')) ?? 0)); pi_set('aviso_detalhe', $p('detalhe') === '1' ? '1' : '0'); $msg = 'Avisos salvos.'; break;
+    case 'sim_preparar': case 'sim_ligar': case 'sim_pausar': case 'sim_desligar': case 'sim_destravar': case 'sim_limites':
+      require_once __DIR__ . '/_piloto.php'; $volta = 'automacao';
+      [$ok, $msg] = pi_sim_acao($acao, $p('carteira'), $p); break;
     case 'importar_print':
       $itens = json_decode((string)($_POST['itens'] ?? ''), true);
       [$ok, $msg] = pi_importar_print(is_array($itens) ? $itens : [], $p('mexe') === '1'); $volta = $ok ? 'inicio' : 'registrar'; break;
@@ -204,7 +207,7 @@ foreach ($cot as $q) $horaCot = max($horaCot, (int)$q['hora']);
 $pat = $valorAcoes + $caixa; $reservado = 0.0; foreach ($ordens as $o) if ($o['tipo'] === 'C') $reservado += $o['qtd'] * $o['preco'];
 $livre = $caixa - $reservado; $status = pi_json('vigia_status');
 $agora = time(); $aberto = (int)date('N', $agora) <= 5 && (int)date('Hi', $agora) >= 1000 && (int)date('Hi', $agora) < 1815;
-$ativa = match ($aba) { 'empresa' => 'empresas', 'desempenho', 'modelo', 'fichas' => 'oportunidades', default => $aba };
+$ativa = match ($aba) { 'empresa' => 'empresas', 'desempenho', 'modelo', 'fichas' => 'oportunidades', 'automacao' => 'avisos', default => $aba };
 $desligado = !$status || pi_agora() - strtotime($status['rodou']) > 3600;   // a tarefa roda a cada 15 minutos: uma hora sem sinal é falha
 $falhou = !$desligado && ($status['ok'] ?? true) === false;
 if ($aba === 'fichas' && ($_GET['formato'] ?? '') === 'json') {   // fichas no formato do documento do método
