@@ -28,7 +28,7 @@ igual(pi_sobre_rf(['media' => 1.0, 'prazo' => 10], []), null, 'sem CDI, nada');
 caso('Motivo da abstenção e por que a regra não vale');
 $regra = ['entrada' => 'queda15', 'alvo' => 0.05, 'perda' => 0.04, 'prazo' => 5, 'aprovada' => false, 'candidata' => false, 'validacao' => ['n' => 12, 'media' => -0.2, 'anual' => 1, 'cdb' => 10, 'queda' => 10]];
 ok(str_contains((string)pi_motivo_abstencao(null, null), 'primeiro cálculo'), 'sem modelo');
-ok(str_contains((string)pi_motivo_abstencao(['regras' => [$regra], 'curtas' => []], []), 'Nenhuma das 1 regras'), 'nada passou');
+ok(str_contains((string)pi_motivo_abstencao(['regras' => [$regra], 'curtas' => []], []), 'A única regra testada não passou'), 'nada passou');
 ok(str_contains((string)pi_motivo_abstencao(['regras' => [['candidata' => true] + $regra], 'curtas' => []], []), 'nenhuma foi aprovada'), 'candidata sem aprovação');
 $ap = ['aprovada' => true] + $regra;
 ok(str_contains((string)pi_motivo_abstencao(['regras' => [$ap]], ['data' => '2026-11-01', 'itens' => []]), 'desatualizados'), 'dado velho');

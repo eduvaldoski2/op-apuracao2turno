@@ -81,7 +81,7 @@ function pi_motivo_abstencao(?array $mod, ?array $sin): ?string {
   $aprovadas = array_filter($regras, fn($r) => !empty($r['aprovada']));
   if (!$aprovadas) {
     $cand = count(array_filter($regras, fn($r) => !empty($r['candidata'])));
-    return $cand ? "Há $cand regra(s) que passaram no teste, mas nenhuma foi aprovada por você." : 'Nenhuma das ' . count($regras) . ' regras testadas passou no teste. Ficar na renda fixa é a indicação.';
+    return $cand ? "Há $cand regra(s) que passaram no teste, mas nenhuma foi aprovada por você." : (count($regras) === 1 ? 'A única regra testada não passou no teste.' : 'Nenhuma das ' . count($regras) . ' regras testadas passou no teste.') . ' Ficar na renda fixa é a indicação.';
   }
   if (($sin['data'] ?? '') !== pi_ultimo_fechamento(pi_agora())) return 'Os sinais estão desatualizados' . (!empty($sin['data']) ? ' (são de ' . date('d/m', strtotime($sin['data'])) . ')' : '') . '. Com dado velho, o painel não indica nada.';
   if (!array_filter($sin['itens'] ?? [], fn($s) => !empty($s['aprovada']))) return 'As regras aprovadas não deram sinal nos últimos pregões.';

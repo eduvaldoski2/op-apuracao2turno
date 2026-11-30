@@ -68,9 +68,9 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
   <?php endif; ?>
   </section>
 
-  <section class="cartao quadro o7" aria-label="Carteiras"><div class="titulo"><h2>Carteiras</h2><a href="./?aba=carteira&amp;v=carteiras">Ver detalhes</a></div>
+  <section class="cartao resumo-carteiras o7" aria-label="Carteiras"><div class="titulo"><h2>Carteiras</h2><a href="./?aba=carteira&amp;v=carteiras">Ver detalhes</a></div>
   <ul class="lista"><?php foreach (pi_quadro_carteiras($horaCot) as $c => $q): ?><li><div class="papel-topo"><h3><?= e($q['nome']) ?></h3><span class="selo <?= $q['tom'] ?>"><?= e($q['modo']) ?></span></div>
-    <p class="fraco"><?= e($q['modelo']) ?>. <?= $c === 'A' ? e(ucfirst($q['dados'])) : 'Piloto ' . e($q['dados']) ?>; <span<?= $q['ruim'] ? ' class="cai"' : '' ?>><?= e($q['conferencia']) ?></span>.</p></li><?php endforeach; ?></ul>
+    <p class="fraco"><?= e(ucfirst($q['modelo'])) ?>. <?= $c === 'A' ? e(ucfirst($q['dados'])) : 'Piloto ' . e($q['dados']) ?>; <span<?= $q['ruim'] ? ' class="cai"' : '' ?>><?= e($q['conferencia']) ?></span>.</p></li><?php endforeach; ?></ul>
   <p class="fraco">B e C usam dinheiro inventado. Preços da fonte gratuita, com cerca de 15 minutos de atraso.</p></section>
 
   <section class="cartao so-cel o6"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado($historia) ?></section>

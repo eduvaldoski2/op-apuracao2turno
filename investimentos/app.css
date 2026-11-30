@@ -316,6 +316,8 @@ dl.indicadores p{grid-column:1/-1;color:var(--mute);font-size:12.5px;line-height
 dl.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:10px 0;font-size:14px}
 dl.ficha dt{color:var(--mute)}
 dl.ficha dd{text-align:right;overflow-wrap:anywhere}
+dl.ficha.texto{grid-template-columns:minmax(0,1fr);row-gap:2px}
+dl.ficha.texto dd{text-align:left;margin-bottom:8px}
 table{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px}
 th,td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line)}
 th:first-child,td:first-child{text-align:left;padding-left:0}
@@ -644,12 +646,12 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 @media (min-width:1024px) and (max-width:1359px){.alvo-mini{display:block;font-size:11.5px;color:var(--up)}}
 
 /* quadro das carteiras no Início e ganho sobre a renda fixa */
-.quadro .lista>li{padding:10px 0}
-.quadro .lista>li+li{border-top:1px solid var(--line)}
-.quadro .papel-topo h3{margin:0}
-.quadro>p.fraco{padding:8px 0 12px}
+.resumo-carteiras .lista>li{padding:10px 0}
+.resumo-carteiras .lista>li+li{border-top:1px solid var(--line)}
+.resumo-carteiras .papel-topo h3{margin:0}
+.resumo-carteiras>p.fraco{padding:8px 0 12px}
 .sobre-rf{margin:6px 0}
-@media (min-width:1024px){.inicio>.cartao.quadro{grid-column:1/-1}}
+@media (min-width:1024px){.inicio>.cartao.resumo-carteiras{grid-column:1/-1}}
 .chave-fator{font-size:15px;letter-spacing:.04em;overflow-wrap:anywhere;user-select:all}
 #segundo-fator>*+*,#ponto-de-partida>*+*{margin-top:10px}
 /* referência de venda pelo histórico */
