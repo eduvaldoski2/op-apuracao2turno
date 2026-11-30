@@ -31,6 +31,7 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
       <div class="so-pc"><span>Reservado em ordens</span><b><?= pi_brl($reservado) ?></b></div>
     </div>
     <?php $liquidar = pi_a_liquidar() / 100; if ($caixa > 0 || $reservado > 0 || $liquidar): ?><p class="nota dinheiro">Do dinheiro, <b><?= pi_brl(max(0, $caixa - $reservado - max(0, $liquidar))) ?></b> está livre<?= $reservado > 0 ? ', <b>' . pi_brl($reservado) . '</b> está reservado em ordens' : '' ?><?= $liquidar ? ($liquidar > 0 ? ' e <b>' . pi_brl($liquidar) . '</b> de vendas ainda vai cair na conta (2 pregões)' : ' e <b>' . pi_brl(-$liquidar) . '</b> de compras ainda vai ser debitado (2 pregões)') : '' ?>.</p><?php endif; ?>
+    <p class="nota">Este é o dinheiro de verdade (carteira A). <a href="./?aba=carteira&amp;v=carteiras">Ver as carteiras A, B, C e S</a></p>
     <div class="curva so-pc"><?= pi_grafico_carteira($curva, 'carteira-pc') ?></div>
   </section>
 

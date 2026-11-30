@@ -1,6 +1,6 @@
 <?php // Tela Carteira: posições, ordens e histórico. Incluída por index.php (acesso direto negado).
 require __DIR__ . '/_posicoes.php';
-$v = in_array($_GET['v'] ?? '', ['ordens', 'historico', 'rendimento'], true) ? $_GET['v'] : 'posicoes';
+$v = in_array($_GET['v'] ?? '', ['ordens', 'historico', 'rendimento', 'carteiras'], true) ? $_GET['v'] : 'posicoes';
 $autos = pi_a_conferir();
 $provaveis = array_values(array_filter($ordens, fn($o) => $o['estado'] === 'provavel'));
 $semValidade = count(array_filter($ordens, fn($o) => $o['validade_tipo'] === 'desconhecida' && $o['estado'] === 'anotada'));
@@ -9,11 +9,11 @@ $vencidas = pi_ordens_vencidas(); ?>
 <?php // computador: os números da visão numa faixa
 $nums = match ($v) {
   'ordens' => [['Em ordens de compra', pi_brl($reservado), ''], ['Dinheiro disponível', pi_brl($caixa), ''], [$livre < 0 ? 'Falta se todas executarem' : 'Sobra se todas executarem', pi_brl(abs($livre)), $livre < 0 ? 'cai' : ''], ['Ordens em aberto', (string)count($ordens), '']],
-  'rendimento' => [],
+  'rendimento', 'carteiras' => [],
   'historico' => [['Resultado já realizado', var_brl((float)$cart['realizado']), cor((float)$cart['realizado'])], ['Vendido no mês', pi_brl($cart['vendido_mes']), $cart['vendido_mes'] > 20000 ? 'cai' : ''], ['Isenção mensal', 'até R$ 20 mil', ''], ['Lançamentos', (string)(int)pi_sql('SELECT COUNT(*) FROM ops_validas')->fetchColumn(), '']],
   default => [['Em ações', pi_brl($valorAcoes), ''], ['Resultado desde a compra', $custo > 0 ? var_brl($ganho) . ' (' . var_pct($ganho / $custo * 100) . ')' : '—', $custo > 0 ? cor($ganho) : ''], ['Variação no último pregão', $baseHoje > 0 ? var_brl($hojeRs) . ' (' . var_pct($hojeRs / $baseHoje * 100) . ')' : '—', $baseHoje > 0 ? cor($hojeRs) : ''], ['Em dinheiro', pi_brl($caixa), ''], ['Patrimônio', pi_brl($pat), '']],
 }; ?>
-<?php if ($v !== 'rendimento'): ?><section class="heroi so-cel">
+<?php if ($v !== 'rendimento' && $v !== 'carteiras'): ?><section class="heroi so-cel">
 <?php if ($v === 'ordens'): ?>
   <p class="rotulo">Em ordens de compra</p>
   <p class="valor"><?= valor_grande($reservado) ?></p>
@@ -29,10 +29,10 @@ $nums = match ($v) {
   <?= mercado() ?>
 <?php endif; ?>
 </section><?php endif; ?>
-<?= segmentos(['posicoes' => ['Posições', './?aba=carteira'], 'ordens' => ['Ordens' . ($ordens ? ' ' . count($ordens) : ''), './?aba=carteira&amp;v=ordens'], 'historico' => ['Histórico', './?aba=carteira&amp;v=historico'], 'rendimento' => ['Rendimento', './?aba=carteira&amp;v=rendimento']], $v, 'Visões da carteira') ?>
+<?= segmentos(['posicoes' => ['Posições', './?aba=carteira'], 'ordens' => ['Ordens' . ($ordens ? ' ' . count($ordens) : ''), './?aba=carteira&amp;v=ordens'], 'historico' => ['Histórico', './?aba=carteira&amp;v=historico'], 'rendimento' => ['Rendimento', './?aba=carteira&amp;v=rendimento'], 'carteiras' => ['Carteiras', './?aba=carteira&amp;v=carteiras']], $v, 'Visões da carteira') ?>
 <?php if ($nums): ?><section class="faixa-numeros so-pc"><?php foreach ($nums as [$n, $x, $c]): ?><div><span><?= e($n) ?></span><b class="<?= $c ?>"><?= e($x) ?></b></div><?php endforeach; ?></section><?php endif; ?>
 
-<?php if ($provaveis && !in_array($v, ['historico', 'rendimento'], true)): ?>
+<?php if ($provaveis && !in_array($v, ['historico', 'rendimento', 'carteiras'], true)): ?>
 <section class="cartao" id="confirmar"><div class="titulo"><h2>Confirme a execução<span class="conta"><?= count($provaveis) ?></span></h2></div>
 <p class="vazio">O preço dessas ordens foi atingido. Isso não prova que a corretora executou. O saldo só muda quando você confirmar.</p><ul class="lista">
 <?php foreach ($provaveis as $o): $t = $o['ticker']; ?><li class="confirma"><a class="ativo" href="<?= link_empresa($t) ?>"><?= selo_acao($t) ?><span><b><?= e(pi_nome($t)) ?></b><small><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($t) ?> a <?= pi_brl((float)$o['preco']) ?>, preço atingido em <?= date('d/m \\à\\s H:i', (int)$o['provavel_em']) ?></small><?php if ($o['provavel_exato']): ?><span class="selo atencao">só encostou no preço</span><?php endif; ?></span></a>
@@ -106,7 +106,7 @@ $nums = match ($v) {
 
 <?php if ($vencidas): ?><section class="cartao"><div class="titulo"><h2>Vencidas</h2></div><ul class="lista"><?php foreach ($vencidas as $o): ?><li class="lanc"><a class="ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?> a <?= pi_brl((float)$o['preco']) ?>, valia até <?= date('d/m', strtotime($o['validade'])) ?></small></span></a></li><?php endforeach; ?></ul></section><?php endif; ?>
 
-<?php elseif ($v === 'rendimento'): require __DIR__ . '/_rendimento.php'; else: ?>
+<?php elseif ($v === 'rendimento'): require __DIR__ . '/_rendimento.php'; elseif ($v === 'carteiras'): require __DIR__ . '/_modalidades.php'; else: ?>
 <section class="cartao"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado(array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 750')->fetchAll())) ?></section>
 <?php $ops = pi_sql('SELECT * FROM ops ORDER BY id DESC LIMIT 60')->fetchAll();
 $comoVeio = fn($o) => $o['estornado_em'] ? 'estornado em ' . date('d/m', (int)$o['estornado_em']) . ': ' . $o['estorno_motivo'] : ($o['qualidade'] === 'a_conferir' ? 'lançado pelo preço, a conferir' : ($o['origem'] === 'confirmada' ? 'ordem confirmada por você' : ''));

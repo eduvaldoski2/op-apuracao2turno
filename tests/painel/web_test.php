@@ -39,7 +39,7 @@ caso('T02: abrir todas as páginas não muda ordens, saldo, histórico nem envia
 foreach ($cab as $l) if (preg_match('/^Set-Cookie: (PAINELB3SID=[^;]+)/i', $l, $m)) $sessao = $m[1];
 ok($sessao !== '', 'sessão criada');
 $antes = $foto();
-$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas', '?aba=automacao', '?aba=pesquisa'];
+$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas', '?aba=automacao', '?aba=pesquisa', '?aba=carteira&v=carteiras', '?aba=carteira&v=carteiras&c=S'];
 foreach ($urls as $u) {
   [$cod, $html] = pede("/investimentos/$u", ['cookies' => ['teste_login=dono', $sessao]]);
   igual($cod, 200, "página $u");
@@ -151,5 +151,16 @@ $posta(['acao' => 'lab_admitir', 'versao' => $ver, 'motivo' => 'observar']); igu
 ok(str_contains($html, 'Na carteira C') && str_contains($html, 'Para ir à B') && str_contains($html, 'observar'), 'degrau, o que falta e trilha');
 $posta(['acao' => 'lab_retirar', 'versao' => $ver, 'motivo' => 'fim do teste']); igual($aprov(), 0, 'retirada');
 igual($caixa(), $caixaReal, 'a pesquisa não toca no saldo real');
+
+caso('As quatro carteiras: só a A é dinheiro; B, C e S aparecem separadas e abrir não muda nada');
+[, $ini] = pede('/investimentos/', ['cookies' => ['teste_login=dono', $sessao]]);
+ok(str_contains($ini, 'v=carteiras'), 'Início leva às carteiras');
+$antesSim = md5_file("$dados/paper.sqlite");
+[$cod, $html] = pede('/investimentos/?aba=carteira&v=carteiras', ['cookies' => ['teste_login=dono', $sessao]]);
+foreach (['A. Consultiva', 'B. Automática controlada', 'C. Automática adaptativa', 'S. Sombra', 'Dinheiro de verdade: só a carteira A', 'Ligada em simulação', 'Desligada', 'Virtual'] as $x) ok(str_contains($html, $x), "mostra $x");
+ok(!preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), 'sem erro');
+[, $soS] = pede('/investimentos/?aba=carteira&v=carteiras&c=S', ['cookies' => ['teste_login=dono', $sessao]]);
+ok(str_contains($soS, 'S. Sombra') && !str_contains($soS, 'B. Automática controlada'), 'filtro mostra só a escolhida');
+igual(md5_file("$dados/paper.sqlite"), $antesSim, 'abrir não altera a simulação');
 
 fim();

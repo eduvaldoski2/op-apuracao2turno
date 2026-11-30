@@ -624,6 +624,7 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 
 /* Automação: respiro entre os blocos do cartão */
 .tela-automacao .cartao h2{margin-bottom:6px}
+.modalidades .cartao.folga>*+*{margin-top:10px}.modalidades>.seg,.modalidades>.aviso{margin-bottom:16px}
 .tela-pesquisa .cartao.folga>*{margin-top:10px}.tela-pesquisa .detalhe>*{margin-top:10px}
 .tela-automacao .cartao.folga>p,.tela-automacao .cartao.folga>dl,.tela-automacao .cartao.folga>form,.tela-automacao .cartao.folga>.botoes{margin-top:12px}
 .tela-automacao .cartao.folga>.botoes{display:flex;flex-wrap:wrap;gap:8px}
