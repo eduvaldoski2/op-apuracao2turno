@@ -34,6 +34,9 @@ if (pi_get('copia_dia') !== $hoje) {
   try { pi_backup(pi_db(), 'diaria'); pi_set('copia_dia', $hoje); }
   catch (RuntimeException $e) { error_log('painel: ' . $e->getMessage()); $certo = false; $feito[] = 'a cópia de segurança falhou'; pi_falha('copia', 'A cópia de segurança diária falhou.'); }
   if (($q = pi_auditoria_quebrada(pi_db())) !== null) { $certo = false; $feito[] = "auditoria não confere a partir da linha $q"; pi_falha('auditoria', 'O registro de auditoria não confere. Não faça alterações antes de verificar.'); }
+  $prob = pi_confere_livro();
+  pi_sql("INSERT INTO job_runs (job,inicio,fim,ok,resultado) VALUES ('conciliacao',?,?,?,?)", [gmdate('c'), gmdate('c'), $prob ? 0 : 1, $prob ? implode('; ', array_slice($prob, 0, 5)) : 'confere']);
+  if ($prob) { $certo = false; $feito[] = 'o livro-caixa não confere'; pi_falha('livro', 'O livro-caixa não confere com os lançamentos. Veja o painel antes de registrar algo novo.'); }
 }
 if ($v = pi_expira_ordens()) { pi_enviar(count($v) === 1 ? 'Ordem vencida' : 'Ordens vencidas', implode("\n", $v)); $feito[] = count($v) . ' ordem(ns) vencida(s)'; }
 

@@ -109,7 +109,35 @@ function pi_migracoes(): array {
       $db->exec('CREATE TABLE IF NOT EXISTS aprovacoes (id INTEGER PRIMARY KEY, chave TEXT NOT NULL, criada TEXT NOT NULL, por TEXT NOT NULL, motivo TEXT NOT NULL, validade TEXT, revogada TEXT)');
       $db->exec('CREATE TABLE IF NOT EXISTS job_runs (id INTEGER PRIMARY KEY, job TEXT NOT NULL, inicio TEXT NOT NULL, fim TEXT, ok INTEGER, resultado TEXT)');
     }],
+    3 => ['carteiras e livro-caixa', 'pi_migra_carteiras'],
   ];
+}
+
+// Carteiras A, B, C e sombra; tudo o que já existe é da carteira A (consultiva). O livro-caixa nasce do que está registrado.
+function pi_migra_carteiras(PDO $db): void {
+  $db->exec('CREATE TABLE portfolios (id TEXT PRIMARY KEY, mode TEXT NOT NULL, currency TEXT NOT NULL DEFAULT \'BRL\', environment TEXT NOT NULL, enabled INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL)');
+  $s = $db->prepare('INSERT INTO portfolios (id,mode,environment,enabled,created_at) VALUES (?,?,?,?,?)');
+  foreach ([['A', 'MANUAL', 'real', 1], ['B', 'DESLIGADO', 'real', 0], ['C', 'DESLIGADO', 'real', 0], ['S', 'VIRTUAL', 'virtual', 0]] as [$id, $modo, $amb, $on]) $s->execute([$id, $modo, $amb, $on, gmdate('Y-m-d\TH:i:s\Z', pi_agora())]);
+  $db->exec('CREATE TABLE capital_allocations (id INTEGER PRIMARY KEY, portfolio_id TEXT NOT NULL REFERENCES portfolios(id), amount_minor INTEGER NOT NULL CHECK (amount_minor >= 0), effective_at TEXT NOT NULL, approved_by TEXT NOT NULL, reason TEXT NOT NULL)');
+  $db->exec("CREATE TABLE ledger_entries (id INTEGER PRIMARY KEY, portfolio_id TEXT NOT NULL REFERENCES portfolios(id) CHECK (portfolio_id <> 'S'), event_id TEXT NOT NULL, seq INTEGER NOT NULL, account TEXT NOT NULL, ticker TEXT, quantity INTEGER NOT NULL DEFAULT 0, debit_minor INTEGER NOT NULL CHECK (debit_minor >= 0), credit_minor INTEGER NOT NULL CHECK (credit_minor >= 0), booked_at INTEGER NOT NULL, effective_at TEXT NOT NULL, source TEXT NOT NULL, UNIQUE (portfolio_id, event_id, seq))");
+  $db->exec('CREATE INDEX ledger_conta ON ledger_entries (portfolio_id, account, booked_at)');
+  $db->exec('CREATE INDEX ledger_evento ON ledger_entries (event_id)');
+  foreach (['alterar' => 'UPDATE', 'apagar' => 'DELETE'] as $n => $op) $db->exec("CREATE TRIGGER ledger_sem_$n BEFORE $op ON ledger_entries BEGIN SELECT RAISE(ABORT, 'o livro-caixa só cresce: corrija com estorno'); END");
+  $db->exec('CREATE TABLE daily_nav (portfolio_id TEXT NOT NULL REFERENCES portfolios(id), date TEXT NOT NULL, nav_minor INTEGER NOT NULL, quality TEXT NOT NULL, recorded_at INTEGER NOT NULL, PRIMARY KEY (portfolio_id, date))');
+  pi_coluna($db, 'ops', 'portfolio_id', "TEXT NOT NULL DEFAULT 'A'"); pi_coluna($db, 'ordens', 'portfolio_id', "TEXT NOT NULL DEFAULT 'A'");
+  $db->exec('DROP VIEW IF EXISTS ops_validas'); $db->exec('CREATE VIEW ops_validas AS SELECT * FROM ops WHERE estornado_em IS NULL');
+  // abertura: os lançamentos válidos entram no livro; o saldo continua exatamente o que está registrado hoje
+  $saldo = pi_centavos((float)($db->query("SELECT v FROM config WHERE k='caixa'")->fetchColumn() ?: 0));
+  $efeito = 0; $linhas = [];
+  foreach ($db->query('SELECT * FROM ops WHERE estornado_em IS NULL ORDER BY id') as $o) {
+    $l = pi_linhas_op($o, (int)$o['mexeu_caixa'] === 1);
+    foreach ($l as $x) if ($x[0] === 'caixa') $efeito += $x[3];
+    $linhas[$o['id']] = [$l, $o['data'] ?: date('Y-m-d', pi_agora())];
+  }
+  if ($saldo - $efeito !== 0) pi_lanca_em($db, 'A', 'abertura:caixa', [['caixa', null, 0, $saldo - $efeito], ['abertura', null, 0, $efeito - $saldo]], date('Y-m-d', pi_agora()), 'migracao', pi_agora());
+  foreach ($linhas as $id => [$l, $data]) pi_lanca_em($db, 'A', "op:$id", $l, $data, 'migracao', pi_agora());
+  // fotos antigas não registravam aportes: ficam guardadas, mas fora das medidas de rendimento
+  foreach ($db->query('SELECT * FROM historico') as $h) $db->prepare("INSERT OR IGNORE INTO daily_nav (portfolio_id,date,nav_minor,quality,recorded_at) VALUES ('A',?,?,'legado_sem_fluxos',?)")->execute([$h['data'], pi_centavos((float)$h['patrimonio']), (int)strtotime($h['data'] . ' 18:00')]);
 }
 
 // aplica o que falta, em ordem, cada versão dentro de uma transação; antes, se já há dados, exige uma cópia conferida

@@ -20,7 +20,7 @@ $n1 = pi_contagens(pi_db()); foreach ($n0 as $t => $n) if ($t !== 'config') igua
 igual(pi_sql('SELECT group_concat(id) FROM (SELECT id FROM ops ORDER BY id)')->fetchColumn(), $ids0, 'ids dos lançamentos');
 igual(pi_caixa(), 1000.0, 'saldo');
 $c = pi_carteira(); igual($c['posicoes']['AAAA3']['qtd'], 60, 'posição AAAA3'); igual($c['posicoes']['BBBB4']['qtd'], 10, 'posição BBBB4');
-igual((int)pi_sql('SELECT COUNT(*) FROM schema_migrations')->fetchColumn(), 2, 'duas versões registradas');
+igual((int)pi_sql('SELECT COUNT(*) FROM schema_migrations')->fetchColumn(), 3, 'todas as versões registradas');
 $copias = glob(PI_DADOS . '/backups/*antes-v*.sqlite'); igual(count($copias), 1, 'uma cópia antes de migrar');
 ok(pi_backup_valido($copias[0]), 'a cópia confere');
 igual(pi_contagens(pi_abre_arquivo($copias[0]))['ops'], 3, 'a cópia tem o banco antigo');
@@ -98,11 +98,13 @@ unlink(PI_DADOS . '/backups'); rename(PI_DADOS . '/backups-guardadas', PI_DADOS 
 
 caso('Print ajusta um lançamento inferido por estorno, sem sobrescrever');
 pi_sql("INSERT INTO ops (id,tipo,ticker,data,qtd,preco,auto,exato,origem,qualidade,mexeu_caixa) VALUES (90,'C','FFFF3','2026-03-01',4,25.0,1,1,'inferida_pelo_preco','a_conferir',1)");
+pi_lanca('op:90', pi_linhas_op(['tipo' => 'C', 'ticker' => 'FFFF3', 'qtd' => 4, 'preco' => 25.0, 'taxas' => 0], true), 'teste', '2026-03-01');
 $caixa = pi_caixa();
 [$bom] = pi_importar_print([['tipo' => 'operacao', 'lado' => 'C', 'ticker' => 'FFFF3', 'qtd' => 4, 'preco' => '24,80', 'data' => '2026-03-01']], true);
 ok($bom, 'importou'); ok(pi_sql('SELECT estornado_em FROM ops WHERE id=90')->fetchColumn() !== null, 'o inferido foi estornado');
 igual((float)pi_sql('SELECT preco FROM ops WHERE id=90')->fetchColumn(), 25.0, 'sem sobrescrever o preço antigo');
 igual(pi_caixa(), round($caixa + 0.2 * 4, 2), 'saldo acompanha a diferença'); igual(pi_carteira()['posicoes']['FFFF3']['qtd'], 4, 'sem duplicar');
+igual(pi_confere_livro(), [], 'livro confere depois de importar e ajustar');
 
 caso('Auditoria: cadeia íntegra, e não se altera nem se apaga');
 igual(pi_auditoria_quebrada(pi_db()), null, 'cadeia inteira');
@@ -127,10 +129,10 @@ file_put_contents(PI_DADOS . '/sinais.json', json_encode(['data' => '2026-03-16'
 pi_sql('UPDATE aprovacoes SET revogada=?', [date('c')]); igual(pi_json('sinais')['itens'][0]['aprovada'], false, 'revogada deixa de valer');
 
 caso('Restauração: volta à cópia e guarda o banco que existia');
-$copia = pi_backup(pi_db(), 'ponto'); $caixa = pi_caixa(); pi_set('caixa', '999999');
+$copia = pi_backup(pi_db(), 'ponto'); $caixa = pi_caixa(); pi_define_caixa(999999, 'teste');
 $r = PI_DADOS; $cmd = 'PI_TMP=' . escapeshellarg($r) . ' php -r ' . escapeshellarg('require "' . __DIR__ . '/base.php"; echo basename(pi_restaura("' . $copia . '"));');
 $guardado = trim((string)shell_exec($cmd));
 ok(str_contains($guardado, 'antes-de-restaurar'), 'guardou o banco anterior');
-igual((float)pi_abre_arquivo(PI_DADOS . '/painel.sqlite')->query("SELECT v FROM config WHERE k='caixa'")->fetchColumn(), $caixa, 'saldo da cópia de volta');
+igual((float)pi_abre_arquivo(PI_DADOS . '/painel.sqlite')->query("SELECT SUM(debit_minor - credit_minor) FROM ledger_entries WHERE portfolio_id='A' AND account='caixa'")->fetchColumn() / 100, $caixa, 'saldo da cópia de volta');
 file_put_contents($copia, 'estragada', FILE_APPEND); ok(!pi_backup_valido($copia), 'cópia alterada é recusada');
 fim();

@@ -1,6 +1,6 @@
 <?php // Tela Carteira: posições, ordens e histórico. Incluída por index.php (acesso direto negado).
 require __DIR__ . '/_posicoes.php';
-$v = in_array($_GET['v'] ?? '', ['ordens', 'historico'], true) ? $_GET['v'] : 'posicoes';
+$v = in_array($_GET['v'] ?? '', ['ordens', 'historico', 'rendimento'], true) ? $_GET['v'] : 'posicoes';
 $autos = pi_a_conferir();
 $provaveis = array_values(array_filter($ordens, fn($o) => $o['estado'] === 'provavel'));
 $semValidade = count(array_filter($ordens, fn($o) => $o['validade_tipo'] === 'desconhecida' && $o['estado'] === 'anotada'));
@@ -9,10 +9,11 @@ $vencidas = pi_ordens_vencidas(); ?>
 <?php // computador: os números da visão numa faixa
 $nums = match ($v) {
   'ordens' => [['Em ordens de compra', pi_brl($reservado), ''], ['Dinheiro disponível', pi_brl($caixa), ''], [$livre < 0 ? 'Falta se todas executarem' : 'Sobra se todas executarem', pi_brl(abs($livre)), $livre < 0 ? 'cai' : ''], ['Ordens em aberto', (string)count($ordens), '']],
+  'rendimento' => [],
   'historico' => [['Resultado já realizado', var_brl((float)$cart['realizado']), cor((float)$cart['realizado'])], ['Vendido no mês', pi_brl($cart['vendido_mes']), $cart['vendido_mes'] > 20000 ? 'cai' : ''], ['Isenção mensal', 'até R$ 20 mil', ''], ['Lançamentos', (string)(int)pi_sql('SELECT COUNT(*) FROM ops_validas')->fetchColumn(), '']],
   default => [['Em ações', pi_brl($valorAcoes), ''], ['Resultado desde a compra', $custo > 0 ? var_brl($ganho) . ' (' . var_pct($ganho / $custo * 100) . ')' : '—', $custo > 0 ? cor($ganho) : ''], ['Variação no último pregão', $baseHoje > 0 ? var_brl($hojeRs) . ' (' . var_pct($hojeRs / $baseHoje * 100) . ')' : '—', $baseHoje > 0 ? cor($hojeRs) : ''], ['Em dinheiro', pi_brl($caixa), ''], ['Patrimônio', pi_brl($pat), '']],
 }; ?>
-<section class="heroi so-cel">
+<?php if ($v !== 'rendimento'): ?><section class="heroi so-cel">
 <?php if ($v === 'ordens'): ?>
   <p class="rotulo">Em ordens de compra</p>
   <p class="valor"><?= valor_grande($reservado) ?></p>
@@ -27,11 +28,11 @@ $nums = match ($v) {
   <?php if ($custo > 0): ?><p class="variacao"><b class="<?= cor($ganho) ?>"><?= var_brl($ganho) ?> (<?= number_format(abs($ganho / $custo * 100), 2, ',', '.') ?>%)</b> desde a compra</p><?php endif; ?>
   <?= mercado() ?>
 <?php endif; ?>
-</section>
-<?= segmentos(['posicoes' => ['Posições', './?aba=carteira'], 'ordens' => ['Ordens' . ($ordens ? ' ' . count($ordens) : ''), './?aba=carteira&amp;v=ordens'], 'historico' => ['Histórico', './?aba=carteira&amp;v=historico']], $v, 'Visões da carteira') ?>
-<section class="faixa-numeros so-pc"><?php foreach ($nums as [$n, $x, $c]): ?><div><span><?= e($n) ?></span><b class="<?= $c ?>"><?= e($x) ?></b></div><?php endforeach; ?></section>
+</section><?php endif; ?>
+<?= segmentos(['posicoes' => ['Posições', './?aba=carteira'], 'ordens' => ['Ordens' . ($ordens ? ' ' . count($ordens) : ''), './?aba=carteira&amp;v=ordens'], 'historico' => ['Histórico', './?aba=carteira&amp;v=historico'], 'rendimento' => ['Rendimento', './?aba=carteira&amp;v=rendimento']], $v, 'Visões da carteira') ?>
+<?php if ($nums): ?><section class="faixa-numeros so-pc"><?php foreach ($nums as [$n, $x, $c]): ?><div><span><?= e($n) ?></span><b class="<?= $c ?>"><?= e($x) ?></b></div><?php endforeach; ?></section><?php endif; ?>
 
-<?php if ($provaveis && $v !== 'historico'): ?>
+<?php if ($provaveis && !in_array($v, ['historico', 'rendimento'], true)): ?>
 <section class="cartao" id="confirmar"><div class="titulo"><h2>Confirme a execução<span class="conta"><?= count($provaveis) ?></span></h2></div>
 <p class="vazio">O preço dessas ordens foi atingido. Isso não prova que a corretora executou. O saldo só muda quando você confirmar.</p><ul class="lista">
 <?php foreach ($provaveis as $o): $t = $o['ticker']; ?><li class="confirma"><a class="ativo" href="<?= link_empresa($t) ?>"><?= selo_acao($t) ?><span><b><?= e(pi_nome($t)) ?></b><small><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($t) ?> a <?= pi_brl((float)$o['preco']) ?>, preço atingido em <?= date('d/m \\à\\s H:i', (int)$o['provavel_em']) ?></small><?php if ($o['provavel_exato']): ?><span class="selo atencao">só encostou no preço</span><?php endif; ?></span></a>
@@ -39,7 +40,7 @@ $nums = match ($v) {
 <span class="botoes"><?= form('nao_executou', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'ordens') ?><button class="mini leve">Não executou</button></form><?= form('del_ordem', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'ordens') ?><button class="mini leve">Cancelar ordem</button></form></span></li><?php endforeach; ?>
 </ul></section>
 <?php endif; ?>
-<?php if ($autos && $v !== 'historico'): ?>
+<?php if ($autos && !in_array($v, ['historico', 'rendimento'], true)): ?>
 <section class="cartao"><div class="titulo"><h2>Lançados só pelo preço: confira<span class="conta"><?= count($autos) ?></span></h2></div>
 <p class="vazio">O painel registrou estes lançamentos sozinho, antes desta mudança. Compare com o extrato da corretora.</p><ul class="lista">
 <?php foreach ($autos as $o): ?><li class="lanc"><a class="ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?> a <?= pi_brl((float)$o['preco']) ?><?= $o['auto'] ? ', ' . date('d/m \\à\\s H:i', (int)$o['auto']) : '' ?></small><?php if ($o['exato']): ?><span class="selo atencao">só encostou no preço</span><?php endif; ?></span></a><span class="botoes"><?= form('conferido', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'ordens') ?><button class="mini">Executou</button></form><?= form('desfaz', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'ordens') ?><button class="mini leve">Não executou</button></form></span></li><?php endforeach; ?>
@@ -105,17 +106,19 @@ $nums = match ($v) {
 
 <?php if ($vencidas): ?><section class="cartao"><div class="titulo"><h2>Vencidas</h2></div><ul class="lista"><?php foreach ($vencidas as $o): ?><li class="lanc"><a class="ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?> a <?= pi_brl((float)$o['preco']) ?>, valia até <?= date('d/m', strtotime($o['validade'])) ?></small></span></a></li><?php endforeach; ?></ul></section><?php endif; ?>
 
-<?php else: ?>
+<?php elseif ($v === 'rendimento'): require __DIR__ . '/_rendimento.php'; else: ?>
 <section class="cartao"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado(array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 750')->fetchAll())) ?></section>
 <?php $ops = pi_sql('SELECT * FROM ops ORDER BY id DESC LIMIT 60')->fetchAll();
-$comoVeio = fn($o) => $o['estornado_em'] ? 'estornado em ' . date('d/m', (int)$o['estornado_em']) . ': ' . $o['estorno_motivo'] : ($o['qualidade'] === 'a_conferir' ? 'lançado pelo preço, a conferir' : ($o['origem'] === 'confirmada' ? 'ordem confirmada por você' : '')); ?>
+$comoVeio = fn($o) => $o['estornado_em'] ? 'estornado em ' . date('d/m', (int)$o['estornado_em']) . ': ' . $o['estorno_motivo'] : ($o['qualidade'] === 'a_conferir' ? 'lançado pelo preço, a conferir' : ($o['origem'] === 'confirmada' ? 'ordem confirmada por você' : ''));
+$tipos = ['C' => ['Compra', 'compra'], 'V' => ['Venda', 'venda'], 'D' => ['Provento', 'compra'], 'A' => ['Quantidade', 'venda']];
+$frase = fn($o) => match ($o['tipo']) { 'D' => 'Provento de ' . pi_brl((float)$o['preco']), 'A' => 'Quantidade ajustada em ' . ($o['qtd'] > 0 ? '+' : '−') . abs((int)$o['qtd']) . ' ' . $o['ticker'], default => ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . (int)$o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) }; ?>
 <section class="cartao"><div class="titulo"><h2>Lançamentos</h2></div>
 <?php if (!$ops): ?><p class="vazio">Nenhum lançamento ainda.</p><?php else: ?>
 <div class="so-pc rolagem"><table class="tabela"><thead><tr><th>Empresa</th><th>Data</th><th>Operação</th><th>Qtd.</th><th>Preço</th><th>Total</th><th></th></tr></thead><tbody>
-<?php foreach ($ops as $o): ?><tr<?= $o['estornado_em'] ? ' class="estornado"' : '' ?>><td><?= pi_celula($o['ticker']) ?></td><td><?= $o['data'] ? date('d/m/Y', strtotime($o['data'])) : 'sem data' ?></td><td><span class="selo <?= $o['tipo'] === 'C' ? 'compra' : 'venda' ?>"><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?></span><small class="fraco bloco"><?= e($comoVeio($o)) ?></small></td><td><?= (int)$o['qtd'] ?></td><td><?= pi_brl((float)$o['preco']) ?></td><td><?= pi_brl($o['qtd'] * $o['preco']) ?></td><td><?php if (!$o['estornado_em']): ?><?= form('estorna', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'historico') ?><button class="link">Estornar</button></form><?php endif; ?></td></tr><?php endforeach; ?>
+<?php foreach ($ops as $o): ?><tr<?= $o['estornado_em'] ? ' class="estornado"' : '' ?>><td><?= pi_celula($o['ticker']) ?></td><td><?= $o['data'] ? date('d/m/Y', strtotime($o['data'])) : 'sem data' ?></td><td><span class="selo <?= $tipos[$o['tipo']][1] ?>"><?= $tipos[$o['tipo']][0] ?></span><small class="fraco bloco"><?= e($comoVeio($o)) ?></small></td><td><?= $o['tipo'] === 'D' ? '—' : (int)$o['qtd'] ?></td><td><?= in_array($o['tipo'], ['C', 'V'], true) ? pi_brl((float)$o['preco']) : '—' ?></td><td><?= $o['tipo'] === 'D' ? pi_brl((float)$o['preco']) : ($o['tipo'] === 'A' ? '—' : pi_brl($o['qtd'] * $o['preco'])) ?></td><td><?php if (!$o['estornado_em']): ?><?= form('estorna', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'historico') ?><button class="link">Estornar</button></form><?php endif; ?></td></tr><?php endforeach; ?>
 </tbody></table></div>
 <ul class="lista so-cel"><?php foreach ($ops as $o): ?>
-<li class="lanc<?= $o['estornado_em'] ? ' estornado' : '' ?>"><a class="ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= $o['tipo'] === 'C' ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?> a <?= pi_brl((float)$o['preco']) ?>, <?= $o['data'] ? date('d/m/Y', strtotime($o['data'])) : 'sem data' ?></small><?php if ($comoVeio($o)): ?><small><?= e($comoVeio($o)) ?></small><?php endif; ?></span></a>
+<li class="lanc<?= $o['estornado_em'] ? ' estornado' : '' ?>"><a class="ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= e($frase($o)) ?>, <?= $o['data'] ? date('d/m/Y', strtotime($o['data'])) : 'sem data' ?></small><?php if ($comoVeio($o)): ?><small><?= e($comoVeio($o)) ?></small><?php endif; ?></span></a>
 <?php if (!$o['estornado_em']): ?><span class="botoes"><?= form('estorna', 'carteira') . oculto('id', (int)$o['id']) . oculto('v', 'historico') ?><button class="mini leve">Estornar</button></form></span><?php endif; ?></li>
 <?php endforeach; ?></ul><p class="vazio">Lançamento errado não é apagado: é estornado e continua aqui, riscado.</p><?php endif; ?></section>
 <?php endif; ?>

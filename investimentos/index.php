@@ -84,8 +84,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     case 'testar':
       $r = pi_enviar('Teste do painel', 'Se você está lendo isto, os avisos funcionam.');
       $msg = "Teste enviado. Celular: {$r['push']} aparelho(s). E-mail: " . ($r['email'] ? 'enviado' : 'não enviado') . '.'; break;
-    case 'caixa': $v = pi_num($p('valor')); if ($v === null) { $ok = false; $msg = 'Valor inválido.'; } else { pi_atomico(function () use ($v) { pi_audita('dono', 'saldo_corrigido', ['antes' => pi_caixa(), 'depois' => $v]); pi_set('caixa', (string)$v); }); $msg = 'Saldo atualizado.'; } break;
-    case 'deposito': $v = pi_num($p('valor')); if (!$v) { $ok = false; $msg = 'Valor inválido.'; } else { pi_atomico(function () use ($v) { pi_audita('dono', 'aporte', ['valor' => $v, 'antes' => pi_caixa()]); pi_set('caixa', (string)round(pi_caixa() + $v, 2)); }); $msg = 'Aporte somado ao saldo.'; } break;
+    case 'caixa': $v = pi_num($p('valor')); if ($v === null) { $ok = false; $msg = 'Valor inválido.'; } else { pi_atomico(function () use ($v) { pi_audita('dono', 'saldo_corrigido', ['antes' => pi_caixa(), 'depois' => $v]); pi_define_caixa($v, 'dono'); }); $msg = 'Saldo atualizado.'; } break;
+    case 'deposito': $v = pi_num($p('valor')); $err = $v ? pi_aporte($v) : 'Valor inválido.'; if ($err) { $ok = false; $msg = $err; } else $msg = 'Aporte somado ao saldo.'; break;
+    case 'retirada': $v = pi_num($p('valor')); $err = $v ? pi_aporte(-$v) : 'Valor inválido.'; if ($err) { $ok = false; $msg = $err; } else $msg = 'Retirada descontada do saldo.'; break;
+    case 'provento': $err = pi_provento(pi_ticker($p('ticker')), pi_num($p('valor')), pi_data($p('data')), $p('mexe') === '1'); if ($err) { $ok = false; $msg = $err; } else $msg = 'Provento registrado.'; break;
+    case 'desdobra':
+      $q = (int)$p('qtd'); $err = pi_ajusta_qtd(pi_ticker($p('ticker')), $p('sentido') === 'saiu' ? -$q : $q, pi_data($p('data')));
+      if ($err) { $ok = false; $msg = $err; } else $msg = 'Quantidade ajustada. O valor pago não muda; o preço médio se ajusta.'; break;
     case 'op':
       $t = pi_ticker($p('ticker')); $tipo = $p('tipo') === 'V' ? 'V' : 'C';
       $err = pi_operacao($tipo, $t, (int)$p('qtd'), pi_num($p('preco')), pi_num($p('taxas')) ?? 0.0, pi_data($p('data')) ?: date('Y-m-d'), $p('mexe') === '1');
@@ -126,7 +131,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   }
   $_SESSION['flash'] = [$ok, $msg];
   $destino = $p('volta') === 'empresa' && pi_ticker($p('ticker')) ? 'empresa&t=' . pi_ticker($p('ticker')) : $volta;
-  if ($destino === 'carteira' && in_array($p('v'), ['ordens', 'historico'], true)) $destino .= '&v=' . $p('v');
+  if ($destino === 'carteira' && in_array($p('v'), ['ordens', 'historico', 'rendimento'], true)) $destino .= '&v=' . $p('v');
   header('Location: ./?aba=' . $destino); exit;
 }
 $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
