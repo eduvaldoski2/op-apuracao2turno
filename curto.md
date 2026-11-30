@@ -86,7 +86,7 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | volume em dobro e alta no dia | 4336 | +0,34% | +2,27% | +5,20% | -2,13% | 66% / 65% | 53% / 52% | 42% / 38% | 26% / 20% | 16% / 11% | 9% / 5% |
 | volume em dobro e queda no dia | 3414 | +0,30% | +2,13% | +4,65% | -2,02% | 65% / 64% | 52% / 50% | 39% / 39% | 22% / 23% | 13% / 13% | 6% / 6% |
 | maior fechamento em 20 pregões | 19670 | +0,31% | +1,88% | +4,03% | -1,82% | 64% / 63% | 48% / 47% | 35% / 33% | 18% / 16% | 10% / 8% | 4% / 3% |
-| menor fechamento em 20 pregões | 18070 | +0,42% | +2,13% | +4,44% | -1,99% | 67% / 66% | 52% / 50% | 39% / 37% | 21% / 19% | 11% / 10% | 5% / 4% |
+| menor fechamento em 20 pregões | 18069 | +0,42% | +2,13% | +4,44% | -1,99% | 67% / 66% | 52% / 50% | 39% / 37% | 21% / 19% | 11% / 10% | 5% / 4% |
 | perto da máxima de um ano | 15982 | +0,30% | +1,48% | +3,20% | -1,36% | 59% / 57% | 41% / 39% | 27% / 25% | 11% / 10% | 5% / 4% | 2% / 2% |
 | índice de força abaixo de 30 | 5794 | +0,45% | +2,49% | +5,43% | -2,18% | 68% / 66% | 56% / 52% | 44% / 40% | 28% / 23% | 17% / 13% | 8% / 6% |
 | índice de força acima de 70 | 10547 | +0,35% | +1,82% | +3,96% | -1,59% | 63% / 59% | 47% / 44% | 35% / 31% | 18% / 15% | 10% / 8% | 5% / 3% |
@@ -231,6 +231,23 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | acertos | 252 | -0,05% | +0,10% | -0,39% | 68% | -8,2% | +13,1% | -8,5% a -7,8% | -22,0% |
 | acertos | tudo | -0,74% | +0,10% | -0,39% | 68% | -66,9% | +13,1% | -68,3% a -65,4% | -36,9% |
 
+## 2 pregões: quanto é custo
+
+| Período e grupo | custo de ida e volta | alvo 1% | alvo 2% | alvo 3% | alvo 5% | alvo 7% | alvo 10% | sem alvo | alvo 2% e perda 2% | alvo 3% e perda 3% | alvo 5% e perda 5% |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| antes, todas, antes dos custos | +0,43% | +0,04% | +0,04% | +0,04% | +0,04% | +0,03% | +0,02% | +0,01% | -0,11% | -0,04% | -0,00% |
+| antes, todas, depois dos custos | +0,43% | -0,40% | -0,39% | -0,39% | -0,40% | -0,40% | -0,41% | -0,43% | -0,54% | -0,48% | -0,44% |
+| antes, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | +0,04% | +0,04% | +0,04% | +0,03% | +0,02% | +0,01% | -0,01% | -0,11% | -0,05% | -0,01% |
+| antes, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,23% | -0,23% | -0,23% | -0,23% | -0,24% | -0,25% | -0,27% | -0,37% | -0,31% | -0,28% |
+| depois, todas, antes dos custos | +0,43% | +0,03% | +0,03% | +0,03% | +0,04% | +0,04% | +0,04% | +0,05% | -0,05% | +0,01% | +0,05% |
+| depois, todas, depois dos custos | +0,43% | -0,39% | -0,39% | -0,40% | -0,39% | -0,39% | -0,38% | -0,38% | -0,48% | -0,42% | -0,38% |
+| depois, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | +0,05% | +0,05% | +0,05% | +0,06% | +0,05% | +0,05% | +0,05% | -0,02% | +0,02% | +0,06% |
+| depois, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,21% | -0,21% | -0,21% | -0,21% | -0,21% | -0,22% | -0,21% | -0,28% | -0,24% | -0,21% |
+| 12 meses, todas, antes dos custos | +0,43% | -0,07% | -0,08% | -0,08% | -0,04% | -0,02% | -0,01% | +0,02% | -0,09% | -0,05% | -0,01% |
+| 12 meses, todas, depois dos custos | +0,43% | -0,49% | -0,50% | -0,50% | -0,46% | -0,44% | -0,43% | -0,41% | -0,52% | -0,47% | -0,44% |
+| 12 meses, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | -0,03% | -0,04% | -0,03% | -0,00% | +0,01% | +0,02% | +0,03% | -0,07% | -0,02% | -0,01% |
+| 12 meses, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,29% | -0,30% | -0,30% | -0,27% | -0,25% | -0,25% | -0,24% | -0,33% | -0,29% | -0,27% |
+
 ## 2 pregões: correlação com o retorno seguinte
 
 | Medida | 2015–2022 (t) | 2023 em diante (t) | últimos 12 meses (t) |
@@ -284,7 +301,7 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 
 | Condição | CDI no prazo | alvo 1% | alvo 2% | alvo 3% | alvo 5% | alvo 7% | alvo 10% | sem alvo | alvo 2% e perda 2% | alvo 3% e perda 3% | alvo 5% e perda 5% |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| todas as ações (referência) | +0,16% | -0,37% | -0,35% | -0,33% | -0,31% | -0,30% | -0,29% | -0,29% | -0,54% | -0,46% | -0,39% |
+| todas as ações (referência) | +0,16% | -0,37% | -0,35% | -0,34% | -0,31% | -0,30% | -0,29% | -0,29% | -0,54% | -0,46% | -0,39% |
 | caiu 10% ou mais na semana | +0,16% | -0,50% | -0,54% | -0,56% | -0,54% | -0,53% | -0,57% | -0,62% | -0,88% | -0,77% | -0,66% |
 | caiu 15% ou mais na semana | +0,14% | -0,99% | -1,03% | -1,09% | -1,05% | -1,01% | -1,00% | -1,08% | -1,35% | -1,26% | -1,07% |
 | subiu 10% ou mais na semana | +0,15% | -0,30% | -0,28% | -0,27% | -0,22% | -0,19% | -0,14% | -0,22% | -0,69% | -0,59% | -0,42% |
@@ -325,7 +342,7 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | volume em dobro e alta no dia | 4331 | +1,16% | +3,55% | +7,39% | -3,10% | 76% / 74% | 66% / 63% | 55% / 51% | 38% / 32% | 27% / 20% | 15% / 10% |
 | volume em dobro e queda no dia | 3411 | +0,96% | +3,24% | +6,59% | -3,16% | 75% / 74% | 63% / 63% | 53% / 52% | 35% / 34% | 23% / 22% | 13% / 12% |
 | maior fechamento em 20 pregões | 19648 | +1,01% | +3,07% | +6,09% | -2,77% | 75% / 73% | 62% / 60% | 51% / 47% | 32% / 28% | 20% / 16% | 10% / 8% |
-| menor fechamento em 20 pregões | 17996 | +1,26% | +3,45% | +6,59% | -3,14% | 78% / 77% | 66% / 64% | 55% / 52% | 36% / 32% | 23% / 19% | 12% / 10% |
+| menor fechamento em 20 pregões | 17995 | +1,26% | +3,45% | +6,59% | -3,14% | 78% / 77% | 66% / 64% | 55% / 52% | 36% / 32% | 23% / 19% | 12% / 10% |
 | perto da máxima de um ano | 15968 | +0,79% | +2,42% | +4,76% | -2,13% | 71% / 67% | 56% / 52% | 43% / 39% | 23% / 21% | 12% / 11% | 5% / 5% |
 | índice de força abaixo de 30 | 5748 | +1,45% | +4,14% | +7,99% | -3,52% | 80% / 76% | 70% / 65% | 60% / 55% | 43% / 37% | 30% / 24% | 17% / 14% |
 | índice de força acima de 70 | 10538 | +0,94% | +2,99% | +6,01% | -2,49% | 74% / 69% | 61% / 57% | 50% / 44% | 32% / 26% | 20% / 15% | 10% / 8% |
@@ -355,7 +372,7 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | caiu 5% ou mais no dia | +0,25% | -1,10% | -1,05% | -1,05% | -1,05% | -1,03% | -0,96% | -1,07% | -1,20% | -1,12% | -0,96% |
 | subiu 5% ou mais no dia | +0,25% | -0,77% | -0,81% | -0,78% | -0,72% | -0,73% | -0,73% | -0,59% | -0,77% | -0,59% | -0,46% |
 | volume em dobro e alta no dia | +0,25% | -0,19% | -0,16% | -0,13% | -0,02% | +0,05% | +0,11% | +0,24% | -0,43% | -0,28% | -0,07% |
-| volume em dobro e queda no dia | +0,24% | -0,63% | -0,60% | -0,57% | -0,51% | -0,52% | -0,51% | -0,56% | -0,64% | -0,55% | -0,48% |
+| volume em dobro e queda no dia | +0,24% | -0,63% | -0,60% | -0,57% | -0,51% | -0,52% | -0,51% | -0,56% | -0,64% | -0,55% | -0,49% |
 | maior fechamento em 20 pregões | +0,25% | -0,28% | -0,26% | -0,22% | -0,13% | -0,09% | -0,10% | -0,03% | -0,44% | -0,32% | -0,17% |
 | menor fechamento em 20 pregões | +0,24% | -0,32% | -0,25% | -0,23% | -0,24% | -0,25% | -0,26% | -0,29% | -0,50% | -0,40% | -0,31% |
 | perto da máxima de um ano | +0,25% | -0,28% | -0,26% | -0,23% | -0,21% | -0,20% | -0,19% | -0,19% | -0,36% | -0,29% | -0,26% |
@@ -444,8 +461,8 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 
 | Escolha por | passado usado (pregões) | ganho médio por rodada | CDI | todas as ações | vezes com lucro | ao ano | CDI ao ano | ao ano nas fases | pior rodada |
 |---|---|---|---|---|---|---|---|---|---|
-| ganho | 21 | -0,12% | +0,16% | -0,29% | 51% | -10,0% | +8,6% | -19,1% a -2,9% | -22,4% |
-| ganho | 63 | -0,02% | +0,16% | -0,24% | 48% | -4,9% | +8,6% | -9,8% a +5,1% | -24,6% |
+| ganho | 21 | -0,12% | +0,16% | -0,29% | 51% | -9,9% | +8,6% | -19,1% a -3,3% | -22,4% |
+| ganho | 63 | -0,02% | +0,16% | -0,23% | 48% | -4,8% | +8,6% | -9,8% a +5,4% | -24,6% |
 | ganho | 126 | -0,02% | +0,16% | -0,19% | 49% | -4,5% | +8,6% | -11,7% a +7,1% | -26,2% |
 | ganho | 252 | -0,04% | +0,16% | -0,19% | 49% | -5,3% | +8,6% | -10,4% a +0,9% | -24,0% |
 | ganho | tudo | -0,21% | +0,16% | -0,21% | 44% | -14,3% | +8,6% | -17,1% a -12,0% | -40,0% |
@@ -469,6 +486,23 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | acertos | 126 | +0,21% | +0,24% | -0,38% | 79% | +11,0% | +13,1% | +7,1% a +15,6% | -5,3% |
 | acertos | 252 | +0,04% | +0,24% | -0,38% | 78% | +1,0% | +13,1% | -3,7% a +5,5% | -20,6% |
 | acertos | tudo | -0,75% | +0,24% | -0,38% | 77% | -35,0% | +13,1% | -49,5% a -2,5% | -32,4% |
+
+## 5 pregões: quanto é custo
+
+| Período e grupo | custo de ida e volta | alvo 1% | alvo 2% | alvo 3% | alvo 5% | alvo 7% | alvo 10% | sem alvo | alvo 2% e perda 2% | alvo 3% e perda 3% | alvo 5% e perda 5% |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| antes, todas, antes dos custos | +0,43% | +0,06% | +0,08% | +0,10% | +0,13% | +0,13% | +0,14% | +0,14% | -0,11% | -0,03% | +0,04% |
+| antes, todas, depois dos custos | +0,43% | -0,37% | -0,35% | -0,34% | -0,31% | -0,30% | -0,29% | -0,29% | -0,54% | -0,46% | -0,39% |
+| antes, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | +0,06% | +0,08% | +0,10% | +0,12% | +0,12% | +0,12% | +0,10% | -0,11% | -0,04% | +0,02% |
+| antes, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,21% | -0,19% | -0,17% | -0,15% | -0,14% | -0,14% | -0,17% | -0,37% | -0,30% | -0,25% |
+| depois, todas, antes dos custos | +0,43% | +0,05% | +0,07% | +0,08% | +0,11% | +0,12% | +0,12% | +0,15% | -0,05% | +0,04% | +0,12% |
+| depois, todas, depois dos custos | +0,43% | -0,38% | -0,36% | -0,35% | -0,31% | -0,30% | -0,31% | -0,28% | -0,47% | -0,39% | -0,31% |
+| depois, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | +0,07% | +0,09% | +0,10% | +0,13% | +0,13% | +0,12% | +0,13% | -0,02% | +0,06% | +0,11% |
+| depois, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,20% | -0,18% | -0,17% | -0,14% | -0,14% | -0,15% | -0,14% | -0,28% | -0,21% | -0,15% |
+| 12 meses, todas, antes dos custos | +0,43% | -0,15% | -0,16% | -0,15% | -0,12% | -0,10% | -0,09% | -0,02% | -0,12% | -0,05% | -0,05% |
+| 12 meses, todas, depois dos custos | +0,43% | -0,57% | -0,58% | -0,57% | -0,55% | -0,53% | -0,52% | -0,45% | -0,54% | -0,47% | -0,47% |
+| 12 meses, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | -0,15% | -0,14% | -0,13% | -0,10% | -0,07% | -0,05% | -0,01% | -0,09% | -0,01% | -0,04% |
+| 12 meses, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,41% | -0,41% | -0,39% | -0,36% | -0,34% | -0,32% | -0,27% | -0,35% | -0,28% | -0,31% |
 
 ## 5 pregões: correlação com o retorno seguinte
 
@@ -542,7 +576,7 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | entre as 10% piores da semana | +0,31% | -0,38% | -0,39% | -0,39% | -0,39% | -0,37% | -0,35% | -0,34% | -0,62% | -0,57% | -0,54% |
 | abriu 3% ou mais acima | +0,26% | -0,16% | -0,05% | +0,10% | +0,34% | +0,61% | +0,94% | +1,26% | -0,73% | -0,59% | -0,35% |
 | abriu 3% ou mais abaixo | +0,27% | -1,10% | -1,28% | -1,49% | -1,87% | -2,48% | -2,93% | -4,34% | -1,45% | -1,39% | -1,39% |
-| em alta de longo prazo e caiu 5% na semana | +0,30% | -0,33% | -0,41% | -0,47% | -0,64% | -0,88% | -1,21% | -1,62% | -0,45% | -0,38% | -0,37% |
+| em alta de longo prazo e caiu 5% na semana | +0,30% | -0,33% | -0,41% | -0,47% | -0,64% | -0,88% | -1,21% | -1,62% | -0,45% | -0,39% | -0,37% |
 | oscila muito e subiu na semana | +0,30% | -0,39% | -0,33% | -0,36% | -0,25% | -0,16% | +0,09% | +0,42% | -0,66% | -0,54% | -0,34% |
 | Ibovespa caiu 5% ou mais na semana | +0,32% | -0,59% | -0,73% | -0,90% | -1,19% | -1,49% | -1,78% | -2,46% | -0,69% | -0,61% | -0,58% |
 | Ibovespa subiu 5% ou mais na semana | +0,34% | +0,57% | +0,79% | +0,99% | +1,37% | +1,61% | +1,87% | +2,56% | -0,34% | -0,21% | +0,10% |
@@ -564,7 +598,7 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | volume em dobro e alta no dia | 4325 | +1,90% | +5,07% | +9,96% | -4,23% | 82% / 79% | 74% / 70% | 66% / 60% | 50% / 44% | 38% / 31% | 25% / 19% |
 | volume em dobro e queda no dia | 3406 | +1,79% | +4,70% | +9,35% | -4,45% | 81% / 80% | 73% / 71% | 65% / 62% | 48% / 46% | 36% / 33% | 23% / 20% |
 | maior fechamento em 20 pregões | 19635 | +1,70% | +4,46% | +8,46% | -3,79% | 82% / 79% | 72% / 69% | 63% / 58% | 46% / 40% | 33% / 27% | 19% / 15% |
-| menor fechamento em 20 pregões | 17935 | +2,13% | +4,94% | +9,29% | -4,50% | 84% / 83% | 76% / 74% | 67% / 63% | 50% / 46% | 36% / 32% | 22% / 18% |
+| menor fechamento em 20 pregões | 17934 | +2,13% | +4,94% | +9,29% | -4,50% | 84% / 83% | 76% / 74% | 67% / 63% | 50% / 46% | 36% / 32% | 22% / 18% |
 | perto da máxima de um ano | 15948 | +1,32% | +3,52% | +6,75% | -3,02% | 80% / 74% | 66% / 62% | 56% / 50% | 37% / 32% | 24% / 20% | 12% / 10% |
 | índice de força abaixo de 30 | 5712 | +2,52% | +5,93% | +11,10% | -4,92% | 86% / 82% | 79% / 73% | 71% / 64% | 57% / 49% | 43% / 36% | 29% / 23% |
 | índice de força acima de 70 | 10525 | +1,59% | +4,30% | +8,39% | -3,51% | 82% / 76% | 71% / 66% | 61% / 55% | 45% / 38% | 32% / 26% | 19% / 16% |
@@ -708,6 +742,23 @@ Operação: sinal no fechamento do dia; compra na abertura seguinte; não vende 
 | acertos | 126 | +0,50% | +0,49% | -0,35% | 84% | +13,3% | +13,1% | +10,5% a +19,2% | -3,1% |
 | acertos | 252 | +0,34% | +0,49% | -0,35% | 86% | +8,5% | +13,1% | -1,0% a +14,0% | -12,9% |
 | acertos | tudo | -0,12% | +0,49% | -0,35% | 81% | -4,8% | +13,1% | -18,9% a +9,9% | -24,3% |
+
+## 10 pregões: quanto é custo
+
+| Período e grupo | custo de ida e volta | alvo 1% | alvo 2% | alvo 3% | alvo 5% | alvo 7% | alvo 10% | sem alvo | alvo 2% e perda 2% | alvo 3% e perda 3% | alvo 5% e perda 5% |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| antes, todas, antes dos custos | +0,43% | +0,09% | +0,14% | +0,18% | +0,24% | +0,28% | +0,32% | +0,38% | -0,11% | -0,02% | +0,09% |
+| antes, todas, depois dos custos | +0,43% | -0,34% | -0,30% | -0,26% | -0,19% | -0,16% | -0,11% | -0,06% | -0,54% | -0,45% | -0,34% |
+| antes, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | +0,10% | +0,15% | +0,20% | +0,26% | +0,29% | +0,30% | +0,28% | -0,10% | -0,03% | +0,06% |
+| antes, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,16% | -0,11% | -0,06% | -0,01% | +0,02% | +0,04% | +0,02% | -0,37% | -0,29% | -0,21% |
+| depois, todas, antes dos custos | +0,43% | +0,07% | +0,11% | +0,13% | +0,19% | +0,21% | +0,22% | +0,31% | -0,04% | +0,06% | +0,19% |
+| depois, todas, depois dos custos | +0,43% | -0,35% | -0,32% | -0,29% | -0,24% | -0,22% | -0,21% | -0,11% | -0,46% | -0,36% | -0,24% |
+| depois, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | +0,09% | +0,13% | +0,15% | +0,20% | +0,21% | +0,22% | +0,27% | -0,01% | +0,09% | +0,18% |
+| depois, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,17% | -0,14% | -0,12% | -0,07% | -0,05% | -0,04% | +0,01% | -0,27% | -0,18% | -0,08% |
+| 12 meses, todas, antes dos custos | +0,43% | -0,09% | -0,10% | -0,10% | -0,12% | -0,13% | -0,17% | -0,06% | -0,08% | +0,01% | +0,01% |
+| 12 meses, todas, depois dos custos | +0,43% | -0,52% | -0,53% | -0,52% | -0,54% | -0,55% | -0,59% | -0,48% | -0,50% | -0,42% | -0,42% |
+| 12 meses, mais negociadas (R$ 50 milhões ou mais por dia), antes dos custos | +0,27% | -0,11% | -0,12% | -0,12% | -0,13% | -0,10% | -0,09% | -0,01% | -0,05% | +0,05% | -0,01% |
+| 12 meses, mais negociadas (R$ 50 milhões ou mais por dia), depois dos custos | +0,27% | -0,37% | -0,39% | -0,39% | -0,40% | -0,36% | -0,35% | -0,27% | -0,31% | -0,21% | -0,27% |
 
 ## 10 pregões: correlação com o retorno seguinte
 
