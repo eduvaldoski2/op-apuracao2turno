@@ -163,4 +163,13 @@ ok(!preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), 'se
 ok(str_contains($soS, 'S. Sombra') && !str_contains($soS, 'B. Automática controlada'), 'filtro mostra só a escolhida');
 igual(md5_file("$dados/paper.sqlite"), $antesSim, 'abrir não altera a simulação');
 
+caso('Sinais: cada indicação diz a situação, a versão da regra e a fonte');
+$sinal = ['ticker' => 'AAAA3', 'nome' => 'Alfa', 'setor' => 'S1', 'regra' => 'Regra de teste', 'entrada' => 'queda15', 'aprovada' => false, 'forca' => 1, 'data' => date('Y-m-d'), 'idade' => 0, 'preco' => 10.0, 'alvo' => 10.5, 'perda' => 9.6, 'alvo_pct' => 0.05, 'perda_pct' => 0.04, 'prazo' => 5, 'dia' => 0.0, 'acerto' => 55, 'media' => 1.0, 'dy' => null, 'fatores' => [], 'noticias' => [], 'ficha' => ['horizontes' => []]];
+file_put_contents("$dados/sinais.json", json_encode(['data' => date('Y-m-d'), 'itens' => [$sinal], 'quedas' => []]));
+file_put_contents("$dados/modelo.json", json_encode(['quando' => date('c'), 'regras' => [], 'curtas' => []]));
+[, $html] = pede('/investimentos/?aba=oportunidades', ['cookies' => ['teste_login=dono', $sessao]]);
+ok(str_contains($html, 'exploratória: sem aprovação') && str_contains($html, 'Versão da regra') && str_contains($html, 'Yahoo, com atraso'), 'situação, versão e fonte');
+ok(str_contains($html, 'Nenhuma regra está aprovada') && !str_contains($html, 'Comprei: registrar'), 'sem aprovação, sem botão de compra');
+ok(!preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), 'sem erro');
+
 fim();
