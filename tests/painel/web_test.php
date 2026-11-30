@@ -39,7 +39,7 @@ caso('T02: abrir todas as páginas não muda ordens, saldo, histórico nem envia
 foreach ($cab as $l) if (preg_match('/^Set-Cookie: (PAINELB3SID=[^;]+)/i', $l, $m)) $sessao = $m[1];
 ok($sessao !== '', 'sessão criada');
 $antes = $foto();
-$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas', '?aba=automacao'];
+$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas', '?aba=automacao', '?aba=pesquisa'];
 foreach ($urls as $u) {
   [$cod, $html] = pede("/investimentos/$u", ['cookies' => ['teste_login=dono', $sessao]]);
   igual($cod, 200, "página $u");
@@ -128,5 +128,28 @@ ok(str_contains((string)$c1, 'rodou'), 'o piloto roda sobre o banco criado pela 
 igual($sim('SELECT reason FROM decisions ORDER BY id LIMIT 1'), 'nenhuma versão aprovada', 'abstém-se e registra');
 igual($sim("SELECT state FROM kill_switch WHERE scope='B'"), 'PAPER', 'sem divergência com a corretora simulada');
 igual($caixa(), $caixaReal, 'a simulação não toca no saldo real');
+
+caso('Pesquisa: sem teste registrado não cria nada; admitir só pelo formulário, com código e motivo');
+ok(!is_file("$dados/pesquisa.sqlite"), 'nenhuma visita criou o banco da pesquisa');
+$ver = hash('sha256', 'x');
+$posta(['acao' => 'lab_admitir', 'versao' => $ver, 'motivo' => 'teste']); ok(!is_file("$dados/pesquisa.sqlite"), 'versão inexistente não cria nada');
+$cria = 'define("PI_DADOS", ' . var_export($dados, true) . '); date_default_timezone_set("America/Sao_Paulo"); require ' . var_export("$site/investimentos/_laboratorio.php", true) . ';
+$p=[]; foreach (array_keys(PI_PORTOES) as $k) $p[$k]=true;
+pi_lab_registra_teste(["manifesto"=>"m","tentativas"=>[[1]],"curtas"=>[],"regras"=>[["entrada"=>array_key_first(pi_entradas()),"nome"=>"Regra de teste","alvo"=>0.05,"perda"=>0.08,"prazo"=>10,"candidata"=>true,"portoes"=>$p,"acaso"=>0.01,"validacao"=>["n"=>150,"media"=>1.0,"anual"=>20,"cdb"=>11,"queda"=>10]]]]);
+echo pi_regra_chave(["entrada"=>array_key_first(pi_entradas()),"alvo"=>0.05,"perda"=>0.08,"prazo"=>10]);';
+$ver = trim((string)shell_exec(escapeshellarg(PHP_BINARY) . ' -r ' . escapeshellarg($cria)));
+igual(strlen($ver), 64, 'teste registrado');
+[$cod, $html] = pede('/investimentos/?aba=pesquisa', ['cookies' => ['teste_login=dono', $sessao]]);
+ok(str_contains($html, 'Regra de teste') && str_contains($html, 'Candidata') && str_contains($html, 'Admitir na carteira C') && !str_contains($html, 'Promover para a carteira B'), 'candidata com um só botão');
+ok(!str_contains($html, '<textarea') && !preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), 'sem campo de código e sem erro');
+$aprov = fn() => (int)$sim("SELECT COUNT(*) FROM approvals WHERE kind='admissao_C' AND revoked_at IS NULL");
+[$cod] = pede('/investimentos/', ['cookies' => ['teste_login=dono', $sessao], 'post' => ['acao' => 'lab_admitir', 'versao' => $ver, 'motivo' => 'x']]); igual($cod, 403, 'sem o código');
+$posta(['acao' => 'lab_admitir', 'versao' => $ver, 'motivo' => '']); igual($aprov(), 0, 'sem motivo não admite');
+$posta(['acao' => 'lab_promover', 'versao' => $ver, 'motivo' => 'atalho']); igual((int)$sim("SELECT COUNT(*) FROM approvals WHERE kind='promocao_B'"), 0, 'sem atalho para a B');
+$posta(['acao' => 'lab_admitir', 'versao' => $ver, 'motivo' => 'observar']); igual($aprov(), 1, 'admitida');
+[$cod, $html] = pede('/investimentos/?aba=pesquisa', ['cookies' => ['teste_login=dono', $sessao]]);
+ok(str_contains($html, 'Na carteira C') && str_contains($html, 'Para ir à B') && str_contains($html, 'observar'), 'degrau, o que falta e trilha');
+$posta(['acao' => 'lab_retirar', 'versao' => $ver, 'motivo' => 'fim do teste']); igual($aprov(), 0, 'retirada');
+igual($caixa(), $caixaReal, 'a pesquisa não toca no saldo real');
 
 fim();

@@ -1,5 +1,13 @@
 # Mudanças no modelo de ações
 
+## Laboratório de pesquisa (29/11/2026, ramo de desenvolvimento)
+Nenhuma estratégia aprovada, nenhum portão afrouxado, nenhuma operação real.
+- `laboratorio.py`: hipótese registrada antes de rodar (campos fixos, repetição recusada, registro encadeado), só estudos já existentes, com cotas.
+- `isolamento.py`: o estudo roda sem rede, sem outros processos, sem as variáveis de ambiente e sem ler ou gravar fora das pastas dadas; tentativa vira incidente e a execução é interrompida. É proteção contra erro, **não** contra código hostil: separação de verdade exige ambiente sem credenciais.
+- Teste semanal do painel: passa a guardar todas as 504 combinações tentadas, a marca dos dados e a conferência dos sete portões das candidatas (a regra de candidatura não mudou; os portões são uma exigência a mais para entrar na simulação automática).
+- Degraus no painel: candidata → carteira C → carteira B, sempre por ato do dono, com motivo, validade de 90 dias e cotas (de teste, a confirmar).
+
+
 ## Pesquisa reproduzível (29/11/2026, ramo de desenvolvimento)
 Nenhuma mudança de regra, protocolo, portão ou resultado.
 - `snapshot.py`: fotografia dos arquivos brutos com manifesto (SHA-256, tamanho, origem, horário, falhas, reservas, versões fixadas, commit). Um byte diferente, arquivo a mais ou a menos bloqueia o experimento.

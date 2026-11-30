@@ -273,7 +273,7 @@ function pi_operacao_teste(array $h, int $i, float $alvo, float $perda, int $pra
 }
 // Carteira simulada: até PI_VAGAS posições, dinheiro parado rende CDI líquido, custos e IR mensal.
 // $ops[dataEntrada] = [[força, ticker, dataSaida, retorno, caminho], ...]
-function pi_simula(array $ops, array $datas, array $cdi, float $capital): array {
+function pi_simula(array $ops, array $datas, array $cdi, float $capital, float $custo = PI_CUSTO): array {
   $caixa = $capital; $abertas = []; $pico = $capital; $queda = 0.0; $rets = []; $vendas = 0.0; $ganho = 0.0; $prej = 0.0; $mes = ''; $meses = 0; $vendasTot = 0.0;
   $pat = $capital;
   foreach ($datas as $d) {
@@ -299,7 +299,7 @@ function pi_simula(array $ops, array $datas, array $cdi, float $capital): array 
     foreach ($abertas as $t => &$p) {
       [$v, $saida, $ret, $cam] = $p;
       if ($saida <= $d) {
-        $liq = $v * (1 + $ret) * (1 - PI_CUSTO) - $v * PI_CUSTO; $caixa += $liq; $vendas += $v * (1 + $ret); $ganho += $liq - $v; $rets[] = ($liq - $v) / $v; unset($abertas[$t]); continue;
+        $liq = $v * (1 + $ret) * (1 - $custo) - $v * $custo; $caixa += $liq; $vendas += $v * (1 + $ret); $ganho += $liq - $v; $rets[] = ($liq - $v) / $v; unset($abertas[$t]); continue;
       }
       $p[5] = $cam[$d] ?? $p[5]; $marcado += $v * (1 + $p[5]);
     }
@@ -355,6 +355,13 @@ function pi_ficha(array $sinais, array $dados, array $c, string $ini): array {
   return ['horizontes' => $h, 'risco' => $n ? 100 * $stop / $n : null];
 }
 
+// identifica os dados usados num teste: mudou qualquer série, muda o manifesto
+function pi_manifesto_historico(array $simbolos, array $cdi): string {
+  sort($simbolos); $p = [];
+  foreach ($simbolos as $s) { $a = pi_hist_arquivo($s); $p[] = "$s:" . (is_file($a) ? hash_file('sha256', $a) : 'ausente'); }
+  return hash('sha256', implode('|', $p) . '|' . hash('sha256', json_encode($cdi)));
+}
+
 // Testa todas as combinações, escolhe a melhor de cada família no período de TREINO e confere no período de VALIDAÇÃO.
 function pi_testar(float $capital = 8000.0): ?array {
   @ini_set('memory_limit', '768M'); @set_time_limit(0);
@@ -374,18 +381,19 @@ function pi_testar(float $capital = 8000.0): ?array {
     }
   }
   if (count($dados) < 20) return null;
-  $roda = function (string $k, float $a, float $p, int $pz, string $ini, string $fim) use (&$sinais, &$dados): array {
+  $roda = function (string $k, float $a, float $p, int $pz, string $ini, string $fim, ?string $semAcao = null, ?string $semAno = null) use (&$sinais, &$dados): array {
     $ops = [];
     foreach ($sinais[$k] ?? [] as [$t, $i, $f]) {
-      $d = $dados[$t]['d'][$i]; if ($d < $ini || $d >= $fim) continue;
+      $d = $dados[$t]['d'][$i]; if ($d < $ini || $d >= $fim || $t === $semAcao || ($semAno !== null && str_starts_with($d, $semAno))) continue;
       $o = pi_operacao_teste($dados[$t], $i, $a, $p, $pz); if (!$o) continue;
       $ops[$dados[$t]['d'][$o[0]]][] = [$f, $t, $dados[$t]['d'][$o[1]], $o[2], $o[3]];
     }
     return $ops;
   };
-  $melhor = []; $curta = [];
+  $melhor = []; $curta = []; $tentativas = [];
   foreach (pi_entradas() as $k => $e) foreach ([0.03, 0.05, 0.10] as $a) foreach ([0.04, 0.08, 0.15] as $p) foreach ([2, 5, 10, 20] as $pz) {
     $m = pi_simula($roda($k, $a, $p, $pz, '2013-01-01', $corte), $treino, $cdi, $capital);
+    $tentativas[] = [$k, $a, $p, $pz, $m['n'], round($m['anual'], 2)];   // todas as tentativas ficam registradas, inclusive as ruins
     if ($m['n'] < 40) continue; $fam = $e[1];
     $cfg = ['entrada' => $k, 'nome' => $e[0], 'alvo' => $a, 'perda' => $p, 'prazo' => $pz, 'treino' => $m];
     if (!isset($melhor[$fam]) || $m['anual'] > $melhor[$fam]['treino']['anual']) $melhor[$fam] = $cfg;
@@ -400,6 +408,19 @@ function pi_testar(float $capital = 8000.0): ?array {
       $c['acaso'] = $c['candidata'] ? pi_contra_acaso($sinais[$c['entrada']] ?? [], $dados, $eleg, $c['alvo'], $c['perda'], $c['prazo'], $corte, '9999') : null;
       if ($c['candidata'] && $c['acaso'] > PI_P_MAX) $c['candidata'] = false;
       $c['aprovada'] = pi_regra_aprovada($c);
+      // os sete portões da pesquisa; quem não passa em todos não pode ser admitido na simulação automática
+      $c['portoes'] = [];
+      if ($c['candidata']) {
+        $porAcao = []; $porAno = [];
+        foreach ($sinais[$c['entrada']] ?? [] as [$t, $i, $f]) {
+          $d = $dados[$t]['d'][$i]; if ($d < $corte || !($o = pi_operacao_teste($dados[$t], $i, $c['alvo'], $c['perda'], $c['prazo']))) continue;
+          $liq = $o[2] - 2 * PI_CUSTO; $porAcao[$t] = ($porAcao[$t] ?? 0) + $liq; $porAno[substr($d, 0, 4)] = ($porAno[substr($d, 0, 4)] ?? 0) + $liq;
+        }
+        arsort($porAcao); arsort($porAno);
+        $sem = fn(?string $acao, ?string $ano, float $custo = PI_CUSTO) => pi_simula($roda($c['entrada'], $c['alvo'], $c['perda'], $c['prazo'], $corte, '9999', $acao, $ano), $valida, $cdi, $capital, $custo)['media'];
+        $c['portoes'] = ['excesso_2pp' => $v['anual'] - $v['cdb'] >= 2, 'operacoes_100' => $v['n'] >= 100, 'queda_25' => $v['queda'] <= 25, 'acaso_005' => $c['acaso'] <= 0.05,
+          'sem_melhor_acao' => $sem((string)array_key_first($porAcao), null) > 0, 'sem_melhor_ano' => $sem(null, (string)array_key_first($porAno)) > 0, 'custo_dobrado' => $sem(null, null, 2 * PI_CUSTO) > 0];
+      }
       $c += pi_ficha($sinais[$c['entrada']] ?? [], $dados, $c, $corte);
     }
     unset($c);
@@ -410,7 +431,7 @@ function pi_testar(float $capital = 8000.0): ?array {
   $bolsa = count($fx) > 1 ? (pow(end($fx) / $fx[0], 252 / count($fx)) - 1) * 100 : null;
   foreach ($estudo as $k => $r) $estudo[$k] = ['n' => count($r), 'media' => $r ? 100 * array_sum($r) / count($r) : 0, 'acerto' => $r ? 100 * count(array_filter($r, fn($v) => $v > 0)) / count($r) : 0];
   $res = ['estudo_fatos' => $estudo, 'fatos_ate' => $ctx['fatos']['ate'] ?? null, 'ibov' => $bolsa, 'quando' => date('c'), 'acoes' => count($dados), 'de' => $datas[0], 'corte' => $corte, 'ate' => end($datas), 'capital' => $capital,
-    'regras' => array_values($melhor), 'curtas' => array_values($curta)];
+    'regras' => array_values($melhor), 'curtas' => array_values($curta), 'tentativas' => $tentativas, 'manifesto' => pi_manifesto_historico(array_merge(['^BVSP'], array_keys($dados)), $cdi)];
   file_put_contents(PI_DADOS . '/modelo.json', json_encode($res, JSON_UNESCAPED_UNICODE), LOCK_EX);
   return $res;
 }
@@ -470,7 +491,9 @@ function pi_sinais_hoje(): array {
   $ctx = pi_contexto($ibov); $dia = end($ibov['d']); $ent = pi_entradas(); $itens = []; $quedas = [];
   $ni = count($ibov['c']); $ibov5 = $ni > 5 ? $ibov['c'][$ni - 1] / $ibov['c'][$ni - 6] - 1 : 0.0;
   // regras de cada família, mais as de meta curta (5% em 2 pregões) que tenham sido aprovadas
-  $regras = array_merge($mod['regras'], array_values(array_filter($mod['curtas'], fn($r) => $r['aprovada'])));
+  $emSimulacao = [];
+  if (is_file(PI_DADOS . '/paper.sqlite')) { require_once __DIR__ . '/_piloto.php'; $emSimulacao = pi_modelos_aprovados('B') + pi_modelos_aprovados('C'); }
+  $regras = array_merge($mod['regras'], array_values(array_filter($mod['curtas'], fn($r) => $r['aprovada'] || isset($emSimulacao[pi_regra_chave($r)]))));
   foreach (pi_universo() as $t => [$nome, $setor]) {
     $h = pi_hist($t); if (!$h || count($h['d']) < 260 || end($h['d']) !== $dia) continue; $x = pi_indicadores($h); $u = count($h['d']) - 1; $c = $h['c'];
     $ca = pi_contexto_acao($ctx, $t);
@@ -522,6 +545,8 @@ function pi_atualiza_modelo(callable $fase): array {
   if (!$mod || pi_agora() - strtotime($mod['quando']) > 6 * 86400) {
     $fase('Testando as regras no histórico'); $mod = pi_testar($pat > 1000 ? $pat : 8000); $feito[] = $mod ? 'teste das regras refeito' : 'teste das regras falhou (CDI ou histórico)';
     if (!$mod) return [null, $feito];
+    try { require_once __DIR__ . '/_laboratorio.php'; pi_lab_registra_teste($mod); }
+    catch (Throwable $e) { error_log('painel: pesquisa: ' . $e->getMessage()); $feito[] = 'o registro da pesquisa falhou'; }
   }
   $fase('Procurando oportunidades'); pi_confere_recs(); $sin = pi_sinais_hoje(); pi_atualiza_noticias(pi_tickers());
   // a carteira simulada só registra o que foi calculado com o pregão seguinte ainda por abrir
