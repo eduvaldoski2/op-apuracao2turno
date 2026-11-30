@@ -3,6 +3,8 @@
 29/11, noite: publicados F1, F3 e a situação dos sinais (`1c377b77`). O resto segue no ramo.
 
 ## 30/11/2026
+- No ramo, aguardando autorização para publicar (commits `dd87eb78` e `f02353b0` no ramo `metas-curtas`, ainda não enviados): metas de venda em 2, 5, 10 e 20 pregões; botão “Executou” em cada ordem aberta; leitura da tela de detalhes de uma ordem pelo envio de print (a falha foi relatada pelo dono); a atualização automática não fecha o que está sendo preenchido.
+- Estudo de prazos curtos (2, 5 e 10 pregões), com dados reais: nenhuma das 780 combinações passou (ver `scripts/curto/README.md` no ramo `modelo-dev`).
 - Publicado (autorização do dono): alvo de venda nas compras em aberto e na carteira (`12b3d00d` na `main`).
 - Publicado (autorização do dono): referência de venda pelo histórico (`3bbfdd3d` na `main`): até onde a ação chegou em metade das janelas de 20 pregões nos últimos 5 anos, com queda no caminho, comparação com segurar e botão para usar como alvo. Desfazer: `git revert 3bbfdd3d`.
 - Só no ramo: quadro das carteiras no Início e motivo de não haver indicação; faixa de erro sobre a renda fixa em Sinais, Desempenho e Rendimento; comparação B x C; dados usados em cada teste e aviso de piora (na simulação, estratégia que piora não compra mais); capital fictício de B escolhido antes de começar; segundo fator opcional; confirmação do ponto de partida contra o extrato; avisos separados por situação da ordem simulada.

@@ -22,3 +22,6 @@
 20. **Piora suspende compras novas só na simulação** e avisa. Limites usados: teste semanal deixa de ser candidata, ou 20 operações encerradas com média negativa. São valores de teste.
 21. **Segundo fator é opcional**, pedido só no que aumenta risco. Parar, pausar e retirar nunca pedem código.
 22. **Resistência e tempo de prova** seguem o protocolo `robustez-1` (`scripts/modelo/protocolo_robustez.json`), fixado antes de rodar.
+23. **Metas por prazo curto** (2, 5, 10 e 20 pregões) usam a mesma conta da decisão 19. São referência do que o preço costumou alcançar, não metas aprovadas por teste.
+24. **Na tabela do computador, formulários longos abrem em janela** (atributo `popover`, sem script), para não alargar a tabela.
+25. **Leitor de print:** toda tela nova que falhar vira um caso de teste com valores inventados; a imagem do dono não entra no repositório.
