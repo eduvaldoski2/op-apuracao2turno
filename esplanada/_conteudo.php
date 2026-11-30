@@ -93,7 +93,7 @@ details.mais summary::-webkit-details-marker{display:none}
 <div class="cnt"><b><?= (int)$pastasComNome ?></b><span>pastas com nomes ventilados</span></div>
 <div class="cnt"><b><?= (int)$dados['pastas_hoje'] ?> → <?= (int)$dados['pastas_previsto'] ?></b><span>ministérios</span></div>
 </div>
-<p class="meta">Atualizado em <?= $e($dados['atualizado']) ?>, na edição das <?= $e($dados['edicao']) ?> do Radar · Oficina Política</p></div>
+<p class="meta">Atualizado em <?= $e($dados['atualizado']) ?> às <?= $e($dados['edicao']) ?> · Oficina Política</p></div>
 <img src="../img/esplanada.svg" width="240" height="140" alt="Ilustração da Esplanada dos Ministérios, com o Congresso Nacional ao centro">
 </div></section>
 <main class="wrap">
@@ -131,7 +131,7 @@ $ultimoDia = ''; $i = 0; $aberto = false; $limite = 12;
 foreach ($atu as $a):
   if ($i === $limite) { echo '<details class="mais"><summary>Ver atualizações anteriores</summary>'; $aberto = true; $ultimoDia = ''; }
   if ($a['data'] !== $ultimoDia) { echo '<div class="dia">' . $e($a['data']) . '</div>'; $ultimoDia = $a['data']; } ?>
-<div class="it"><span class="ed"><?= $e($a['edicao']) ?></span><div><h3><a href="../radar/#materia-<?= $e($a['materia']) ?>"><?= $e($a['t']) ?></a></h3><p><?= $e($a['fina']) ?></p></div></div>
+<div class="it"><span class="ed"><?= $e($a['edicao']) ?></span><div><h3><a href="<?= $e($a['url'] ?? ('../radar/#materia-' . $a['materia'])) ?>"><?= $e($a['t']) ?></a></h3><p><?= $e($a['fina']) ?></p></div></div>
 <?php $i++; endforeach; if ($aberto) echo '</details>'; ?>
 </div>
 <p class="rodape">As informações vêm das edições do Radar da Oficina Política e da imprensa, e mudam conforme novos anúncios. Nomes marcados como rumor não foram oficializados. Esta página é atualizada a cada edição do Radar.</p>
