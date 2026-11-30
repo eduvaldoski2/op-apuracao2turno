@@ -1,0 +1,1973 @@
+{
+ "dados_ate": "2026-11-27",
+ "linhas": [
+  {
+   "prazo": 2,
+   "nivel": 0.02,
+   "nota": "metodo",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.494814,
+      "ganha": 0.452537,
+      "toca_alta": 0.547533,
+      "toca_queda": 0.550384,
+      "ganha_com_alvo": 0.453995,
+      "medio": -0.003212,
+      "medio_antes_custo": 0.00103,
+      "casos": 36052
+     },
+     "2": {
+      "sobe": 0.494842,
+      "ganha": 0.448732,
+      "toca_alta": 0.514615,
+      "toca_queda": 0.522678,
+      "ganha_com_alvo": 0.45493,
+      "medio": -0.003654,
+      "medio_antes_custo": 0.000387,
+      "casos": 37344
+     },
+     "3": {
+      "sobe": 0.494416,
+      "ganha": 0.446718,
+      "toca_alta": 0.503879,
+      "toca_queda": 0.508788,
+      "ganha_com_alvo": 0.457298,
+      "medio": -0.003477,
+      "medio_antes_custo": 0.000471,
+      "casos": 36951
+     },
+     "4": {
+      "sobe": 0.495717,
+      "ganha": 0.450843,
+      "toca_alta": 0.509596,
+      "toca_queda": 0.519581,
+      "ganha_com_alvo": 0.457289,
+      "medio": -0.003383,
+      "medio_antes_custo": 0.000432,
+      "casos": 37341
+     },
+     "5": {
+      "sobe": 0.482571,
+      "ganha": 0.443879,
+      "toca_alta": 0.514421,
+      "toca_queda": 0.534605,
+      "ganha_com_alvo": 0.450646,
+      "medio": -0.003821,
+      "medio_antes_custo": -0.000205,
+      "casos": 37711
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.482262,
+      "ganha": 0.441503,
+      "toca_alta": 0.517555,
+      "toca_queda": 0.529628,
+      "ganha_com_alvo": 0.450654,
+      "medio": -0.004238,
+      "medio_antes_custo": -0.000751,
+      "casos": 18872
+     },
+     "2": {
+      "sobe": 0.495384,
+      "ganha": 0.452103,
+      "toca_alta": 0.480378,
+      "toca_queda": 0.475273,
+      "ganha_com_alvo": 0.462603,
+      "medio": -0.003265,
+      "medio_antes_custo": 7.9e-05,
+      "casos": 19430
+     },
+     "3": {
+      "sobe": 0.509352,
+      "ganha": 0.466197,
+      "toca_alta": 0.474937,
+      "toca_queda": 0.444992,
+      "ganha_com_alvo": 0.479024,
+      "medio": -0.001719,
+      "medio_antes_custo": 0.0015,
+      "casos": 19284
+     },
+     "4": {
+      "sobe": 0.507608,
+      "ganha": 0.465854,
+      "toca_alta": 0.474591,
+      "toca_queda": 0.449968,
+      "ganha_com_alvo": 0.477266,
+      "medio": -0.00196,
+      "medio_antes_custo": 0.001197,
+      "casos": 19432
+     },
+     "5": {
+      "sobe": 0.495944,
+      "ganha": 0.455596,
+      "toca_alta": 0.490918,
+      "toca_queda": 0.480144,
+      "ganha_com_alvo": 0.471643,
+      "medio": -0.002414,
+      "medio_antes_custo": 0.000706,
+      "casos": 19435
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.490816,
+      "ganha": 0.450687,
+      "toca_alta": 0.516054,
+      "toca_queda": 0.525111,
+      "ganha_com_alvo": 0.457557,
+      "medio": -0.005893,
+      "medio_antes_custo": -0.002325,
+      "casos": 4884
+     },
+     "2": {
+      "sobe": 0.50203,
+      "ganha": 0.463632,
+      "toca_alta": 0.505332,
+      "toca_queda": 0.498572,
+      "ganha_com_alvo": 0.469255,
+      "medio": -0.003586,
+      "medio_antes_custo": -0.000213,
+      "casos": 4976
+     },
+     "3": {
+      "sobe": 0.514166,
+      "ganha": 0.481873,
+      "toca_alta": 0.51057,
+      "toca_queda": 0.485834,
+      "ganha_com_alvo": 0.481271,
+      "medio": -0.002138,
+      "medio_antes_custo": 0.001065,
+      "casos": 4984
+     },
+     "4": {
+      "sobe": 0.513549,
+      "ganha": 0.478387,
+      "toca_alta": 0.516413,
+      "toca_queda": 0.487825,
+      "ganha_com_alvo": 0.492306,
+      "medio": -0.001572,
+      "medio_antes_custo": 0.001574,
+      "casos": 4979
+     },
+     "5": {
+      "sobe": 0.497189,
+      "ganha": 0.460843,
+      "toca_alta": 0.530522,
+      "toca_queda": 0.521285,
+      "ganha_com_alvo": 0.472289,
+      "medio": -0.001724,
+      "medio_antes_custo": 0.001432,
+      "casos": 4980
+     }
+    }
+   }
+  },
+  {
+   "prazo": 2,
+   "nivel": 0.02,
+   "nota": "empresa",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.485014,
+      "ganha": 0.44933,
+      "toca_alta": 0.551842,
+      "toca_queda": 0.574602,
+      "ganha_com_alvo": 0.444291,
+      "medio": -0.003812,
+      "medio_antes_custo": 0.000187,
+      "casos": 36054
+     },
+     "2": {
+      "sobe": 0.491031,
+      "ganha": 0.446478,
+      "toca_alta": 0.52543,
+      "toca_queda": 0.536329,
+      "ganha_com_alvo": 0.450189,
+      "medio": -0.003799,
+      "medio_antes_custo": 0.000177,
+      "casos": 37332
+     },
+     "3": {
+      "sobe": 0.494019,
+      "ganha": 0.446139,
+      "toca_alta": 0.502903,
+      "toca_queda": 0.511749,
+      "ganha_com_alvo": 0.455451,
+      "medio": -0.003359,
+      "medio_antes_custo": 0.000519,
+      "casos": 36949
+     },
+     "4": {
+      "sobe": 0.498801,
+      "ganha": 0.45132,
+      "toca_alta": 0.505436,
+      "toca_queda": 0.50148,
+      "ganha_com_alvo": 0.464192,
+      "medio": -0.003432,
+      "medio_antes_custo": 0.00049,
+      "casos": 37346
+     },
+     "5": {
+      "sobe": 0.492942,
+      "ganha": 0.449198,
+      "toca_alta": 0.504648,
+      "toca_queda": 0.513084,
+      "ganha_com_alvo": 0.45958,
+      "medio": -0.003172,
+      "medio_antes_custo": 0.000702,
+      "casos": 37718
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.471675,
+      "ganha": 0.437057,
+      "toca_alta": 0.540626,
+      "toca_queda": 0.566274,
+      "ganha_com_alvo": 0.442528,
+      "medio": -0.005046,
+      "medio_antes_custo": -0.001673,
+      "casos": 18848
+     },
+     "2": {
+      "sobe": 0.494306,
+      "ganha": 0.45731,
+      "toca_alta": 0.501385,
+      "toca_queda": 0.492652,
+      "ganha_com_alvo": 0.467469,
+      "medio": -0.002203,
+      "medio_antes_custo": 0.001062,
+      "casos": 19432
+     },
+     "3": {
+      "sobe": 0.505369,
+      "ganha": 0.461372,
+      "toca_alta": 0.472927,
+      "toca_queda": 0.454344,
+      "ganha_com_alvo": 0.476327,
+      "medio": -0.002348,
+      "medio_antes_custo": 0.000876,
+      "casos": 19263
+     },
+     "4": {
+      "sobe": 0.504028,
+      "ganha": 0.458891,
+      "toca_alta": 0.461773,
+      "toca_queda": 0.440194,
+      "ganha_com_alvo": 0.473859,
+      "medio": -0.002451,
+      "medio_antes_custo": 0.000737,
+      "casos": 19444
+     },
+     "5": {
+      "sobe": 0.51475,
+      "ganha": 0.466434,
+      "toca_alta": 0.46254,
+      "toca_queda": 0.428056,
+      "ganha_com_alvo": 0.480653,
+      "medio": -0.001597,
+      "medio_antes_custo": 0.001678,
+      "casos": 19466
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.486662,
+      "ganha": 0.455432,
+      "toca_alta": 0.543416,
+      "toca_queda": 0.55,
+      "ganha_com_alvo": 0.454407,
+      "medio": -0.005421,
+      "medio_antes_custo": -0.002026,
+      "casos": 4876
+     },
+     "2": {
+      "sobe": 0.507296,
+      "ganha": 0.475406,
+      "toca_alta": 0.527958,
+      "toca_queda": 0.506523,
+      "ganha_com_alvo": 0.476861,
+      "medio": -0.001291,
+      "medio_antes_custo": 0.001979,
+      "casos": 4984
+     },
+     "3": {
+      "sobe": 0.508066,
+      "ganha": 0.476464,
+      "toca_alta": 0.508696,
+      "toca_queda": 0.495924,
+      "ganha_com_alvo": 0.483126,
+      "medio": -0.002818,
+      "medio_antes_custo": 0.000395,
+      "casos": 4968
+     },
+     "4": {
+      "sobe": 0.499575,
+      "ganha": 0.449255,
+      "toca_alta": 0.485807,
+      "toca_queda": 0.489254,
+      "ganha_com_alvo": 0.46549,
+      "medio": -0.003651,
+      "medio_antes_custo": -0.000414,
+      "casos": 4986
+     },
+     "5": {
+      "sobe": 0.51598,
+      "ganha": 0.479116,
+      "toca_alta": 0.513489,
+      "toca_queda": 0.477829,
+      "ganha_com_alvo": 0.492462,
+      "medio": -0.001752,
+      "medio_antes_custo": 0.001574,
+      "casos": 4989
+     }
+    }
+   }
+  },
+  {
+   "prazo": 2,
+   "nivel": 0.02,
+   "nota": "oscilacao",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.505629,
+      "ganha": 0.443122,
+      "toca_alta": 0.43854,
+      "toca_queda": 0.421743,
+      "ganha_com_alvo": 0.465219,
+      "medio": -0.00276,
+      "medio_antes_custo": 0.001083,
+      "casos": 38011
+     },
+     "2": {
+      "sobe": 0.499796,
+      "ganha": 0.451199,
+      "toca_alta": 0.497573,
+      "toca_queda": 0.500356,
+      "ganha_com_alvo": 0.466378,
+      "medio": -0.003112,
+      "medio_antes_custo": 0.000797,
+      "casos": 38304
+     },
+     "3": {
+      "sobe": 0.497358,
+      "ganha": 0.453872,
+      "toca_alta": 0.523888,
+      "toca_queda": 0.530218,
+      "ganha_com_alvo": 0.461469,
+      "medio": -0.003318,
+      "medio_antes_custo": 0.000619,
+      "casos": 38278
+     },
+     "4": {
+      "sobe": 0.487946,
+      "ganha": 0.448446,
+      "toca_alta": 0.547212,
+      "toca_queda": 0.5617,
+      "ganha_com_alvo": 0.453884,
+      "medio": -0.003841,
+      "medio_antes_custo": 0.000186,
+      "casos": 38301
+     },
+     "5": {
+      "sobe": 0.47466,
+      "ganha": 0.446544,
+      "toca_alta": 0.579214,
+      "toca_queda": 0.615265,
+      "ganha_com_alvo": 0.428266,
+      "medio": -0.004521,
+      "medio_antes_custo": -0.000584,
+      "casos": 38566
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.524251,
+      "ganha": 0.455735,
+      "toca_alta": 0.366543,
+      "toca_queda": 0.322318,
+      "ganha_com_alvo": 0.474657,
+      "medio": -0.001412,
+      "medio_antes_custo": 0.001656,
+      "casos": 19431
+     },
+     "2": {
+      "sobe": 0.511931,
+      "ganha": 0.46748,
+      "toca_alta": 0.453977,
+      "toca_queda": 0.417016,
+      "ganha_com_alvo": 0.488391,
+      "medio": -0.001673,
+      "medio_antes_custo": 0.00139,
+      "casos": 19437
+     },
+     "3": {
+      "sobe": 0.500146,
+      "ganha": 0.4594,
+      "toca_alta": 0.491258,
+      "toca_queda": 0.477429,
+      "ganha_com_alvo": 0.477981,
+      "medio": -0.002287,
+      "medio_antes_custo": 0.000979,
+      "casos": 19437
+     },
+     "4": {
+      "sobe": 0.490251,
+      "ganha": 0.45845,
+      "toca_alta": 0.543085,
+      "toca_queda": 0.542533,
+      "ganha_com_alvo": 0.467441,
+      "medio": -0.002659,
+      "medio_antes_custo": 0.000732,
+      "casos": 19435
+     },
+     "5": {
+      "sobe": 0.46577,
+      "ganha": 0.441998,
+      "toca_alta": 0.583578,
+      "toca_queda": 0.618513,
+      "ganha_com_alvo": 0.43393,
+      "medio": -0.005361,
+      "medio_antes_custo": -0.001839,
+      "casos": 19434
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.528821,
+      "ganha": 0.469953,
+      "toca_alta": 0.427848,
+      "toca_queda": 0.385975,
+      "ganha_com_alvo": 0.486092,
+      "medio": -0.001093,
+      "medio_antes_custo": 0.001993,
+      "casos": 4979
+     },
+     "2": {
+      "sobe": 0.517269,
+      "ganha": 0.478715,
+      "toca_alta": 0.48755,
+      "toca_queda": 0.450201,
+      "ganha_com_alvo": 0.49739,
+      "medio": -0.001717,
+      "medio_antes_custo": 0.001395,
+      "casos": 4980
+     },
+     "3": {
+      "sobe": 0.504354,
+      "ganha": 0.469002,
+      "toca_alta": 0.519457,
+      "toca_queda": 0.500454,
+      "ganha_com_alvo": 0.48531,
+      "medio": -0.002264,
+      "medio_antes_custo": 0.001034,
+      "casos": 4979
+     },
+     "4": {
+      "sobe": 0.485341,
+      "ganha": 0.457831,
+      "toca_alta": 0.548394,
+      "toca_queda": 0.563454,
+      "ganha_com_alvo": 0.460643,
+      "medio": -0.004673,
+      "medio_antes_custo": -0.001257,
+      "casos": 4980
+     },
+     "5": {
+      "sobe": 0.482329,
+      "ganha": 0.459438,
+      "toca_alta": 0.593775,
+      "toca_queda": 0.615261,
+      "ganha_com_alvo": 0.442771,
+      "medio": -0.005116,
+      "medio_antes_custo": -0.001563,
+      "casos": 4980
+     }
+    }
+   }
+  },
+  {
+   "prazo": 2,
+   "nivel": 0.02,
+   "nota": "modelo",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.469369,
+      "ganha": 0.434565,
+      "toca_alta": 0.549729,
+      "toca_queda": 0.59962,
+      "ganha_com_alvo": 0.424473,
+      "medio": -0.005361,
+      "medio_antes_custo": -0.001317,
+      "casos": 38007
+     },
+     "2": {
+      "sobe": 0.485272,
+      "ganha": 0.442544,
+      "toca_alta": 0.525547,
+      "toca_queda": 0.54849,
+      "ganha_com_alvo": 0.44616,
+      "medio": -0.004008,
+      "medio_antes_custo": 2.3e-05,
+      "casos": 38304
+     },
+     "3": {
+      "sobe": 0.495871,
+      "ganha": 0.451234,
+      "toca_alta": 0.513109,
+      "toca_queda": 0.516971,
+      "ganha_com_alvo": 0.461536,
+      "medio": -0.003163,
+      "medio_antes_custo": 0.000771,
+      "casos": 38280
+     },
+     "4": {
+      "sobe": 0.501323,
+      "ganha": 0.453164,
+      "toca_alta": 0.50187,
+      "toca_queda": 0.494607,
+      "ganha_com_alvo": 0.467014,
+      "medio": -0.003003,
+      "medio_antes_custo": 0.000838,
+      "casos": 38300
+     },
+     "5": {
+      "sobe": 0.512918,
+      "ganha": 0.461516,
+      "toca_alta": 0.497664,
+      "toca_queda": 0.472109,
+      "ganha_com_alvo": 0.475384,
+      "medio": -0.002024,
+      "medio_antes_custo": 0.001786,
+      "casos": 38569
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.464091,
+      "ganha": 0.440372,
+      "toca_alta": 0.580613,
+      "toca_queda": 0.614819,
+      "ganha_com_alvo": 0.435477,
+      "medio": -0.005197,
+      "medio_antes_custo": -0.00171,
+      "casos": 19432
+     },
+     "2": {
+      "sobe": 0.486807,
+      "ganha": 0.452339,
+      "toca_alta": 0.522284,
+      "toca_queda": 0.523974,
+      "ganha_com_alvo": 0.464244,
+      "medio": -0.003136,
+      "medio_antes_custo": 0.000232,
+      "casos": 19436
+     },
+     "3": {
+      "sobe": 0.490524,
+      "ganha": 0.448183,
+      "toca_alta": 0.459806,
+      "toca_queda": 0.465695,
+      "ganha_com_alvo": 0.46146,
+      "medio": -0.002633,
+      "medio_antes_custo": 0.000589,
+      "casos": 19439
+     },
+     "4": {
+      "sobe": 0.519182,
+      "ganha": 0.469011,
+      "toca_alta": 0.448649,
+      "toca_queda": 0.399339,
+      "ganha_com_alvo": 0.490383,
+      "medio": -0.001438,
+      "medio_antes_custo": 0.001692,
+      "casos": 19434
+     },
+     "5": {
+      "sobe": 0.531732,
+      "ganha": 0.473149,
+      "toca_alta": 0.427086,
+      "toca_queda": 0.373977,
+      "ganha_com_alvo": 0.49082,
+      "medio": -0.000986,
+      "medio_antes_custo": 0.002118,
+      "casos": 19433
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.478112,
+      "ganha": 0.454418,
+      "toca_alta": 0.594578,
+      "toca_queda": 0.610843,
+      "ganha_com_alvo": 0.443976,
+      "medio": -0.00584,
+      "medio_antes_custo": -0.002304,
+      "casos": 4980
+     },
+     "2": {
+      "sobe": 0.494378,
+      "ganha": 0.46506,
+      "toca_alta": 0.540161,
+      "toca_queda": 0.538153,
+      "ganha_com_alvo": 0.469277,
+      "medio": -0.003042,
+      "medio_antes_custo": 0.000358,
+      "casos": 4980
+     },
+     "3": {
+      "sobe": 0.489558,
+      "ganha": 0.455422,
+      "toca_alta": 0.493173,
+      "toca_queda": 0.511044,
+      "ganha_com_alvo": 0.469478,
+      "medio": -0.003449,
+      "medio_antes_custo": -0.000199,
+      "casos": 4980
+     },
+     "4": {
+      "sobe": 0.520598,
+      "ganha": 0.479603,
+      "toca_alta": 0.491513,
+      "toca_queda": 0.442813,
+      "ganha_com_alvo": 0.495128,
+      "medio": -0.001334,
+      "medio_antes_custo": 0.001803,
+      "casos": 4979
+     },
+     "5": {
+      "sobe": 0.535415,
+      "ganha": 0.480385,
+      "toca_alta": 0.457578,
+      "toca_queda": 0.412534,
+      "ganha_com_alvo": 0.494325,
+      "medio": -0.001203,
+      "medio_antes_custo": 0.00194,
+      "casos": 4979
+     }
+    }
+   }
+  },
+  {
+   "prazo": 5,
+   "nivel": 0.03,
+   "nota": "metodo",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.510358,
+      "ganha": 0.479926,
+      "toca_alta": 0.586616,
+      "toca_queda": 0.57118,
+      "ganha_com_alvo": 0.488227,
+      "medio": -0.000809,
+      "medio_antes_custo": 0.003444,
+      "casos": 36052
+     },
+     "2": {
+      "sobe": 0.507801,
+      "ganha": 0.473934,
+      "toca_alta": 0.544619,
+      "toca_queda": 0.536506,
+      "ganha_com_alvo": 0.48445,
+      "medio": -0.001933,
+      "medio_antes_custo": 0.002115,
+      "casos": 37344
+     },
+     "3": {
+      "sobe": 0.509519,
+      "ganha": 0.475562,
+      "toca_alta": 0.532965,
+      "toca_queda": 0.522725,
+      "ganha_com_alvo": 0.485189,
+      "medio": -0.001951,
+      "medio_antes_custo": 0.002003,
+      "casos": 36951
+     },
+     "4": {
+      "sobe": 0.507793,
+      "ganha": 0.476824,
+      "toca_alta": 0.535877,
+      "toca_queda": 0.529123,
+      "ganha_com_alvo": 0.485517,
+      "medio": -0.001909,
+      "medio_antes_custo": 0.001913,
+      "casos": 37341
+     },
+     "5": {
+      "sobe": 0.496864,
+      "ganha": 0.46859,
+      "toca_alta": 0.547238,
+      "toca_queda": 0.554911,
+      "ganha_com_alvo": 0.47591,
+      "medio": -0.002751,
+      "medio_antes_custo": 0.00087,
+      "casos": 37711
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.486013,
+      "ganha": 0.457407,
+      "toca_alta": 0.551617,
+      "toca_queda": 0.55722,
+      "ganha_com_alvo": 0.479683,
+      "medio": -0.004413,
+      "medio_antes_custo": -0.000926,
+      "casos": 18812
+     },
+     "2": {
+      "sobe": 0.502545,
+      "ganha": 0.473604,
+      "toca_alta": 0.505773,
+      "toca_queda": 0.484925,
+      "ganha_com_alvo": 0.491325,
+      "medio": -0.002533,
+      "medio_antes_custo": 0.000815,
+      "casos": 19370
+     },
+     "3": {
+      "sobe": 0.521047,
+      "ganha": 0.491824,
+      "toca_alta": 0.5013,
+      "toca_queda": 0.450805,
+      "ganha_com_alvo": 0.509562,
+      "medio": -2.9e-05,
+      "medio_antes_custo": 0.003198,
+      "casos": 19224
+     },
+     "4": {
+      "sobe": 0.518209,
+      "ganha": 0.489148,
+      "toca_alta": 0.504818,
+      "toca_queda": 0.449487,
+      "ganha_com_alvo": 0.507349,
+      "medio": -0.000812,
+      "medio_antes_custo": 0.002349,
+      "casos": 19372
+     },
+     "5": {
+      "sobe": 0.509006,
+      "ganha": 0.481193,
+      "toca_alta": 0.520589,
+      "toca_queda": 0.496336,
+      "ganha_com_alvo": 0.492818,
+      "medio": -0.001067,
+      "medio_antes_custo": 0.002059,
+      "casos": 19375
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.486393,
+      "ganha": 0.457039,
+      "toca_alta": 0.550792,
+      "toca_queda": 0.553552,
+      "ganha_com_alvo": 0.486757,
+      "medio": -0.008502,
+      "medio_antes_custo": -0.004941,
+      "casos": 4824
+     },
+     "2": {
+      "sobe": 0.507317,
+      "ganha": 0.481798,
+      "toca_alta": 0.547109,
+      "toca_queda": 0.523193,
+      "ganha_com_alvo": 0.503794,
+      "medio": -0.004804,
+      "medio_antes_custo": -0.00143,
+      "casos": 4916
+     },
+     "3": {
+      "sobe": 0.521249,
+      "ganha": 0.496268,
+      "toca_alta": 0.544198,
+      "toca_queda": 0.498245,
+      "ganha_com_alvo": 0.5182,
+      "medio": -0.001612,
+      "medio_antes_custo": 0.001598,
+      "casos": 4924
+     },
+     "4": {
+      "sobe": 0.517522,
+      "ganha": 0.492929,
+      "toca_alta": 0.5497,
+      "toca_queda": 0.501754,
+      "ganha_com_alvo": 0.509649,
+      "medio": -0.001165,
+      "medio_antes_custo": 0.001985,
+      "casos": 4919
+     },
+     "5": {
+      "sobe": 0.506911,
+      "ganha": 0.486585,
+      "toca_alta": 0.563821,
+      "toca_queda": 0.544715,
+      "ganha_com_alvo": 0.498374,
+      "medio": -0.00049,
+      "medio_antes_custo": 0.002672,
+      "casos": 4920
+     }
+    }
+   }
+  },
+  {
+   "prazo": 5,
+   "nivel": 0.03,
+   "nota": "empresa",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.49776,
+      "ganha": 0.47072,
+      "toca_alta": 0.595689,
+      "toca_queda": 0.60165,
+      "ganha_com_alvo": 0.477844,
+      "medio": -0.00186,
+      "medio_antes_custo": 0.002148,
+      "casos": 36054
+     },
+     "2": {
+      "sobe": 0.506801,
+      "ganha": 0.474669,
+      "toca_alta": 0.556367,
+      "toca_queda": 0.55238,
+      "ganha_com_alvo": 0.482164,
+      "medio": -0.002581,
+      "medio_antes_custo": 0.0014,
+      "casos": 37332
+     },
+     "3": {
+      "sobe": 0.505726,
+      "ganha": 0.473687,
+      "toca_alta": 0.528866,
+      "toca_queda": 0.523832,
+      "ganha_com_alvo": 0.484554,
+      "medio": -0.001965,
+      "medio_antes_custo": 0.001919,
+      "casos": 36949
+     },
+     "4": {
+      "sobe": 0.51424,
+      "ganha": 0.480792,
+      "toca_alta": 0.533241,
+      "toca_queda": 0.510742,
+      "ganha_com_alvo": 0.490925,
+      "medio": -0.001652,
+      "medio_antes_custo": 0.002277,
+      "casos": 37346
+     },
+     "5": {
+      "sobe": 0.507094,
+      "ganha": 0.474412,
+      "toca_alta": 0.533379,
+      "toca_queda": 0.527453,
+      "ganha_com_alvo": 0.483153,
+      "medio": -0.001353,
+      "medio_antes_custo": 0.00253,
+      "casos": 37718
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.471768,
+      "ganha": 0.446941,
+      "toca_alta": 0.577278,
+      "toca_queda": 0.599799,
+      "ganha_com_alvo": 0.471359,
+      "medio": -0.005833,
+      "medio_antes_custo": -0.002462,
+      "casos": 18788
+     },
+     "2": {
+      "sobe": 0.506433,
+      "ganha": 0.479438,
+      "toca_alta": 0.532957,
+      "toca_queda": 0.502972,
+      "ganha_com_alvo": 0.496368,
+      "medio": -0.000864,
+      "medio_antes_custo": 0.002405,
+      "casos": 19372
+     },
+     "3": {
+      "sobe": 0.511764,
+      "ganha": 0.483699,
+      "toca_alta": 0.498756,
+      "toca_queda": 0.462305,
+      "ganha_com_alvo": 0.501696,
+      "medio": -0.000981,
+      "medio_antes_custo": 0.002247,
+      "casos": 19203
+     },
+     "4": {
+      "sobe": 0.513182,
+      "ganha": 0.482923,
+      "toca_alta": 0.488561,
+      "toca_queda": 0.444175,
+      "ganha_com_alvo": 0.501585,
+      "medio": -0.001673,
+      "medio_antes_custo": 0.00152,
+      "casos": 19384
+     },
+     "5": {
+      "sobe": 0.533113,
+      "ganha": 0.499714,
+      "toca_alta": 0.487375,
+      "toca_queda": 0.431244,
+      "ganha_com_alvo": 0.509287,
+      "medio": 0.000408,
+      "medio_antes_custo": 0.003691,
+      "casos": 19406
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.484457,
+      "ganha": 0.458462,
+      "toca_alta": 0.577985,
+      "toca_queda": 0.584082,
+      "ganha_com_alvo": 0.480499,
+      "medio": -0.007812,
+      "medio_antes_custo": -0.004422,
+      "casos": 4816
+     },
+     "2": {
+      "sobe": 0.517752,
+      "ganha": 0.492941,
+      "toca_alta": 0.571103,
+      "toca_queda": 0.521076,
+      "ganha_com_alvo": 0.513898,
+      "medio": -3.8e-05,
+      "medio_antes_custo": 0.003239,
+      "casos": 4924
+     },
+     "3": {
+      "sobe": 0.505404,
+      "ganha": 0.486253,
+      "toca_alta": 0.546932,
+      "toca_queda": 0.511451,
+      "ganha_com_alvo": 0.503375,
+      "medio": -0.002865,
+      "medio_antes_custo": 0.00035,
+      "casos": 4908
+     },
+     "4": {
+      "sobe": 0.506255,
+      "ganha": 0.474308,
+      "toca_alta": 0.516446,
+      "toca_queda": 0.505027,
+      "ganha_com_alvo": 0.499943,
+      "medio": -0.005085,
+      "medio_antes_custo": -0.001847,
+      "casos": 4926
+     },
+     "5": {
+      "sobe": 0.525256,
+      "ganha": 0.50253,
+      "toca_alta": 0.54378,
+      "toca_queda": 0.500922,
+      "ganha_com_alvo": 0.518653,
+      "medio": -0.000817,
+      "medio_antes_custo": 0.002515,
+      "casos": 4929
+     }
+    }
+   }
+  },
+  {
+   "prazo": 5,
+   "nivel": 0.03,
+   "nota": "oscilacao",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.524982,
+      "ganha": 0.480649,
+      "toca_alta": 0.457178,
+      "toca_queda": 0.420566,
+      "ganha_com_alvo": 0.494215,
+      "medio": -0.001092,
+      "medio_antes_custo": 0.002758,
+      "casos": 38011
+     },
+     "2": {
+      "sobe": 0.511283,
+      "ganha": 0.477126,
+      "toca_alta": 0.521872,
+      "toca_queda": 0.510852,
+      "ganha_com_alvo": 0.491314,
+      "medio": -0.001338,
+      "medio_antes_custo": 0.002578,
+      "casos": 38304
+     },
+     "3": {
+      "sobe": 0.509284,
+      "ganha": 0.47863,
+      "toca_alta": 0.556895,
+      "toca_queda": 0.544908,
+      "ganha_com_alvo": 0.489225,
+      "medio": -0.001954,
+      "medio_antes_custo": 0.001988,
+      "casos": 38278
+     },
+     "4": {
+      "sobe": 0.500966,
+      "ganha": 0.472677,
+      "toca_alta": 0.582078,
+      "toca_queda": 0.584754,
+      "ganha_com_alvo": 0.482745,
+      "medio": -0.002332,
+      "medio_antes_custo": 0.001702,
+      "casos": 38301
+     },
+     "5": {
+      "sobe": 0.488144,
+      "ganha": 0.467068,
+      "toca_alta": 0.625126,
+      "toca_queda": 0.645511,
+      "ganha_com_alvo": 0.463802,
+      "medio": -0.0027,
+      "medio_antes_custo": 0.001245,
+      "casos": 38566
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.5423,
+      "ganha": 0.494857,
+      "toca_alta": 0.37961,
+      "toca_queda": 0.311524,
+      "ganha_com_alvo": 0.508167,
+      "medio": 0.000425,
+      "medio_antes_custo": 0.003499,
+      "casos": 19371
+     },
+     "2": {
+      "sobe": 0.517961,
+      "ganha": 0.489065,
+      "toca_alta": 0.474336,
+      "toca_queda": 0.413022,
+      "ganha_com_alvo": 0.508891,
+      "medio": -6.6e-05,
+      "medio_antes_custo": 0.003002,
+      "casos": 19377
+     },
+     "3": {
+      "sobe": 0.507623,
+      "ganha": 0.479863,
+      "toca_alta": 0.519048,
+      "toca_queda": 0.490679,
+      "ganha_com_alvo": 0.501024,
+      "medio": -0.001102,
+      "medio_antes_custo": 0.002169,
+      "casos": 19377
+     },
+     "4": {
+      "sobe": 0.502716,
+      "ganha": 0.481549,
+      "toca_alta": 0.583418,
+      "toca_queda": 0.563821,
+      "ganha_com_alvo": 0.495527,
+      "medio": -0.001361,
+      "medio_antes_custo": 0.002038,
+      "casos": 19375
+     },
+     "5": {
+      "sobe": 0.468031,
+      "ganha": 0.449963,
+      "toca_alta": 0.627788,
+      "toca_queda": 0.656794,
+      "ganha_com_alvo": 0.467789,
+      "medio": -0.006378,
+      "medio_antes_custo": -0.002857,
+      "casos": 19374
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.552289,
+      "ganha": 0.512441,
+      "toca_alta": 0.449882,
+      "toca_queda": 0.38221,
+      "ganha_com_alvo": 0.525086,
+      "medio": 0.001096,
+      "medio_antes_custo": 0.004191,
+      "casos": 4919
+     },
+     "2": {
+      "sobe": 0.525203,
+      "ganha": 0.500407,
+      "toca_alta": 0.523171,
+      "toca_queda": 0.454065,
+      "ganha_com_alvo": 0.527236,
+      "medio": -0.000707,
+      "medio_antes_custo": 0.002409,
+      "casos": 4920
+     },
+     "3": {
+      "sobe": 0.501936,
+      "ganha": 0.477953,
+      "toca_alta": 0.551979,
+      "toca_queda": 0.527525,
+      "ganha_com_alvo": 0.50706,
+      "medio": -0.001687,
+      "medio_antes_custo": 0.001616,
+      "casos": 4919
+     },
+     "4": {
+      "sobe": 0.482114,
+      "ganha": 0.461789,
+      "toca_alta": 0.59065,
+      "toca_queda": 0.596545,
+      "ganha_com_alvo": 0.485163,
+      "medio": -0.007496,
+      "medio_antes_custo": -0.004084,
+      "casos": 4920
+     },
+     "5": {
+      "sobe": 0.479878,
+      "ganha": 0.463618,
+      "toca_alta": 0.638008,
+      "toca_queda": 0.655081,
+      "ganha_com_alvo": 0.473984,
+      "medio": -0.007674,
+      "medio_antes_custo": -0.004124,
+      "casos": 4920
+     }
+    }
+   }
+  },
+  {
+   "prazo": 5,
+   "nivel": 0.03,
+   "nota": "modelo",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.479778,
+      "ganha": 0.456425,
+      "toca_alta": 0.587615,
+      "toca_queda": 0.617289,
+      "ganha_com_alvo": 0.459222,
+      "medio": -0.004031,
+      "medio_antes_custo": -7.2e-05,
+      "casos": 38008
+     },
+     "2": {
+      "sobe": 0.500575,
+      "ganha": 0.469338,
+      "toca_alta": 0.562743,
+      "toca_queda": 0.567257,
+      "ganha_com_alvo": 0.477894,
+      "medio": -0.002595,
+      "medio_antes_custo": 0.001435,
+      "casos": 38304
+     },
+     "3": {
+      "sobe": 0.509811,
+      "ganha": 0.477245,
+      "toca_alta": 0.544036,
+      "toca_queda": 0.531486,
+      "ganha_com_alvo": 0.48759,
+      "medio": -0.001603,
+      "medio_antes_custo": 0.002355,
+      "casos": 38277
+     },
+     "4": {
+      "sobe": 0.517882,
+      "ganha": 0.481795,
+      "toca_alta": 0.524921,
+      "toca_queda": 0.505464,
+      "ganha_com_alvo": 0.493676,
+      "medio": -0.001093,
+      "medio_antes_custo": 0.002773,
+      "casos": 38300
+     },
+     "5": {
+      "sobe": 0.526135,
+      "ganha": 0.491265,
+      "toca_alta": 0.525889,
+      "toca_queda": 0.487998,
+      "ganha_com_alvo": 0.50232,
+      "medio": -3.8e-05,
+      "medio_antes_custo": 0.003844,
+      "casos": 38571
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.471933,
+      "ganha": 0.454223,
+      "toca_alta": 0.616726,
+      "toca_queda": 0.634276,
+      "ganha_com_alvo": 0.472351,
+      "medio": -0.004699,
+      "medio_antes_custo": -0.001274,
+      "casos": 19374
+     },
+     "2": {
+      "sobe": 0.490302,
+      "ganha": 0.465168,
+      "toca_alta": 0.544112,
+      "toca_queda": 0.535228,
+      "ganha_com_alvo": 0.485222,
+      "medio": -0.003041,
+      "medio_antes_custo": 0.000279,
+      "casos": 19376
+     },
+     "3": {
+      "sobe": 0.509246,
+      "ganha": 0.480535,
+      "toca_alta": 0.492601,
+      "toca_queda": 0.461981,
+      "ganha_com_alvo": 0.495879,
+      "medio": -0.00107,
+      "medio_antes_custo": 0.002162,
+      "casos": 19376
+     },
+     "4": {
+      "sobe": 0.524146,
+      "ganha": 0.489778,
+      "toca_alta": 0.463305,
+      "toca_queda": 0.411137,
+      "ganha_com_alvo": 0.506184,
+      "medio": -0.000278,
+      "medio_antes_custo": 0.002888,
+      "casos": 19372
+     },
+     "5": {
+      "sobe": 0.542999,
+      "ganha": 0.505578,
+      "toca_alta": 0.46746,
+      "toca_queda": 0.39321,
+      "ganha_com_alvo": 0.521748,
+      "medio": 0.000607,
+      "medio_antes_custo": 0.003797,
+      "casos": 19376
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.480081,
+      "ganha": 0.460569,
+      "toca_alta": 0.627033,
+      "toca_queda": 0.631707,
+      "ganha_com_alvo": 0.484756,
+      "medio": -0.006195,
+      "medio_antes_custo": -0.002723,
+      "casos": 4920
+     },
+     "2": {
+      "sobe": 0.497967,
+      "ganha": 0.47561,
+      "toca_alta": 0.581301,
+      "toca_queda": 0.56626,
+      "ganha_com_alvo": 0.490244,
+      "medio": -0.004736,
+      "medio_antes_custo": -0.00137,
+      "casos": 4920
+     },
+     "3": {
+      "sobe": 0.506911,
+      "ganha": 0.485976,
+      "toca_alta": 0.538008,
+      "toca_queda": 0.510976,
+      "ganha_com_alvo": 0.503659,
+      "medio": -0.002559,
+      "medio_antes_custo": 0.000655,
+      "casos": 4920
+     },
+     "4": {
+      "sobe": 0.512484,
+      "ganha": 0.486264,
+      "toca_alta": 0.512559,
+      "toca_queda": 0.471834,
+      "ganha_com_alvo": 0.513179,
+      "medio": -0.001496,
+      "medio_antes_custo": 0.001721,
+      "casos": 4919
+     },
+     "5": {
+      "sobe": 0.543945,
+      "ganha": 0.507756,
+      "toca_alta": 0.494801,
+      "toca_queda": 0.434681,
+      "ganha_com_alvo": 0.526712,
+      "medio": -0.001484,
+      "medio_antes_custo": 0.001722,
+      "casos": 4919
+     }
+    }
+   }
+  },
+  {
+   "prazo": 10,
+   "nivel": 0.05,
+   "nota": "metodo",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.519898,
+      "ganha": 0.498451,
+      "toca_alta": 0.54962,
+      "toca_queda": 0.513446,
+      "ganha_com_alvo": 0.50538,
+      "medio": 0.003105,
+      "medio_antes_custo": 0.007377,
+      "casos": 36052
+     },
+     "2": {
+      "sobe": 0.525412,
+      "ganha": 0.50269,
+      "toca_alta": 0.498753,
+      "toca_queda": 0.458231,
+      "ganha_com_alvo": 0.508235,
+      "medio": 0.001725,
+      "medio_antes_custo": 0.005789,
+      "casos": 37344
+     },
+     "3": {
+      "sobe": 0.522122,
+      "ganha": 0.497941,
+      "toca_alta": 0.480522,
+      "toca_queda": 0.440989,
+      "ganha_com_alvo": 0.508128,
+      "medio": 0.000653,
+      "medio_antes_custo": 0.004618,
+      "casos": 36951
+     },
+     "4": {
+      "sobe": 0.515485,
+      "ganha": 0.493056,
+      "toca_alta": 0.480413,
+      "toca_queda": 0.454927,
+      "ganha_com_alvo": 0.498636,
+      "medio": 0.00025,
+      "medio_antes_custo": 0.004082,
+      "casos": 37341
+     },
+     "5": {
+      "sobe": 0.505651,
+      "ganha": 0.486196,
+      "toca_alta": 0.496999,
+      "toca_queda": 0.487703,
+      "ganha_com_alvo": 0.492851,
+      "medio": -0.000701,
+      "medio_antes_custo": 0.00293,
+      "casos": 37711
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.479487,
+      "ganha": 0.460668,
+      "toca_alta": 0.504137,
+      "toca_queda": 0.509265,
+      "ganha_com_alvo": 0.491754,
+      "medio": -0.005269,
+      "medio_antes_custo": -0.001786,
+      "casos": 18712
+     },
+     "2": {
+      "sobe": 0.50606,
+      "ganha": 0.485138,
+      "toca_alta": 0.452146,
+      "toca_queda": 0.416696,
+      "ganha_com_alvo": 0.505858,
+      "medio": -0.000749,
+      "medio_antes_custo": 0.002606,
+      "casos": 19270
+     },
+     "3": {
+      "sobe": 0.526632,
+      "ganha": 0.505606,
+      "toca_alta": 0.450035,
+      "toca_queda": 0.379077,
+      "ganha_com_alvo": 0.528162,
+      "medio": 0.002685,
+      "medio_antes_custo": 0.005924,
+      "casos": 19124
+     },
+     "4": {
+      "sobe": 0.526125,
+      "ganha": 0.505154,
+      "toca_alta": 0.446929,
+      "toca_queda": 0.380962,
+      "ganha_com_alvo": 0.522319,
+      "medio": 0.001967,
+      "medio_antes_custo": 0.005139,
+      "casos": 19272
+     },
+     "5": {
+      "sobe": 0.511823,
+      "ganha": 0.491846,
+      "toca_alta": 0.47146,
+      "toca_queda": 0.424052,
+      "ganha_com_alvo": 0.511575,
+      "medio": 0.000486,
+      "medio_antes_custo": 0.003617,
+      "casos": 19275
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.48397,
+      "ganha": 0.463453,
+      "toca_alta": 0.50914,
+      "toca_queda": 0.521216,
+      "ganha_com_alvo": 0.495993,
+      "medio": -0.013091,
+      "medio_antes_custo": -0.009546,
+      "casos": 4724
+     },
+     "2": {
+      "sobe": 0.495851,
+      "ganha": 0.475888,
+      "toca_alta": 0.49071,
+      "toca_queda": 0.478861,
+      "ganha_com_alvo": 0.504357,
+      "medio": -0.00596,
+      "medio_antes_custo": -0.002584,
+      "casos": 4816
+     },
+     "3": {
+      "sobe": 0.515975,
+      "ganha": 0.497944,
+      "toca_alta": 0.50249,
+      "toca_queda": 0.45232,
+      "ganha_com_alvo": 0.535439,
+      "medio": -0.001342,
+      "medio_antes_custo": 0.001882,
+      "casos": 4824
+     },
+     "4": {
+      "sobe": 0.528259,
+      "ganha": 0.511651,
+      "toca_alta": 0.502774,
+      "toca_queda": 0.45036,
+      "ganha_com_alvo": 0.525813,
+      "medio": 0.001212,
+      "medio_antes_custo": 0.004376,
+      "casos": 4819
+     },
+     "5": {
+      "sobe": 0.509129,
+      "ganha": 0.492324,
+      "toca_alta": 0.526349,
+      "toca_queda": 0.488382,
+      "ganha_com_alvo": 0.512863,
+      "medio": 0.001113,
+      "medio_antes_custo": 0.004281,
+      "casos": 4820
+     }
+    }
+   }
+  },
+  {
+   "prazo": 10,
+   "nivel": 0.05,
+   "nota": "empresa",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.506738,
+      "ganha": 0.488405,
+      "toca_alta": 0.563597,
+      "toca_queda": 0.549524,
+      "ganha_com_alvo": 0.498185,
+      "medio": 0.001674,
+      "medio_antes_custo": 0.005699,
+      "casos": 36054
+     },
+     "2": {
+      "sobe": 0.518503,
+      "ganha": 0.496899,
+      "toca_alta": 0.510794,
+      "toca_queda": 0.481069,
+      "ganha_com_alvo": 0.503265,
+      "medio": -0.000302,
+      "medio_antes_custo": 0.003689,
+      "casos": 37332
+     },
+     "3": {
+      "sobe": 0.516342,
+      "ganha": 0.493048,
+      "toca_alta": 0.472861,
+      "toca_queda": 0.443798,
+      "ganha_com_alvo": 0.499176,
+      "medio": 0.000442,
+      "medio_antes_custo": 0.004337,
+      "casos": 36949
+     },
+     "4": {
+      "sobe": 0.529312,
+      "ganha": 0.505514,
+      "toca_alta": 0.479496,
+      "toca_queda": 0.434728,
+      "ganha_com_alvo": 0.510184,
+      "medio": 0.001334,
+      "medio_antes_custo": 0.005275,
+      "casos": 37346
+     },
+     "5": {
+      "sobe": 0.51678,
+      "ganha": 0.493774,
+      "toca_alta": 0.479873,
+      "toca_queda": 0.448141,
+      "ganha_com_alvo": 0.501787,
+      "medio": 0.00176,
+      "medio_antes_custo": 0.005657,
+      "casos": 37718
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.467645,
+      "ganha": 0.451861,
+      "toca_alta": 0.537128,
+      "toca_queda": 0.560136,
+      "ganha_com_alvo": 0.487736,
+      "medio": -0.007155,
+      "medio_antes_custo": -0.003788,
+      "casos": 18688
+     },
+     "2": {
+      "sobe": 0.505107,
+      "ganha": 0.488239,
+      "toca_alta": 0.481065,
+      "toca_queda": 0.435158,
+      "ganha_com_alvo": 0.508238,
+      "medio": 0.001394,
+      "medio_antes_custo": 0.004672,
+      "casos": 19272
+     },
+     "3": {
+      "sobe": 0.516451,
+      "ganha": 0.495544,
+      "toca_alta": 0.446892,
+      "toca_queda": 0.388926,
+      "ganha_com_alvo": 0.515911,
+      "medio": 0.00119,
+      "medio_antes_custo": 0.004426,
+      "casos": 19104
+     },
+     "4": {
+      "sobe": 0.514953,
+      "ganha": 0.492814,
+      "toca_alta": 0.42731,
+      "toca_queda": 0.375834,
+      "ganha_com_alvo": 0.515977,
+      "medio": 0.00013,
+      "medio_antes_custo": 0.003332,
+      "casos": 19283
+     },
+     "5": {
+      "sobe": 0.545451,
+      "ganha": 0.519587,
+      "toca_alta": 0.433474,
+      "toca_queda": 0.35196,
+      "ganha_com_alvo": 0.531632,
+      "medio": 0.00344,
+      "medio_antes_custo": 0.006735,
+      "casos": 19306
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.477561,
+      "ganha": 0.461596,
+      "toca_alta": 0.539321,
+      "toca_queda": 0.553243,
+      "ganha_com_alvo": 0.494453,
+      "medio": -0.011133,
+      "medio_antes_custo": -0.007749,
+      "casos": 4716
+     },
+     "2": {
+      "sobe": 0.516117,
+      "ganha": 0.499528,
+      "toca_alta": 0.522307,
+      "toca_queda": 0.472557,
+      "ganha_com_alvo": 0.521024,
+      "medio": 0.00142,
+      "medio_antes_custo": 0.004703,
+      "casos": 4824
+     },
+     "3": {
+      "sobe": 0.506881,
+      "ganha": 0.491876,
+      "toca_alta": 0.504668,
+      "toca_queda": 0.463117,
+      "ganha_com_alvo": 0.521486,
+      "medio": -0.002511,
+      "medio_antes_custo": 0.000708,
+      "casos": 4809
+     },
+     "4": {
+      "sobe": 0.504533,
+      "ganha": 0.480128,
+      "toca_alta": 0.46801,
+      "toca_queda": 0.459475,
+      "ganha_com_alvo": 0.51115,
+      "medio": -0.006127,
+      "medio_antes_custo": -0.002884,
+      "casos": 4825
+     },
+     "5": {
+      "sobe": 0.52781,
+      "ganha": 0.50815,
+      "toca_alta": 0.49799,
+      "toca_queda": 0.443562,
+      "ganha_com_alvo": 0.526385,
+      "medio": 0.000299,
+      "medio_antes_custo": 0.003641,
+      "casos": 4829
+     }
+    }
+   }
+  },
+  {
+   "prazo": 10,
+   "nivel": 0.05,
+   "nota": "oscilacao",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.540913,
+      "ganha": 0.509976,
+      "toca_alta": 0.392378,
+      "toca_queda": 0.332334,
+      "ganha_com_alvo": 0.513846,
+      "medio": 0.001799,
+      "medio_antes_custo": 0.00566,
+      "casos": 38011
+     },
+     "2": {
+      "sobe": 0.521362,
+      "ganha": 0.496713,
+      "toca_alta": 0.45898,
+      "toca_queda": 0.425478,
+      "ganha_com_alvo": 0.501778,
+      "medio": 0.001353,
+      "medio_antes_custo": 0.005282,
+      "casos": 38304
+     },
+     "3": {
+      "sobe": 0.518078,
+      "ganha": 0.496471,
+      "toca_alta": 0.506776,
+      "toca_queda": 0.468865,
+      "ganha_com_alvo": 0.506301,
+      "medio": 0.000615,
+      "medio_antes_custo": 0.004568,
+      "casos": 38278
+     },
+     "4": {
+      "sobe": 0.512511,
+      "ganha": 0.492389,
+      "toca_alta": 0.542138,
+      "toca_queda": 0.520323,
+      "ganha_com_alvo": 0.50232,
+      "medio": 0.000424,
+      "medio_antes_custo": 0.00447,
+      "casos": 38301
+     },
+     "5": {
+      "sobe": 0.499122,
+      "ganha": 0.485208,
+      "toca_alta": 0.600778,
+      "toca_queda": 0.601201,
+      "ganha_com_alvo": 0.491514,
+      "medio": 0.00058,
+      "medio_antes_custo": 0.004541,
+      "casos": 38566
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.555373,
+      "ganha": 0.524277,
+      "toca_alta": 0.318507,
+      "toca_queda": 0.228577,
+      "ganha_com_alvo": 0.532374,
+      "medio": 0.003631,
+      "medio_antes_custo": 0.006716,
+      "casos": 19271
+     },
+     "2": {
+      "sobe": 0.524563,
+      "ganha": 0.501681,
+      "toca_alta": 0.404102,
+      "toca_queda": 0.331266,
+      "ganha_com_alvo": 0.518302,
+      "medio": 0.00242,
+      "medio_antes_custo": 0.005495,
+      "casos": 19277
+     },
+     "3": {
+      "sobe": 0.508599,
+      "ganha": 0.487953,
+      "toca_alta": 0.462508,
+      "toca_queda": 0.417122,
+      "ganha_com_alvo": 0.51063,
+      "medio": 0.00028,
+      "medio_antes_custo": 0.003558,
+      "casos": 19277
+     },
+     "4": {
+      "sobe": 0.503238,
+      "ganha": 0.487983,
+      "toca_alta": 0.543607,
+      "toca_queda": 0.508654,
+      "ganha_com_alvo": 0.51381,
+      "medio": 0.000692,
+      "medio_antes_custo": 0.004101,
+      "casos": 19275
+     },
+     "5": {
+      "sobe": 0.460718,
+      "ganha": 0.44863,
+      "toca_alta": 0.595378,
+      "toca_queda": 0.619851,
+      "ganha_com_alvo": 0.486127,
+      "medio": -0.007206,
+      "medio_antes_custo": -0.003687,
+      "casos": 19274
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.564141,
+      "ganha": 0.536951,
+      "toca_alta": 0.403767,
+      "toca_queda": 0.323378,
+      "ganha_com_alvo": 0.550251,
+      "medio": 0.004879,
+      "medio_antes_custo": 0.00799,
+      "casos": 4819
+     },
+     "2": {
+      "sobe": 0.535477,
+      "ganha": 0.514938,
+      "toca_alta": 0.457884,
+      "toca_queda": 0.395228,
+      "ganha_com_alvo": 0.527178,
+      "medio": 0.002756,
+      "medio_antes_custo": 0.005884,
+      "casos": 4820
+     },
+     "3": {
+      "sobe": 0.500666,
+      "ganha": 0.482824,
+      "toca_alta": 0.503221,
+      "toca_queda": 0.467962,
+      "ganha_com_alvo": 0.509445,
+      "medio": -0.002366,
+      "medio_antes_custo": 0.000942,
+      "casos": 4819
+     },
+     "4": {
+      "sobe": 0.472199,
+      "ganha": 0.458506,
+      "toca_alta": 0.558299,
+      "toca_queda": 0.569502,
+      "ganha_com_alvo": 0.502075,
+      "medio": -0.011084,
+      "medio_antes_custo": -0.007675,
+      "casos": 4820
+     },
+     "5": {
+      "sobe": 0.462863,
+      "ganha": 0.450207,
+      "toca_alta": 0.606432,
+      "toca_queda": 0.628838,
+      "ganha_com_alvo": 0.487967,
+      "medio": -0.012044,
+      "medio_antes_custo": -0.008503,
+      "casos": 4820
+     }
+    }
+   }
+  },
+  {
+   "prazo": 10,
+   "nivel": 0.05,
+   "nota": "modelo",
+   "separa": false,
+   "periodos": {
+    "antes": {
+     "1": {
+      "sobe": 0.494915,
+      "ganha": 0.478811,
+      "toca_alta": 0.556418,
+      "toca_queda": 0.559426,
+      "ganha_com_alvo": 0.486921,
+      "medio": -0.001785,
+      "medio_antes_custo": 0.00223,
+      "casos": 38008
+     },
+     "2": {
+      "sobe": 0.506932,
+      "ganha": 0.48612,
+      "toca_alta": 0.513028,
+      "toca_queda": 0.500435,
+      "ganha_com_alvo": 0.494964,
+      "medio": -0.000314,
+      "medio_antes_custo": 0.003732,
+      "casos": 38301
+     },
+     "3": {
+      "sobe": 0.52228,
+      "ganha": 0.497755,
+      "toca_alta": 0.4927,
+      "toca_queda": 0.454366,
+      "ganha_com_alvo": 0.505695,
+      "medio": 0.001187,
+      "medio_antes_custo": 0.00515,
+      "casos": 38282
+     },
+     "4": {
+      "sobe": 0.527315,
+      "ganha": 0.50326,
+      "toca_alta": 0.47175,
+      "toca_queda": 0.429362,
+      "ganha_com_alvo": 0.507425,
+      "medio": 0.002563,
+      "medio_antes_custo": 0.00644,
+      "casos": 38297
+     },
+     "5": {
+      "sobe": 0.539888,
+      "ganha": 0.514485,
+      "toca_alta": 0.469876,
+      "toca_queda": 0.408033,
+      "ganha_com_alvo": 0.520246,
+      "medio": 0.003224,
+      "medio_antes_custo": 0.007082,
+      "casos": 38572
+     }
+    },
+    "depois": {
+     "1": {
+      "sobe": 0.46975,
+      "ganha": 0.455741,
+      "toca_alta": 0.575008,
+      "toca_queda": 0.574686,
+      "ganha_com_alvo": 0.492526,
+      "medio": -0.003402,
+      "medio_antes_custo": 1.5e-05,
+      "casos": 19273
+     },
+     "2": {
+      "sobe": 0.495276,
+      "ganha": 0.476448,
+      "toca_alta": 0.489988,
+      "toca_queda": 0.477164,
+      "ganha_com_alvo": 0.495384,
+      "medio": -0.000446,
+      "medio_antes_custo": 0.002927,
+      "casos": 19275
+     },
+     "3": {
+      "sobe": 0.506159,
+      "ganha": 0.485461,
+      "toca_alta": 0.435201,
+      "toca_queda": 0.396074,
+      "ganha_com_alvo": 0.504736,
+      "medio": -0.000904,
+      "medio_antes_custo": 0.002305,
+      "casos": 19277
+     },
+     "4": {
+      "sobe": 0.533097,
+      "ganha": 0.511247,
+      "toca_alta": 0.414266,
+      "toca_queda": 0.339119,
+      "ganha_com_alvo": 0.530397,
+      "medio": 0.001626,
+      "medio_antes_custo": 0.004778,
+      "casos": 19273
+     },
+     "5": {
+      "sobe": 0.548201,
+      "ganha": 0.521637,
+      "toca_alta": 0.40968,
+      "toca_queda": 0.318432,
+      "ganha_com_alvo": 0.538245,
+      "medio": 0.002958,
+      "medio_antes_custo": 0.006172,
+      "casos": 19276
+     }
+    },
+    "12 meses": {
+     "1": {
+      "sobe": 0.471369,
+      "ganha": 0.456639,
+      "toca_alta": 0.592116,
+      "toca_queda": 0.598548,
+      "ganha_com_alvo": 0.497303,
+      "medio": -0.006402,
+      "medio_antes_custo": -0.002956,
+      "casos": 4820
+     },
+     "2": {
+      "sobe": 0.499793,
+      "ganha": 0.483195,
+      "toca_alta": 0.539627,
+      "toca_queda": 0.522822,
+      "ganha_com_alvo": 0.510788,
+      "medio": -0.002497,
+      "medio_antes_custo": 0.000936,
+      "casos": 4820
+     },
+     "3": {
+      "sobe": 0.498133,
+      "ganha": 0.484025,
+      "toca_alta": 0.484025,
+      "toca_queda": 0.461826,
+      "ganha_com_alvo": 0.509336,
+      "medio": -0.005199,
+      "medio_antes_custo": -0.002054,
+      "casos": 4820
+     },
+     "4": {
+      "sobe": 0.519349,
+      "ganha": 0.499432,
+      "toca_alta": 0.474383,
+      "toca_queda": 0.423772,
+      "ganha_com_alvo": 0.527091,
+      "medio": -0.002395,
+      "medio_antes_custo": 0.000794,
+      "casos": 4819
+     },
+     "5": {
+      "sobe": 0.546702,
+      "ganha": 0.520135,
+      "toca_alta": 0.43943,
+      "toca_queda": 0.377954,
+      "ganha_com_alvo": 0.532376,
+      "medio": -0.001363,
+      "medio_antes_custo": 0.001921,
+      "casos": 4819
+     }
+    }
+   }
+  }
+ ]
+}
