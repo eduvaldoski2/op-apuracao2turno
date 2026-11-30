@@ -96,7 +96,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       $err = pi_operacao($tipo, $t, (int)$p('qtd'), pi_num($p('preco')), pi_num($p('taxas')) ?? 0.0, pi_data($p('data')) ?: date('Y-m-d'), $p('mexe') === '1');
       if ($err) { $ok = false; $msg = $err; break; }
       if ($tipo === 'C') pi_sql('UPDATE regras SET alvo=COALESCE(?,alvo), limite=COALESCE(?,limite), prazo=COALESCE(?,prazo) WHERE ticker=?', [pi_num($p('alvo')), pi_num($p('limite')), pi_data($p('prazo')) ?: null, $t]);
-      elseif (pi_qtd($t) === 0) pi_sql('UPDATE regras SET alvo=NULL, alvo2=NULL, limite=NULL, prazo=NULL WHERE ticker=?', [$t]);
       pi_fecha_ordem_igual($tipo, $t, (int)$p('qtd'), (float)pi_num($p('preco')));   // se havia a ordem, ela sai
       $msg = ($tipo === 'C' ? 'Compra' : 'Venda') . " de $t registrada."; break;
     case 'estorna': $err = pi_estorna((int)$p('id'), 'estornado pelo dono'); if ($err) { $ok = false; $msg = $err; } else $msg = 'Lançamento estornado. Ele continua no histórico, riscado. Confira o saldo.'; break;

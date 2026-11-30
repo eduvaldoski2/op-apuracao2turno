@@ -172,4 +172,29 @@ ok(str_contains($html, 'exploratória: sem aprovação') && str_contains($html, 
 ok(str_contains($html, 'Nenhuma regra está aprovada') && !str_contains($html, 'Comprei: registrar'), 'sem aprovação, sem botão de compra');
 ok(!preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), 'sem erro');
 
+caso('Alvo de venda: na compra em aberto, na posição, com ordem de venda anotada e depois de vender tudo');
+$ve = function (string $u) use ($dono, $sessao) { [, $h] = pede("/investimentos/$u", ['cookies' => ['teste_login=dono', $sessao]]); ok(!preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $h), "sem erro em $u"); return $h; };
+$regra = fn() => $db()->query("SELECT * FROM regras WHERE ticker='GGGG3'")->fetch();
+$posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '10', 'preco' => '20,00', 'validade' => '']);
+$h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Sem alvo de venda') && str_contains($h, 'Definir o alvo de venda'), 'ordem de compra sem alvo, com onde definir');
+$posta(['acao' => 'regra', 'ticker' => 'GGGG3', 'alvo' => '21,00', 'limite' => '19,00', 'volta' => 'carteira', 'v' => 'ordens']);
+igual((float)$regra()['alvo'], 21.0, 'alvo guardado'); igual((float)$regra()['limite'], 19.0, 'limite guardado');
+$h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Vender em') && str_contains($h, '21,00') && str_contains($h, 'sobre a compra') && str_contains($h, 'Mudar o alvo de venda'), 'ordem mostra o alvo');
+$ordemC = (int)$db()->query("SELECT id FROM ordens WHERE ticker='GGGG3' AND tipo='C'")->fetchColumn();
+$posta(['acao' => 'confirma_ordem', 'id' => $ordemC, 'qtd' => '10', 'preco' => '20,00', 'data' => date('Y-m-d'), 'mexe' => '1']);
+$bloco = function () use ($ve) { $h = $ve('?aba=carteira'); preg_match('/id="pos-GGGG3".*?<\/details><\/li>/s', $h, $m); return $m[0] ?? ''; };
+ok(str_contains($bloco(), 'Alvo R$') && str_contains($bloco(), '21,00'), 'posição mostra o alvo planejado');
+$posta(['acao' => 'ordem', 'tipo' => 'V', 'ticker' => 'GGGG3', 'qtd' => '10', 'preco' => '22,50', 'validade' => '']);
+$b = $bloco(); ok(str_contains($b, 'Ordem de venda') && str_contains($b, 'Venda R$') && str_contains($b, '22,50') && str_contains($b, 'alvo anotado'), 'com ordem de venda, ela é o preço mostrado');
+$ordemV = (int)$db()->query("SELECT id FROM ordens WHERE ticker='GGGG3' AND tipo='V'")->fetchColumn();
+$posta(['acao' => 'confirma_ordem', 'id' => $ordemV, 'qtd' => '10', 'preco' => '22,50', 'data' => date('Y-m-d'), 'mexe' => '1']);
+igual($regra()['alvo'], null, 'vendeu tudo: o alvo não sobra para a próxima compra');
+
+caso('Vender parte mantém o alvo');
+$posta(['acao' => 'op', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '10', 'preco' => '20,00', 'alvo' => '23,00', 'data' => date('Y-m-d')]);
+$posta(['acao' => 'op', 'tipo' => 'V', 'ticker' => 'GGGG3', 'qtd' => '4', 'preco' => '21,00', 'data' => date('Y-m-d')]);
+igual((float)$regra()['alvo'], 23.0, 'alvo mantido na venda parcial');
+$posta(['acao' => 'op', 'tipo' => 'V', 'ticker' => 'GGGG3', 'qtd' => '6', 'preco' => '21,00', 'data' => date('Y-m-d')]);
+igual($regra()['alvo'], null, 'lançamento à mão que zera também limpa');
+
 fim();

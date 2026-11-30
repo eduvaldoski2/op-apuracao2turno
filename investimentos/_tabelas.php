@@ -70,11 +70,11 @@ function pi_tabela_posicoes(array $valores, array $cart, array $cot, array $curt
 }
 
 // ordens em tabela; $volta '' = sem o botão de cancelar
-function pi_tabela_ordens(array $lista, array $cot, string $volta = '', bool $curta = false): string {
-  $h = '<table class="tabela"><thead><tr><th>Empresa</th><th>Ordem</th>' . ($curta ? '' : '<th>Qtd.</th>') . '<th>Preço da ordem</th><th>Agora</th><th>Falta</th><th class="larga col-regua"></th><th>Total</th>' . ($volta !== '' ? '<th></th>' : '') . '</tr></thead><tbody>';
+function pi_tabela_ordens(array $lista, array $cot, string $volta = '', bool $curta = false, array $regras = []): string {
+  $h = '<table class="tabela"><thead><tr><th>Empresa</th><th>Ordem</th>' . ($curta ? '' : '<th>Qtd.</th>') . '<th>' . ($curta ? 'Preço da ordem' : 'Preço da ordem e alvo') . '</th><th>Agora</th><th>Falta</th><th class="larga col-regua"></th><th>Total</th>' . ($volta !== '' ? '<th></th>' : '') . '</tr></thead><tbody>';
   foreach ($lista as $o) {
     $preco = $cot[$o['ticker']]['preco'] ?? null; $compra = $o['tipo'] === 'C'; $f = falta_ordem($o, $preco);
-    $h .= '<tr><td>' . pi_celula($o['ticker']) . '</td><td><span class="selo ' . ($compra ? 'compra' : 'venda') . '">' . ($compra ? 'Compra' : 'Venda') . ($curta ? ' de ' . (int)$o['qtd'] : '') . '</span> ' . selo_ordem($o) . ($curta ? '' : '<small class="fraco bloco">' . validade_texto($o) . '</small>') . '</td>' . ($curta ? '' : '<td>' . (int)$o['qtd'] . '</td>') . '<td>' . pi_brl((float)$o['preco']) . '</td><td>' . ($preco ? pi_brl((float)$preco) : '—') . '</td>'
+    $h .= '<tr><td>' . pi_celula($o['ticker']) . '</td><td><span class="selo ' . ($compra ? 'compra' : 'venda') . '">' . ($compra ? 'Compra' : 'Venda') . ($curta ? ' de ' . (int)$o['qtd'] : '') . '</span> ' . selo_ordem($o) . ($curta ? '' : '<small class="fraco bloco">' . validade_texto($o) . '</small>') . '</td>' . ($curta ? '' : '<td>' . (int)$o['qtd'] . '</td>') . '<td' . ($curta ? '' : ' class="col-alvo"') . '>' . pi_brl((float)$o['preco']) . ($curta || !$compra ? '' : '<span class="bloco">' . pi_alvo_compra($o, $regras) . '</span>' . ($volta !== '' ? pi_form_alvo($o['ticker'], $regras, $volta) : '')) . '</td><td>' . ($preco ? pi_brl((float)$preco) : '—') . '</td>'
       . '<td><b>' . ($f === null ? '—' : ($f <= 0 ? 'No preço' : number_format($f, 1, ',', '.') . '%')) . '</b></td><td class="larga col-regua">' . regua_ordem($f) . '</td><td>' . pi_brl($o['qtd'] * $o['preco']) . '</td>';
     if ($volta !== '') $h .= '<td>' . form('del_ordem', $volta) . oculto('id', (int)$o['id']) . oculto('ticker', $o['ticker']) . oculto('v', 'ordens') . '<button class="link">Cancelar</button></form></td>';
     $h .= '</tr>';
