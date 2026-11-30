@@ -86,6 +86,10 @@ r = semana.analisa(t, datas, cdi, ind, ind)
 achou = [x for x in r["aprovados"] if x["condicao"] == "caiu 10% ou mais na semana"]
 ok(bool(achou), "padrão plantado é achado")
 
+k = np.array([0.001, 0.004])
+bruto = np.array([[0.02], [0.02]])
+ok(np.allclose(semana.sem_custo(bruto * 0 + (1.02 * (1 - k) / (1 + k) - 1)[:, None], k), bruto), "ganho antes dos custos desfaz o custo")
+
 # nada olha para a frente: mudar o futuro não muda o passado
 t, datas, cdi, ind, dol = mercado(2)
 corte = 700

@@ -156,6 +156,23 @@ def mede(x):
             "acima_do_dia": [float(v) for v in (x["ret"] - x["media_dia"]).mean(axis=0)]}
 
 
+# ---------- quanto é custo (descritivo, acrescentado depois do primeiro resultado; não entra no critério) ----------
+def sem_custo(ret, k):
+    """Desfaz o custo por lado k de um ganho líquido."""
+    return (1 + ret) * (1 + k[:, None]) / (1 - k[:, None]) - 1
+
+
+def custos(ret, k, grupos):
+    out = {}
+    for nome, m in grupos.items():
+        if m.sum() < 30:
+            continue
+        out[nome] = {"casos": int(m.sum()), "custo_ida_e_volta": float(2 * k[m].mean()),
+                     "antes_dos_custos": [float(v) for v in sem_custo(ret[m], k[m]).mean(axis=0)],
+                     "liquido": [float(v) for v in ret[m].mean(axis=0)]}
+    return out
+
+
 # ---------- escolher pela janela recente ----------
 def janela_recente(di, ret, cdi_dia_h, masc, H, di0, di1):
     """A cada H pregões escolhe o par (condição, saída) melhor no passado recente, só com resultados já encerrados."""
@@ -292,7 +309,10 @@ def analisa(t, datas, cdi_dia, ibov, dolar):
         recente = {p: janela_recente(dv, rv, cdi_h, [masc[k] for k in nomes], H, a, b) for p, (a, b) in periodos.items() if p != "12 meses"}
         fim = np.full(len(t), np.nan)
         fim[vale] = rv[:, SAIDAS.index((None, None))]
-        saida["janelas"][str(H)] = {"periodos": {p: [str(datas[a].date()), str(datas[b].date())] for p, (a, b) in periodos.items()},
+        k = rotulos.custo_por_lado(t.liq.to_numpy(float))[vale]
+        grandes = t.liq.to_numpy(float)[vale] >= 50e6
+        quanto_custa = {p: custos(rv, k, {"todas": em[p], "mais negociadas (R$ 50 milhões ou mais por dia)": em[p] & grandes}) for p in periodos}
+        saida["janelas"][str(H)] = {"custos": quanto_custa, "periodos": {p: [str(datas[a].date()), str(datas[b].date())] for p, (a, b) in periodos.items()},
                                     "condicoes": linhas, "janela_recente": recente, "correlacoes": correlacoes(t, fim, periodos, H)}
         log(f"janela de {H} pregões: pronta")
     aprovados = []
@@ -350,6 +370,13 @@ def relatorio(r):
                 s.append(f"| {x['escolha_por']} | {int(x['passado']) if x['passado'] else 'tudo'} | {pc(x['ganho'])} | {pc(x['cdi'])} | {pc(x['todas'])} | "
                          f"{100 * x['positivas']:.0f}% | {pc(x['ao_ano'], 1)} | {pc(x['cdi_ao_ano'], 1)} | {pc(x['ao_ano_min'], 1)} a {pc(x['ao_ano_max'], 1)} | {pc(x['pior'], 1)} |")
             s.append("")
+        s += [f"## {H} pregões: quanto é custo", "", "| Período e grupo | custo de ida e volta | " + " | ".join(r["saidas"]) + " |",
+              "|---" * (2 + len(r["saidas"])) + "|"]
+        for p, grupos in j["custos"].items():
+            for nome, g in grupos.items():
+                s.append(f"| {p}, {nome}, antes dos custos | {pc(g['custo_ida_e_volta'])} | " + " | ".join(pc(v) for v in g["antes_dos_custos"]) + " |")
+                s.append(f"| {p}, {nome}, depois dos custos | {pc(g['custo_ida_e_volta'])} | " + " | ".join(pc(v) for v in g["liquido"]) + " |")
+        s.append("")
         s += [f"## {H} pregões: correlação com o retorno seguinte", "", "| Medida | 2015–2022 (t) | 2023 em diante (t) | últimos 12 meses (t) |", "|---|---|---|---|"]
         for x in j["correlacoes"]:
             f = lambda m: "—" if not m else f"{m['media']:+.3f} ({m['t']:+.1f})".replace(".", ",")

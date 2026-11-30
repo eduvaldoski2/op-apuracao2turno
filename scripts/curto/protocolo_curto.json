@@ -11,6 +11,7 @@
   "aviso": "2023 em diante já foi visto em outros estudos, mas não para estas condições nestas janelas",
   "criterio": "um trio (janela, condição, saída) só é considerado se: em 2015-2022, o ganho líquido médio acima do CDI tem limite inferior positivo (5% divididos pelo número de trios testados); de 2023 em diante o mesmo, com 5% divididos pelo número que passou antes; e, nas condições por ação, também fica acima da média das ações no mesmo dia, com a mesma saída, nos dois períodos",
   "incerteza": "média por semana, agrupada em blocos de 4 semanas; limite inferior = média menos z vezes o erro padrão dos blocos",
+  "acrescimo_depois_do_primeiro_resultado": "30/11: custo médio, ganho antes dos custos e recorte das mais negociadas. Descritivo; não muda o critério nem o resultado",
   "janela_curta": {
     "pergunta": "escolher a cada rodada a condição e a saída que melhor foram nas últimas N semanas funciona?",
     "janelas_passado_pregoes": [21, 63, 126, 252, null],
