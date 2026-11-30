@@ -103,7 +103,7 @@ function pi_resumo_empresa(array $e, array $i): array {
     elseif ($x < 0) $f[] = 'Passou do lucro para o prejuízo ' . $per . '.';
     else { $v = ($x / $y - 1) * 100; $f[] = abs($v) < 1 ? "$nome ficou estável $per." : "$nome " . ($v > 0 ? 'cresceu ' : 'caiu ') . number_format(abs($v), 0, ',', '.') . "% $per, na comparação com o mesmo período anterior."; }
   }
-  if ($i['div_ebitda'] !== null) $f[] = $i['div_ebitda'] <= 0 ? 'Tem mais dinheiro em caixa do que dívidas financeiras.' : 'A dívida líquida equivale a ' . number_format($i['div_ebitda'], 1, ',', '.') . ' vez a geração de caixa operacional de um ano (EBITDA).';
+  if ($i['div_ebitda'] !== null) $f[] = $i['div_ebitda'] <= 0 ? 'Tem mais dinheiro em caixa do que dívidas financeiras.' : 'A dívida líquida equivale a ' . number_format($i['div_ebitda'], 1, ',', '.') . (round($i['div_ebitda'], 1) < 2 ? ' vez' : ' vezes') . ' a geração de caixa operacional de um ano (EBITDA).';
   if ($i['dy'] !== null) $f[] = $i['dy'] < 0.05 ? 'Não pagou proventos nos últimos 12 meses.' : 'Pagou em 12 meses proventos equivalentes a ' . number_format($i['dy'], 1, ',', '.') . '% do preço atual.';
   return $f;
 }
