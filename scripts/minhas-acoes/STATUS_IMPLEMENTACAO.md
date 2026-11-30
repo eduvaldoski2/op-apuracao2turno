@@ -1,6 +1,6 @@
 # Minhas Ações: situação da implementação
 
-Atualizado em 29/11/2026. Ramo `investimentos-agentes-dev`. **Nada foi publicado** (`main` intocado, em `e5455449`) e **não existe operação com dinheiro real** em nenhuma parte do código.
+Atualizado em 29/11/2026. Ramo `investimentos-agentes-dev`. **Publicado em 29/11 à noite, com autorização do dono, só uma parte** (commit `1c377b77` na `main`): F1, F3 (livro-caixa e rendimento) e a situação dos sinais. F4, F5 e a tela das quatro carteiras continuam só no ramo. **Não existe operação com dinheiro real** em nenhuma parte do código.
 
 ## Por fase
 | Fase | Situação | Commit | Falta para o próximo degrau |
@@ -48,3 +48,11 @@ Estado das estratégias: **nenhuma aprovada**. Sem aprovação, o painel não re
 1. Ler este arquivo, `MATRIZ_REQUISITOS_TESTES.md`, `DECISOES.md` e `DECISOES_ABERTAS.md`.
 2. Rodar os testes (ver `RUNBOOK.md`).
 3. Todo commit neste ramo leva `[skip ci]`. Nada vai para `main` sem autorização específica.
+
+## Publicação de 29/11
+- No ar: `1c377b77` (anterior: `e5455449`). Montado sobre a `main`, sem simulação, laboratório, tela das carteiras (dependia da simulação) e quadro do teste sem dinheiro.
+- Antes: 245 verificações sem falha; conversão ensaiada com banco criado pelo código anterior, inclusive no formato do painel real (lançamentos sem data); código anterior funciona sobre o banco convertido.
+- No ar: 13 páginas sem erro; ordens, saldo, posições e lançamentos iguais aos de antes; cópia antes da conversão feita; tarefa automática rodou com o código novo às 22:45 e fez a cópia diária.
+- Não conferido no ar: confirmação de uma execução, aviso no celular, leitura de print, um dia de pregão.
+- Volta atrás: reverter o commit. O código anterior ignora o estado das ordens: se alguma já tiver sido cancelada ou confirmada no novo, restaurar também a cópia `painel-*-antes-v3.sqlite` (pelo gerenciador de arquivos ou `cron/restaura.php` antes de reverter).
+- **Próxima publicação:** montar sobre a `main` (cherry-pick); não juntar o ramo inteiro às cegas.

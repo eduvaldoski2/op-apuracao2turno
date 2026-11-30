@@ -1,4 +1,6 @@
-# Mudanças no painel (ramo de desenvolvimento, nada publicado)
+# Mudanças no painel
+
+29/11, noite: publicados F1, F3 e a situação dos sinais (`1c377b77`). O resto segue no ramo.
 
 ## 29/11/2026
 - F1: cópia de segurança, migrações, validade de ordens, "provável execução", confirmação do dono, estorno, auditoria, fim da aprovação automática, aviso de falha, aviso sem dados sensíveis.
