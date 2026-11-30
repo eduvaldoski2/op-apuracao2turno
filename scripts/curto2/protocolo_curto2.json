@@ -1,0 +1,24 @@
+{
+  "versao": "curto-2",
+  "registrado_em": "2026-11-30",
+  "pedido": "no curto prazo, cruzar conjuntura, setor e a diferença entre fundamentos e preço, em vez de olhar só preço e volume",
+  "natureza": "pesquisa. Não muda regra do painel, não indica compra, não opera. Registrado antes de qualquer resultado com dados reais.",
+  "operacao": "sinal no fechamento do dia; compra na abertura seguinte; não vende no dia da compra; nos N pregões seguintes vende se o preço chegar ao alvo, senão no fechamento do N-ésimo. Nas saídas com perda, vende também se cair ao limite (no mesmo dia, a perda vale primeiro). Custos do protocolo principal; sem imposto (vendas até R$ 20 mil no mês são isentas).",
+  "janelas_pregoes": [2, 5, 10],
+  "saidas": [[0.01, null], [0.02, null], [0.03, null], [0.05, null], [0.07, null], [0.10, null], [null, null], [0.02, 0.02], [0.03, 0.03], [0.05, 0.05]],
+  "niveis": [0.01, 0.02, 0.03, 0.05, 0.07, 0.10],
+  "periodos": {"antes": ["2015-01-01", "2022-12-31"], "depois": ["2023-01-01", null], "ultimos_12_meses_pregoes": 252},
+  "aviso": "2023 em diante já foi visto em outros estudos, mas não para estas condições e modelos nestas janelas",
+  "criterio": "como no curto-1: em 2015-2022, ganho líquido médio acima do CDI com limite inferior positivo (5% divididos pelo número de trios); de 2023 em diante o mesmo, com 5% divididos pelo número que passou antes; nas condições por ação, também acima da média das ações no mesmo dia nos dois períodos",
+  "incerteza": "média por semana, agrupada em blocos de 4 semanas; limite inferior = média menos z vezes o erro padrão dos blocos",
+  "janela_curta": {"pergunta": "escolher a cada rodada a condição e a saída que melhor foram nas últimas N semanas funciona?", "janelas_passado_pregoes": [21, 63, 126, 252, null], "escolha_por": ["ganho", "acertos"], "minimo_de_casos": 20},
+  "modelo_que_cruza_tudo": {
+    "o_que_e": "aprende, com todas as variáveis juntas (preço, volume, relativo ao setor e ao mercado, mercado, conjuntura, fundamentos contra preço, eventos), a ordenar as ações pelo ganho nos N pregões seguintes",
+    "modelos": ["arvores", "linear", "media"],
+    "quantas_compra_por_dia": [5, 20],
+    "saidas": [[null, null], [0.03, 0.03]],
+    "reaprende": "a cada trimestre, só com resultados encerrados antes dele; amostra a cada 5 pregões",
+    "tentativas": 36,
+    "criterio": "ganho líquido médio acima do CDI com limite inferior positivo (5% divididos por 36) em 2015-2022 e de 2023 em diante, e média acima da de todas as ações nos dois"
+  }
+}
