@@ -652,3 +652,14 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 @media (min-width:1024px){.inicio>.cartao.quadro{grid-column:1/-1}}
 .chave-fator{font-size:15px;letter-spacing:.04em;overflow-wrap:anywhere;user-select:all}
 #segundo-fator>*+*,#ponto-de-partida>*+*{margin-top:10px}
+/* referência de venda pelo histórico */
+.referencia{margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
+.ref-titulo{margin:0;font-size:13px;color:var(--mute)}
+.ref-preco{margin:2px 0 4px;font-size:22px;letter-spacing:-.012em}
+.ref-preco small{display:block;font-size:13px;letter-spacing:0}
+.referencia .fraco{margin:0 0 6px;font-size:13px}
+.ref-ordem>summary{padding:6px 0;font-size:13px}
+.ref-ordem .frases,.referencia .frases{font-size:13px;white-space:normal;text-align:left}
+.usar-ref{margin:8px 0 4px}
+.col-alvo .ref-ordem>summary{padding:2px 0;font-size:12px}
+.col-alvo .ref-ordem .frases{max-width:260px;margin-left:auto}
