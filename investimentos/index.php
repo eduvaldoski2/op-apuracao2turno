@@ -84,6 +84,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     case 'testar':
       $r = pi_enviar('Teste do painel', 'Se você está lendo isto, os avisos funcionam.');
       $msg = "Teste enviado. Celular: {$r['push']} aparelho(s). E-mail: " . ($r['email'] ? 'enviado' : 'não enviado') . '.'; break;
+    case 'mt5_gera': $_SESSION['mt5_codigo'] = pi_mt5_gera(); $msg = 'Código gerado. Copie agora: ele não aparece de novo.'; break;
+    case 'mt5_desliga': pi_mt5_desliga(); $msg = 'Preço pelo MetaTrader desligado. O código antigo não vale mais.'; break;
     case 'caixa': $v = pi_num($p('valor')); if ($v === null) { $ok = false; $msg = 'Valor inválido.'; } else { pi_atomico(function () use ($v) { pi_audita('dono', 'saldo_corrigido', ['antes' => pi_caixa(), 'depois' => $v]); pi_define_caixa($v, 'dono'); }); $msg = 'Saldo atualizado.'; } break;
     case 'deposito': $v = pi_num($p('valor')); $err = $v ? pi_aporte($v) : 'Valor inválido.'; if ($err) { $ok = false; $msg = $err; } else $msg = 'Aporte somado ao saldo.'; break;
     case 'retirada': $v = pi_num($p('valor')); $err = $v ? pi_aporte(-$v) : 'Valor inválido.'; if ($err) { $ok = false; $msg = $err; } else $msg = 'Retirada descontada do saldo.'; break;
@@ -134,6 +136,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   header('Location: ./?aba=' . $destino); exit;
 }
 $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
+$mt5Cod = $aba === 'avisos' ? ($_SESSION['mt5_codigo'] ?? null) : null; if ($mt5Cod) unset($_SESSION['mt5_codigo']);   // o código aparece uma vez
 $csrf = $_SESSION['csrf']; session_write_close();
 
 // quem digita um código na procura vai direto para a empresa
@@ -194,6 +197,7 @@ if ($graf && in_array($aba, ['inicio', 'carteira', 'oportunidades', 'registrar',
 $historicoRef = $aba === 'carteira' && $graf ? pi_serie($graf, '5y', '1d', 10800, 'ref')['quotes'] : [];
 $referencia = fn(string $t, ?float $compra = null) => pi_metas($historicoRef[$t]['barras'] ?? [], $compra);
 $cart = pi_carteira(); $tickers = pi_tickers(); $cot = $tickers ? pi_cotacoes($tickers) : [];
+if ($emp) pi_mt5_pede($emp);
 // na página de uma empresa, a cotação dela é buscada na hora (a cópia guardada vale só alguns segundos)
 if ($emp && ($naHora = pi_cotacoes([$emp], 15, "agora-$emp")[$emp] ?? null) && $naHora['hora'] >= ($cot[$emp]['hora'] ?? 0)) $cot[$emp] = $naHora;
 $periodos = fn(string $t) => pi_periodos($curtas[$t] ?? [], $ano[$t] ?? [], $longo[$t] ?? [], $cot[$t]['preco'] ?? ($ano[$t]['price'] ?? null));

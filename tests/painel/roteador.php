@@ -14,4 +14,4 @@ $GLOBALS['PI_FONTE_TESTE'] = function (array $t, string $range, string $interval
 };
 $GLOBALS['PI_LOGO_TESTE'] = fn() => '';
 $GLOBALS['PI_RSS_TESTE'] = fn() => '';
-require __DIR__ . '/investimentos/index.php';
+require __DIR__ . '/investimentos/' . (str_ends_with($cam, '/mt5.php') ? 'mt5.php' : 'index.php');

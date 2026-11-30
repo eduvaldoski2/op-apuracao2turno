@@ -108,7 +108,7 @@ $not = '<h2 class="so-pc">Notícias</h2>' . noticias(pi_noticias_empresa($t, 300
 <section class="heroi">
   <p class="valor"><?= $preco ? valor_grande((float)$preco) : '—' ?></p>
   <?php if ($dia !== null): ?><p class="variacao"><b class="<?= cor($dia) ?>"><?= $anterior && $preco ? var_brl($preco - $anterior) . ' (' . number_format(abs($dia), 2, ',', '.') . '%)' : var_pct($dia) ?></b><?= $hora ? ' em ' . date('d/m', $hora) . ' às ' . date('H:i', $hora) : '' ?></p><?php endif; ?>
-  <?php if ($preco): ?><p class="fraco atraso"><?= $semNovo ? 'Não consegui buscar um preço novo agora. Este é o último guardado.' : (!$aberto ? 'Pregão fechado: este é o último preço da fonte.' : ($hora && date('Ymd', $hora) === date('Ymd') ? 'Preço com cerca de 15 minutos de atraso. Antes de mandar uma ordem, confira na Clear.' : 'A fonte ainda não tem negócio de hoje. Antes de mandar uma ordem, confira na Clear.')) ?></p><?php endif; ?>
+  <?php if ($preco): ?><p class="fraco atraso"><?= !empty($cot[$t]['clear']) ? 'Preço da Clear, pelo MetaTrader, de ' . date('d/m H:i:s', $hora) . '. Antes de mandar uma ordem, confira na Clear.' : ($semNovo ? 'Não consegui buscar um preço novo agora. Este é o último guardado.' : (!$aberto ? 'Pregão fechado: este é o último preço da fonte.' : ($hora && date('Ymd', $hora) === date('Ymd') ? 'Preço com cerca de 15 minutos de atraso. Antes de mandar uma ordem, confira na Clear.' : 'A fonte ainda não tem negócio de hoje. Antes de mandar uma ordem, confira na Clear.'))) ?></p><?php endif; ?>
 </section>
 
 <?php $ult = !empty($c1['barras']) ? end($c1['barras']) : null; $ants = $c1['points'] ?? []; $fechAnt = null;

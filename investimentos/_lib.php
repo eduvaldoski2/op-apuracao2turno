@@ -5,6 +5,7 @@ declare(strict_types=1);
 defined('PI_DADOS') || define('PI_DADOS', __DIR__ . '/dados');   // os testes apontam para uma pasta temporária
 require_once __DIR__ . '/_migra.php';
 require_once __DIR__ . '/_livro.php';
+require_once __DIR__ . '/_mt5.php';
 
 function pi_db(): PDO {
   static $db = null; if ($db) return $db;
@@ -312,12 +313,15 @@ function pi_serie(array $tickers, string $range, string $interval, int $validade
 }
 // preço atual e variação no dia e em dois pregões
 function pi_cotacoes(array $tickers, int $validade = 120, string $nome = ''): array {
-  $out = [];
+  $out = []; $mt5 = pi_mt5_frescos();
   foreach (pi_serie($tickers, '1mo', '1d', $validade, $nome)['quotes'] as $t => $q) {
+    // preço da Clear, quando o MetaTrader do dono está enviando; o histórico continua da outra fonte
+    $m = $mt5[$t] ?? null; $daClear = $m && $m['h'] >= $q['time'] && $q['price'] > 0 && abs($m['p'] / $q['price'] - 1) <= PI_MT5_FOLGA;
+    if ($daClear) $q = ['price' => $m['p'], 'time' => $m['h'], 'cached' => false] + $q;
     $dia = date('Y-m-d', $q['time'] ?: time()); $ant = [];
     foreach ($q['points'] as [$ts, $v]) if (date('Y-m-d', $ts) < $dia) $ant[] = $v;
     $n = count($ant);
-    $out[$t] = ['preco' => $q['price'], 'hora' => $q['time'], 'cached' => $q['cached'],
+    $out[$t] = ['preco' => $q['price'], 'hora' => $q['time'], 'cached' => $q['cached'], 'clear' => $daClear,
       'dia' => $n >= 1 ? ($q['price'] / $ant[$n - 1] - 1) * 100 : null,
       'dois' => $n >= 2 ? ($q['price'] / $ant[$n - 2] - 1) * 100 : null];
   }

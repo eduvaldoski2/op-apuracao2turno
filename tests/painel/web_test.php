@@ -167,6 +167,23 @@ $posta(['acao' => 'confirma_ordem', 'id' => (string)$o['id'], 'qtd' => '6', 'pre
 $h = $ve('?aba=carteira&v=ordens'); ok(!str_contains($h, 'JJJJ3, R$'), 'executada por inteiro, sai da lista');
 ok(str_contains($ve('?aba=carteira'), 'JJJJ3'), 'a ação aparece na carteira');
 
+caso('Preço pelo MetaTrader: código em Ajustes, envio sem login e preço na página');
+[$cod] = pede('/investimentos/mt5.php', ['post' => '{"q":[]}']); igual($cod, 403, 'sem código não entra');
+[$cod] = pede('/investimentos/mt5.php'); igual($cod, 405, 'só por envio');
+$h = $ve('?aba=avisos'); ok(str_contains($h, 'Preço pela Clear (MetaTrader 5)') && str_contains($h, 'Desligado.'), 'começa desligado');
+$posta(['acao' => 'mt5_gera', 'volta' => 'avisos']);
+$h = $ve('?aba=avisos'); preg_match('/readonly value="([a-f0-9]{40})"/', $h, $m); $codigo = $m[1] ?? ''; ok($codigo !== '', 'o código aparece');
+ok(!str_contains($ve('?aba=avisos'), $codigo), 'só uma vez');
+$envia = function (string $c, array $q) use (&$porta) { $h = curl_init("http://127.0.0.1:$porta/investimentos/mt5.php"); curl_setopt_array($h, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_POSTFIELDS => json_encode(['q' => $q]), CURLOPT_HTTPHEADER => ['Content-Type: application/json', "X-Codigo: $c"]]); $r = (string)curl_exec($h); $cod = curl_getinfo($h, CURLINFO_HTTP_CODE); curl_close($h); return [$cod, json_decode($r, true)]; };
+$ve('?aba=empresa&t=VALE3');
+[$cod, $j] = $envia($codigo, []); igual($cod, 200, 'com o código, entra'); ok(in_array('VALE3', $j['pedir'], true) && in_array('AAAA3', $j['pedir'], true), 'pede as acompanhadas e a página aberta');
+$base = json_decode((string)file_get_contents("$dados/cot-agora-VALE3.json"), true)['quotes']['VALE3']['price'];
+sleep(1); $envia($codigo, [['t' => 'VALE3', 'p' => round($base * 1.01, 2), 'i' => 0]]);
+$h = $ve('?aba=empresa&t=VALE3'); ok(str_contains($h, 'class="fraco atraso">Preço da Clear, pelo MetaTrader'), 'a página diz que o preço é da Clear');
+ok(str_contains($ve('?aba=avisos'), 'Recebendo: 1 ação,'), 'Ajustes mostra que está recebendo');
+$posta(['acao' => 'mt5_desliga', 'volta' => 'avisos']);
+igual($envia($codigo, [])[0], 403, 'desligado, o código não vale mais');
+
 caso('Página da empresa: busca a cotação na hora e diz de quando é o preço');
 foreach (glob("$dados/cot-agora-*.json") as $a) unlink($a);
 $h = $ve('?aba=empresa&t=VALE3'); ok(is_file("$dados/cot-agora-VALE3.json"), 'cotação própria da empresa aberta');
