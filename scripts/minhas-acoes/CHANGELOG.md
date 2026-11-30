@@ -2,6 +2,11 @@
 
 29/11, noite: publicados F1, F3 e a situação dos sinais (`1c377b77`). O resto segue no ramo.
 
+## 30/11/2026, página da empresa e balanços
+- Publicado (`52dc8c6b`, autorização do dono): ao abrir a página de uma empresa, o preço dela é buscado na hora (cópia vale 15 s) e as notícias valem 5 minutos; aviso de atraso junto do preço.
+- Balanços (`fundamentos.yml`) atualizados toda terça, 07h23 de Brasília, com travas (download falhado, empresas sumindo, balanço mais antigo, lucro sumindo mantêm o arquivo anterior e a execução aparece como falha). Execução manual na `main` passou, sem novidade; a publicação automática de um arquivo novo ainda não foi observada.
+- Para desligar o agendamento: apagar o bloco `schedule` do workflow. Para desfazer tudo: `git revert 52dc8c6b`.
+
 ## 30/11/2026
 - Publicado (autorização do dono, `dd87eb78` e `f02353b0` na `main`; o servidor não atualizou no primeiro envio e um commit vazio `f6ab08fe` refez): metas de venda em 2, 5, 10 e 20 pregões; botão “Executou” em cada ordem aberta; leitura da tela de detalhes de uma ordem pelo envio de print (a falha foi relatada pelo dono); a atualização automática não fecha o que está sendo preenchido.
 - Estudo de prazos curtos (2, 5 e 10 pregões), com dados reais: nenhuma das 780 combinações passou (ver `scripts/curto/README.md` no ramo `modelo-dev`).

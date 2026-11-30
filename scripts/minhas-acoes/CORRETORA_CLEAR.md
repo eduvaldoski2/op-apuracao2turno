@@ -12,6 +12,14 @@ O que está escrito abaixo vem de páginas públicas, não é resposta oficial d
 - Limite de negociação publicado: 10 ordens de ações por dia e 500 ações por ordem, sem opção de mudar.
 - A consulta de custódia devolve módulo `DayTrade` ou `SwingTrade`, código, quantidade disponível, preço médio e quantidade bloqueada.
 
+## Preço em tempo real (documentação lida em 30/11)
+- Há consulta de cotação (`GET /v1/marketdata/quote`: último preço, abertura, máxima, mínima, hora do negócio) e WebSocket de dados de mercado.
+- A consulta usa só o token obtido com a chave e o segredo (`POST /v1/auth`); a chave RSA assina os envios de ordem.
+- O pedido de cancelamento (`POST /v1/orders/cancel`) não mostra assinatura na documentação: chave e segredo, mesmo sem a RSA, não devem ser tratados como acesso só de leitura.
+- Credenciais: área logada da Clear, seção Smart Trader, "Ativar Grátis"; há chaves de teste (simulador) e de produção.
+- Não encontrado: se o cliente que opera swing trade pode usar a cotação, e as condições de uso dos dados. Perguntar à Clear.
+- Nada foi construído nem testado.
+
 ## Outras páginas
 - Procedimentos de plataformas: as ferramentas da própria Clear não permitem sistemas automatizados; quem quer robô precisa de plataforma externa; não há ambiente de simulação nelas. https://web.xpi.com.br/clear/documentos/procedimentos-plataformas-clear/
 - E-book antigo de MetaTrader 5: sem robôs pelo MetaTrader e MT5 só para day trade (pode estar desatualizado). https://www.clear.com.br/site/pubfiles/ebook/eBook-Instalacao-MetaTrader5.pdf
