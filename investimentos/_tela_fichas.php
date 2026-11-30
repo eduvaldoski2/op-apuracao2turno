@@ -13,7 +13,7 @@ $linha = function (array $f) use ($max): string {
 <?php require __DIR__ . '/_seg_sinais.php'; ?>
 <?php if (!$base['data']): ?><section class="cartao"><p class="vazio folga">As notas aparecem depois que os preços forem baixados pela primeira vez.</p></section>
 <?php else: ?>
-<p class="nota">Nota do método com os fechamentos de <?= date('d/m', strtotime($base['data'])) ?>. Dá para calcular <?= $max ?> dos 100 pontos: os <?= array_sum(PI_PESOS_MODELO) ?> de probabilidade e retorno esperado só entram se um modelo for aprovado nos testes. Nota alta não é indicação de compra nem chance de alta.</p>
+<p class="nota">Nota do método com os fechamentos de <?= date('d/m', strtotime($base['data'])) ?>. Dá para calcular <?= $max ?> dos 100 pontos: os <?= array_sum(PI_PESOS_MODELO) ?> de probabilidade e retorno esperado só entram se um modelo for aprovado nos testes. Nota alta não é indicação de compra nem chance de alta: no teste com as 100 ações mais negociadas, até 27/11/2026, notas altas e baixas subiram quase o mesmo número de vezes.</p>
 <section class="cartao"><div class="titulo"><h2>Passam nos filtros</h2><span class="fraco"><?= count($passam) ?></span></div>
 <?php if (!$passam): ?><p class="vazio">Nenhuma ação passa em todos os filtros agora.</p><?php endif; ?>
 <ul class="lista grade-2"><?php foreach (array_slice($passam, 0, 20) as $f) echo $linha($f); ?></ul>

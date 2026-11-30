@@ -295,6 +295,7 @@ button.mini,.botao.mini{min-height:34px;padding:0 12px;font-size:13px;font-weigh
 .partes dd{display:flex;align-items:center;gap:10px;white-space:nowrap}
 .partes dd span{min-width:58px;text-align:right}
 .nota-metodo{padding-bottom:14px}
+.nota-metodo .aviso{margin:4px 0 12px}
 .tela-fichas .linha-acao{grid-template-columns:minmax(0,1fr) auto}.tela-fichas .ativo small{white-space:normal}
 @media (min-width:1024px){.tela-fichas ul.grade-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-content:start}.tela-fichas ul.grade-2>li{border-top:1px solid var(--line)}}
 .partes meter{width:96px;height:8px;border:0;border-radius:99px;background:var(--soft)}
