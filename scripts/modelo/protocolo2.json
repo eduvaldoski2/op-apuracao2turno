@@ -1,0 +1,66 @@
+{
+  "versao": "2.0",
+  "registrado_em": "2026-11-29",
+  "pedido": "testar muitas estratégias até refinar; testar sem dinheiro para o aprendizado",
+  "dados": {
+    "ate": "2026-11-27",
+    "congelados": "os arquivos baixados na primeira execução da rodada são reutilizados nas seguintes; o relatório traz o SHA-256 de cada um"
+  },
+  "janelas": {
+    "desenvolvimento": ["2015-01-01", "2022-12-31"],
+    "segunda_barreira_de": "2023-01-01",
+    "aviso": "2023 em diante já foi visto (mercado conhecido e família de árvores testada): serve para eliminar, não para aprovar"
+  },
+  "carteira": {
+    "capital": 10000,
+    "reserva_min": 0.25,
+    "max_empresa": 0.2,
+    "max_setor": 0.4,
+    "folga_para_manter": 1.5,
+    "regra": "a cada rebalanceamento compra na abertura seguinte as N mais bem colocadas, em partes iguais; mantém a que continuar entre as N x 1,5 primeiras; o resto do dinheiro rende CDI líquido"
+  },
+  "grade": {
+    "acoes": [5, 10, 15],
+    "rebalanceia_pregoes": [5, 21, 63],
+    "filtro_mercado": ["nenhum", "ibov_acima_da_media_200", "maioria_acima_da_media_50"],
+    "limite_de_perda": [null, 0.12]
+  },
+  "familias": {
+    "momento": ["momento_12_1", "momento_6_1", "momento_3m", "momento_por_risco", "perto_da_maxima", "rompimento"],
+    "risco_baixo": ["baixa_volatilidade", "baixo_beta"],
+    "reversao": ["reversao_5", "reversao_20", "reversao_5_saudavel"],
+    "valor": ["lucro_preco", "patrimonio_preco", "ebit_valor", "dividendos"],
+    "qualidade": ["rentabilidade", "saude"],
+    "combinadas": ["formula_magica", "valor_momento", "qualidade_momento", "qualidade_valor", "qualidade_baixa_vol", "multifator"],
+    "evento": ["pos_resultado"],
+    "setor": ["setor_momento"],
+    "aprendizado": ["ml_arvores", "ml_linear", "ml_media"]
+  },
+  "aprendizado": {
+    "alvo": "posição relativa do retorno dos 21 pregões seguintes (abertura a abertura) entre as ações do dia",
+    "reaprende": "a cada trimestre, só com resultados já encerrados",
+    "amostra": "um pregão a cada cinco"
+  },
+  "tentativas_anteriores": 198,
+  "selecao": "no desenvolvimento, entre as versões com 100 operações ou mais, queda máxima até 25% e 2 pontos ou mais acima do CDI líquido, a de maior índice de Sharpe do excesso mensal em cada família; no máximo uma por família",
+  "aprovacao_na_barreira": {
+    "excesso_anual_min": 0.02,
+    "operacoes_min": 60,
+    "queda_max": 0.25,
+    "p_acaso_max": "0,05 dividido pelo número de candidatas (carteiras ao acaso com o mesmo número de ações, trocas e filtro)",
+    "positivo_sem_melhor_acao": true,
+    "positivo_sem_melhor_ano": true,
+    "positivo_com_custo_dobrado": true,
+    "sharpe_deflacionado_no_desenvolvimento_min": 0.95
+  },
+  "candidata_da_rodada_1": "logistica|atr|10|0.03 (cumpriu os 7 critérios no desenvolvimento e nunca foi calculada em 2023 em diante)",
+  "teste_sem_dinheiro": {
+    "quem_entra": "todas as selecionadas, mesmo as reprovadas na barreira; a candidata da rodada 1; a árvore reprovada, como referência",
+    "registro": "a decisão é gravada antes da abertura em que valeria; decisão gravada depois não conta",
+    "para_virar_aprovada": "pelo menos 126 pregões e 40 operações, acima do CDI líquido, resultado que a sorte quase não explique (p até 0,05 dividido pelo número de concorrentes), queda máxima até 25%, e autorização do responsável",
+    "limite_conhecido": "seis meses só detectam vantagens grandes; passar não garante resultado futuro",
+    "emenda_2_1": "29/11/2026, antes da primeira decisão gravada: no lugar de melhor que 95%, o p contra as carteiras ao acaso precisa ser até 0,05 dividido pelo número de concorrentes (a referência não concorre). Motivo: com dez concorrentes, a chance de alguma passar de 95% só por sorte é alta"
+  },
+  "sorteios": 1000,
+  "semente": 7
+}

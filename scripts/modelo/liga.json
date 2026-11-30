@@ -1,0 +1,145 @@
+{
+ "estrategias": [
+  {
+   "id": "perto_da_maxima|10 ações|a cada 21|maioria_acima_da_media_50|sem limite",
+   "nome": "Perto da máxima de 12 meses (10 ações, troca mensal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "perto_da_maxima",
+    "familia": "momento",
+    "n": 10,
+    "passo": 21,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "ml_arvores|5 ações|a cada 21|maioria_acima_da_media_50|sem limite",
+   "nome": "Aprendizado de máquina (5 ações, troca mensal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "ml_arvores",
+    "familia": "aprendizado",
+    "n": 5,
+    "passo": 21,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "pos_resultado|5 ações|a cada 21|maioria_acima_da_media_50|sem limite",
+   "nome": "Depois de um bom balanço (5 ações, troca mensal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "pos_resultado",
+    "familia": "evento",
+    "n": 5,
+    "passo": 21,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "qualidade_momento|10 ações|a cada 5|maioria_acima_da_media_50|sem limite",
+   "nome": "Empresa saudável em alta (10 ações, troca semanal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "qualidade_momento",
+    "familia": "combinadas",
+    "n": 10,
+    "passo": 5,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "baixo_beta|15 ações|a cada 5|maioria_acima_da_media_50|sem limite",
+   "nome": "Ações que acompanham menos a bolsa (15 ações, troca semanal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "baixo_beta",
+    "familia": "risco_baixo",
+    "n": 15,
+    "passo": 5,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "setor_momento|10 ações|a cada 5|maioria_acima_da_media_50|sem limite",
+   "nome": "Setores em alta (10 ações, troca semanal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "setor_momento",
+    "familia": "setor",
+    "n": 10,
+    "passo": 5,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "lucro_preco|10 ações|a cada 5|maioria_acima_da_media_50|sem limite",
+   "nome": "Muito lucro para o preço (10 ações, troca semanal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "lucro_preco",
+    "familia": "valor",
+    "n": 10,
+    "passo": 5,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "saude|15 ações|a cada 5|maioria_acima_da_media_50|sem limite",
+   "nome": "Empresas financeiramente saudáveis (15 ações, troca semanal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "saude",
+    "familia": "qualidade",
+    "n": 15,
+    "passo": 5,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "reversao_5|5 ações|a cada 21|maioria_acima_da_media_50|sem limite",
+   "nome": "Queda forte em 5 dias (5 ações, troca mensal)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "colocacao",
+   "v": {
+    "sinal": "reversao_5",
+    "familia": "reversao",
+    "n": 5,
+    "passo": 21,
+    "filtro": "maioria_acima_da_media_50",
+    "perda": null
+   }
+  },
+  {
+   "id": "logistica|atr|10|0.03",
+   "nome": "Compra com alvo e limite (candidata da 1ª rodada)",
+   "origem": "reprovada no exame de 2023 a 2026",
+   "tipo": "barreira",
+   "nome_modelo": "logistica|atr|10|0.03"
+  },
+  {
+   "id": "arvores|15_8|20|0.03",
+   "nome": "Árvore de decisão com alvo de 15%",
+   "origem": "reprovada na 1ª rodada, só para comparação",
+   "tipo": "barreira",
+   "nome_modelo": "arvores|15_8|20|0.03",
+   "referencia": true
+  }
+ ]
+}
