@@ -1,0 +1,18 @@
+{
+  "versao": "estrelas-1",
+  "registrado": "2026-11-30, antes de qualquer resultado",
+  "pergunta": "Uma nota de 1 a 5 estrelas separaria de verdade a chance de a ação subir?",
+  "universo": "as 100 ações mais negociadas de cada dia (o tamanho da lista do painel), dentro do universo do estudo",
+  "estrelas": "a cada dia, as ações são divididas em cinco grupos iguais pela nota; 5 estrelas = quinto mais alto",
+  "notas": {
+    "metodo": "a nota que já aparece na página (saúde 25, desconto 20, gatilhos 10, proventos 5, liquidez 5)",
+    "empresa": "média das posições no dia em saúde financeira, lucro sobre preço contra o setor, dividendos e crescimento do lucro",
+    "modelo": "modelo de árvores com todas as variáveis, treinado só com o passado (trimestre a trimestre)",
+    "oscilacao": "só quanto a ação oscila (comparação: mostra o que é apenas agito)"
+  },
+  "prazos_pregoes": {"2": 0.02, "5": 0.03, "10": 0.05},
+  "operacao": "compra na abertura seguinte; sai no fechamento do N-ésimo pregão depois da compra (ou no alvo e na perda iguais, na medida com alvo); custos do protocolo principal",
+  "periodos": {"antes": ["2015-01-01", "2022-12-31"], "depois": ["2023-01-01", null], "ultimos_12_meses_pregoes": 252},
+  "medida_principal": "fração das vezes em que o preço de saída ficou acima do preço de compra, antes dos custos",
+  "criterio": "a nota só vira estrelas de chance se, nos períodos antes e depois: 5 estrelas subir ao menos 5 pontos percentuais mais vezes que 1 estrela, e a ordem for 5 > 3 > 1"
+}

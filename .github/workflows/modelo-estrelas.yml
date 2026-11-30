@@ -1,0 +1,48 @@
+name: Modelo de ações (estrelas)
+# Pesquisa com dados públicos: uma nota de 1 a 5 estrelas separa a chance de a ação subir?
+# Nada da carteira de ninguém e nada de indicação. Resultado no branch modelo-curto, só por acréscimo. Sem agendamento.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [modelo-dev]
+    paths: ['scripts/estrelas/**', '.github/workflows/modelo-estrelas.yml']
+permissions:
+  contents: write
+concurrency: { group: modelo-estrelas, cancel-in-progress: true }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Reaproveitar os arquivos públicos já baixados
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/dados/bruto
+          key: estrelas-${{ github.run_id }}
+          restore-keys: |
+            dados-r2-congelado-
+            dados-publicos-
+            conjuntura-
+      - name: Conferir o programa e rodar o estudo
+        run: |
+          set -o pipefail
+          mkdir -p /tmp/rep
+          pip install --quiet -r scripts/modelo/requirements.txt
+          { python3 scripts/estrelas/test_mede.py && python3 -u scripts/estrelas/mede.py --dados /tmp/dados --saida /tmp/rep; } 2>&1 | tee /tmp/rep/log-estrelas.txt
+      - name: Acrescentar o resultado ao branch modelo-curto (nada é apagado)
+        if: always()
+        run: |
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" modelo-curto >/dev/null; then
+            git clone -q --depth 1 --branch modelo-curto "$url" /tmp/log
+          else
+            git init -q -b modelo-curto /tmp/log
+          fi
+          cp /tmp/rep/* /tmp/log/
+          cd /tmp/log
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add -A && git commit -q -m "estrelas $(date -u +%FT%TZ) ${GITHUB_SHA::8}"
+          git push -q "$url" HEAD:modelo-curto
