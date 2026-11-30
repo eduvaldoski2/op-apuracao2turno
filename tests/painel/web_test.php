@@ -137,4 +137,22 @@ igual((float)$regra()['alvo'], 23.0, 'alvo mantido na venda parcial');
 $posta(['acao' => 'op', 'tipo' => 'V', 'ticker' => 'GGGG3', 'qtd' => '6', 'preco' => '21,00', 'data' => date('Y-m-d')]);
 igual($regra()['alvo'], null, 'lançamento à mão que zera também limpa');
 
+
+caso('Referência de venda: na posição e na compra em aberto, e um toque grava o alvo sem mexer no resto');
+$posta(['acao' => 'op', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '10', 'preco' => '20,00', 'data' => date('Y-m-d')]);
+$posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'HHHH3', 'qtd' => '10', 'preco' => '5,00', 'validade' => '']);
+$posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '5', 'preco' => '1000,00', 'validade' => '']);
+$posta(['acao' => 'regra', 'ticker' => 'GGGG3', 'limite' => '18,00', 'volta' => 'carteira']);
+$b = $bloco(); ok(str_contains($b, 'Referência de venda em 1 mês') && str_contains($b, 'como alvo') && str_contains($b, 'Não é previsão nem recomendação'), 'posição mostra a referência, o botão e o aviso');
+ok(str_contains($b, 'Referência R$'), 'resumo da posição sem alvo mostra a referência');
+$antesRef = $foto(); $h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Referência de venda:'), 'ordem de compra mostra a referência');
+$depoisRef = $foto(); igual($depoisRef['ordens'], $antesRef['ordens'], 'abrir não muda ordens');
+preg_match('/class="usar-ref">(.*?)<\/form>/s', $bloco(), $m); preg_match_all('/name="([a-z]+)" value="([^"]*)"/', $m[1] ?? '', $c);
+$campos = array_combine($c[1], $c[2]) ?: [];
+ok(($campos['alvo'] ?? '') !== '' && ($campos['limite'] ?? '') === '18,00', 'o botão leva o alvo e preserva o limite');
+$posta($campos);
+ok(abs((float)$regra()['alvo'] - (float)str_replace(',', '.', $campos['alvo'])) < 0.001, 'alvo gravado');
+igual((float)$regra()['limite'], 18.0, 'limite preservado');
+$b = $bloco(); ok(str_contains($b, 'Alvo R$') && !str_contains($b, 'class="usar-ref"'), 'depois de usar, mostra o alvo e o botão some');
+
 fim();
