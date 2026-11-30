@@ -1,0 +1,34 @@
+name: Minhas ações (testes)
+# Só testes, com dados inventados. Não publica, não agenda, não usa segredos e não acessa o site nem corretora.
+on:
+  push:
+    branches: [investimentos-agentes-dev]
+    paths: ['investimentos/**', 'tests/painel/**', 'scripts/modelo/**', 'scripts/minhas-acoes/**', '.github/workflows/minhas-acoes-testes.yml']
+  workflow_dispatch: {}
+permissions: { contents: read }
+concurrency: { group: 'minhas-acoes-testes-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env: { PYTHONDONTWRITEBYTECODE: '1' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Dependências do modelo (versões fixadas)
+        run: pip install --quiet -r scripts/modelo/requirements.txt pytest pyflakes==4.1.0
+      - name: Análise estática
+        run: bash scripts/minhas-acoes/analise.sh
+      - name: Segredos e dados pessoais
+        run: python3 scripts/minhas-acoes/test_segredos.py && python3 scripts/minhas-acoes/segredos.py
+      - name: Testes do painel
+        run: sh tests/painel/roda.sh
+      - name: Testes do modelo
+        run: |
+          for t in casos ranking papel snapshot laboratorio robustez; do python3 scripts/modelo/tests/test_$t.py; done
+          python3 scripts/modelo/tests/sintetico.py /tmp/sint 0.025
+          python3 scripts/modelo/tests/vazamento.py /tmp/sint
+          python3 scripts/modelo/tests/vazamento2.py /tmp/sint
+          python3 scripts/modelo/tests/test_saude.py /tmp/sint
