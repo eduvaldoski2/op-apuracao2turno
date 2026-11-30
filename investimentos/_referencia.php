@@ -61,7 +61,7 @@ function pi_ref_botao(array $r, string $t, array $regras, string $volta, string 
   if ($atual !== null && abs($atual - $r['preco']) < 0.005) return '<span class="usar-ref selo">seu alvo</span>';
   return form('regra', $volta, 'class="usar-ref"') . oculto('ticker', $t) . ($aba !== '' ? oculto('v', $aba) : '') . oculto('alvo', nbr($r['preco']))
     . oculto('compra', nbr(isset($plano['compra']) ? (float)$plano['compra'] : null)) . oculto('limite', nbr(isset($plano['limite']) ? (float)$plano['limite'] : null)) . oculto('prazo', $plano['prazo'] ?? '')
-    . '<button class="mini" aria-label="Usar ' . pi_brl($r['preco']) . ' como alvo">Usar como alvo</button></form>';
+    . '<button class="mini" aria-label="Usar ' . pi_brl($r['preco']) . ' como alvo">Usar</button></form>';
 }
 // uma linha por prazo; $ganho = [preço médio, quantidade] para ação em carteira
 function pi_ref_tabela(array $metas, string $t, array $regras, string $volta, string $aba = '', ?array $ganho = null): string {
@@ -90,10 +90,15 @@ function pi_ref_lista(array $metas, bool $ordem = false): string {
 function pi_ref_posicao(array $metas, string $t, int $qtd, float $medio, array $regras): string {
   return '<div class="referencia"><p class="ref-titulo">Metas de venda por prazo, a partir do fechamento de ' . pi_brl(reset($metas)['base']) . '</p>'
     . pi_ref_tabela($metas, $t, $regras, 'carteira', '', [$medio, $qtd])
+    . '<p class="fraco">“Usar” anota a meta como alvo no painel. Não envia ordem à corretora.</p>'
     . '<details class="ajuste"><summary>De onde vêm esses números</summary>' . pi_ref_lista($metas) . '</details></div>';
 }
-// uma linha que abre, para uma ordem de compra
-function pi_ref_compra(array $metas, string $t, array $regras, string $volta): string {
-  return '<details class="ajuste ref-ordem"><summary>' . pi_ref_curta($metas) . ' <small class="sobe">' . pi_ref_pct(reset($metas)['alta']) . '</small></summary>'
-    . pi_ref_tabela($metas, $t, $regras, $volta, 'ordens') . pi_ref_lista($metas, true) . '</details>';
+// uma linha que abre, para uma ordem de compra. Na tabela do computador ($janela = id), abre por cima, sem alargar a tabela
+function pi_ref_compra(array $metas, string $t, array $regras, string $volta, string $janela = ''): string {
+  $linha = pi_ref_curta($metas) . ' <small class="sobe">' . pi_ref_pct(reset($metas)['alta']) . '</small>';
+  $corpo = pi_ref_tabela($metas, $t, $regras, $volta, 'ordens') . ($volta !== '' ? '<p class="fraco">“Usar” anota a meta como alvo no painel. Não envia ordem à corretora.</p>' : '')
+    . '<details class="ajuste"><summary>De onde vêm esses números</summary>' . pi_ref_lista($metas, true) . '</details>';
+  if ($janela === '') return '<details class="ajuste ref-ordem"><summary>' . $linha . '</summary>' . $corpo . '</details>';
+  return '<button type="button" class="link ref-link" popovertarget="' . $janela . '">' . $linha . '</button><div popover id="' . $janela . '" class="janela ref-ordem"><h3>Metas de venda de ' . e($t) . '</h3>' . $corpo
+    . '<button type="button" class="link" popovertarget="' . $janela . '" popovertargetaction="hide">Fechar</button></div>';
 }

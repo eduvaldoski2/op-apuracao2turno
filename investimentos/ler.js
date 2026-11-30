@@ -110,10 +110,42 @@
       nota: ['confira compra/venda' + (t[1] ? '' : ' e o código')] }];
   }
 
+  // tela "Detalhes da ordem": uma ordem só, com a situação num selo e os campos "enviado"
+  function detalhe(linhas, conhecidos) {
+    const tudo = linhas.join('\n');
+    let t = null; for (const l of linhas) { t = codigo(l, conhecidos); if (t) break; }
+    const dinheiro = re => { const m = tudo.match(new RegExp(re + '[^\\d\\n]{0,8}([\\d.]+,\\d{2})', 'i')); return m ? num(m[1]) : null; };
+    const quantos = re => { const m = tudo.match(new RegExp(re + '[^\\d\\n]{0,8}([\\d.]+)', 'i')); return m ? inteiro(m[1]) : null; };
+    const enviado = dinheiro('Pre[çc]o enviado'), estimado = dinheiro('Valor estimado');
+    let total = quantos('Quantidade enviada');
+    if (!total && enviado && estimado) { const q = Math.round(estimado / enviado); if (q > 0 && Math.abs(q * enviado - estimado) < 0.011) total = q; }
+    if (!t || !total || !enviado) return { itens: [] };
+    const situacao = (tudo.match(SITUACAO) || ['', ''])[1].toLowerCase();
+    const lado = (tudo.match(/Opera[çc][ãa]o\s+(Compra|Venda)/i) || tudo.match(/\b(Compra|Venda)\b/) || ['', ''])[1].toLowerCase();
+    let feito = quantos('Quantidade executada') || 0;
+    if (/^executada/.test(situacao) && !feito) feito = total;
+    const real = dinheiro('Pre[çc]o (?:m[ée]dio|executado|de execu[çc][ãa]o)');
+    const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    const d = tudo.match(/\b(\d{1,2}) de ([a-zç]{3})[a-zç]* de (20\d\d)/i), mes = d ? MESES.indexOf(d[2].toLowerCase()) + 1 : 0;
+    const data = mes ? `${d[3]}-${String(mes).padStart(2, '0')}-${d[1].padStart(2, '0')}` : '';
+    const nota = [];
+    if (!t[1]) nota.push('confira o código');
+    if (!lado) nota.push('confira compra/venda');
+    if (!situacao) nota.push('confira se está aberta ou executada');
+    if (estimado && Math.abs(total * enviado - estimado) >= 0.011) nota.push('confira quantidade e preço');
+    const item = (tipo, qtd, preco, extra) => ({ tipo, ticker: t[0], lado: lado === 'venda' ? 'V' : 'C', qtd, preco, data, marcar: true, nota: nota.concat(extra || []) });
+    const itens = [];
+    if (feito > 0) itens.push(item('operacao', feito, real || enviado, real ? [] : ['confira o preço em que saiu']));
+    const encerrada = /cancel|rejeit|expir/.test(situacao);
+    if (!encerrada && !/^executada/.test(situacao) && total - feito > 0) itens.push(item('ordem', total - feito, enviado));
+    return { itens, aviso: !itens.length && encerrada ? `essa ordem está ${situacao}: não há o que registrar` : '' };
+  }
+
   function entende(texto, lista, ladoDe) {
     const conhecidos = new Set(lista || []);
     const linhas = String(texto).split('\n').map(l => l.trim());
     const tudo = linhas.join('\n');
+    if (/Pre[çc]o enviado|Quantidade enviada/i.test(tudo)) { const x = detalhe(linhas, conhecidos); if (x.itens.length || x.aviso) return { formato: 'detalhe da ordem', itens: x.itens, aviso: x.aviso }; }
     if (/Q[tl]d[.,:]?\s*[\dOo]+\s*de\s*[\dOo]+/i.test(tudo) && SITUACAO.test(tudo)) return { formato: 'ordens', itens: ordens(linhas, conhecidos, ladoDe) };
     if (/Pre[çc]o\s+m[ée]dio\s+R/i.test(tudo) && /Pre[çc]o atual|Posi[çc][ãa]o|Resultado/i.test(tudo)) return { formato: 'posições', itens: posicoes(linhas, conhecidos) };
     const b = boleta(linhas, conhecidos); if (b.length) return { formato: 'boleta', itens: b };
