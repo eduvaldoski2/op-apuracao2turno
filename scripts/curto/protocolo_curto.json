@@ -1,0 +1,20 @@
+{
+  "versao": "curto-1",
+  "registrado_em": "2026-11-30",
+  "pedido": "ganho em prazo curto, relações medidas em janela curta, metas realistas (2% em dois dias já é um ganho importante; 7% em uma semana foi só um exemplo)",
+  "natureza": "pesquisa. Não muda regra do painel, não indica compra, não opera. Registrado antes de qualquer resultado com dados reais.",
+  "operacao": "sinal no fechamento do dia; compra na abertura seguinte; não vende no dia da compra; nos N pregões seguintes vende se o preço chegar ao alvo, senão no fechamento do N-ésimo. Nas saídas com perda, vende também se cair ao limite (no mesmo dia, a perda vale primeiro). Custos do protocolo principal; sem imposto (vendas até R$ 20 mil no mês são isentas).",
+  "janelas_pregoes": [2, 5, 10],
+  "saidas": [[0.01, null], [0.02, null], [0.03, null], [0.05, null], [0.07, null], [0.10, null], [null, null], [0.02, 0.02], [0.03, 0.03], [0.05, 0.05]],
+  "niveis": [0.01, 0.02, 0.03, 0.05, 0.07, 0.10],
+  "periodos": {"antes": ["2015-01-01", "2022-12-31"], "depois": ["2023-01-01", null], "ultimos_12_meses_pregoes": 252},
+  "aviso": "2023 em diante já foi visto em outros estudos, mas não para estas condições nestas janelas",
+  "criterio": "um trio (janela, condição, saída) só é considerado se: em 2015-2022, o ganho líquido médio acima do CDI tem limite inferior positivo (5% divididos pelo número de trios testados); de 2023 em diante o mesmo, com 5% divididos pelo número que passou antes; e, nas condições por ação, também fica acima da média das ações no mesmo dia, com a mesma saída, nos dois períodos",
+  "incerteza": "média por semana, agrupada em blocos de 4 semanas; limite inferior = média menos z vezes o erro padrão dos blocos",
+  "janela_curta": {
+    "pergunta": "escolher a cada rodada a condição e a saída que melhor foram nas últimas N semanas funciona?",
+    "janelas_passado_pregoes": [21, 63, 126, 252, null],
+    "escolha_por": ["ganho", "acertos"],
+    "minimo_de_casos": 20
+  }
+}

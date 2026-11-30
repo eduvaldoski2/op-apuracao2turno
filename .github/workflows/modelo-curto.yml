@@ -1,0 +1,48 @@
+name: Modelo de ações (prazos curtos)
+# Pesquisa com dados públicos de mercado (B3, Banco Central, Yahoo): o que acontece em 2, 5 e 10 pregões.
+# Nada da carteira de ninguém e nada de indicação. Resultado no branch modelo-curto, só por acréscimo. Sem agendamento.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [modelo-dev]
+    paths: ['scripts/curto/**', '.github/workflows/modelo-curto.yml']
+permissions:
+  contents: write
+concurrency: { group: modelo-curto, cancel-in-progress: true }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Reaproveitar os arquivos públicos já baixados
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/dados/bruto
+          key: curto-${{ github.run_id }}
+          restore-keys: |
+            conjuntura-
+            papel-
+            dados-r2-congelado-
+      - name: Conferir o programa e rodar o estudo
+        run: |
+          set -o pipefail
+          mkdir -p /tmp/rep
+          pip install --quiet -r scripts/modelo/requirements.txt
+          { python3 scripts/curto/test_semana.py && python3 -u scripts/curto/semana.py --dados /tmp/dados --saida /tmp/rep; } 2>&1 | tee /tmp/rep/log.txt
+      - name: Acrescentar o resultado ao branch modelo-curto (nada é apagado)
+        if: always()
+        run: |
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" modelo-curto >/dev/null; then
+            git clone -q --depth 1 --branch modelo-curto "$url" /tmp/log
+          else
+            git init -q -b modelo-curto /tmp/log
+          fi
+          cp /tmp/rep/* /tmp/log/
+          cd /tmp/log
+          git config user.name coletor && git config user.email coletor@users.noreply.github.com
+          git add -A && git commit -q -m "curto $(date -u +%FT%TZ) ${GITHUB_SHA::8}"
+          git push -q "$url" HEAD:modelo-curto
