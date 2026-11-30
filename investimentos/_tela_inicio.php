@@ -1,8 +1,10 @@
 <?php // Tela Início: quanto tenho, o que pede ação, como estão as ações. Incluída por index.php (acesso direto negado).
 require __DIR__ . '/_posicoes.php';
+require_once __DIR__ . '/_acompanha.php';
 $mod = pi_modelo(); $sin = $mod ? pi_json('sinais') : []; $boas = array_values(array_filter($sin['itens'] ?? [], fn($x) => $x['aprovada']));
 $emTeste = $mod && !pi_desempenho((float)pi_get('sim_capital', '8000'))['liberado'];
 $alertas = pi_alertas($cot, pi_json('noticias') ?? []);
+foreach (pi_deriva() as $x) $alertas[] = ['tom' => 'aviso', 'ticker' => null, 'titulo' => 'Uma estratégia aprovada piorou', 'texto' => $x['nome'] . ': ' . $x['motivos'][0], 'aba' => 'pesquisa', 'ic' => 'caiu'];
 if ($desligado) $alertas[] = ['tom' => 'aviso', 'ticker' => null, 'titulo' => 'Ligar os avisos automáticos', 'texto' => 'A tarefa automática da hospedagem ainda não está rodando', 'aba' => 'avisos', 'ic' => 'relogio'];
 $vazio = !$cart['posicoes'] && !$ordens && $caixa <= 0 && !pi_sql('SELECT 1 FROM ops_validas LIMIT 1')->fetch();
 $historia = array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 750')->fetchAll());
@@ -58,14 +60,18 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
 
   <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Oportunidades<?php if ($boas): ?><span class="conta"><?= count($boas) ?></span><?php endif; ?></h2><a href="./?aba=oportunidades"><?= $boas ? 'Ver detalhes' : 'Como funcionam' ?></a></div>
   <?php if (!$mod): ?><p class="vazio">Calculando as oportunidades pela primeira vez.</p>
-  <?php elseif (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="vazio">Nenhuma regra está aprovada, então não há recomendação de compra. Em Sinais há o que observar.</p>
-  <?php elseif (!$boas): ?><p class="vazio">Nenhuma oportunidade com os fechamentos até <?= !empty($sin['data']) ? date('d/m', strtotime($sin['data'])) : '—' ?>. Esperar também é uma decisão.</p>
+  <?php elseif (!$boas): $motivo = pi_motivo_abstencao($mod, $sin); ?><p class="vazio">Sem indicação de compra<?= !empty($sin['data']) ? ' com os fechamentos até ' . date('d/m', strtotime($sin['data'])) : '' ?>. <?= e($motivo ?? '') ?></p>
   <?php else: if ($emTeste): ?><p class="aviso"><b>Em teste: não use dinheiro real.</b> As indicações ainda estão sendo conferidas numa carteira simulada.</p><?php endif; ?>
   <ul class="lista"><?php foreach (array_slice($boas, 0, 3) as $x): ?>
     <li><a class="linha-acao" href="./?aba=oportunidades"><span class="ativo"><?= selo_acao($x['ticker']) ?><span><b><?= e(pi_nome($x['ticker'])) ?></b><small>Comprar até <?= pi_brl($x['preco'] * (1 + PI_GAP_MAX)) ?></small></span></span><span class="meio"></span><span class="fim"><b class="sobe"><?= pi_brl($x['alvo']) ?></b><small>vender em</small></span></a></li>
   <?php endforeach; ?></ul>
   <?php endif; ?>
   </section>
+
+  <section class="cartao quadro o7" aria-label="Carteiras"><div class="titulo"><h2>Carteiras</h2><a href="./?aba=carteira&amp;v=carteiras">Ver detalhes</a></div>
+  <ul class="lista"><?php foreach (pi_quadro_carteiras($horaCot) as $c => $q): ?><li><div class="papel-topo"><h3><?= e($q['nome']) ?></h3><span class="selo <?= $q['tom'] ?>"><?= e($q['modo']) ?></span></div>
+    <p class="fraco"><?= e($q['modelo']) ?>. <?= $c === 'A' ? e(ucfirst($q['dados'])) : 'Piloto ' . e($q['dados']) ?>; <span<?= $q['ruim'] ? ' class="cai"' : '' ?>><?= e($q['conferencia']) ?></span>.</p></li><?php endforeach; ?></ul>
+  <p class="fraco">B e C usam dinheiro inventado. Preços da fonte gratuita, com cerca de 15 minutos de atraso.</p></section>
 
   <section class="cartao so-cel o6"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado($historia) ?></section>
 </div>

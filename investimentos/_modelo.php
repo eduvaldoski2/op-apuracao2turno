@@ -274,7 +274,7 @@ function pi_operacao_teste(array $h, int $i, float $alvo, float $perda, int $pra
 // Carteira simulada: até PI_VAGAS posições, dinheiro parado rende CDI líquido, custos e IR mensal.
 // $ops[dataEntrada] = [[força, ticker, dataSaida, retorno, caminho], ...]
 function pi_simula(array $ops, array $datas, array $cdi, float $capital, float $custo = PI_CUSTO): array {
-  $caixa = $capital; $abertas = []; $pico = $capital; $queda = 0.0; $rets = []; $vendas = 0.0; $ganho = 0.0; $prej = 0.0; $mes = ''; $meses = 0; $vendasTot = 0.0;
+  $caixa = $capital; $abertas = []; $pico = $capital; $queda = 0.0; $rets = []; $mesDe = []; $vendas = 0.0; $ganho = 0.0; $prej = 0.0; $mes = ''; $meses = 0; $vendasTot = 0.0;
   $pat = $capital;
   foreach ($datas as $d) {
     $m = substr($d, 0, 7);
@@ -299,7 +299,7 @@ function pi_simula(array $ops, array $datas, array $cdi, float $capital, float $
     foreach ($abertas as $t => &$p) {
       [$v, $saida, $ret, $cam] = $p;
       if ($saida <= $d) {
-        $liq = $v * (1 + $ret) * (1 - $custo) - $v * $custo; $caixa += $liq; $vendas += $v * (1 + $ret); $ganho += $liq - $v; $rets[] = ($liq - $v) / $v; unset($abertas[$t]); continue;
+        $liq = $v * (1 + $ret) * (1 - $custo) - $v * $custo; $caixa += $liq; $vendas += $v * (1 + $ret); $ganho += $liq - $v; $rets[] = ($liq - $v) / $v; $mesDe[] = $m; unset($abertas[$t]); continue;
       }
       $p[5] = $cam[$d] ?? $p[5]; $marcado += $v * (1 + $p[5]);
     }
@@ -309,7 +309,10 @@ function pi_simula(array $ops, array $datas, array $cdi, float $capital, float $
   if ($ganho > 0 && $vendas > 20000) $pat -= max(0, $ganho - $prej) * PI_IR_ACOES;
   $fator = 1.0; foreach ($datas as $d) $fator *= 1 + ($cdi[$d] ?? 0) * (1 - PI_IR_CDB);
   $anos = max(1 / 252, count($datas) / 252); $n = count($rets); $g = count(array_filter($rets, fn($r) => $r > 0));
-  return ['total' => ($pat / $capital - 1) * 100, 'cdb_total' => ($fator - 1) * 100, 'anual' => (pow(max(0.01, $pat / $capital), 1 / $anos) - 1) * 100, 'cdb' => (pow($fator, 1 / $anos) - 1) * 100,
+  // erro-padrão da média por operação, somando antes as operações do mesmo mês (elas não são independentes)
+  $erro = null;
+  if ($n > 1) { $mu = array_sum($rets) / $n; $soma = []; foreach ($rets as $i => $r) $soma[$mesDe[$i]] = ($soma[$mesDe[$i]] ?? 0) + $r - $mu; $k = count($soma); if ($k > 1) $erro = 100 * sqrt($k / ($k - 1) * array_sum(array_map(fn($x) => $x * $x, $soma))) / $n; }
+  return ['erro' => $erro, 'total' => ($pat / $capital - 1) * 100, 'cdb_total' => ($fator - 1) * 100, 'anual' => (pow(max(0.01, $pat / $capital), 1 / $anos) - 1) * 100, 'cdb' => (pow($fator, 1 / $anos) - 1) * 100,
     'queda' => $queda * 100, 'n' => $n, 'acerto' => $n ? 100 * $g / $n : 0, 'media' => $n ? 100 * array_sum($rets) / $n : 0,
     'vendas_mes' => $meses ? $vendasTot / $meses : 0];
 }
@@ -509,7 +512,7 @@ function pi_sinais_hoje(): array {
         $itens[] = ['ticker' => $t, 'nome' => $nome, 'setor' => $setor, 'regra' => $r['nome'], 'entrada' => $r['entrada'], 'aprovada' => $r['aprovada'], 'forca' => $f,
           'data' => $h['d'][$i], 'idade' => $k, 'preco' => $ref, 'fechou' => $h['ult'], 'alvo' => round($ref * (1 + $r['alvo']), 2), 'perda' => round($ref * (1 - $r['perda']), 2), 'prazo' => $r['prazo'],
           'ficha' => ['horizontes' => $r['horizontes'], 'risco' => $r['risco']], 'alvo_pct' => $r['alvo'], 'perda_pct' => $r['perda'],
-          'acerto' => $r['validacao']['acerto'], 'media' => $r['validacao']['media'], 'dy' => pi_dy($h), 'dia' => ($c[$u] / $c[$u - 1] - 1) * 100];
+          'acerto' => $r['validacao']['acerto'], 'media' => $r['validacao']['media'], 'erro' => $r['validacao']['erro'] ?? null, 'n' => $r['validacao']['n'] ?? null, 'dy' => pi_dy($h), 'dia' => ($c[$u] / $c[$u - 1] - 1) * 100];
       }
     }
   }

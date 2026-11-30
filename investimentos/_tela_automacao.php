@@ -14,11 +14,11 @@ $vetos = ['AMBIENTE_NAO_PAPER' => 'ambiente que não é de simulação', 'INCIDE
   'CONCENTRACAO_ATIVO' => 'demais numa ação só', 'SETOR_DESCONHECIDO' => 'setor desconhecido', 'CONCENTRACAO_SETOR' => 'demais num setor só', 'EXPOSICAO_TOTAL' => 'passaria da reserva em dinheiro', 'MAXIMO_POSICOES' => 'número máximo de ações',
   'SEM_STOP' => 'sem limite de perda', 'RISCO_POR_OPERACAO' => 'perda possível acima do limite', 'QUEDA_MAXIMA' => 'carteira caiu demais', 'PERDA_DO_DIA' => 'perda do dia', 'VALOR_DA_ORDEM' => 'valor da ordem acima do limite', 'ORDENS_DO_DIA' => 'ordens demais no dia', 'GIRO_DO_DIA' => 'volume do dia acima do limite'];
 $explica = function (string $tipo, string $r) use ($vetos, $motivos) { return $tipo === 'VETADA' ? implode(', ', array_map(fn($x) => $vetos[$x] ?? $x, explode(',', $r))) : ($motivos[$r] ?? $r); };
-$botao = fn(string $acao, string $c, string $rotulo, string $classe = 'leve') => form($acao, 'automacao') . oculto('carteira', $c) . '<button class="mini ' . $classe . '">' . e($rotulo) . '</button></form>'; ?>
+$botao = fn(string $acao, string $c, string $rotulo, string $classe = 'leve') => form($acao, 'automacao') . oculto('carteira', $c) . ($acao === 'sim_ligar' ? campo_fator() : '') . '<button class="mini ' . $classe . '">' . e($rotulo) . '</button></form>'; ?>
 <h1 class="titulo-tela">Automação</h1>
 <p class="aviso"><b>Só simulação, com dinheiro fictício.</b> Nenhuma ordem vai à corretora e o seu dinheiro não entra aqui. A operação real não existe neste sistema.</p>
 <?php if (!pi_sim_existe()): ?>
-<section class="cartao folga"><h2>Simulação desligada</h2><p class="fraco">Ela cria duas carteiras fictícias (B com R$ 10.000 e C com R$ 2.000). Cada uma só compra por uma estratégia que tenha sido aprovada. Hoje não há nenhuma, então o resultado esperado é ela não comprar nada e registrar o porquê.</p><?= form('sim_preparar', 'automacao') ?><button class="cheio">Preparar a simulação</button></form></section>
+<section class="cartao folga"><h2>Simulação desligada</h2><p class="fraco">Ela cria duas carteiras fictícias: B, com o valor que você escolher, e C, com 20% dele. Cada uma só compra por uma estratégia que tenha sido aprovada. Hoje não há nenhuma, então o resultado esperado é ela não comprar nada e registrar o porquê.</p><?= form('sim_preparar', 'automacao') . campo('Dinheiro fictício da carteira B (R$)', 'capital', '10.000,00', 'inputmode="decimal" required') ?><button class="cheio">Preparar a simulação</button></form></section>
 <?php return; endif;
 $geral = pi_chave('global'); $bat = pi_sim("SELECT * FROM job_runs WHERE job='piloto' ORDER BY id DESC LIMIT 1")->fetch(); ?>
 <section class="cartao folga"><h2>Chave geral</h2><p class="fraco"><?= $geral['state'] === 'PAPER' ? 'Ligada. Cada carteira ainda tem a própria chave.' : ($geral['state'] === 'OFF' ? 'Desligada: nada compra nem vende.' : e($estados[$geral['state']][0])) ?></p>
@@ -30,11 +30,11 @@ $geral = pi_chave('global'); $bat = pi_sim("SELECT * FROM job_runs WHERE job='pi
   $conc = pi_sim('SELECT * FROM reconciliations WHERE portfolio_id=? ORDER BY id DESC LIMIT 1', [$c])->fetch(); ?>
 <section class="cartao folga" id="sim-<?= $c ?>"><h2><?= e($nomes[$c]) ?></h2>
 <p><span class="selo <?= $estados[$est][1] ?>"><?= e($estados[$est][0]) ?></span></p>
-<dl class="dados"><div><dt>Dinheiro fictício</dt><dd><?= pi_brl(pi_sim_caixa($c) / 100) ?></dd></div><div><dt>Patrimônio fictício</dt><dd><?= pi_brl((int)($nav['nav_minor'] ?? PI_SIM_CAPITAL[$c]) / 100) ?></dd><?php if ($nav): ?><small>em <?= date('d/m', strtotime($nav['date'])) ?></small><?php endif; ?></div>
+<dl class="dados"><div><dt>Dinheiro fictício</dt><dd><?= pi_brl(pi_sim_caixa($c) / 100) ?></dd></div><div><dt>Patrimônio fictício</dt><dd><?= pi_brl((int)($nav['nav_minor'] ?? pi_sim_capital($c)) / 100) ?></dd><?php if ($nav): ?><small>em <?= date('d/m', strtotime($nav['date'])) ?></small><?php endif; ?></div>
 <div><dt>Ações simuladas</dt><dd><?= $pos ? e(implode(', ', array_map(fn($t) => $pos[$t] . ' ' . $t, array_keys($pos)))) : 'nenhuma' ?></dd></div><div><dt>Estratégias aprovadas</dt><dd><?= count($aprov) ?: 'nenhuma' ?></dd></div></dl>
 <?php if ($propria['state'] === 'INCIDENT_LOCKED'): ?>
   <p class="fraco">Motivo: <?= e($propria['reason']) ?></p>
-  <?= form('sim_destravar', 'automacao') . oculto('carteira', $c) ?><?= campo('O que foi verificado', 'motivo', '', 'required maxlength="200"') ?><button class="cheio leve">Conferir de novo e destravar</button></form>
+  <?= form('sim_destravar', 'automacao') . oculto('carteira', $c) ?><?= campo('O que foi verificado', 'motivo', '', 'required maxlength="200"') . campo_fator() ?><button class="cheio leve">Conferir de novo e destravar</button></form>
 <?php else: ?>
   <span class="botoes"><?= $est !== 'PAPER' ? $botao('sim_ligar', $c, 'Ligar simulação', '') : $botao('sim_pausar', $c, 'Pausar compras') ?><?= $propria['state'] !== 'OFF' ? $botao('sim_desligar', $c, 'Desligar') : '' ?></span>
 <?php endif; ?>
@@ -52,7 +52,7 @@ $geral = pi_chave('global'); $bat = pi_sim("SELECT * FROM job_runs WHERE job='pi
 <?= campo('Ordens de compra por dia', 'max_ordens', $pol['max_ordens_dia'] ?? '', 'inputmode="numeric" required') ?>
 <?= campo('Volume de compras por dia (R$)', 'max_giro', $pol['max_giro_dia_centavos'] ? nbr($pol['max_giro_dia_centavos'] / 100) : '', 'inputmode="decimal" required') ?>
 <?= campo('Parar se perder no dia (%)', 'max_perda', $pol['max_perda_dia'] ? str_replace('.', ',', (string)($pol['max_perda_dia'] * 100)) : '', 'inputmode="decimal" required') ?>
-</div><?= campo('Motivo', 'motivo', '', 'required maxlength="200"') ?><button class="cheio">Salvar limites da simulação</button></form></section>
+</div><?= campo('Motivo', 'motivo', '', 'required maxlength="200"') . campo_fator() ?><button class="cheio">Salvar limites da simulação</button></form></section>
 
 <?php $dec = pi_sim('SELECT * FROM decisions ORDER BY id DESC LIMIT 20')->fetchAll(); $ords = pi_sim('SELECT * FROM orders ORDER BY created_at DESC, client_order_id LIMIT 20')->fetchAll(); ?>
 <section class="cartao"><div class="titulo"><h2>Decisões</h2></div>

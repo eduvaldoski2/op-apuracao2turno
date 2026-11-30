@@ -7,7 +7,7 @@ require_once __DIR__ . '/_corretora.php';
 require_once __DIR__ . '/_livro.php';
 
 const PI_SIM_CARTEIRAS = ['B', 'C'];
-const PI_SIM_CAPITAL = ['B' => 1000000, 'C' => 200000];   // dinheiro fictício, em centavos (C = 20% de B)
+const PI_SIM_CAPITAL = ['B' => 1000000, 'C' => 200000];   // dinheiro fictício padrão, em centavos (C = 20% de B)
 const PI_CHAVES = ['OFF', 'PAPER', 'PAUSED_NEW_RISK', 'INCIDENT_LOCKED'];   // LIVE_ENABLED não existe neste código
 const PI_TRANSICOES = [
   'PROPOSTA' => ['VETADA', 'RESERVADA'], 'RESERVADA' => ['ENVIO_PENDENTE'], 'ENVIO_PENDENTE' => ['ACEITA', 'DESCONHECIDA', 'REJEITADA'],
@@ -21,7 +21,10 @@ function pi_sim_db(): PDO {
   if ($db && $de === $arq && is_file($arq)) return $db;
   if (!is_dir(PI_DADOS)) @mkdir(PI_DADOS, 0700, true);
   $db = pi_abre_arquivo($arq); $de = $arq; $db->exec('PRAGMA busy_timeout=5000');
-  if ($db->query("SELECT 1 FROM sqlite_master WHERE name='orders'")->fetchColumn()) return $db;
+  if ($db->query("SELECT 1 FROM sqlite_master WHERE name='orders'")->fetchColumn()) {
+    foreach (['signal_date' => 'TEXT', 'policy_version' => 'INTEGER', 'expected_return' => 'REAL', 'uncertainty' => 'REAL'] as $col => $tipo) pi_coluna($db, 'decisions', $col, $tipo);
+    return $db;
+  }
   $db->beginTransaction();
   foreach ([
     'CREATE TABLE config (k TEXT PRIMARY KEY, v TEXT)',
@@ -29,7 +32,7 @@ function pi_sim_db(): PDO {
     'CREATE TABLE ledger_entries (id INTEGER PRIMARY KEY, portfolio_id TEXT NOT NULL REFERENCES portfolios(id), event_id TEXT NOT NULL, seq INTEGER NOT NULL, account TEXT NOT NULL, ticker TEXT, quantity INTEGER NOT NULL DEFAULT 0, debit_minor INTEGER NOT NULL CHECK (debit_minor >= 0), credit_minor INTEGER NOT NULL CHECK (credit_minor >= 0), booked_at INTEGER NOT NULL, effective_at TEXT NOT NULL, source TEXT NOT NULL, UNIQUE (portfolio_id, event_id, seq))',
     'CREATE TABLE risk_policies (version INTEGER PRIMARY KEY, portfolio_id TEXT NOT NULL, body TEXT NOT NULL, signature TEXT NOT NULL, created_at TEXT NOT NULL, created_by TEXT NOT NULL, reason TEXT NOT NULL)',
     'CREATE TABLE approvals (id INTEGER PRIMARY KEY, kind TEXT NOT NULL, target TEXT NOT NULL, approved_by TEXT NOT NULL, reason TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT, revoked_at TEXT)',
-    'CREATE TABLE decisions (id INTEGER PRIMARY KEY, date TEXT NOT NULL, portfolio_id TEXT NOT NULL, kind TEXT NOT NULL, ticker TEXT, reason TEXT NOT NULL, model_version TEXT, data_manifest TEXT, intent_id TEXT, stop_minor INTEGER, target_minor INTEGER, horizon INTEGER, created_at TEXT NOT NULL)',
+    'CREATE TABLE decisions (id INTEGER PRIMARY KEY, date TEXT NOT NULL, portfolio_id TEXT NOT NULL, kind TEXT NOT NULL, ticker TEXT, reason TEXT NOT NULL, model_version TEXT, data_manifest TEXT, intent_id TEXT, stop_minor INTEGER, target_minor INTEGER, horizon INTEGER, signal_date TEXT, policy_version INTEGER, expected_return REAL, uncertainty REAL, created_at TEXT NOT NULL)',
     'CREATE TABLE order_intents (intent_id TEXT PRIMARY KEY, portfolio_id TEXT NOT NULL, body TEXT NOT NULL, body_hash TEXT NOT NULL, created_at TEXT NOT NULL)',
     'CREATE TABLE risk_checks (id INTEGER PRIMARY KEY, intent_id TEXT NOT NULL, decision TEXT NOT NULL, codes TEXT NOT NULL, observed TEXT NOT NULL, policy_version INTEGER, reservation_id TEXT, nonce TEXT UNIQUE, authorization TEXT, used_at TEXT, created_at TEXT NOT NULL)',
     'CREATE TABLE orders (client_order_id TEXT PRIMARY KEY, intent_id TEXT NOT NULL UNIQUE REFERENCES order_intents(intent_id), broker_order_id TEXT, portfolio_id TEXT NOT NULL, environment TEXT NOT NULL CHECK (environment = \'paper\'), instrument_id TEXT NOT NULL, side TEXT NOT NULL, quantity INTEGER NOT NULL, limit_minor INTEGER NOT NULL, status TEXT NOT NULL, filled_qty INTEGER NOT NULL DEFAULT 0, reason TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)',
@@ -123,12 +126,21 @@ function pi_define_limites(array $l, string $motivo): ?string {
   foreach (PI_SIM_CARTEIRAS as $c) pi_grava_politica($c, array_merge((pi_politica($c)['corpo'] ?? PI_POLITICA_TESTE), $v), 'dono', $motivo);
   return null;
 }
+// dinheiro fictício de cada carteira: B é escolhido na preparação e C é sempre 20% de B
+function pi_sim_capital(string $c): int { $b = (int)pi_sim_get('capital_B', (string)PI_SIM_CAPITAL['B']); return $c === 'B' ? $b : intdiv($b * 20, 100); }
+// só vale antes de a simulação receber o dinheiro; depois, o livro não muda
+function pi_sim_define_capital(int $centavos): ?string {
+  if ((int)pi_sim('SELECT COUNT(*) FROM ledger_entries')->fetchColumn() > 0) return 'A simulação já foi preparada: o valor inicial não muda mais.';
+  if ($centavos < 100000 || $centavos > 100000000) return 'Informe um valor fictício entre R$ 1.000 e R$ 1.000.000.';
+  pi_sim_set('capital_B', (string)$centavos); pi_sim_audita('dono', 'capital_ficticio', ['centavos_B' => $centavos]);
+  return null;
+}
 // primeira vez: política de teste (sem os limites do dono) e dinheiro fictício
 function pi_sim_prepara(array $corretoras = []): void {
   foreach (PI_SIM_CARTEIRAS as $cart) {
     if (!pi_politica($cart)) pi_grava_politica($cart, PI_POLITICA_TESTE, 'sistema', 'limites de teste do plano; os quatro do dono estão em aberto');
     if (!pi_sim('SELECT 1 FROM ledger_entries WHERE portfolio_id=? LIMIT 1', [$cart])->fetchColumn()) {
-      $v = PI_SIM_CAPITAL[$cart];
+      $v = pi_sim_capital($cart);
       pi_sim_atomico(fn() => pi_lanca_em(pi_sim_db(), $cart, 'abertura:ficticia', [['caixa', null, 0, $v], ['abertura', null, 0, -$v]], date('Y-m-d', pi_agora()), 'ficticio', pi_agora()));
       $br = $corretoras[$cart] ?? pi_corretora_sim($cart); if ($br instanceof PiCorretoraSimulada) $br->deposita($v);
     }
@@ -175,8 +187,8 @@ function pi_propoe(array $intencao, array $contexto): array {
     [$nav, $exposicao, $completo] = pi_sim_patrimonio($c, $contexto['precos'] ?? []);
     $contexto['nav'] = $nav; $contexto['exposicao'] = $exposicao; $contexto['saude_ok'] = ($contexto['saude_ok'] ?? false) && $completo;
     $hojeStr = date('Y-m-d', $contexto['agora']);
-    $contexto['pico'] = max($nav, (int)pi_sim('SELECT COALESCE(MAX(nav_minor),0) FROM daily_nav WHERE portfolio_id=?', [$c])->fetchColumn(), PI_SIM_CAPITAL[$c]);
-    $contexto['nav_inicio_dia'] = (int)(pi_sim('SELECT nav_minor FROM daily_nav WHERE portfolio_id=? AND date<? ORDER BY date DESC LIMIT 1', [$c, $hojeStr])->fetchColumn() ?: PI_SIM_CAPITAL[$c]);
+    $contexto['pico'] = max($nav, (int)pi_sim('SELECT COALESCE(MAX(nav_minor),0) FROM daily_nav WHERE portfolio_id=?', [$c])->fetchColumn(), pi_sim_capital($c));
+    $contexto['nav_inicio_dia'] = (int)(pi_sim('SELECT nav_minor FROM daily_nav WHERE portfolio_id=? AND date<? ORDER BY date DESC LIMIT 1', [$c, $hojeStr])->fetchColumn() ?: pi_sim_capital($c));
     $abertas = pi_sim("SELECT instrument_id, side, quantity - filled_qty resto, limit_minor FROM orders WHERE portfolio_id=? AND status NOT IN ('VETADA','EXECUTADA','CANCELADA','REJEITADA','EXPIRADA')", [$c])->fetchAll();
     $contexto['abertas'] = $abertas;
     $contexto['reservado_qtd'] = [];

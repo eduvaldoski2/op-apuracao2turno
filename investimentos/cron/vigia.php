@@ -55,8 +55,12 @@ if ($util && $h >= 10 && $h <= 18) {
 if ($util && $h >= 10 && $h <= 18 && is_file(PI_DADOS . '/paper.sqlite')) {
   try {
     require_once dirname(__DIR__) . '/_piloto.php';
+    $marca = pi_sim_marca();
     $novas = pi_piloto(pi_piloto_mercado()); $feito[] = 'simulação conferida';
-    if ($novas) pi_enviar('Simulação', implode("\n", $novas));
+    foreach (pi_sim_avisos($marca) as $titulo => $linhas) pi_enviar($titulo, implode("\n", $linhas));
+    $div = array_values(array_filter($novas, fn($x) => str_starts_with($x, 'Simulação travada')));
+    if ($div) pi_enviar('Simulação: divergência', implode("\n", $div));
+    if ($exe = array_values(array_diff($novas, $div))) pi_enviar('Simulação: execução', implode("\n", $exe));
   } catch (Throwable $e) { error_log('painel: simulação: ' . $e->getMessage()); $certo = false; $feito[] = 'a simulação parou com erro'; pi_falha('simulacao', 'A simulação automática parou com erro. Nada real foi afetado.'); }
 }
 
@@ -97,4 +101,12 @@ if (($primeira && pi_get('tentativa_modelo') !== date('Y-m-d H', $agora)) || $no
     pi_set($manha ? 'manha' : 'diario', $hoje);
   }
 }
+// 3) Estratégia aprovada que piorou: um aviso por assunto
+try {
+  require_once dirname(__DIR__) . '/_acompanha.php';
+  foreach (pi_deriva() as $versao => $x) {
+    $s = pi_sql('INSERT OR IGNORE INTO avisos (chave,criado,texto) VALUES (?,?,?)', ['piora|' . $versao . '|' . substr(hash('sha256', preg_replace('/[0-9.,+−-]+/u', '', implode(';', $x['motivos']))), 0, 12), date('c'), $x['nome']]);
+    if ($s->rowCount()) { pi_enviar('Uma estratégia piorou', $x['nome'] . ': ' . implode('; ', $x['motivos']) . '. Na simulação ela não compra mais; na carteira A, confira antes de comprar.'); $feito[] = 'aviso de piora'; }
+  }
+} catch (Throwable $e) { error_log('painel: piora: ' . $e->getMessage()); $certo = false; $feito[] = 'a conferência de piora falhou'; }
 pi_fim($feito ? implode('; ', $feito) : 'fora do horário do pregão', $certo);

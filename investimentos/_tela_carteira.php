@@ -112,6 +112,10 @@ $nums = match ($v) {
 $comoVeio = fn($o) => $o['estornado_em'] ? 'estornado em ' . date('d/m', (int)$o['estornado_em']) . ': ' . $o['estorno_motivo'] : ($o['qualidade'] === 'a_conferir' ? 'lançado pelo preço, a conferir' : ($o['origem'] === 'confirmada' ? 'ordem confirmada por você' : ''));
 $tipos = ['C' => ['Compra', 'compra'], 'V' => ['Venda', 'venda'], 'D' => ['Provento', 'compra'], 'A' => ['Quantidade', 'venda']];
 $frase = fn($o) => match ($o['tipo']) { 'D' => 'Provento de ' . pi_brl((float)$o['preco']), 'A' => 'Quantidade ajustada em ' . ($o['qtd'] > 0 ? '+' : '−') . abs((int)$o['qtd']) . ' ' . $o['ticker'], default => ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . (int)$o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) }; ?>
+<?php if (pi_get('abertura_conferida') === '' && ($ops || $caixa > 0)): ?>
+<section class="cartao folga" id="ponto-de-partida"><h2>Confira o ponto de partida</h2><p class="fraco">Compare com o extrato da corretora. O painel tem <b><?= pi_brl($caixa) ?></b> em dinheiro<?php foreach (pi_qtd_livro() as $t => $q): ?>, <?= (int)$q ?> <?= e($t) ?><?php endforeach; ?>.</p>
+<p class="fraco">Se algo não bater, corrija o saldo em <a href="./?aba=registrar#saldo">Registrar</a> ou estorne o lançamento errado, e só depois confirme.</p><?= form('abertura_ok', 'carteira') . oculto('v', 'historico') ?><button class="cheio">Está igual ao extrato</button></form></section>
+<?php elseif (pi_get('abertura_conferida') !== ''): ?><p class="nota">Ponto de partida conferido por você em <?= date('d/m/Y', strtotime(pi_get('abertura_conferida'))) ?>.</p><?php endif; ?>
 <section class="cartao"><div class="titulo"><h2>Lançamentos</h2></div>
 <?php if (!$ops): ?><p class="vazio">Nenhum lançamento ainda.</p><?php else: ?>
 <div class="so-pc rolagem"><table class="tabela"><thead><tr><th>Empresa</th><th>Data</th><th>Operação</th><th>Qtd.</th><th>Preço</th><th>Total</th><th></th></tr></thead><tbody>

@@ -2,7 +2,10 @@
 $sin = pi_json('sinais'); $mod = pi_modelo(); $not = pi_json('noticias');
 $boas = $mod ? array_values(array_filter($sin['itens'] ?? [], fn($s) => $s['aprovada'])) : [];
 $ruins = $mod ? array_values(array_filter($sin['itens'] ?? [], fn($s) => !$s['aprovada'])) : [];
-$des = $mod ? pi_desempenho((float)pi_get('sim_capital', '8000')) : null; ?>
+require_once __DIR__ . '/_acompanha.php';
+$des = $mod ? pi_desempenho((float)pi_get('sim_capital', '8000')) : null;
+$cdi = $mod && !empty($sin['itens']) ? pi_cdi() : []; $motivo = pi_motivo_abstencao($mod, $sin);
+$regraDe = []; foreach (array_merge($mod['regras'] ?? [], $mod['curtas'] ?? []) as $r) $regraDe[pi_regra_chave($r)] ??= $r; ?>
 <h1 class="titulo-tela">Sinais</h1>
 <?php require __DIR__ . '/_seg_sinais.php'; ?>
 <?php $emPregao = pi_pregao_em_andamento(pi_agora());
@@ -15,14 +18,18 @@ if (!$mod): ?><section class="cartao"><p class="vazio folga">O primeiro cálculo
   <?php if ($desligado): ?><p class="fraco">O cálculo é feito quando você abre o painel. Para receber o aviso antes da abertura, a tarefa automática precisa estar rodando.</p><?php endif; ?>
 </section>
 <?php if (!$des['liberado']): ?><p class="aviso"><b>Em teste: não use dinheiro real.</b> As indicações estão numa carteira simulada (<?= (int)$des['aprovadas']['encerradas'] ?> de <?= PI_MIN_OPS ?> operações concluídas, <?= (int)$des['dias'] ?> de <?= PI_MIN_DIAS ?> pregões).</p><?php endif; ?>
-<?php if (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><section class="cartao"><p class="vazio folga"><b>Nenhuma regra está aprovada.</b> O painel não recomenda compras. Uma regra só passa a recomendar depois de superar os testes e de você aprová-la.</p></section>
-<?php elseif (!$boas): ?><section class="cartao"><p class="vazio folga">Nenhuma oportunidade pelas regras aprovadas nos últimos pregões. Esperar também é uma decisão.</p></section><?php endif;
-$cartaoSinal = function (array $s, bool $boa, array $series, int $n) use ($caixa, $reservado, $pat, $ano): void { $qtd = (int)floor(max(0, min($caixa - $reservado, $pat / PI_VAGAS)) / $s['preco']); ?>
+<?php if (!array_filter(array_merge($mod['regras'], $mod['curtas'] ?? []), fn($r) => $r['aprovada'])): ?><section class="cartao"><p class="vazio folga"><b>Nenhuma regra está aprovada.</b> O painel não recomenda compras. <?= e($motivo ?? '') ?></p></section>
+<?php elseif (!$boas): ?><section class="cartao"><p class="vazio folga"><?= e($motivo ?? 'Nenhuma oportunidade pelas regras aprovadas.') ?> Esperar também é uma decisão.</p></section>
+<?php elseif ($motivo !== null): ?><p class="aviso"><?= e($motivo) ?> Confira antes de agir.</p><?php endif;
+$cartaoSinal = function (array $s, bool $boa, array $series, int $n) use ($caixa, $reservado, $pat, $ano, $cdi, $regraDe): void { $qtd = (int)floor(max(0, min($caixa - $reservado, $pat / PI_VAGAS)) / $s['preco']); $rf = pi_sobre_rf($s, $cdi); $r = $regraDe[pi_regra_chave($s)] ?? null; ?>
 <section class="cartao">
   <div class="cab-sinal"><a class="ativo" href="<?= link_empresa($s['ticker']) ?>"><?= selo_acao($s['ticker']) ?><span><b><?= e(pi_nome($s['ticker'])) ?></b><small><?= e($s['ticker']) ?>, <?= e($s['setor']) ?></small></span></a><span class="fim"><b class="<?= cor($s['dia']) ?>"><?= var_pct($s['dia']) ?></b><small>no dia</small></span></div>
   <p><span class="selo<?= $boa ? ' bom' : '' ?>"><?= e($s['regra']) ?></span> <span class="selo">sinal de <?= date('d/m', strtotime($s['data'])) ?><?= $s['idade'] ?? 0 ? ', ainda na faixa' : '' ?></span></p>
   <?php $ultimo = (float)($ano[$s['ticker']]['price'] ?? 0); if ($ultimo > $s['preco'] * (1 + PI_GAP_MAX)): ?><p class="aviso">Último preço: <?= pi_brl($ultimo) ?>, acima do limite de compra.</p><?php endif; ?>
   <dl class="dados"><div><dt>Comprar até</dt><dd><?= pi_brl($s['preco'] * (1 + PI_GAP_MAX)) ?></dd><small>referência <?= pi_brl($s['preco']) ?></small></div><div><dt>Vender em</dt><dd class="sobe"><?= pi_brl($s['alvo']) ?></dd><small><?= pi_pct(($s['alvo'] / $s['preco'] - 1) * 100) ?></small></div><div><dt>Sair se cair a</dt><dd class="cai"><?= pi_brl($s['perda']) ?></dd><small><?= pi_pct(($s['perda'] / $s['preco'] - 1) * 100) ?></small></div><div><dt>Prazo máximo</dt><dd><?= (int)$s['prazo'] - (int)($s['idade'] ?? 0) ?> pregões</dd><small><?= number_format($s['alvo_pct'] / $s['perda_pct'], 2, ',', '.') ?> de ganho por 1 de risco</small></div></dl>
+  <?php if ($rf): ?><p class="fraco sobre-rf">No teste, cada operação rendeu <b class="<?= cor($rf['excesso']) ?>"><?= pi_pct($rf['excesso']) ?></b> <?= $rf['excesso'] < 0 ? 'em relação à' : 'acima da' ?> renda fixa (já sem custos).
+    <?= $rf['de'] === null ? 'A margem de erro aparece depois do próximo teste semanal.' : 'Com a margem de erro, entre ' . pi_pct($rf['de']) . ' e ' . pi_pct($rf['ate']) . ($rf['de'] <= 0 && $rf['ate'] >= 0 ? ': <b>não dá para dizer que ganha</b>.' : '.') ?><?= $rf['n'] ? ' ' . (int)$rf['n'] . ' operações na conferência.' : '' ?></p><?php endif; ?>
+  <?php if (!$boa && $r && ($porque = pi_porque_nao($r)) !== ''): ?><p class="fraco"><b>Não é recomendação:</b> <?= e($porque) ?>.</p><?php endif; ?>
   <?php if ($boa && $qtd): ?><p class="fraco">Quantidade sugerida (até 20% do patrimônio): <?= $qtd ?> ações, <?= pi_brl($qtd * $s['preco']) ?>.</p><?php endif; ?>
   <details class="ajuste" id="sinal-<?= e($s['ticker']) ?>-<?= $n ?>"><summary>Gráfico, riscos e notícias<?= !empty($s['fato']) ? ' (há fato relevante)' : '' ?></summary>
     <?= grafico_preco($s['ticker'], $series, ['alvo' => (float)$s['alvo'], 'sair' => (float)$s['perda']], "-op$n") ?>

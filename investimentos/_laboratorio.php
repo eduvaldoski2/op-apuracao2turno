@@ -63,7 +63,7 @@ function pi_lab_registra_teste(array $mod): void {
     elseif (($val['n'] ?? 0) < 30) [$sit, $motivo] = ['INCONCLUSIVA', 'poucas operações na validação (' . (int)($val['n'] ?? 0) . ')'];
     else [$sit, $motivo] = ['REPROVADA', 'não passou no teste básico fora da amostra'];
     pi_lab('INSERT OR IGNORE INTO experimentos (versao,execucao_id,quando,situacao,motivo,medidas) VALUES (?,?,?,?,?,?)',
-      [$v, $exec, pi_utc(), $sit, $motivo, json_encode(['validacao' => array_intersect_key($val, array_flip(['n', 'media', 'anual', 'cdb', 'queda', 'acerto'])), 'acaso' => $r['acaso'] ?? null, 'portoes' => $portoes])]);
+      [$v, $exec, pi_utc(), $sit, $motivo, json_encode(['validacao' => array_intersect_key($val, array_flip(['n', 'media', 'erro', 'anual', 'cdb', 'queda', 'acerto'])), 'acaso' => $r['acaso'] ?? null, 'portoes' => $portoes])]);
   }
 }
 function pi_lab_ultimo(string $versao): ?array { return pi_lab('SELECT * FROM experimentos WHERE versao=? ORDER BY id DESC LIMIT 1', [$versao])->fetch() ?: null; }
@@ -127,6 +127,8 @@ function pi_lab_evidencia(string $versao): array {
 function pi_lab_impede_b(string $versao): ?string {
   if (!pi_lab_aprovacao('C', $versao)) return 'precisa estar na carteira C';
   if (pi_lab_aprovacao('B', $versao)) return 'já está na carteira B';
+  require_once __DIR__ . '/_acompanha.php';
+  if (isset(pi_deriva()[$versao])) return 'a estratégia piorou';
   $e = pi_lab_evidencia($versao);
   if ($e['ops'] < PI_LAB['ops_b']) return "faltam operações na C ({$e['ops']} de " . PI_LAB['ops_b'] . ')';
   if ($e['pregoes'] < PI_LAB['pregoes_b']) return "faltam pregões na C ({$e['pregoes']} de " . PI_LAB['pregoes_b'] . ')';

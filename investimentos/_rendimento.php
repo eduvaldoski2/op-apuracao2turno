@@ -1,6 +1,7 @@
 <?php // Carteira, Rendimento: quanto a carteira consultiva (A) rendeu, descontando aportes e retiradas. Incluído por _tela_carteira.php.
 if (!defined('PI_DADOS')) exit;
-$serie = pi_serie_nav(); $med = pi_medidas($serie, $serie ? pi_cdi() : [], $serie && ($ib = pi_hist('^BVSP')) ? array_combine($ib['d'], $ib['c']) : []);
+require_once __DIR__ . '/_acompanha.php';
+$serie = pi_serie_nav(); $cdi = $serie ? pi_cdi() : []; $med = pi_medidas($serie, $cdi, $serie && ($ib = pi_hist('^BVSP')) ? array_combine($ib['d'], $ib['c']) : []);
 $gc = pi_giro_custos($serie);
 $p = fn(?float $x) => $x === null ? '—' : pi_pct($x * 100);
 $num = fn(?float $x) => $x === null ? '—' : number_format($x, 2, ',', '.');
@@ -17,7 +18,8 @@ $exposicao = $pat > 0 ? $valorAcoes / $pat : null; ?>
   <div><dt>Ibovespa no período</dt><dd><?= $p($med['ibov']) ?></dd></div>
   <div><dt>Maior queda</dt><dd><?= $med['queda'] === null ? '—' : number_format($med['queda'] * 100, 1, ',', '.') . '%' ?></dd></div>
   <div><dt>Parte em ações hoje</dt><dd><?= $exposicao === null ? '—' : round($exposicao * 100) . '%' ?></dd></div>
-</dl></section>
+</dl>
+<?php $f = $cdi ? pi_faixa_anual(pi_excessos($serie, $cdi)) : null; if ($f): ?><p class="fraco">Acima do CDI: <?= $p($f[0]) ?> ao ano, provavelmente entre <?= $p($f[1]) ?> e <?= $p($f[2]) ?><?= $f[1] <= 0 && $f[2] >= 0 ? ' (não dá para dizer que ganha da renda fixa)' : '' ?>.</p><?php else: ?><p class="fraco">A faixa de rendimento acima do CDI aparece a partir de <?= PI_AMOSTRA_MINIMA ?> pregões.</p><?php endif; ?></section>
 <section class="cartao"><details class="ajuste" id="medidas-tecnicas"><summary>Medidas técnicas e custos</summary>
 <dl class="dados">
   <div><dt>Sharpe</dt><dd><?= $num($med['sharpe']) ?></dd></div>

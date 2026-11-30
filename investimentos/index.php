@@ -64,7 +64,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $acao = $p('acao'); $msg = ''; $ok = true; $volta = isset($abas[$p('volta')]) ? $p('volta') : 'carteira';
   // avisos vão para o e-mail da conta, até o dono escolher outro (só numa ação dele, nunca ao abrir uma página)
   if (pi_get('email') === '' && pi_get('email_inicial') !== '1') { pi_set('email', (string)$u['contato']); pi_set('email_inicial', '1'); }
+  // botões que aumentam o risco da automação pedem o segundo fator, quando ligado
+  require_once __DIR__ . '/_fator.php';
+  if ($err = pi_fator_exige($acao, $p('codigo'))) { $_SESSION['flash'] = [false, $err]; header('Location: ./?aba=' . (str_starts_with($acao, 'lab_') ? 'pesquisa' : 'automacao')); exit; }
   switch ($acao) {
+    case 'fator_prepara': pi_fator_prepara(); $volta = 'avisos'; $msg = 'Cadastre a chave no app de senhas e digite o código para ligar.'; break;
+    case 'fator_liga': $volta = 'avisos'; $err = pi_fator_liga($p('codigo')); if ($err) { $ok = false; $msg = $err; } else $msg = 'Segundo fator ligado.'; break;
+    case 'fator_desliga': $volta = 'avisos'; $err = pi_fator_desliga($p('codigo')); if ($err) { $ok = false; $msg = $err; } else $msg = 'Segundo fator desligado.'; break;
+    case 'abertura_ok':
+      pi_atomico(function () { pi_set('abertura_conferida', pi_hoje()); pi_audita('dono', 'ponto_de_partida_conferido', ['saldo' => pi_caixa(), 'posicoes' => pi_qtd_livro()]); });
+      $msg = 'Ponto de partida conferido.'; break;
     case 'atualizar':   // responde na hora e continua calculando no servidor
       session_write_close();
       $trava = fopen(PI_DADOS . '/vigia.lock', 'c'); if (!$trava || !flock($trava, LOCK_EX | LOCK_NB)) responde(['rodando' => true]);
@@ -149,6 +158,8 @@ $procura = $aba === 'empresas' ? trim(substr((string)($_GET['q'] ?? ''), 0, 40))
 if ($procura !== '' && preg_match('/^[A-Za-z][A-Za-z0-9]{3}\d{1,2}$/', $procura)) { header('Location: ./?aba=empresa&t=' . strtoupper($procura)); exit; }
 
 function form(string $acao, string $volta, string $extra = ''): string { global $csrf; return "<form method=\"post\" $extra><input type=\"hidden\" name=\"csrf\" value=\"" . e($csrf) . "\"><input type=\"hidden\" name=\"acao\" value=\"$acao\"><input type=\"hidden\" name=\"volta\" value=\"$volta\">"; }
+// campo do segundo fator, só quando ele está ligado
+function campo_fator(): string { require_once __DIR__ . '/_fator.php'; return pi_fator_ativo() ? '<label>Código do app de senhas<input name="codigo" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,7}" maxlength="7" required></label>' : ''; }
 function oculto(string $nome, $valor): string { return '<input type="hidden" name="' . $nome . '" value="' . e($valor) . '">'; }
 function campo(string $rotulo, string $nome, $valor = '', string $extra = ''): string { return '<label>' . e($rotulo) . "<input name=\"$nome\" value=\"" . e($valor) . "\" $extra></label>"; }
 function nbr(?float $v): string { return $v === null || $v == 0 ? '' : number_format($v, 2, ',', ''); }
@@ -182,7 +193,7 @@ function destino_alerta(array $a): string {
   $t = $a['ticker'];
   return match ($a['aba']) {
     'ordens' => './?aba=carteira&amp;v=ordens', 'historico' => './?aba=carteira&amp;v=historico', 'saldo' => './?aba=registrar#saldo',
-    'oportunidades' => './?aba=oportunidades', 'avisos' => './?aba=avisos', 'empresa' => $t ? link_empresa($t) : './?aba=empresas',
+    'oportunidades' => './?aba=oportunidades', 'avisos' => './?aba=avisos', 'pesquisa' => './?aba=pesquisa', 'empresa' => $t ? link_empresa($t) : './?aba=empresas',
     default => $t && isset($cart['posicoes'][$t]) ? './?aba=carteira#pos-' . e($t) : ($t ? link_empresa($t) : './?aba=carteira'),
   };
 }

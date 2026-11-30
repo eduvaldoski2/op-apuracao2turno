@@ -642,3 +642,13 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 .col-alvo .alvo-ordem p{white-space:normal;max-width:220px;margin-left:auto}
 .alvo-mini{display:none}
 @media (min-width:1024px) and (max-width:1359px){.alvo-mini{display:block;font-size:11.5px;color:var(--up)}}
+
+/* quadro das carteiras no Início e ganho sobre a renda fixa */
+.quadro .lista>li{padding:10px 0}
+.quadro .lista>li+li{border-top:1px solid var(--line)}
+.quadro .papel-topo h3{margin:0}
+.quadro>p.fraco{padding:8px 0 12px}
+.sobre-rf{margin:6px 0}
+@media (min-width:1024px){.inicio>.cartao.quadro{grid-column:1/-1}}
+.chave-fator{font-size:15px;letter-spacing:.04em;overflow-wrap:anywhere;user-select:all}
+#segundo-fator>*+*,#ponto-de-partida>*+*{margin-top:10px}

@@ -1,20 +1,7 @@
 <?php // As quatro carteiras lado a lado: A (real), B e C (simulação) e S (só registro). Só lê. Incluído por _tela_carteira.php.
 // A conta que vale: só a A tem dinheiro de verdade. Nada de B, C ou S entra no patrimônio.
 if (!defined('PI_DADOS')) exit;
-function pi_modo_carteira(string $c): array {
-  if (!is_file(PI_DADOS . '/paper.sqlite')) return ['Desligada', ''];
-  require_once __DIR__ . '/_oms.php';
-  return match (pi_estado($c)) { 'PAPER' => ['Ligada em simulação', 'bom'], 'PAUSED_NEW_RISK' => ['Suspensa: não compra', 'atencao'], 'INCIDENT_LOCKED' => ['Suspensa: incidente', 'ruim'], default => ['Desligada', ''] };
-}
-// resumo da simulação de uma carteira, sem consultar preços: usa o valor guardado no último pregão
-function pi_resumo_simulada(string $c): ?array {
-  if (!is_file(PI_DADOS . '/paper.sqlite')) return null;
-  require_once __DIR__ . '/_piloto.php';
-  return ['nav' => pi_sim('SELECT * FROM daily_nav WHERE portfolio_id=? ORDER BY date DESC LIMIT 1', [$c])->fetch() ?: null, 'caixa' => pi_sim_caixa($c), 'posicoes' => pi_sim_posicoes($c),
-    'abertas' => (int)pi_sim('SELECT COUNT(*) FROM orders WHERE portfolio_id=? AND status NOT IN (' . implode(',', array_fill(0, count(PI_FINAIS), '?')) . ')', array_merge([$c], PI_FINAIS))->fetchColumn(),
-    'estrategias' => count(pi_modelos_aprovados($c)), 'decisao' => pi_sim('SELECT * FROM decisions WHERE portfolio_id=? ORDER BY id DESC LIMIT 1', [$c])->fetch() ?: null,
-    'conciliacao' => pi_sim('SELECT * FROM reconciliations WHERE portfolio_id=? ORDER BY id DESC LIMIT 1', [$c])->fetch() ?: null];
-}
+require_once __DIR__ . '/_acompanha.php';
 // carteira sombra: toda indicação registrada, seguida ou não, e o que teria acontecido
 function pi_resumo_sombra(): array {
   $g = function (array $l): array {

@@ -4,6 +4,7 @@
 declare(strict_types=1);
 require_once __DIR__ . '/_oms.php';
 require_once __DIR__ . '/_modelo.php';
+require_once __DIR__ . '/_acompanha.php';
 
 const PI_APROVACAO_SIM = ['B' => 'promocao_B', 'C' => 'admissao_C'];   // cada carteira exige o seu próprio ato de aprovação
 const PI_ENTRADAS_A_PARTIR = 1015;   // não compra nos primeiros minutos do pregão
@@ -21,8 +22,9 @@ function pi_modelos_aprovados(string $c): array {
   return $m;
 }
 function pi_decisao(string $c, string $tipo, string $motivo, array $x = []): void {
-  pi_sim('INSERT INTO decisions (date,portfolio_id,kind,ticker,reason,model_version,data_manifest,intent_id,stop_minor,target_minor,horizon,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
-    [date('Y-m-d', pi_agora()), $c, $tipo, $x['ticker'] ?? null, $motivo, $x['modelo'] ?? null, $x['manifesto'] ?? null, $x['intencao'] ?? null, $x['stop'] ?? null, $x['alvo'] ?? null, $x['prazo'] ?? null, pi_utc()]);
+  pi_sim('INSERT INTO decisions (date,portfolio_id,kind,ticker,reason,model_version,data_manifest,intent_id,stop_minor,target_minor,horizon,signal_date,policy_version,expected_return,uncertainty,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
+    [date('Y-m-d', pi_agora()), $c, $tipo, $x['ticker'] ?? null, $motivo, $x['modelo'] ?? null, $x['manifesto'] ?? null, $x['intencao'] ?? null, $x['stop'] ?? null, $x['alvo'] ?? null, $x['prazo'] ?? null,
+      $x['sinal'] ?? null, pi_politica($c)['versao'] ?? null, $x['esperado'] ?? null, $x['erro'] ?? null, pi_utc()]);
 }
 function pi_ja_decidiu(string $c, string $tipo, ?string $motivo = null): bool {
   return (bool)pi_sim('SELECT 1 FROM decisions WHERE portfolio_id=? AND date=? AND kind=? AND (? IS NULL OR reason=?) LIMIT 1', [$c, date('Y-m-d', pi_agora()), $tipo, $motivo, $motivo])->fetchColumn();
@@ -73,6 +75,11 @@ function pi_piloto_entradas(string $c, PiCorretora $br, array $mercado): void {
   if (!(pi_pregao(date('Y-m-d', $agora)) ?? false) || (int)date('Hi', $agora) < PI_ENTRADAS_A_PARTIR || (int)date('Hi', $agora) >= 1730) return;
   $modelos = pi_modelos_aprovados($c);
   if (!$modelos) { pi_abstem($c, 'nenhuma versão aprovada'); return; }
+  // piora: a versão para de comprar sozinha (reduz risco); as posições seguem as regras de saída
+  $ruins = array_intersect_key(pi_deriva(), $modelos);
+  foreach ($ruins as $v => $x) pi_abstem($c, 'compras suspensas por piora de ' . $x['nome'] . ': ' . $x['motivos'][0]);
+  $modelos = array_diff_key($modelos, $ruins);
+  if (!$modelos) return;
   $manifesto = pi_manifesto_sinais(); $sin = pi_json('sinais');
   if (!$sin || ($sin['data'] ?? '') !== pi_ultimo_fechamento($agora)) { pi_abstem($c, 'sinais desatualizados'); return; }
   $candidatos = array_values(array_filter($sin['itens'] ?? [], fn($s) => isset($modelos[pi_regra_chave($s)])));
@@ -81,7 +88,7 @@ function pi_piloto_entradas(string $c, PiCorretora $br, array $mercado): void {
   $pol = pi_politica($c)['corpo'];
   foreach ($candidatos as $s) {
     $t = $s['ticker']; $versao = pi_regra_chave($s); $cot = $mercado['cotacoes'][$t] ?? null;
-    $extra = ['ticker' => $t, 'modelo' => $versao, 'manifesto' => $manifesto];
+    $extra = ['ticker' => $t, 'modelo' => $versao, 'manifesto' => $manifesto, 'sinal' => $s['data'] ?? null, 'esperado' => $s['media'] ?? null, 'erro' => $s['erro'] ?? null];
     if (isset(pi_sim_posicoes($c)[$t])) { pi_decisao($c, 'ABSTEVE', 'a carteira já tem esta ação', $extra); continue; }
     if (!$cot) { pi_decisao($c, 'ABSTEVE', 'sem cotação', $extra); continue; }
     $teto = (int)floor($s['preco'] * (1 + PI_GAP_MAX) * 100);
@@ -103,7 +110,11 @@ function pi_piloto_entradas(string $c, PiCorretora $br, array $mercado): void {
 
 // os botões da tela Automação. Devolve [deu certo, mensagem]. Nada aqui liga operação real.
 function pi_sim_acao(string $acao, string $carteira, callable $p): array {
-  if ($acao === 'sim_preparar') { pi_sim_prepara(); pi_audita('dono', 'simulacao_preparada'); return [true, 'Simulação preparada. Ela continua desligada até você ligar.']; }
+  if ($acao === 'sim_preparar') {
+    $v = trim((string)$p('capital'));
+    if ($v !== '') { $n = pi_num($v); if ($n === null) return [false, 'Valor fictício inválido.']; if ($err = pi_sim_define_capital(pi_centavos($n))) return [false, $err]; }
+    pi_sim_prepara(); pi_audita('dono', 'simulacao_preparada'); return [true, 'Simulação preparada. Ela continua desligada até você ligar.'];
+  }
   if (!pi_sim_existe()) return [false, 'Prepare a simulação primeiro.'];
   $uma = in_array($carteira, PI_SIM_CARTEIRAS, true);
   switch ($acao) {
@@ -132,6 +143,20 @@ function pi_sim_acao(string $acao, string $carteira, callable $p): array {
       return [$err === null, $err ?? 'Limites da simulação salvos.'];
   }
   return [false, 'Pedido inválido.'];
+}
+
+// marca para saber, depois, o que aconteceu com as ordens nesta passada
+function pi_sim_marca(): int { return (int)pi_sim('SELECT COALESCE(MAX(rowid),0) FROM order_events')->fetchColumn(); }
+// avisos separados por tipo: ordem proposta, aceita e recusada. Devolve [título => linhas].
+function pi_sim_avisos(int $depois): array {
+  $tipos = ['RESERVADA' => 'Simulação: ordem proposta', 'ACEITA' => 'Simulação: ordem aceita', 'VETADA' => 'Simulação: ordem recusada', 'REJEITADA' => 'Simulação: ordem recusada'];
+  $out = [];
+  foreach (pi_sim('SELECT e.to_status s, e.note, o.portfolio_id c, o.side, o.quantity q, o.instrument_id t FROM order_events e JOIN orders o USING (client_order_id) WHERE e.rowid > ? AND e.applied = 1 ORDER BY e.rowid', [$depois]) as $e) {
+    if (!isset($tipos[$e['s']])) continue;
+    $porque = $e['s'] === 'VETADA' ? ' (controle de risco)' : ($e['s'] === 'REJEITADA' ? ' (' . $e['note'] . ')' : '');
+    $out[$tipos[$e['s']]][] = 'Dinheiro fictício: ' . ($e['side'] === 'buy' ? 'compra' : 'venda') . " de {$e['q']} {$e['t']}, carteira {$e['c']}$porque.";
+  }
+  return $out;
 }
 
 // uma passada completa. Devolve as novidades para avisar (já marcadas como simulação).
