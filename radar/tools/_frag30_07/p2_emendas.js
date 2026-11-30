@@ -1,0 +1,19 @@
+// ED: politica
+_UO('orcamento_2027_emendas_30', {ed:'politica', k:'Política', hora:'30/11',
+ t:'Fora do ajuste, emendas parlamentares podem chegar a R$ 57,5 bilhões no Orçamento de 2027',
+ sub:'Valor é R$ 7,8 bilhões maior que o teto previsto em 2026; parecer abre espaço cortando despesas do Executivo, inclusive em programas sociais.',
+ dado:{n:'R$ 57,5 bi', l:'total previsto para emendas em 2027'},
+ resumo:'O parecer preliminar do Orçamento de 2027, do senador Eduardo Braga (MDB-AM), permite destinar até R$ 57,5 bilhões a emendas parlamentares, R$ 7,8 bilhões acima do previsto para 2026. A alta de 15,7% supera em mais de três vezes a inflação de 12 meses. O texto já passou pela Comissão Mista de Orçamento.',
+ fundo:[
+  ['p','As emendas parlamentares, parcela do Orçamento cujo destino é indicado por deputados e senadores, podem chegar a R$ 57,5 bilhões em 2027. O número consta do relatório preliminar do senador Eduardo Braga (MDB-AM), aprovado na quinta-feira (26) pela Comissão Mista de Orçamento, e representa R$ 7,8 bilhões a mais que o teto de R$ 49,7 bilhões previsto para 2026.'],
+  ['p','A alta é de 15,7%, mais de três vezes a inflação oficial acumulada em 12 meses, de 4,63%. Essas despesas ficaram de fora do ajuste fiscal.'],
+  ['p','Do total, R$ 28,5 bilhões são emendas individuais e R$ 16,3 bilhões, de bancadas estaduais. Esses dois grupos, que somam R$ 44,8 bilhões e já estavam na proposta enviada pelo governo em agosto, têm execução obrigatória. Os até R$ 12,7 bilhões restantes são emendas de comissão, sem obrigação de pagamento, para as quais o Executivo não havia reservado valor específico.'],
+  ['h','De onde sai o dinheiro'],
+  ['p','Para abrir espaço, o parecer cancela R$ 2,09 bilhões em despesas não obrigatórias do Executivo, um corte linear de 0,78%. O Fundo Nacional de Saúde concentra R$ 658,3 milhões. Entre os programas atingidos, o portal Vocativo lista reduções de R$ 145,2 milhões no Pé-de-Meia, R$ 119,1 milhões no Auxílio Gás, R$ 92,2 milhões no Mais Médicos e R$ 80,2 milhões na saúde indígena.'],
+  ['p','Os cortes ainda podem mudar. Braga promete recompor recursos de universidades, institutos federais, saúde, educação e assistência social. O deputado Lindbergh Farias (PT-RJ) obteve o compromisso de R$ 123 milhões para universidades e institutos antes de anunciar voto favorável.'],
+  ['p','O mesmo relatório reduziu a projeção de crescimento do PIB em 2027 de 2,46% para 1,8% e elevou em R$ 37,1 bilhões a estimativa de arrecadação. O relator também pediu que o governo envie, antes do recesso, uma proposta de emenda à Constituição com novas medidas de ajuste. "Tudo depende do que o governo deseja", disse, sobre o tamanho do pacote, em reportagem do Estadão reproduzida pelo Terra.'],
+  ['p','O avanço das emendas reduz a margem do Executivo justamente na largada do quarto mandato de Lula, quando o mercado cobra sinais de contenção de gastos e a nova equipe econômica começa a ser montada.'],
+  ['p','O que vem agora: relatores de 16 áreas temáticas vão analisar as emendas, e o parecer final deve ser votado na comissão na semana de 14 de dezembro. A aprovação do Orçamento depende ainda da Lei de Diretrizes Orçamentárias de 2027, não votada.']],
+ fontes:[['g1 (alta das emendas)','https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml'],['A Crítica (votação na CMO)','https://acritica.net/economia/cmo-aprova-relatorio-do-orcamento-de-2027-com-corte-de-r-209-bilhoes/'],['Vocativo (cortes em programas)','https://vocativo.com/2026/11/28/r-57-bi-para-emendas-e-corte-de-r-720-mi-em-programas-sociais/'],['Terra / Estadão (PIB e PEC)','https://www.terra.com.br/economia/orcamento-2027-comissao-aprova-relatorio-com-pib-menor-corte-de-verbas-e-espera-de-novo-ajuste,28357ec33ac55b45d8a8b14293956f5135a2ilus.html']],
+ upd:'Comparação publicada nesta segunda mostra alta de 15,7% nas emendas em relação a 2026.'
+});

@@ -1,0 +1,19 @@
+// ED: economia
+_UO('trabuco_selic_cortes_30', {ed:'economia', k:'Economia', hora:'30/11',
+ t:'Com Trabuco na Fazenda, mercado passa a discutir quando a Selic voltará a cair',
+ sub:'Parte dos investidores já fala em janeiro ou março de 2027; há quem só veja cortes no terceiro trimestre.',
+ dado:{n:'9,49%', l:'juro real ao ano no Brasil em novembro, o maior entre os países comparados na América Latina'},
+ resumo:'A indicação de Luiz Carlos Trabuco para a Fazenda mudou a conversa no mercado: as apostas em alta da Selic no curto prazo sumiram da curva de juros, e parte dos investidores já discute a volta dos cortes em janeiro ou março de 2027. As projeções, porém, divergem e dependem do que o governo fizer nas contas públicas.',
+ fundo:[
+  ['p','A escolha de Luiz Carlos Trabuco, presidente do conselho de administração do Bradesco, para o Ministério da Fazenda fez o mercado financeiro trocar de pergunta. Na curva de juros, desapareceu a chance de alta da Selic no curto prazo, e a discussão agora é se o Banco Central poderá voltar a cortar a taxa básica já em janeiro ou março de 2027.'],
+  ['p','A aposta se apoia em três movimentos: a melhora expressiva do câmbio, a possibilidade de queda das expectativas de inflação e a desaceleração da atividade. Na semana passada, o Ibovespa subiu 6,13%, o melhor desempenho semanal desde o primeiro turno das eleições, e o dólar comercial caiu 4%, para R$ 5,515, segundo o balanço do InfoMoney.'],
+  ['p','Gestores ouvidos pelo Valor descrevem o nome como o choque de credibilidade que faltava à política econômica, depois de anos de aumento da dívida pública e de incerteza sobre as contas.'],
+  ['h','Calendário em disputa'],
+  ['p','Não há consenso sobre o prazo. O economista Marcelo Fonseca, em entrevista à Exame, avalia que Trabuco terá autonomia para conduzir um ajuste fiscal, mas projeta o início dos cortes apenas no terceiro trimestre de 2027. A distância entre as duas leituras mostra quanto o cenário ainda depende de medidas que não foram apresentadas.'],
+  ['p','O ponto de partida é pesado. Levantamento do Poder360 aponta que o juro real brasileiro, descontada a inflação, está em 9,49% ao ano em novembro, o maior entre os países latino-americanos comparados. O país também lidera em carga tributária, que chegou a 33,7% do PIB em 2024, e deve encerrar 2026 com dívida bruta de 97% do PIB, segundo projeção do Fundo Monetário Internacional, atrás apenas da Bolívia na região.'],
+  ['p','Juro alto encarece o crédito de famílias e empresas e aumenta o custo de carregar a própria dívida. Por isso, a cobrança que vem depois da euforia é por sinais concretos de compromisso do presidente Lula (PT) com o ajuste.'],
+  ['p','Há também resistência política. Setores da esquerda criticaram a nomeação com o argumento de que ela representaria a manutenção da política de juros altos, o que coloca a futura equipe entre a expectativa dos investidores e a da base que elegeu o presidente.'],
+  ['p','O que vem agora: o mercado acompanha o Boletim Focus e os dados de emprego desta segunda (30), os primeiros termômetros das expectativas depois do anúncio, e aguarda as decisões do Banco Central no começo de 2027.']],
+ fontes:[['Valor Econômico (aposta em cortes)','https://valor.globo.com/financas/intraday/post/2026/11/trabuco-na-fazenda-faz-mercado-retomar-discussao-de-cortes-na-selic.ghtml'],['Exame (projeção para o 3º trimestre)','https://exame.com/invest/mercados/lula-esta-disposto-a-sacrificar-vacas-sagradas-diz-economista-sobre-trabuco-na-fazenda/'],['InfoMoney (semana dos mercados)','https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/'],['Poder360 (juro real e dívida)','https://www.poder360.com.br/poder-economia/brasil-tem-maior-carga-tributaria-e-juro-real-da-america-latina/']],
+ upd:'Após a escolha para a Fazenda, a discussão no mercado passou de alta de juros para o calendário de cortes em 2027.'
+});

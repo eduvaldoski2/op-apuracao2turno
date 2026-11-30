@@ -1,0 +1,23 @@
+// ED: mundo
+_UO('ebola_congo_6mil_mortes_30', {ed:'mundo', k:'Mundo', hora:'29/11',
+ t:'Ebola passa de 6 mil mortes no Congo, no pior surto da história do país',
+ sub:'São 12.254 casos em oito províncias; violência armada atrapalha a resposta e duas vacinas experimentais entram em teste.',
+ dado:{n:'6.025',l:'mortes no surto declarado em maio, entre 12.254 casos, segundo o governo congolês'},
+ resumo:'O surto de ebola no leste da República Democrática do Congo já matou 6.025 pessoas, entre 12.254 infectadas, segundo dados do governo divulgados neste fim de semana. É o pior da história do país. Não há vacina nem tratamento aprovado contra a cepa Bundibugyo, e ataques armados dificultam o trabalho das equipes de saúde.',
+ fundo:[
+  ['p','O surto de ebola na República Democrática do Congo ultrapassou 6 mil mortes, pouco mais de seis meses depois de ser declarado, em 15 de maio. Os dados do governo congolês divulgados neste fim de semana apontam 6.025 óbitos e 12.254 casos em oito províncias, além de 3.387 pacientes recuperados.'],
+  ['p','Este é o 17º surto de ebola no país e o mais letal já registrado ali. O pior até então, entre 2018 e 2020, matou cerca de 2.300 pessoas em aproximadamente 3.500 casos. No mundo, só a epidemia de 2014 a 2016 na África Ocidental foi maior: infectou mais de 28 mil pessoas e matou mais de 11 mil na Guiné, na Libéria e em Serra Leoa. Os números oficiais indicam que o surto atual avança e mata cerca de duas vezes mais depressa, informa a agência Reuters.'],
+  ['p','Perto da metade dos infectados morre, uma letalidade de 49%. Muitos pacientes chegam tarde aos centros de saúde ou evitam procurá-los, por desconfiança. Dados do Africa CDC, o centro de controle de doenças da União Africana, mostravam no começo de novembro que mais de 60% das mortes ocorriam fora das unidades de tratamento, o que sugere que essas pessoas podem ter transmitido o vírus antes de morrer. Uma análise de imagens de satélite feita pela Reuters indica que o total real pode ser bem maior em duas das áreas mais atingidas.'],
+  ['h','Guerra no caminho das equipes'],
+  ['p','A maior parte das infecções está nas províncias de Ituri e Kivu do Norte, onde grupos armados combatem há décadas. O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus, afirma que os ataques ficaram mais frequentes desde o fim de outubro e que a instabilidade é um dos maiores obstáculos à resposta. Profissionais ficaram três dias abrigados em um hospital de Ituri durante combates e precisaram ser retirados.'],
+  ['p','Em Kivu do Norte, as Forças Democráticas Aliadas, grupo armado que atua na fronteira com Uganda, mataram 66 pessoas, entre elas três profissionais de saúde. No domingo (29), homens não identificados atacaram um centro de saúde na cidade de Beni. Anna Halford, da organização Médicos Sem Fronteiras, diz que a insegurança dificulta a entrega de insumos e a detecção de casos em algumas comunidades. Especialistas citam ainda a falta crônica de dinheiro.'],
+  ['h','Vacinas em teste'],
+  ['p','O surto é causado pela espécie Bundibugyo, menos comum, contra a qual não há vacina nem tratamento aprovado. Uganda, que conseguiu conter o próprio foco da doença, começou na sexta-feira (27) a testar uma vacina experimental de RNA mensageiro da farmacêutica americana Moderna. Uma segunda candidata, da Universidade de Oxford com o Instituto Serum da Índia, tem testes previstos para começar nesta segunda (30) no leste do Congo. A aliança global de vacinas Gavi se comprometeu a comprar 1,5 milhão de doses desta última, que só serão usadas se os ensaios derem certo e houver aprovação das autoridades. Casos também foram registrados no Quênia e na Nigéria.'],
+  ['p','O que vem agora: o início dos testes no Congo e os resultados dos ensaios vão indicar se haverá uma vacina disponível enquanto o surto ainda se espalha.']],
+ fontes:[
+  ['Al Jazeera (mortes passam de 6 mil)','https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak'],
+  ['Daily Maverick (Reuters)','https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/'],
+  ['TheJournal.ie (AFP)','https://www.thejournal.ie/ebola-deaths-in-dr-congo-top-6000-since-worst-outbreak-declared-6-months-ago-7242716-Nov2026/'],
+  ['g1 (ataques e surto)','https://g1.globo.com/mundo/noticia/2026/11/30/surto-de-ebola-deixa-mais-de-6-mil-mortos-na-republica-democratica-do-congo.ghtml']],
+ upd:'Governo do Congo contabiliza 6.025 mortes e 12.254 casos de ebola; segunda vacina experimental tem teste previsto para esta segunda.'
+});
