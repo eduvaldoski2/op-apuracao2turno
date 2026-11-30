@@ -17,7 +17,7 @@
     "itaipu_ueno_18",
     "itaipu_diretor_destituido_20"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo desde a prisão preventiva de Valdovinos, em 28/11.",
    "proximo": "Alliana com Lula previsto para 4/12."
@@ -77,10 +77,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: aliados esperam anúncio de Camilo (Casa Civil) e Alckmin (Segurança) antes de quinta (3); Valdemar cancelou na noite de 29/11 a reunião com Lula.",
-   "proximo": "Anúncios até 3/12; Trabuco e Durigan em 1º/12."
+   "ultimo_fato": "30/11: o governo deve oficializar Camilo na Casa Civil e Alckmin na Segurança nesta semana; Trabuco aceitou a Fazenda na quinta (27).",
+   "proximo": "Anúncios até quinta (3), antes da cúpula do Mercosul em Montevidéu (3 e 4/12)."
   },
   {
    "id": "tse-acoes",
@@ -97,7 +97,7 @@
     "toffoli_contas_campanha_lula_14_11",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo datado nas ações até a manhã de 30/11.",
    "proximo": "Instrução das ações na Corregedoria."
@@ -122,9 +122,9 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "29/11: coluna informa que Carlos Bolsonaro quer o gabinete de Flávio no Senado; Dino deu em 27/11 cinco dias para Senado e Flávio se explicarem sobre as emendas.",
+   "ultimo_fato": "30/11: Dino suspendeu em liminar as emendas de Flávio para 2027; ele e o Senado devem explicar a atuação dele ao STF.",
    "proximo": "Respostas ao STF."
   },
   {
@@ -184,10 +184,10 @@
     "sus_piso_saude_ajuste_23",
     "gilmar_sumula_pautas_bomba_28"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: relator marca para 1º/12 o parecer da maioridade penal na comissão especial; 29/11: morre o deputado Eunício Oliveira.",
-   "proximo": "1º/12: parecer da maioridade e quarentena das agências no Senado; Dosimetria no STF de 4 a 15/12."
+   "ultimo_fato": "30/11: morreu Eunício Oliveira, aos 74 anos; Alcolumbre decretou luto de três dias.",
+   "proximo": "Luto no Congresso e orçamento de 2027."
   },
   {
    "id": "seguranca-publica",
@@ -226,10 +226,10 @@
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: anúncio de Alckmin no novo ministério é esperado nesta semana.",
-   "proximo": "Anúncio oficial até 3/12."
+   "ultimo_fato": "30/11: Alckmin deve assumir o futuro Ministério da Segurança Pública, segundo O Globo.",
+   "proximo": "Oficialização nesta semana."
   },
   {
    "id": "escala-6x1",
@@ -245,7 +245,7 @@
     "escala_6x1_20",
     "hora_extra_divisor_21"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo desde 26/11.",
    "proximo": "Vigência em 16/12."
@@ -352,12 +352,15 @@
     "trabuco_fazenda_26",
     "bandeira_verde_dezembro_28",
     "diesel_subvencao_25",
-    "black_friday_golpes_sinais_22"
+    "black_friday_golpes_sinais_22",
+    "divida_bruta_83_7_30",
+    "malha_fina_lote_30",
+    "rotativo_cartao_30"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "29-30/11: Opep+ mantém metas até março; Brent sobe a US$ 92 na manhã de 30/11; Lula fala em investimento acima de 20% do PIB.",
-   "proximo": "Focus e Caged em 30/11, PIB em 2/12, Copom em 8 e 9/12."
+   "ultimo_fato": "30/11: a dívida bruta subiu a 83,7% do PIB em outubro, segundo o BC; estatais tiveram déficit de R$ 404 milhões.",
+   "proximo": "Orçamento de 2027 e ajuste fiscal, com Trabuco indicado para a Fazenda."
   },
   {
    "id": "eua-meio-mandato",
@@ -380,7 +383,7 @@
     "eua_delta_atlanta_atrasos_22",
     "eua_tarifas_china_ue_subsidios_25"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo desde 26-27/11.",
    "proximo": "Posse do novo Congresso em janeiro."
@@ -417,10 +420,10 @@
     "ucrania_navio_russo_libia_23",
     "ucrania_zelensky_prazo_janeiro_25"
    ],
-   "verificada": "2026-11-30-07h",
-   "fato_novo": true,
-   "ultimo_fato": "29-30/11: Rússia lança 139 drones; Zelensky repete oferta de cessar-fogo na linha de contato, rejeitada pelo Kremlin.",
-   "proximo": "Resposta de Moscou; negociações em dezembro."
+   "verificada": "2026-11-30-11h",
+   "fato_novo": false,
+   "ultimo_fato": "Sem fato novo verificado nesta passada.",
+   "proximo": ""
   },
   {
    "id": "israel-governo",
@@ -428,6 +431,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "israel_pena_de_morte_primeiro_pedido_30",
     "israel_eisenkot_netanyahu_sem_acordo_29",
     "israel_netanyahu_rodizio_28b",
     "knesset_kahana_18",
@@ -436,10 +440,10 @@
     "israel_coalizao_20",
     "israel_eisenkot_governo_23"
    ],
-   "verificada": "2026-11-30-07h",
+   "verificada": "2026-11-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "29/11: reunião Netanyahu-Eisenkot termina sem acordo; Eisenkot conversa com Bennett.",
-   "proximo": "Prazo em 6/12, prorrogável por 14 dias."
+   "ultimo_fato": "30/11: a promotoria de Israel vai pedir pela primeira vez pena de morte com base na lei aprovada em março.",
+   "proximo": "Decisão do tribunal sobre a denúncia."
   },
   {
    "id": "ira-oriente-medio",
@@ -460,72 +464,72 @@
     "houthis_pif_tower_20",
     "ira_cantora_chibatadas_24"
    ],
-   "verificada": "2026-11-30-07h",
-   "fato_novo": true,
-   "ultimo_fato": "29/11: Guarda Revolucionária diz que três petroleiros bateram em minas; EUA destroem barco-drone iraniano.",
-   "proximo": "Identificação dos navios e negociações sobre Ormuz."
+   "verificada": "2026-11-30-11h",
+   "fato_novo": false,
+   "ultimo_fato": "Sem fato novo verificado nesta passada.",
+   "proximo": ""
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-11-30-07h",
-   "achado": "Nenhuma queda, golpe ou renúncia nova; PP vence na Espanha e abre caminho a governo com o Vox."
+   "feita": "2026-11-30-11h",
+   "achado": "Duterte, ex-presidente das Filipinas, declara-se inocente no TPI; sem queda ou golpe de chefe de Estado verificado nesta passada."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-11-30-07h",
-   "achado": "Equador em eleições locais; Paraguai sem fato novo; Milei diz não querer convite para a posse."
+   "feita": "2026-11-30-11h",
+   "achado": "Milei diz não ter interesse em ser convidado para a posse de Lula; Mercosul reúne presidentes em Montevidéu."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-11-30-07h",
-   "achado": "Drones na Ucrânia e Rússia; minas em Ormuz; impasse em Israel."
+   "feita": "2026-11-30-11h",
+   "achado": "Pesquisa parcial nesta passada: Israel pedirá pena de morte pela primeira vez com base na lei de março."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-11-30-07h",
-   "achado": "Eleição na Espanha, votações na Suíça e em Taiwan, visita de Kim à China."
+   "feita": "2026-11-30-11h",
+   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Opep+ mantém metas; bolsas da Ásia sobem.",
-   "feita": "2026-11-30-07h"
+   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado.",
+   "feita": "2026-11-30-11h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-11-30-07h",
-   "achado": "Transição: Camilo e Alckmin esperados nesta semana; Valdemar cancela encontro com Lula."
+   "feita": "2026-11-30-11h",
+   "achado": "Camilo e Alckmin devem ser oficializados nesta semana; Valdemar cancela encontro com Lula."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-11-30-07h",
-   "achado": "Quarentena das agências no plenário em 1º/12; morte de Eunício Oliveira."
+   "feita": "2026-11-30-11h",
+   "achado": "Morte de Eunício Oliveira; luto de três dias; STF quer reajustar salário dos ministros."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-11-30-07h",
-   "achado": "Fachin diz não caber a ele indicar nomes para a vaga no STF; sem fato novo no TSE."
+   "feita": "2026-11-30-11h",
+   "achado": "Dosimetria pode ser julgada nesta semana ou em dezembro; Fachin critica indicação de nomes pelo presidente do STF."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-11-30-07h",
-   "achado": "Bastidores de Centrão e PT sobre pastas."
+   "feita": "2026-11-30-11h",
+   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-11-30-07h",
-   "achado": "Trabuco, investimento a 20% do PIB, rotativo, Pluxee, agenda da semana."
+   "feita": "2026-11-30-11h",
+   "achado": "Dívida bruta sobe a 83,7% do PIB; malha fina paga R$ 666,28 mi; rotativo do cartão terá limites reduzidos a partir de julho de 2027."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-11-30-07h",
-   "achado": "14 matérias das sete sub-regiões."
+   "feita": "2026-11-30-11h",
+   "achado": "Poços de Caldas em emergência; Juiz de Fora em alerta máximo; free flow na Anchieta-Imigrantes; garimpo e tráfico na Amazônia."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-11-30-07h",
-   "achado": "Pautas verificadas; sem fato novo: Paraguai, TSE, 6x1, EUA."
+   "feita": "2026-11-30-11h",
+   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado."
   }
  ]
 }
