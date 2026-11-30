@@ -1,6 +1,6 @@
 # Minhas Ações: situação da implementação
 
-Atualizado em 29/11/2026. Ramo `investimentos-agentes-dev`. **Publicado em 29/11 à noite, com autorização do dono, só uma parte** (commit `1c377b77` na `main`): F1, F3 (livro-caixa e rendimento) e a situação dos sinais. F4, F5 e a tela das quatro carteiras continuam só no ramo. **Não existe operação com dinheiro real** em nenhuma parte do código.
+Atualizado em 30/11/2026. Ramo `investimentos-agentes-dev`. No ar (cada publicação com autorização própria): F1, F3 e a situação dos sinais (`1c377b77`), o alvo de venda (`12b3d00d`) e a referência de venda (`3bbfdd3d`). F4, F5, a tela das quatro carteiras e as demais telas de 30/11 continuam só no ramo. **Não existe operação com dinheiro real** em nenhuma parte do código.
 
 ## Por fase
 | Fase | Situação | Commit | Falta para o próximo degrau |
@@ -17,16 +17,18 @@ Atualizado em 29/11/2026. Ramo `investimentos-agentes-dev`. **Publicado em 29/11
 
 Estado das estratégias: **nenhuma aprovada**. Sem aprovação, o painel não recomenda compra e a simulação se abstém.
 
-## Testes executados em 29/11/2026
+## Testes executados em 30/11/2026
 | Comando | Resultado |
 |---|---|
-| `sh tests/painel/roda.sh` (PHP 8.3.6, SQLite 3.45.1) | integridade 91, laboratório 90, livro 78, simulação 116, telas 126: **501 verificações, nenhuma falha** |
-| `scripts/modelo/tests/test_laboratorio.py` | 22, nenhuma falha |
-| `scripts/modelo/tests/test_snapshot.py` | 23, nenhuma falha |
-| `test_casos.py`, `test_ranking.py`, `test_papel.py` | sem falha |
-| `vazamento.py`, `vazamento2.py`, `test_saude.py`, `conferencia2.py` (dados artificiais) | nenhum critério mudou com dados futuros; padrão plantado encontrado; ruído sem candidata |
-| Telas no Chromium (computador e celular) | sem erro de console, sem rolagem lateral |
-| Dias completos da tarefa automática (dados artificiais, 01/12/2026 a 05/01/2027, preços parados) | 88 ciclos do piloto sem falha, conciliação sem divergência; 4 compras e 4 saídas por prazo, contando só pregões; sem sinal atualizado, abstenção. Achou e levou à correção da barra contada duas vezes |
+| `sh tests/painel/roda.sh` no ramo | acompanhamento 74, integridade 91, laboratório 90, livro 78, referência 14, simulação 116, telas 152: **615 verificações, nenhuma falha** |
+| `sh tests/painel/roda.sh` sobre a `main`, antes de publicar a referência | integridade 91, livro 78, referência 14, telas 102: nenhuma falha |
+| Análise estática e busca de segredos (GitHub) | sem problemas na última execução conferida; análise básica, sem PHPStan (instalação bloqueada no ambiente) |
+| Telas no Chrome, computador e celular, dados inventados | sem rolagem lateral depois de corrigir o quadro do Início |
+| No ar, após publicar a referência | Carteira e Início sem erro; referência nas posições e nas compras em aberto; nada gravado |
+| Tempo de resposta das telas, no ambiente de desenvolvimento | 3 a 20 ms. **Não medido no servidor** |
+| Cópia e restauração do banco, banco inventado pequeno | 7 ms e 8 ms. Ponto de recuperação: até 24 h (cópia diária). Tempo real de volta no servidor não medido |
+
+Os testes de 29/11 com dados artificiais (dias completos da tarefa automática) não foram repetidos.
 
 ## Não executado
 - Nada no servidor da hospedagem (cópia de segurança, migração, cron, tela).
@@ -36,18 +38,17 @@ Estado das estratégias: **nenhuma aprovada**. Sem aprovação, o painel não re
 - Medição de tempo de processamento no servidor (o teste semanal ficou mais pesado: conferência dos portões).
 
 ## Lacunas conhecidas
-- Carteiras: B e C não têm tela própria de posições com preço médio; caixa real "bloqueado" não é separado; imposto de renda fora das contas.
+- Carteiras: B e C não têm tela própria de posições com preço médio; caixa real "bloqueado" não é separado; imposto de renda fora das contas; não há tela de dotação de capital real.
 - Dados: sem cadastro de instrumentos, eventos societários automáticos, `benchmark_returns` ou `model_versions` como tabelas próprias.
-- Desempenho: sem comparação B x C no mesmo gráfico, sem intervalo de confiança, sem perdas de cauda.
-- Avisos: o celular e o e-mail distinguem recomendação, provável execução, execução simulada e incidente; não há aviso separado de ordem proposta, aceita, recusada ou divergência (ficam na tela Automação).
-- Simulação: o "kill switch" é por tela; não há segunda confirmação nem segundo fator.
-- Laboratório: o isolamento protege contra erro, não contra código hostil. Não há agente pesquisador autônomo escrevendo código: a pesquisa semanal é código fixo. Sem alerta automático de deriva nem suspensão automática de estratégia.
+- Desempenho: sem perdas de cauda e sem gráfico conjunto de B e C.
+- Vigia externo da tarefa automática: não criado (precisa de nova tarefa agendada).
+- Laboratório: o isolamento protege contra erro, não contra código hostil. Não há agente pesquisador autônomo escrevendo código.
 - Itens de segurança de acesso: registrados na nota privada do Projeto, não neste repositório público.
 
 ## Como retomar
 1. Ler este arquivo, `MATRIZ_REQUISITOS_TESTES.md`, `DECISOES.md` e `DECISOES_ABERTAS.md`.
 2. Rodar os testes (ver `RUNBOOK.md`).
-3. Todo commit neste ramo leva `[skip ci]`. Nada vai para `main` sem autorização específica.
+3. Commit com código **sem** `[skip ci]`, para os testes rodarem. Nada vai para `main` sem autorização específica.
 
 ## Publicação de 29/11
 - No ar: `1c377b77` (anterior: `e5455449`). Montado sobre a `main`, sem simulação, laboratório, tela das carteiras (dependia da simulação) e quadro do teste sem dinheiro.
@@ -56,3 +57,6 @@ Estado das estratégias: **nenhuma aprovada**. Sem aprovação, o painel não re
 - Não conferido no ar: confirmação de uma execução, aviso no celular, leitura de print, um dia de pregão.
 - Volta atrás: reverter o commit. O código anterior ignora o estado das ordens: se alguma já tiver sido cancelada ou confirmada no novo, restaurar também a cópia `painel-*-antes-v3.sqlite` (pelo gerenciador de arquivos ou `cron/restaura.php` antes de reverter).
 - **Próxima publicação:** montar sobre a `main` (cherry-pick); não juntar o ramo inteiro às cegas.
+
+## Antes de publicar as demais telas de 30/11
+Elas dependem de F4 e F5 (simulação e laboratório), que não estão na `main`. Publicar juntas exige ensaio da criação dos bancos da simulação no servidor e autorização específica.

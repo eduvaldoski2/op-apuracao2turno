@@ -2,6 +2,12 @@
 
 29/11, noite: publicados F1, F3 e a situação dos sinais (`1c377b77`). O resto segue no ramo.
 
+## 30/11/2026
+- Publicado (autorização do dono): alvo de venda nas compras em aberto e na carteira (`12b3d00d` na `main`).
+- Publicado (autorização do dono): referência de venda pelo histórico (`3bbfdd3d` na `main`): até onde a ação chegou em metade das janelas de 20 pregões nos últimos 5 anos, com queda no caminho, comparação com segurar e botão para usar como alvo. Desfazer: `git revert 3bbfdd3d`.
+- Só no ramo: quadro das carteiras no Início e motivo de não haver indicação; faixa de erro sobre a renda fixa em Sinais, Desempenho e Rendimento; comparação B x C; dados usados em cada teste e aviso de piora (na simulação, estratégia que piora não compra mais); capital fictício de B escolhido antes de começar; segundo fator opcional; confirmação do ponto de partida contra o extrato; avisos separados por situação da ordem simulada.
+- Só no ramo: testes automáticos, análise estática e busca de segredos.
+
 ## 29/11/2026
 - F1: cópia de segurança, migrações, validade de ordens, "provável execução", confirmação do dono, estorno, auditoria, fim da aprovação automática, aviso de falha, aviso sem dados sensíveis.
 - F3: livro-caixa em centavos, carteiras A, B, C e S, proventos, desdobramentos, rendimento, visão "Carteiras".

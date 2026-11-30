@@ -1,11 +1,27 @@
-# Clear: o que dá para afirmar sobre automação (29/11/2026)
+# Clear: integração (30/11/2026)
 
-**Conclusão: não há confirmação de que a Clear permita automatizar compra e venda de ações à vista em swing trade. A automação real fica bloqueada.** Nada disto é posição oficial recebida da corretora.
+**Hoje não existe nenhuma integração.** O painel não se conecta à Clear: ordens, execuções e saldo entram pelo que o dono registra ou pelo print. A automação real continua bloqueada.
 
-- Página de procedimentos de plataformas: quem quer robôs ou algoritmos deve contratar plataformas externas com esse suporte. https://corretora.clear.com.br/documentos/procedimentos-plataformas-clear/
-- Página de plataformas: lista plataformas de terceiros (como Profit) para day trade e swing trade, o que não demonstra execução automatizada. https://corretora.clear.com.br/plataformas/
-- Documentação "Smart Trader API" (https://devs.clear.com.br/index.html): segundo o documento de especificação, inicialmente só day trade. **Não consegui abrir a página para conferir.**
-- Relatos antigos em fóruns sobre robôs bloqueados não foram usados como evidência.
+O que está escrito abaixo vem de páginas públicas, não é resposta oficial da corretora.
+
+## Smart Trader API (https://devs.clear.com.br/index.html)
+- A própria página diz que, inicialmente, está disponível somente para day trade. O envio de ordem limitada só aceita o módulo `DayTrade`.
+- O cliente gera chave, segredo e par de chaves RSA; pedidos de ordem exigem assinatura RSA. Há ambiente simulador com credenciais próprias.
+- Há consulta de custódia, garantias, cotações, ordens e histórico; envio, troca e cancelamento de ordens; WebSockets.
+- O envio de ordem não tem identificador próprio do cliente (a proteção contra duplicidade ficaria por nossa conta). Limite de 20 pedidos a cada 5 segundos.
+- Limite de negociação publicado: 10 ordens de ações por dia e 500 ações por ordem, sem opção de mudar.
+- A consulta de custódia devolve módulo `DayTrade` ou `SwingTrade`, código, quantidade disponível, preço médio e quantidade bloqueada.
+
+## Outras páginas
+- Procedimentos de plataformas: as ferramentas da própria Clear não permitem sistemas automatizados; quem quer robô precisa de plataforma externa; não há ambiente de simulação nelas. https://web.xpi.com.br/clear/documentos/procedimentos-plataformas-clear/
+- E-book antigo de MetaTrader 5: sem robôs pelo MetaTrader e MT5 só para day trade (pode estar desatualizado). https://www.clear.com.br/site/pubfiles/ebook/eBook-Instalacao-MetaTrader5.pdf
+
+## O que isso significa
+| Pergunta | Resposta |
+|---|---|
+| Dá para o sistema comprar e vender sozinho em swing trade? | Não pela API publicada, que é de day trade. |
+| Dá para só conferir a carteira automaticamente? | Talvez, pela consulta de custódia. **Não foi testado**: depende de o dono gerar credenciais. Sem guardar a chave RSA, não é possível enviar ordem. |
+| Alguma coisa foi construída? | Não. Só com autorização específica. |
 
 ## Perguntas para mandar à Clear (texto pronto)
 > Sou cliente e quero entender as possibilidades de automação para ações à vista, em operações que duram mais de um dia (swing trade). Podem responder por escrito?

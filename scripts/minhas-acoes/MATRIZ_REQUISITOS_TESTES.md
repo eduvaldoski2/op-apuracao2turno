@@ -28,14 +28,16 @@ Situação: **ok** (demonstrado em teste com dados inventados), **parcial**, **n
 ## Painel
 | Requisito | Arquivos | Situação |
 |---|---|---|
-| Início: patrimônio real e acesso às carteiras com modo | `_tela_inicio.php`, `_modalidades.php` | parcial: modo, conciliação e valores ficam na visão Carteiras; no Início há o aviso e o atalho |
+| Início: patrimônio real e acesso às carteiras com modo | `_tela_inicio.php`, `_acompanha.php`, `_modalidades.php` | ok: quadro com modo, dados e conferência (`acompanha_test`) |
 | Carteira: A/B/C/S, nunca somando virtual | `_tela_carteira.php`, `_modalidades.php` | ok; consolidado = A, porque só ela tem dinheiro |
 | Registro manual padrão A, estorno com motivo | `index.php`, `_lib.php` | ok |
-| Sinais: situação, versão, fonte, abstenção | `_tela_oportunidades.php` | parcial: sem intervalo de incerteza (não há estimativa válida) |
-| Pesquisa: hipóteses, tentativas, degraus, sem campo de código | `_tela_pesquisa.php` | ok; não lista artefatos nem alerta deriva |
-| Desempenho: TWR, MWR, queda, Sharpe, Sortino, beta, giro | `_rendimento.php`, `_livro.php` | parcial (ver lacunas) |
-| Automação: limites, aprovações, decisões, vetos, ordens, batimento, parar | `_tela_automacao.php` | ok em simulação; sem segundo fator |
+| Sinais: situação, versão, fonte, abstenção | `_tela_oportunidades.php`, `_acompanha.php` | ok: motivo da abstenção e faixa de erro sobre a renda fixa |
+| Pesquisa: hipóteses, tentativas, degraus, sem campo de código | `_tela_pesquisa.php` | ok: dados e código de cada teste e aviso de piora; não lista arquivos gerados |
+| Desempenho: TWR, MWR, queda, Sharpe, Sortino, beta, giro | `_rendimento.php`, `_livro.php`, `_acompanha.php` | parcial: há faixa sobre o CDI e B x C; faltam perdas de cauda e gráfico conjunto |
+| Automação: limites, aprovações, decisões, vetos, ordens, batimento, parar | `_tela_automacao.php` | ok em simulação; segundo fator opcional (`_fator.php`) |
 | Aviso sem dados sensíveis por padrão | `_lib.php`, `sw.js` | ok |
+| Alvo de venda na compra e na posição | `_visao.php` | ok (`web_test`) |
+| Referência de venda pelo histórico | `_referencia.php` | ok (`referencia_test`, `web_test`) |
 
 ## Risco e governança
 | Requisito | Arquivos | Situação |
@@ -54,5 +56,5 @@ Situação: **ok** (demonstrado em teste com dados inventados), **parcial**, **n
 | Aprovação automática semanal de regras | retirada; aprovação é ato do dono |
 | Teto por setor: 35% (risco) x 40% (pesquisa) | simulação usa 35%; pesquisa não foi reescrita; decisão aberta |
 | Portões: o painel usava teste mais frouxo que os sete | mantida a candidatura; os sete passaram a ser exigidos para entrar na carteira C |
-| "63 pregões / 40 operações" não é aprovação estatística | usado só como piso para pedir promoção; potência não calculada |
+| "63 pregões / 40 operações" não é aprovação estatística | usado só como piso para pedir promoção; tempo necessário calculado em `scripts/modelo/robustez.py` |
 | Rodada 2 e estudo de conjuntura posteriores ao diagnóstico | nenhum resultado aprovou estratégia; registrados no `CHANGELOG` do modelo |

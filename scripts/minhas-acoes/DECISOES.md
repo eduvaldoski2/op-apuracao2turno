@@ -18,3 +18,7 @@
 16. **Sandbox por gancho de auditoria do Python:** sem rede, processos, variáveis de ambiente ou arquivos fora do permitido. Guarda contra erro, não contra ataque.
 17. **Sem LLM em operação.** O sistema roda sem conversa aberta.
 18. **Documentação em `scripts/minhas-acoes/`**, pasta que o servidor não entrega pela web.
+19. **Referência de venda não é recomendação.** É a mediana da maior alta em 20 pregões (5 anos, preços sem ajuste de proventos). Em compra em aberto, conta só as vezes em que a ordem teria executado em até 10 pregões. A tela mostra o que ela não faz: não prevê e pode render menos que segurar. Nada é gravado sem o toque do dono.
+20. **Piora suspende compras novas só na simulação** e avisa. Limites usados: teste semanal deixa de ser candidata, ou 20 operações encerradas com média negativa. São valores de teste.
+21. **Segundo fator é opcional**, pedido só no que aumenta risco. Parar, pausar e retirar nunca pedem código.
+22. **Resistência e tempo de prova** seguem o protocolo `robustez-1` (`scripts/modelo/protocolo_robustez.json`), fixado antes de rodar.
