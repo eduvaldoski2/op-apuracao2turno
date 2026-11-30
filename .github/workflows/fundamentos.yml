@@ -1,7 +1,10 @@
 name: Fundamentos das empresas (CVM, dados abertos)
 # Baixa as demonstrações oficiais (DFP/ITR/FCA) e grava investimentos/_fundamentos.json, usado pelo painel pessoal.
-# Só dados públicos de companhias abertas. Roda sob demanda (botão "Run workflow"); não há agendamento.
+# Só dados públicos de companhias abertas. Roda toda terça de manhã (a CVM atualiza os arquivos por semana)
+# e sob demanda. Se algo vier incompleto, o arquivo anterior é mantido e a execução aparece como falha.
 on:
+  schedule:
+    - cron: '23 10 * * 2'   # terça, 07h23 de Brasília
   workflow_dispatch: {}
   push:
     branches: [fundamentos-dev]
@@ -33,3 +36,6 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Fundamentos das empresas (CVM) $(date -u +%F)"
           git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME"
+      - name: Marcar como falha quando o arquivo não pôde ser gerado
+        if: steps.gerar.outcome != 'success'
+        run: exit 1

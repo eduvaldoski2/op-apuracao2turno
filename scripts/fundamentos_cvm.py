@@ -25,6 +25,7 @@ csv.field_size_limit(10_000_000)
 # o formulário cadastral não informa o código destas; o nome razão social é conferido no relatório
 CNPJ_FIXO = {"BPAC11": "30.306.294/0001-45", "CMIN3": "08.902.291/0001-15", "CSNA3": "33.042.730/0001-04", "MBRF3": "03.853.896/0001-40"}
 LOG = []
+FALHAS = []   # downloads que falharam (arquivo que ainda não existe não conta)
 
 
 def log(msg):
@@ -78,6 +79,7 @@ def baixa(tipo, ano, pasta):
             erro = e
         time.sleep(5 * (tentativa + 1))
     log(f"  FALHA ao baixar {url}: {erro}")
+    FALHAS.append(url)
     return None
 
 
@@ -480,6 +482,24 @@ def monta(cnpj, periodos):
             "ttm": ttm, "comparacao": comp, "balanco": balanco, "acoes": acoes, "anos": anos, "trimestres": tris[-8:]}
 
 
+def motivo_para_manter(antigo, novo, falhas):
+    """Razão para não trocar o arquivo publicado, ou None. A atualização é automática: na dúvida, fica o anterior."""
+    if falhas:
+        return f"{len(falhas)} arquivo(s) da CVM não baixaram"
+    velhas = (antigo or {}).get("empresas") or {}
+    sumiram = sorted(set(velhas) - set(novo))
+    if len(sumiram) > 3:
+        return f"{len(sumiram)} empresas sumiriam: {' '.join(sumiram[:12])}"
+    voltaram = sorted(t for t in set(velhas) & set(novo) if novo[t].get("ref", "") < velhas[t].get("ref", ""))
+    if voltaram:
+        return f"balanço ficaria mais antigo em: {' '.join(voltaram[:12])}"
+    sem = sorted(t for t in set(velhas) & set(novo)
+                 if (velhas[t].get("ttm") or {}).get("lucro_ctrl") is not None and (novo[t].get("ttm") or {}).get("lucro_ctrl") is None)
+    if len(sem) > 5:
+        return f"{len(sem)} empresas perderiam o lucro de 12 meses: {' '.join(sem[:12])}"
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pasta", default="/tmp/cvm")
@@ -549,6 +569,10 @@ def main():
             antigo = json.load(open(args.saida, encoding="utf-8"))
         except ValueError:
             pass
+    motivo = motivo_para_manter(antigo, empresas, FALHAS)
+    if motivo:
+        log(f"ABORTADO: {motivo}; o arquivo anterior foi mantido")
+        return 1
     if antigo and antigo.get("empresas") == json.loads(json.dumps(empresas)):
         log("sem novidade desde a última geração")
         return 0

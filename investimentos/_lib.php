@@ -311,9 +311,9 @@ function pi_serie(array $tickers, string $range, string $interval, int $validade
   file_put_contents($arq, json_encode($res), LOCK_EX); if ($lock) fclose($lock); return $res;
 }
 // preço atual e variação no dia e em dois pregões
-function pi_cotacoes(array $tickers): array {
+function pi_cotacoes(array $tickers, int $validade = 120, string $nome = ''): array {
   $out = [];
-  foreach (pi_serie($tickers, '1mo', '1d')['quotes'] as $t => $q) {
+  foreach (pi_serie($tickers, '1mo', '1d', $validade, $nome)['quotes'] as $t => $q) {
     $dia = date('Y-m-d', $q['time'] ?: time()); $ant = [];
     foreach ($q['points'] as [$ts, $v]) if (date('Y-m-d', $ts) < $dia) $ant[] = $v;
     $n = count($ant);

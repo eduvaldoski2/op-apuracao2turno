@@ -147,14 +147,14 @@ function pi_mini(array $curta, ?float $anterior): string {
   return '<svg class="mini-g ' . $tom . '" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true">' . ($anterior ? '<line x1="0" x2="100" y1="' . $y($anterior) . '" y2="' . $y($anterior) . '"/>' : '') . '<polyline points="' . implode(' ', $p) . '"/></svg>';
 }
 
-// notícias de uma empresa, guardadas por 3 horas
-function pi_noticias_empresa(string $t): array {
+// notícias de uma empresa; a página dela pede com validade curta
+function pi_noticias_empresa(string $t, int $validade = 10800): array {
   if (!preg_match('/^[A-Z][A-Z0-9]{3}\d{1,2}$/', $t)) return [];
   $dir = PI_DADOS . '/news'; if (!is_dir($dir)) @mkdir($dir, 0700, true);
   $arq = "$dir/$t.json"; $old = is_file($arq) ? json_decode((string)file_get_contents($arq), true) : null;
-  if (is_array($old) && time() - filemtime($arq) < 10800) return $old;
+  if (is_array($old) && time() - filemtime($arq) < $validade) return $old;
   $l = pi_noticias('"' . pi_nome($t) . '" ações', 6);
-  if (!$l) return is_array($old) ? $old : [];
+  if (!$l) { if (is_array($old)) touch($arq); return is_array($old) ? $old : []; }   // falhou: guarda a lista e só tenta de novo depois
   file_put_contents($arq, json_encode($l, JSON_UNESCAPED_UNICODE), LOCK_EX); return $l;
 }
 function pi_cnpj(string $c): string { return preg_match('/^(\d{2})\.?(\d{3})\.?(\d{3})\/?(\d{4})-?(\d{2})$/', $c, $m) ? "$m[1].$m[2].$m[3]/$m[4]-$m[5]" : $c; }
