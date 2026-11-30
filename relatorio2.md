@@ -1,6 +1,6 @@
 # Rodada 2 — protocolo 2.0
 
-Dados até 2026-11-27. Gerado em 2026-11-29T20:24:00+00:00. Dados já congelados antes desta execução: não (congelados agora).
+Dados até 2026-11-27. Gerado em 2026-11-30T06:46:59+00:00. Dados já congelados antes desta execução: não (congelados agora).
 Versões: 1512. Tentativas acumuladas: 1710. PBO: 0.69.
 
 ## Desenvolvimento (2015–2022): CDI líquido +7.06%, Ibovespa +10.99% ao ano
@@ -137,8 +137,47 @@ Por ano (carteira / CDI): 2023: +6.07% / +10.60%; 2024: -18.36% / +8.81%; 2025: 
 Falhou: excesso sobre o CDI de pelo menos 2 pontos ao ano; queda máxima até 25%; melhor que carteiras ao acaso (p até 0.0056); positivo sem a melhor ação; positivo sem o melhor ano; positivo com custo dobrado; sharpe deflacionado no desenvolvimento de pelo menos 0,95.
 
 ## Candidata da rodada 1: logistica · atr · 10 · 0.03
-- desenvolvimento: ao ano +16.18%, excesso +9.12%, queda -13.73%, 268 operações, investido 9%, p do acaso 0.002; falhou: nada
-- barreira: ao ano +9.51%, excesso -1.19%, queda -6.00%, 48 operações, investido 2%, p do acaso 1.000; falhou: excesso sobre o CDI de pelo menos 2 pontos ao ano; 100 operações ou mais; melhor que compras ao acaso (p até 0,05); positivo sem a melhor ação; positivo sem o melhor ano; positivo com custo dobrado
+- desenvolvimento: ao ano +16.39%, excesso +9.33%, queda -13.16%, 269 operações, investido 9%, p do acaso 0.001; falhou: nada
+- barreira: ao ano +9.18%, excesso -1.53%, queda -6.00%, 48 operações, investido 2%, p do acaso 1.000; falhou: excesso sobre o CDI de pelo menos 2 pontos ao ano; 100 operações ou mais; melhor que compras ao acaso (p até 0,05); positivo sem a melhor ação; positivo sem o melhor ano; positivo com custo dobrado
+
+## Robustez (robustez-1): só elimina
+
+Excesso ao ano sobre o CDI sem estresse e em cada um (mediana quando há sorteio). A coluna de liquidez usa R$ 1 milhão: nesse tamanho também incide o imposto de renda que a carteira pequena não paga.
+
+| Versão | período | sem estresse | atraso | spread | salto | sem_execucao | liquidez |
+|---|---|---|---|---|---|---|---|
+| perto_da_maxima · 10 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +11.56% | +9.83% | +9.29% | +10.12% | +9.96% | +8.39% |
+| perto_da_maxima · 10 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | barreira | -3.49% | -6.10% | -5.81% | -4.99% | -3.22% | -3.99% |
+| ml_arvores · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +12.59% | +9.90% | +10.20% | +11.05% | +10.67% | +7.54% |
+| ml_arvores · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | barreira | -5.62% | -6.38% | -7.97% | -7.13% | -4.67% | -5.26% |
+| pos_resultado · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +6.57% | +7.15% | +4.57% | +5.28% | +5.34% | +5.01% |
+| pos_resultado · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | barreira | +5.91% | +3.42% | +3.86% | +4.55% | +4.75% | +3.85% |
+| qualidade_momento · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +8.19% | +7.48% | +5.91% | +6.74% | +7.60% | +6.89% |
+| qualidade_momento · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | barreira | +4.58% | +1.89% | +2.22% | +3.07% | +3.67% | +2.99% |
+| baixo_beta · 15 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +5.20% | +5.04% | +3.08% | +3.81% | +4.94% | +3.73% |
+| baixo_beta · 15 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | barreira | -0.63% | -2.74% | -2.75% | -2.02% | -1.05% | -1.43% |
+| setor_momento · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +8.85% | +8.37% | +5.37% | +6.63% | +7.97% | +6.10% |
+| setor_momento · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | barreira | -1.35% | -2.28% | -5.05% | -3.77% | -0.65% | -1.48% |
+| lucro_preco · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +7.83% | +5.66% | +5.65% | +6.41% | +6.40% | +6.27% |
+| lucro_preco · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | barreira | +3.73% | +1.95% | +1.46% | +2.27% | +4.06% | +2.40% |
+| saude · 15 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +5.51% | +4.38% | +3.38% | +4.14% | +5.26% | +4.25% |
+| saude · 15 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | barreira | +1.38% | -0.76% | -0.77% | -0.01% | +1.28% | +0.14% |
+| reversao_5 · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | desenvolvimento | +7.03% | +7.46% | +3.94% | +5.03% | +5.96% | +6.87% |
+| reversao_5 · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | barreira | -25.73% | -24.91% | -27.84% | -27.12% | -21.77% | -24.22% |
+
+### Quanto tempo de teste sem dinheiro seria preciso
+
+| Versão | vantagem 2% ao ano | vantagem 5% ao ano | vantagem 10% ao ano | menor vantagem visível em 6 meses |
+|---|---|---|---|---|
+| perto_da_maxima · 10 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | 3832 meses | 630 meses | 165 meses | +63.34% |
+| ml_arvores · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | 5641 meses | 928 meses | 242 meses | +80.90% |
+| pos_resultado · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | 2192 meses | 361 meses | 94 meses | +45.19% |
+| qualidade_momento · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | 5373 meses | 883 meses | 231 meses | +78.40% |
+| baixo_beta · 15 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | 2053 meses | 338 meses | 89 meses | +43.48% |
+| setor_momento · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | 6529 meses | 1073 meses | 281 meses | +89.00% |
+| lucro_preco · 10 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | 5603 meses | 921 meses | 241 meses | +80.55% |
+| saude · 15 ações · a cada 5 · maioria_acima_da_media_50 · sem limite | 5269 meses | 866 meses | 226 meses | +77.42% |
+| reversao_5 · 5 ações · a cada 21 · maioria_acima_da_media_50 · sem limite | 12668 meses | 2082 meses | 544 meses | +140.54% |
 
 ## Avisos
 
@@ -147,8 +186,3 @@ Falhou: excesso sobre o CDI de pelo menos 2 pontos ao ano; queda máxima até 25
 - FRED indisponível para sp500; usado o Yahoo como reserva
 - FRED indisponível para us10; usado o Yahoo como reserva
 - FRED indisponível para minerio; usado o Yahoo como reserva
-- https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2009-01-01: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)
-- https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2009-01-01: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)
-- https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2009-01-01: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)
-- https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2009-01-01: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)
-- https://fred.stlouisfed.org/graph/fredgraph.csv?id=PIORECRUSDM&cosd=2009-01-01: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)

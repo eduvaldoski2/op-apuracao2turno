@@ -1,0 +1,840 @@
+{
+ "versao": 1,
+ "identidade": "58b1e49862fffd9c2bbae2f7632afd375938024c304f218ebe187dcf80dc479d",
+ "criado_em": "2026-11-30T06:40:51+00:00",
+ "commit": "b0d54a9709220ed8719251690be5e8547b4e1317",
+ "ambiente": {
+  "python": "3.12.16",
+  "dependencias_fixadas": [
+   "numpy==2.1.3",
+   "pandas==2.2.3",
+   "scikit-learn==1.6.1",
+   "lightgbm==4.6.0",
+   "pyarrow==18.1.0",
+   "requests==2.32.3"
+  ]
+ },
+ "politica": {
+  "obrigatorias": [
+   "cotahist_",
+   "sgs_cdi_"
+  ],
+  "reservas_permitidas": [
+   "fred:brent->yahoo",
+   "fred:vix->yahoo",
+   "fred:sp500->yahoo",
+   "fred:us10->yahoo",
+   "fred:minerio->yahoo"
+  ]
+ },
+ "falhas": [],
+ "reservas": [
+  "fred:brent->yahoo",
+  "fred:minerio->yahoo",
+  "fred:sp500->yahoo",
+  "fred:us10->yahoo",
+  "fred:vix->yahoo"
+ ],
+ "apto": true,
+ "motivos": [],
+ "arquivos": {
+  "cotahist_2010.zip": {
+   "sha256": "65637311ced65ba54a617ab9cc2543974fdd4ed0ce416a5235e01b2f1aae66f5",
+   "bytes": 10385444,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:15+00:00"
+  },
+  "cotahist_2011.zip": {
+   "sha256": "0cf67787cc1b77dde67a4ff1a340123ab261ce252245d24b5d32ec5b8b162359",
+   "bytes": 10856136,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:15+00:00"
+  },
+  "cotahist_2012.zip": {
+   "sha256": "98771b1248a3f19b547609ed4fd6c8da0eb396140afb6de91946db457c855465",
+   "bytes": 11883689,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:17+00:00"
+  },
+  "cotahist_2013.zip": {
+   "sha256": "b6dfb0d73181a60cc65083c2b185a1cbb0c95b87b21f873cc151515c65e47636",
+   "bytes": 13300034,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:19+00:00"
+  },
+  "cotahist_2014.zip": {
+   "sha256": "613d76f8a64c7ffba0406cb54c1fd187266f55ed8b6037cb85993b2071a5aae7",
+   "bytes": 13684612,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:36+00:00"
+  },
+  "cotahist_2015.zip": {
+   "sha256": "593f8740ec1aa87c80c54c623f1759530b6b32cdadd34a64f0fc66a529f34e35",
+   "bytes": 14129467,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:37+00:00"
+  },
+  "cotahist_2016.zip": {
+   "sha256": "ffc82a9b973cb5901e68dc11bea1bbc9bf0a2c46749e0efe5a7a89229bc0d81f",
+   "bytes": 15715361,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:39+00:00"
+  },
+  "cotahist_2017.zip": {
+   "sha256": "af6aaa85187c1d58ec6565522644066da573a7dc5b579c1d4c906ae95a2dea86",
+   "bytes": 16527191,
+   "url": null,
+   "baixado_em": "2026-11-29T17:19:45+00:00"
+  },
+  "cotahist_2018.zip": {
+   "sha256": "9d66136179d9822476c6035000167aecf2665f4396619e4d74c0011745a0c507",
+   "bytes": 19488404,
+   "url": null,
+   "baixado_em": "2026-11-29T17:20:05+00:00"
+  },
+  "cotahist_2019.zip": {
+   "sha256": "5170d3f8f079c3306424b36c2fae9b467391f8fa37d16d389f487b4c5c28edb9",
+   "bytes": 26650371,
+   "url": null,
+   "baixado_em": "2026-11-29T17:20:16+00:00"
+  },
+  "cotahist_2020.zip": {
+   "sha256": "86442168939b9da7b3cc1ec1662c333ee5ab4c75f2be1865b5bf55ba4c52168f",
+   "bytes": 37181542,
+   "url": null,
+   "baixado_em": "2026-11-29T17:20:33+00:00"
+  },
+  "cotahist_2021.zip": {
+   "sha256": "b0d4aed17d609c7ba615a23320c2fd513b580a251ae7d884a5015ef8a3fe4705",
+   "bytes": 49678679,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:05+00:00"
+  },
+  "cotahist_2022.zip": {
+   "sha256": "a4f9015b755f797d9c08b0d13f19dbfab18a6c75f379c0271a1cf1b5f6323cd8",
+   "bytes": 58597842,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:31+00:00"
+  },
+  "cotahist_2023.zip": {
+   "sha256": "ad1603788d78aaa1de806498572277f1d9443f88ae116452751b5800cb23523e",
+   "bytes": 70216090,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:55+00:00"
+  },
+  "cotahist_2024.zip": {
+   "sha256": "96a003d10fab0fa2ace0c64cdc2b892b4c111adf9da8e538aa0b28437bd2a172",
+   "bytes": 79261198,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:32+00:00"
+  },
+  "cotahist_2025.zip": {
+   "sha256": "6cc0ad851c8f605ca30418acac48be81f1767f6ed05b4f563772d06ae448047d",
+   "bytes": 89056788,
+   "url": null,
+   "baixado_em": "2026-11-29T17:23:14+00:00"
+  },
+  "cotahist_2026.zip": {
+   "sha256": "41bfba10699c592b5e2989bf78cb28ce6fc58bee105229efdfb0c81c9cb2c286",
+   "bytes": 98387955,
+   "url": null,
+   "baixado_em": "2026-11-29T17:24:22+00:00"
+  },
+  "dfp_cia_aberta_2010.zip": {
+   "sha256": "c6a9c95c2510e8a71bb583084492e9c52c3f423a3be56f1c5d2dd4f6960677ff",
+   "bytes": 8900829,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:55+00:00"
+  },
+  "dfp_cia_aberta_2011.zip": {
+   "sha256": "858423fba40124d7a30abea4e70248f7251e1d2c792e9fcece5a57afd3115f34",
+   "bytes": 9225478,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2012.zip": {
+   "sha256": "3aff7a726d324d29924887eed45bbc58bc30b66cd9079bafe701d55efdfe0849",
+   "bytes": 9201737,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2013.zip": {
+   "sha256": "ef379ac9aab9567434ca6d36053d8bd1f0a2a47a0c65a2e1d218259da530e224",
+   "bytes": 9171449,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2014.zip": {
+   "sha256": "b8795dba134754475a485c0f88b6542face6613bb418d261caa011d90e032f28",
+   "bytes": 9079931,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2015.zip": {
+   "sha256": "39a7001be9eaa91a6acc83831c816794df4f92441d7702b80da6c4b234352b4e",
+   "bytes": 8987623,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2016.zip": {
+   "sha256": "772f06a73c5fe80534b61365ea5d03f9d8fcce21b87823bd5c9d48699bcf71d5",
+   "bytes": 9832691,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2017.zip": {
+   "sha256": "1ff8185d61759e49b406c55c5d0b593587c2e76e9032c95f836f7fea02fc9d58",
+   "bytes": 10150935,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2018.zip": {
+   "sha256": "280dcf5acd7bdb529acc186c9a1195092a1e06cf1e33ddcdca0b11c31261296f",
+   "bytes": 10237924,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2019.zip": {
+   "sha256": "bc82a1162b44686e8953b521e3424a5938b6661ff4655f832db4ea9488296a0d",
+   "bytes": 11185526,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2020.zip": {
+   "sha256": "8fb97d1887aed1e1e2d85e54cb133baf9f65b9f46f60fa8720f09c1f7a74362e",
+   "bytes": 12637854,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2021.zip": {
+   "sha256": "64b8693b709538a0357c5179ae02231cb380d0000956ee57a873a21d4efda2e4",
+   "bytes": 13283026,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2022.zip": {
+   "sha256": "1f506c6525fb119e3243be66ad8546f69b36448c23518a301458a98c5ad3d36b",
+   "bytes": 13449823,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:56+00:00"
+  },
+  "dfp_cia_aberta_2023.zip": {
+   "sha256": "449331031acec7cadbe288f52c8216ef7b523e91c6a2102dc242f7b168c24345",
+   "bytes": 13563254,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "dfp_cia_aberta_2024.zip": {
+   "sha256": "63e9b8dea9970b1b513df0ab1d8e45918dd772b85049d3295575c8c33ab15f3a",
+   "bytes": 13397608,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "dfp_cia_aberta_2025.zip": {
+   "sha256": "75ea1b83d4680007636b1a5989478a7c52d623f6d049933b7a4fe31d42ee1bb5",
+   "bytes": 12906854,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "dfp_cia_aberta_2026.zip": {
+   "sha256": "2bcd789ec03a248ba04ed3f116227c5aa123eefa84b863a105e9caa959e737e2",
+   "bytes": 243348,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "fca_cia_aberta_2010.zip": {
+   "sha256": "9a9b933fa02c96f7cf632dbb1f7b004bb78696c81c989792b1eb60f70b001021",
+   "bytes": 337720,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2011.zip": {
+   "sha256": "f5c7aaa2a4464b4232a05d77c288d33bca5474edd72199a9295d6fa2a34012e8",
+   "bytes": 381161,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2012.zip": {
+   "sha256": "ba68b8e8c12b74fc56bf76a75ae582aa53e5adef1d61d940d5191c55b9be2e06",
+   "bytes": 381058,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2013.zip": {
+   "sha256": "d62ef489d8c1208ef3d41cfd25a093b8fcb5f6b47640e59288aece45d4962cce",
+   "bytes": 373007,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2014.zip": {
+   "sha256": "1f70b5e3a544535affb47b04a0c60a618bef872bc783e6909940d2e7dad89e3f",
+   "bytes": 384748,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2015.zip": {
+   "sha256": "74326a566c405d703b56af257c9fade687f112f372ae68b8624719becc8215f2",
+   "bytes": 380898,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2016.zip": {
+   "sha256": "229b2cfc8c0ac5e60083932381364bbdb6666f028422c13a1ac5f6dccc9e3e6c",
+   "bytes": 376154,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2017.zip": {
+   "sha256": "48127cf15d8baf4d31b9544b266f9511962db158d591fc9803e335a8ab081d45",
+   "bytes": 375132,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "fca_cia_aberta_2018.zip": {
+   "sha256": "b20056b00927c5261ba587b668e52e4cdfe2d989e7d794491b2bb127fbd0a8cd",
+   "bytes": 381642,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2019.zip": {
+   "sha256": "09f84e5f5485217c8b36f8379c36f718dbdcd6d6908b4e96b68861394e76fe97",
+   "bytes": 371770,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2020.zip": {
+   "sha256": "ccf2ac081747da9ccefa50349a5494c263763d5dd8bb961565fd2ae64c264b20",
+   "bytes": 405892,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2021.zip": {
+   "sha256": "65ba4b0225e9b2106901cdf348215933be8affba79925fc71361e2f6818c7999",
+   "bytes": 465704,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2022.zip": {
+   "sha256": "7131a4fd3043939787dfcd8b0a97150d2a254d5b5e175b6ed84e12b81fa28868",
+   "bytes": 458295,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2023.zip": {
+   "sha256": "0c48a18c74d27d174b3b28cb9c2a7a00de5230e376dd6e59b82340d1b08549ce",
+   "bytes": 434052,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2024.zip": {
+   "sha256": "d33fc688736b2e381b139f0db8abf6ddbbb43965440217d89bea6e9e94b84570",
+   "bytes": 391984,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2025.zip": {
+   "sha256": "78424beae5dac635efc3902b6ae902d4cfa1192bb17ad6009c640dc0c46641c6",
+   "bytes": 383613,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "fca_cia_aberta_2026.zip": {
+   "sha256": "b8215ef042cef6f1a3f4f3ac71e457b773cb72a46ce1c385887b3993102d5f87",
+   "bytes": 365536,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:01+00:00"
+  },
+  "focus_cambio.json": {
+   "sha256": "41ae4767a285037df1353a3c9c79c71b0face374c80c07522550ffd0d6c74b11",
+   "bytes": 2050882,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:11+00:00"
+  },
+  "focus_ipca.json": {
+   "sha256": "6daa093f0d5c57e4ea87eea902c0207e8480ea002d7871b5222aca60dde42d64",
+   "bytes": 2063193,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:06+00:00"
+  },
+  "focus_pib.json": {
+   "sha256": "0b6c8ce2f7b550bb2b6c28765e3e94faf4f350ab3804d7b34f2f876be05d5cb5",
+   "bytes": 2072453,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:08+00:00"
+  },
+  "focus_selic.json": {
+   "sha256": "f6fb1c58b7210df67416e4305484b12395c526a2312a027428b705465f9f55c5",
+   "bytes": 2081081,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:04+00:00"
+  },
+  "ipe_cia_aberta_2010.zip": {
+   "sha256": "5a59cfe177e36263fe7ba2e722cf45f2f82b5453e516d15d30871e65cfa58be8",
+   "bytes": 861086,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2011.zip": {
+   "sha256": "d499177fb7ac34708db372582d6a885f11d264cb8add760da2f930958b9cf63d",
+   "bytes": 872355,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2012.zip": {
+   "sha256": "0118951a04a1eb90b58914e133fd0bef7e98350c1df49d502e10455011a70b80",
+   "bytes": 933518,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2013.zip": {
+   "sha256": "369ed51fbb1bccf3d4820dc63882b8aad09762aaab084658cd5de9462a874fcd",
+   "bytes": 924455,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2014.zip": {
+   "sha256": "ec6ac4b2ef19cf69058a4a16fc64efd14bca6c40b50d1ae63ce5647c2ed208bd",
+   "bytes": 957778,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2015.zip": {
+   "sha256": "35442297cf883e17194d026ec459b406ed14162048f88d8373333ac691404154",
+   "bytes": 1322946,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2016.zip": {
+   "sha256": "b216fc82aa83206d8c7ded8f7841f1ca70572f0d2b10f0655971854ceab179d7",
+   "bytes": 1468371,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2017.zip": {
+   "sha256": "5bdcc18b2c1ef7c5d593633a50d7737e35c22b610fe170dc16384c2d20a1a16b",
+   "bytes": 1597274,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "ipe_cia_aberta_2018.zip": {
+   "sha256": "8bc30f64ec4e2b2ec6805de1fa97afd10d8790d2334a6350b71221661ccdf9ea",
+   "bytes": 1738051,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2019.zip": {
+   "sha256": "1ece808881dc17f09dfaaa5cd81ee5ff9f96cb705f23787f269ebce24450ee55",
+   "bytes": 1847419,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2020.zip": {
+   "sha256": "757704676e462302d7c5234bd48f8ea5fa7a4b2dda7f15b1f882f3025429b910",
+   "bytes": 1873161,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2021.zip": {
+   "sha256": "b5ad4dcc2c0376027a23ed372469feaea11bf0dfd7ac75e2bbe99fd6b8f78ee7",
+   "bytes": 2258012,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2022.zip": {
+   "sha256": "44e4a5bf88efa6696b9150f4b7fde3693cbf7ec79d511b65a62c0135ac674c5d",
+   "bytes": 2132181,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2023.zip": {
+   "sha256": "ef1093983df55399b8ec02255eaa822d941ea797f881d00b8f61f23fb63fb1b0",
+   "bytes": 2152474,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2024.zip": {
+   "sha256": "65878657e487ba86b717e93f112a11cf08faf0356ae245ef6e0e72b0fbac80e2",
+   "bytes": 2179005,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2025.zip": {
+   "sha256": "15bb01da4cf87c6343396ed22b6e18ca2bd8a085e79c7baa503d1ebf2f1c9ff6",
+   "bytes": 2268059,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "ipe_cia_aberta_2026.zip": {
+   "sha256": "583204947b01b776b503f835c4c0abedf5f39653d034298c4fe71bd8224752a0",
+   "bytes": 1959685,
+   "url": null,
+   "baixado_em": "2026-11-29T17:22:00+00:00"
+  },
+  "itr_cia_aberta_2011.zip": {
+   "sha256": "11f0d8cc47bad618a6e705a4615f8444d652967cc210dd29af8d18cad11b2a9a",
+   "bytes": 24581120,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "itr_cia_aberta_2012.zip": {
+   "sha256": "f1d642a1a644e2528ae96c7963e6319a87537d083d003f965cee637ff9d39842",
+   "bytes": 24650791,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "itr_cia_aberta_2013.zip": {
+   "sha256": "a336c9d5d5f2e4650bf2c16a80600daf3a423d7bbcd594f1d8dd94bf12f148ea",
+   "bytes": 24514311,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "itr_cia_aberta_2014.zip": {
+   "sha256": "c10271ea978a7da9c0fb2ef57d6b485dc9eb8032c0634479d8f4afa90ba0ead9",
+   "bytes": 24468760,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "itr_cia_aberta_2015.zip": {
+   "sha256": "2755f06e74668144620b4265e59db8149284252a1b3a5bb6404c0db22b21c64b",
+   "bytes": 24295580,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "itr_cia_aberta_2016.zip": {
+   "sha256": "3c2954a0d7e2c4c1c6dec157134e959fd0dea0ba53001d4bab01d04727d67c21",
+   "bytes": 23803768,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:57+00:00"
+  },
+  "itr_cia_aberta_2017.zip": {
+   "sha256": "f2e626260461ec4e04614d32212ca8dc5a1be7c5b56c261343eb8866c9ed5f26",
+   "bytes": 24127956,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2018.zip": {
+   "sha256": "a551278c83e5c0584edd2a29b6035e34e833176176827e3f04a28f8373df536b",
+   "bytes": 23460448,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2019.zip": {
+   "sha256": "dbfe1e32296563a9efdcb993ed5811876e3d50b778bc547fe004af15b9a75021",
+   "bytes": 24435666,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2020.zip": {
+   "sha256": "4ca11b431eb21aa98f813a3c18086ca600f234f5eb0dcec0c51a8641fccbca0a",
+   "bytes": 27151708,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2021.zip": {
+   "sha256": "c8723d5ccd4a6e99e9bc1566f2a558139cee1c2d96e4b940c4bcbedcb46a173a",
+   "bytes": 31230595,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2022.zip": {
+   "sha256": "471b845e88580e133688b0dfead5020f01cd40e23a67ae1f8ab699e78624c53a",
+   "bytes": 32329024,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2023.zip": {
+   "sha256": "9e7c31f3208528bbac3d3c75e2e2468abd645faa22fa3de325736132b27aa668",
+   "bytes": 32356016,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:58+00:00"
+  },
+  "itr_cia_aberta_2024.zip": {
+   "sha256": "309ae5939090d9f1a7211ba8ce03753404697ddeaee22e628c25efddefdd02d5",
+   "bytes": 32726012,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "itr_cia_aberta_2025.zip": {
+   "sha256": "478914e836f8d22f36612ce998d6450113b002caad91b1c3a0fe8280f7dccb2c",
+   "bytes": 31744354,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "itr_cia_aberta_2026.zip": {
+   "sha256": "f234fe5251495c2f7fcc2cdb92917b84722470006c2cc1ca4e9ce4d9808c07a5",
+   "bytes": 29583774,
+   "url": null,
+   "baixado_em": "2026-11-29T17:21:59+00:00"
+  },
+  "sgs_cdi_0.json": {
+   "sha256": "96760cefa8b57e8d4699996977611c1fbe051ed03f14d0abe737057e52ee78b4",
+   "bytes": 82370,
+   "url": null,
+   "baixado_em": "2026-11-29T17:28:06+00:00"
+  },
+  "sgs_cdi_1.json": {
+   "sha256": "a813dee328fb52b29be7658c88c3f97663949ac0cabdf564168100cfb4e40130",
+   "bytes": 82411,
+   "url": null,
+   "baixado_em": "2026-11-29T17:28:10+00:00"
+  },
+  "sgs_cdi_2.json": {
+   "sha256": "6cdabfc554f2cc23f5a3eef5b3fd3a77f1619a2feccc2cad25d693375caf347e",
+   "bytes": 9226,
+   "url": null,
+   "baixado_em": "2026-11-29T17:28:11+00:00"
+  },
+  "sgs_dolar_0.json": {
+   "sha256": "9d1f380600ba0569d5d0dd9a4d0e1ee3e7c6cbd2253616d96d842749f34baef2",
+   "bytes": 78352,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:39+00:00"
+  },
+  "sgs_dolar_1.json": {
+   "sha256": "c28b3fd01f06d0f681b89b16cfed628692242d4b09da0af919a5044769df63e8",
+   "bytes": 78391,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:51+00:00"
+  },
+  "sgs_dolar_2.json": {
+   "sha256": "bdf0cbc7ccd9ec439146e9c707c3378a73cc61319a90b9dc87a1335045144cbb",
+   "bytes": 8815,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:52+00:00"
+  },
+  "sgs_ibcbr_0.json": {
+   "sha256": "d494d5831e716b5fc8c9187b5c086a211ef8b5281686fd23434fcde930ff7793",
+   "bytes": 3971,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:57+00:00"
+  },
+  "sgs_ibcbr_1.json": {
+   "sha256": "1dc08f15f65a01dc1a5bed045add45d94ab0bc9f44ef8ffd09ab469f3a17fae0",
+   "bytes": 3967,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:58+00:00"
+  },
+  "sgs_ibcbr_2.json": {
+   "sha256": "7b46b6e0119c8886fc8674a76d1afa04c89d5c708a0ffa39b9e288c2ec444299",
+   "bytes": 883,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:59+00:00"
+  },
+  "sgs_inad_0.json": {
+   "sha256": "6b90141e260576e48774e73d5b3f635598995e10c3a19df8002fa09f0a624561",
+   "bytes": 3035,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:00+00:00"
+  },
+  "sgs_inad_1.json": {
+   "sha256": "299aa35ae1fbcd51fcf71939f5e5526808f5f6083db1ce490f329473b5375f98",
+   "bytes": 3553,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:01+00:00"
+  },
+  "sgs_inad_2.json": {
+   "sha256": "347fcf2a8ab4e908733341086d3870a3d5d7554c32f2d50195fc0fb60583aee8",
+   "bytes": 371,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:02+00:00"
+  },
+  "sgs_ipca_0.json": {
+   "sha256": "7dce7b76ced0dbabac5f159e1767a7276744bfce47ddeb991af6e52d099fa651",
+   "bytes": 3553,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:54+00:00"
+  },
+  "sgs_ipca_1.json": {
+   "sha256": "3f27e28a97bc376ffee211288f59528bbaae4892d2e23852c8d75130d05905c7",
+   "bytes": 3564,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:55+00:00"
+  },
+  "sgs_ipca_2.json": {
+   "sha256": "a72510989195867d1cd67db42c9b777cc892d8eadb3caa194ce44ffbe6119df7",
+   "bytes": 817,
+   "url": null,
+   "baixado_em": "2026-11-29T17:29:56+00:00"
+  },
+  "sgs_selic_0.json": {
+   "sha256": "4a1eddc8c3ada8ae57f91c11e7321be496647dcb83b911773927a868e9101f70",
+   "bytes": 110089,
+   "url": null,
+   "baixado_em": "2026-11-29T17:28:18+00:00"
+  },
+  "sgs_selic_1.json": {
+   "sha256": "e86d10166e2d77645813cb0df9d7254c9d90267f4a9bdebc2ca355077839013a",
+   "bytes": 109543,
+   "url": null,
+   "baixado_em": "2026-11-29T17:28:24+00:00"
+  },
+  "sgs_selic_2.json": {
+   "sha256": "43ce5291e5b47052d099f4cde3049e434c31bc5cf54a7ea4f3a031fae672fac8",
+   "bytes": 12655,
+   "url": null,
+   "baixado_em": "2026-11-29T17:28:25+00:00"
+  },
+  "tesouro.csv": {
+   "sha256": "fe4c0d230f146144bffb1f27632154ea55930be541e89cf469e3191fd7ca3be6",
+   "bytes": 14732506,
+   "url": null,
+   "baixado_em": "2026-11-29T18:23:11+00:00"
+  },
+  "yahoo_ABEV3.SA.json": {
+   "sha256": "e7d56c76fe8fa94b0db640bd39119dc419967fa3c977ea831e396b5fa0996f7d",
+   "bytes": 464407,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:22+00:00"
+  },
+  "yahoo_AXIA3.SA.json": {
+   "sha256": "fbe13f2502d2be7a206be66d55f8db262ef5a9e45b09574f4f28c651a59a8ee5",
+   "bytes": 461911,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:20+00:00"
+  },
+  "yahoo_B3SA3.SA.json": {
+   "sha256": "0ef04df69d24d594122f1c2d982beba7bcca1b306cbe8cbc23ad2a343ad63107",
+   "bytes": 464425,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:19+00:00"
+  },
+  "yahoo_BBAS3.SA.json": {
+   "sha256": "77a0770d13185602877697dd54671dc1e75372215b224e42f80a6eacef36fc1a",
+   "bytes": 457635,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:19+00:00"
+  },
+  "yahoo_BBDC4.SA.json": {
+   "sha256": "9f673af01a55cb72fc16c0735f73ff77c496448ac86b8c3bad2d1f3dfbc6b7a3",
+   "bytes": 472043,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:19+00:00"
+  },
+  "yahoo_BPAC11.SA.json": {
+   "sha256": "40d1dc5b7e8d2fb62f9559384613f83e9196dec1a565b31bb667fc3aca99ef3e",
+   "bytes": 258591,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:20+00:00"
+  },
+  "yahoo_BZ=F.json": {
+   "sha256": "a46ad5a9081db678892cc1d24cda1f169270bd4671468e14b870f7e4030c74c2",
+   "bytes": 469281,
+   "url": null,
+   "baixado_em": "2026-11-29T17:30:46+00:00"
+  },
+  "yahoo_EMBJ3.SA.json": {
+   "sha256": "bb301ec49c7ed683201d88a0676a6df3c7e91b8cad990e4bbe4e62bcd79196ae",
+   "bytes": 454400,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:20+00:00"
+  },
+  "yahoo_EQTL3.SA.json": {
+   "sha256": "19fc55560d3dc0a8c9e76e300b8fb7895d76325acf8b56f3547253e55aca6ea9",
+   "bytes": 465006,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:21+00:00"
+  },
+  "yahoo_ITSA4.SA.json": {
+   "sha256": "84a9c48791fb39c1286932a4d8eb05da1de38475676401cdb421197f07877fd1",
+   "bytes": 464353,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:22+00:00"
+  },
+  "yahoo_ITUB4.SA.json": {
+   "sha256": "313e2957ead16edb9f98c658ec867e5d5c10b9079a887ef0438d96653da99d98",
+   "bytes": 473686,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:18+00:00"
+  },
+  "yahoo_MGLU3.SA.json": {
+   "sha256": "3caef4c040bc0ef00388b80e55d5fa11cae9e74664d9fe32b18bf46ace1f135a",
+   "bytes": 431236,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:23+00:00"
+  },
+  "yahoo_PETR4.SA.json": {
+   "sha256": "978554e2436175a8e1e21a701b97ce87be7d31dbc1c37dd91d8372acb4842131",
+   "bytes": 459444,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:18+00:00"
+  },
+  "yahoo_PRIO3.SA.json": {
+   "sha256": "d8b56a95001072c3a527172e32917252963d4193725b76d7b4891b4c913efb0f",
+   "bytes": 437799,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:21+00:00"
+  },
+  "yahoo_RENT3.SA.json": {
+   "sha256": "75dbfd823a70e7a1f3f65cfe391c531507cba3e25310f2f17f337d430b7e34f4",
+   "bytes": 462037,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:21+00:00"
+  },
+  "yahoo_SBSP3.SA.json": {
+   "sha256": "00c0804bef757447942909a8f0951e8b450a0314e8be3746a73d8770e72c06c0",
+   "bytes": 466838,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:20+00:00"
+  },
+  "yahoo_SUZB3.SA.json": {
+   "sha256": "4694ca4a9bec609e61a7f8bf0ac63140a66c57443ed3817ddbdb47036a847dd4",
+   "bytes": 450675,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:23+00:00"
+  },
+  "yahoo_TIO=F.json": {
+   "sha256": "a97c0751cdb9b0b5e8974a6249e9e63b1301665c8a7d4c8bf82d80876b6e4101",
+   "bytes": 442932,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:08+00:00"
+  },
+  "yahoo_UGPA3.SA.json": {
+   "sha256": "9086f322715de9ac1ad42401ebb9e978a34503a9a17dbdcc484ba3219f0d3afb",
+   "bytes": 463560,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:22+00:00"
+  },
+  "yahoo_VALE3.SA.json": {
+   "sha256": "2be956dfff91760d80678b568d8a7d1bf2f2c8f75c7b742cdd9092be19840c62",
+   "bytes": 449906,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:18+00:00"
+  },
+  "yahoo_VBBR3.SA.json": {
+   "sha256": "d270940e43b64695ea5eec213a92250497aaac9d5fb16bc74c44ce6035756be0",
+   "bytes": 243763,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:22+00:00"
+  },
+  "yahoo_WEGE3.SA.json": {
+   "sha256": "fa69b971877d3268874836ff2d9649da3abb198f438e22ac3a5c82dc83f20875",
+   "bytes": 454967,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:21+00:00"
+  },
+  "yahoo__BVSP.json": {
+   "sha256": "bfcf333a8e25e2e99cb99d9bb006a6faa19b843c4d0ff48df38f1d6b37632ed0",
+   "bytes": 257866,
+   "url": null,
+   "baixado_em": "2026-11-29T17:33:08+00:00"
+  },
+  "yahoo__GSPC.json": {
+   "sha256": "aa6c369f97dbde24c9f208a446d2c4eec23c126ad878404c7f73b120634b262a",
+   "bytes": 479341,
+   "url": null,
+   "baixado_em": "2026-11-29T17:31:57+00:00"
+  },
+  "yahoo__TNX.json": {
+   "sha256": "0189867a5b7a63dfe872b80352e382968f459baca8b37a6066987f1fe128d647",
+   "bytes": 474138,
+   "url": null,
+   "baixado_em": "2026-11-29T17:32:32+00:00"
+  },
+  "yahoo__VIX.json": {
+   "sha256": "f201fb7e7cbdd0e47ff244c3e57f890d8596293926fb22818f96d5bc19559f86",
+   "bytes": 475510,
+   "url": null,
+   "baixado_em": "2026-11-29T17:31:22+00:00"
+  }
+ }
+}
