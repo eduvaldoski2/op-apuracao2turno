@@ -25,14 +25,27 @@ jobs:
           # chave fixa: depois da primeira execução da rodada 2 os arquivos não mudam mais
           key: dados-r2-congelado-v1
           restore-keys: dados-publicos-
+      - name: Trazer o histórico anterior (registro de experimentos)
+        run: |
+          mkdir -p /tmp/rep
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" modelo-log >/dev/null; then
+            git clone -q --depth 1 --branch modelo-log "$url" /tmp/log
+            if [ -d /tmp/log/registro ]; then cp -r /tmp/log/registro /tmp/rep/; fi
+          else
+            git init -q -b modelo-log /tmp/log
+          fi
       - name: Rodar a tarefa indicada em scripts/modelo/tarefa.sh
         continue-on-error: true
         run: |
           mkdir -p /tmp/rep
           bash scripts/modelo/tarefa.sh /tmp/rep 2>&1 | tee /tmp/rep/log.txt
-      - name: Guardar o relatório no branch modelo-log
+      - name: Acrescentar o relatório ao branch modelo-log (nada é apagado)
+        if: always()
         run: |
-          cd /tmp/rep && git init -q -b modelo-log
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          cp -r /tmp/rep/. /tmp/log/
+          cd /tmp/log
           git config user.name coletor && git config user.email coletor@users.noreply.github.com
-          git add -A && git commit -q -m "relatório $(date -u +%FT%TZ)"
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:modelo-log
+          git add -A && git commit -q -m "relatório $(date -u +%FT%TZ) ${GITHUB_SHA::8}"
+          git push -q "$url" HEAD:modelo-log

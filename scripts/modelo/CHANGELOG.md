@@ -1,5 +1,42 @@
 # Mudanças no modelo de ações
 
+## Resistência dos resultados e tempo de prova (30/11/2026, ramo de desenvolvimento)
+Nenhuma estratégia nova, nenhum portão afrouxado, nenhuma operação real. As regras foram gravadas em `protocolo_robustez.json` antes de qualquer resultado.
+- `robustez.py`: atraso de um pregão, preço pior nos dois lados, saltos de preço, ordens que não executam, limite pela liquidez, e quantos meses de teste seriam precisos para distinguir uma vantagem da sorte. Só eliminam ou informam.
+- `carteira_ranking.py`: aceita os estresses; sem eles a conta é a mesma de antes (conferido).
+- `tarefa.sh`: dados reais passam por fotografia conferida, duas execuções comparadas e registro que não é apagado.
+- `politica_fontes.json`: fontes obrigatórias e reservas aceitas.
+
+## Laboratório de pesquisa (29/11/2026, ramo de desenvolvimento)
+Nenhuma estratégia aprovada, nenhum portão afrouxado, nenhuma operação real.
+- `laboratorio.py`: hipótese registrada antes de rodar (campos fixos, repetição recusada, registro encadeado), só estudos já existentes, com cotas.
+- `isolamento.py`: o estudo roda sem rede, sem outros processos, sem as variáveis de ambiente e sem ler ou gravar fora das pastas dadas; tentativa vira incidente e a execução é interrompida. É proteção contra erro, **não** contra código hostil: separação de verdade exige ambiente sem credenciais.
+- Teste semanal do painel: passa a guardar todas as 504 combinações tentadas, a marca dos dados e a conferência dos sete portões das candidatas (a regra de candidatura não mudou; os portões são uma exigência a mais para entrar na simulação automática).
+- Degraus no painel: candidata → carteira C → carteira B, sempre por ato do dono, com motivo, validade de 90 dias e cotas (de teste, a confirmar).
+
+
+## Pesquisa reproduzível (29/11/2026, ramo de desenvolvimento)
+Nenhuma mudança de regra, protocolo, portão ou resultado.
+- `snapshot.py`: fotografia dos arquivos brutos com manifesto (SHA-256, tamanho, origem, horário, falhas, reservas, versões fixadas, commit). Um byte diferente, arquivo a mais ou a menos bloqueia o experimento.
+- `registro.py`: todas as tentativas (reprovadas, inconclusivas, interrompidas, adiadas e repetidas) em registro encadeado, com log e saída por execução; reprodução compara o resumo da saída; `--abre-teste` é recusado.
+- `fontes.py` passou a anotar a origem de cada download, as falhas e o uso de fonte reserva. Fonte obrigatória ausente ou reserva não prevista: o experimento é **adiado**.
+- `rodar2.py` grava `estado.json` (testes e amostra) para o registro. Aprovação em pesquisa não autoriza operação.
+- Substitui a marca `CONGELADO_r2` como garantia de dados congelados: a marca só evitava baixar de novo, sem conferir conteúdo.
+
+### Como usar
+```
+python3 rodar2.py --dados DADOS --saida /tmp/primeira          # baixa as fontes
+python3 snapshot.py criar --dados DADOS --destino FOTOS        # congela
+python3 registro.py executar --foto FOTOS/<id> --registro REG --hipotese "..." --semente 1 \
+    -- python3 $PWD/rodar2.py --dados {dados} --saida {saida} --offline
+python3 registro.py reproduzir --registro REG --execucao <id>
+python3 registro.py conferir --registro REG
+```
+
+### Limites
+- Conferido só com dados artificiais: o ambiente de desenvolvimento não alcança a B3, e a fotografia de dados reais ainda não foi feita.
+- Os arquivos ficam no computador onde a foto foi criada; não há cópia externa. O registro encadeado revela alteração, mas não a impede.
+
 ## 1.0-referencia (29/11/2026)
 Protocolo registrado antes de qualquer execução com dados reais: universo, saídas, experimentos, período de teste final e critérios de aprovação em `protocolo.json`.
 

@@ -29,7 +29,16 @@ class Fontes:
         self.offline = offline
         self.hoje = hoje or dt.date.today()
         self.falhas = []
+        self.origens, self.reservas = {}, []          # para o manifesto da fotografia dos dados
         (self.pasta / "bruto").mkdir(parents=True, exist_ok=True)
+
+    def relato(self):
+        """Grava de onde veio cada arquivo baixado, as falhas e as reservas usadas (lido por snapshot.py)."""
+        a = self.pasta / "bruto" / "origens.json"
+        antes = json.loads(a.read_text()) if a.exists() else {}
+        a.write_text(json.dumps({"origens": {**antes.get("origens", {}), **self.origens},
+                                 "falhas": sorted(set(antes.get("falhas", []) + self.falhas)),
+                                 "reservas": sorted(set(antes.get("reservas", []) + self.reservas))}, ensure_ascii=False, indent=1))
 
     @property
     def bruto(self):
@@ -58,11 +67,14 @@ class Fontes:
                 if zipado and tmp.read_bytes()[:2] != b"PK":
                     raise ValueError("não é um zip")
                 tmp.replace(destino)
+                self.origens[nome] = {"url": r.url if params else url, "baixado_em": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+                self.relato()
                 return destino
             except Exception as e:  # rede instável: tenta de novo
                 erro = str(e)[:200]
                 time.sleep(5 * (i + 1))
         self.falhas.append(f"{url}: {erro}")
+        self.relato()
         log(f"falha: {nome}: {erro}")
         return destino if destino.exists() else None
 
@@ -103,6 +115,7 @@ class Fontes:
                 except ValueError:
                     arq.unlink()
                     self.falhas.append(f"sgs {nome}: resposta inválida")
+                    self.relato()
             ini, n = fim + dt.timedelta(days=1), n + 1
         if not partes:
             aviso(f"série do Banco Central indisponível: {nome}")
@@ -146,6 +159,9 @@ class Fontes:
             s = pd.Series(pd.to_numeric(d.iloc[:, 1], errors="coerce").values, index=pd.to_datetime(d.iloc[:, 0]))
             return s.dropna().sort_index()
         s = self.yahoo(RESERVA[nome], 2009)
+        if len(s):
+            self.reservas.append(f"fred:{nome}->yahoo")
+            self.relato()
         aviso(f"FRED indisponível para {nome}; " + ("usado o Yahoo como reserva" if len(s) else "sem reserva"))
         if nome == "minerio" and len(s):
             s = s.resample("MS").mean()
@@ -166,4 +182,5 @@ class Fontes:
             return s[~s.index.duplicated()].sort_index()
         except Exception as e:
             self.falhas.append(f"yahoo {simbolo}: {str(e)[:100]}")
+            self.relato()
             return pd.Series(dtype=float)

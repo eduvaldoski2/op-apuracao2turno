@@ -1,0 +1,28 @@
+{
+  "versao": "robustez-1",
+  "registrado_em": "2026-11-30",
+  "natureza": "só elimina ou informa. Nada aqui aprova estratégia nem relaxa os portões do protocolo2.json. O período de 2023 em diante já foi visto: não confirma nada.",
+  "quem": "as versões selecionadas no desenvolvimento pelo código da rodada 2, sem escolha manual",
+  "periodos": ["desenvolvimento", "barreira"],
+  "estresses": {
+    "atraso": {"descricao": "a ordem sai um pregão depois do previsto", "pregoes": 1},
+    "spread": {"descricao": "custo extra por lado em toda compra e venda", "custo_extra": 0.003},
+    "salto": {"descricao": "em parte das ordens o preço vem contra: compra mais cara e venda mais barata", "fracao": 0.10, "tamanho": 0.02},
+    "sem_execucao": {"descricao": "cada ordem de compra tem chance de não ser executada; a vaga fica vazia até a troca seguinte", "chance": 0.20},
+    "liquidez": {"descricao": "capital de 1 milhão e cada compra limitada a 1% do volume diário mediano da ação", "capital": 1000000, "teto_do_volume": 0.01}
+  },
+  "sorteios_dos_estresses": 100,
+  "semente": 7,
+  "criterio": "em cada estresse, o excesso anual sobre o CDI (mediana, quando há sorteio) continua acima de zero",
+  "potencia": {
+    "descricao": "quantos meses de teste sem dinheiro seriam precisos para distinguir uma vantagem de zero",
+    "poder": 0.80,
+    "alfa_total": 0.05,
+    "concorrentes": 9,
+    "vantagens_ao_ano": [0.02, 0.05, 0.10],
+    "meses_do_protocolo_atual": 6,
+    "volatilidade": "desvio do excesso mensal de cada versão no desenvolvimento"
+  },
+  "reproducao": {"tolerancia": 1e-6, "descricao": "duas execuções sobre a mesma fotografia devem dar os mesmos números dentro desta diferença"},
+  "ja_existiam": ["intervalo de 90% por blocos de meses", "correção para várias candidatas (p dividido pelo número delas)", "Sharpe deflacionado", "PBO", "custo dobrado", "sem a melhor ação", "sem o melhor ano"]
+}

@@ -1,0 +1,4 @@
+{
+  "obrigatorias": ["cotahist_", "sgs_cdi_"],
+  "reservas_permitidas": ["fred:brent->yahoo", "fred:vix->yahoo", "fred:sp500->yahoo", "fred:us10->yahoo", "fred:minerio->yahoo"]
+}
