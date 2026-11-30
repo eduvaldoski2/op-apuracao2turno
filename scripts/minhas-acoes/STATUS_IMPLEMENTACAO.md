@@ -7,7 +7,7 @@ Atualizado em 30/11/2026. Ramo `investimentos-agentes-dev`. No ar (cada publica�
 |---|---|---|---|
 | F0 base | feita: comparação com o código, matriz, decisões, runbook | este conjunto | conferir o servidor (versão do SQLite e extensões do PHP) |
 | F1 integridade | feita em ambiente de teste | `96f04106` | homologar com cópia no servidor; autorização para migrar o banco real |
-| F2 pesquisa reproduzível | feita com dados artificiais | `be6cf2ec` | primeira fotografia com dados reais; cópia externa das fotos |
+| F2 pesquisa reproduzível | feita; fotografia e duas execuções com dados reais em 30/11 | `be6cf2ec` | cópia externa das fotos |
 | F3 várias carteiras | feita, com lacunas (abaixo) | `d33bc107`, `59130fbb` | conciliação do histórico pelo dono |
 | F4 sinal e ordens em simulação | feita | `ae64ebe3` | quatro limites do dono; uma estratégia admitida |
 | F5 laboratório adaptativo | feita, com limites (abaixo) | `8aa0e23d` | candidata de verdade; quotas definidas pelo dono |
@@ -30,11 +30,14 @@ Estado das estratégias: **nenhuma aprovada**. Sem aprovação, o painel não re
 
 Os testes de 29/11 com dados artificiais (dias completos da tarefa automática) não foram repetidos.
 
+## Pesquisa com dados reais (30/11)
+Executada no GitHub (`46366337340`, dados até 27/11): duas execuções idênticas sobre a mesma fotografia, dados iguais aos de 29/11, registro conferido. **Nenhuma estratégia aprovada.** Detalhes em `scripts/modelo/CHANGELOG.md` e `scripts/modelo/relatorios/2026-11-30-*`. Em aberto: causa das diferenças pequenas na candidata da rodada 1 (não confirmada) e cópia externa da fotografia (o cache do GitHub some em cerca de 7 dias sem uso).
+
 ## Não executado
-- Nada no servidor da hospedagem (cópia de segurança, migração, cron, tela).
+- Nada no servidor da hospedagem para o que está só no ramo (cópia de segurança, migração, telas).
 - Aviso em celular real, aplicativo instalado e login real. Leitura de print: sem teste novo (código não mudou na leitura; só conferida a sintaxe).
-- Pesquisa nova com dados reais; teste final antigo **não** foi reaberto.
-- O estudo isolado não foi rodado no GitHub Actions, só no ambiente de desenvolvimento.
+- O período final antigo **não** foi reaberto.
+- O estudo isolado do laboratório não foi rodado no GitHub Actions, só no ambiente de desenvolvimento.
 - Medição de tempo de processamento no servidor (o teste semanal ficou mais pesado: conferência dos portões).
 
 ## Lacunas conhecidas

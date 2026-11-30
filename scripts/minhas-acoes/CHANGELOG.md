@@ -7,6 +7,7 @@
 - Publicado (autorização do dono): referência de venda pelo histórico (`3bbfdd3d` na `main`): até onde a ação chegou em metade das janelas de 20 pregões nos últimos 5 anos, com queda no caminho, comparação com segurar e botão para usar como alvo. Desfazer: `git revert 3bbfdd3d`.
 - Só no ramo: quadro das carteiras no Início e motivo de não haver indicação; faixa de erro sobre a renda fixa em Sinais, Desempenho e Rendimento; comparação B x C; dados usados em cada teste e aviso de piora (na simulação, estratégia que piora não compra mais); capital fictício de B escolhido antes de começar; segundo fator opcional; confirmação do ponto de partida contra o extrato; avisos separados por situação da ordem simulada.
 - Só no ramo: testes automáticos, análise estática e busca de segredos.
+- Pesquisa com dados reais, com estresses e tempo de prova: nenhuma estratégia aprovada (ver `scripts/modelo/CHANGELOG.md`).
 
 ## 29/11/2026
 - F1: cópia de segurança, migrações, validade de ordens, "provável execução", confirmação do dono, estorno, auditoria, fim da aprovação automática, aviso de falha, aviso sem dados sensíveis.

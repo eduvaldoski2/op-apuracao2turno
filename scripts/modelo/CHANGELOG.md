@@ -7,6 +7,16 @@ Nenhuma estratégia nova, nenhum portão afrouxado, nenhuma operação real. As 
 - `tarefa.sh`: dados reais passam por fotografia conferida, duas execuções comparadas e registro que não é apagado.
 - `politica_fontes.json`: fontes obrigatórias e reservas aceitas.
 
+### Resultado com dados reais (30/11, execução `46366337340` no GitHub; dados até 27/11)
+**Nenhuma estratégia aprovada.** Relatório em `relatorios/2026-11-30-rodada2-robustez.md`; conferência em `relatorios/2026-11-30-reproducao.txt`.
+- Duas execuções sobre a mesma fotografia deram resultado idêntico; os dados são os mesmos de 29/11; o registro encadeado confere.
+- 1.512 versões (1.710 tentativas acumuladas); PBO 0,69: em cerca de 7 de cada 10 divisões do histórico, a melhor versão de uma metade ficou abaixo da mediana na outra.
+- As 9 versões selecionadas em 2015–2022 reprovaram de 2023 em diante. Os números delas são os mesmos de 29/11.
+- A candidata da rodada 1 também reprovou, nos mesmos critérios, com números um pouco diferentes de 29/11 (excesso de -1,19 para -1,53 ponto). **Causa não confirmada**: dados e versões de bibliotecas são os mesmos e não achei mudança de cálculo no código; a execução de hoje foi sem rede, sobre a fotografia.
+- Estresses: de 2023 em diante, 4 das 9 ficaram acima do CDI sem estresse; com atraso de um pregão ou preço pior, uma delas passa a ficar abaixo do CDI. Isso não muda a reprovação.
+- Tempo de prova: para distinguir uma vantagem de 5 pontos ao ano seriam de 338 a 2.082 meses; em 6 meses de teste sem dinheiro só apareceria uma vantagem de 43 a 141 pontos ao ano. O teste sem dinheiro serve para achar defeito de funcionamento, não para provar vantagem em meses.
+- O período de 2023 em diante já tinha sido visto: esta execução confirma a conta, não é prova nova.
+
 ## Laboratório de pesquisa (29/11/2026, ramo de desenvolvimento)
 Nenhuma estratégia aprovada, nenhum portão afrouxado, nenhuma operação real.
 - `laboratorio.py`: hipótese registrada antes de rodar (campos fixos, repetição recusada, registro encadeado), só estudos já existentes, com cotas.

@@ -58,3 +58,13 @@ Situação: **ok** (demonstrado em teste com dados inventados), **parcial**, **n
 | Portões: o painel usava teste mais frouxo que os sete | mantida a candidatura; os sete passaram a ser exigidos para entrar na carteira C |
 | "63 pregões / 40 operações" não é aprovação estatística | usado só como piso para pedir promoção; tempo necessário calculado em `scripts/modelo/robustez.py` |
 | Rodada 2 e estudo de conjuntura posteriores ao diagnóstico | nenhum resultado aprovou estratégia; registrados no `CHANGELOG` do modelo |
+
+## Pesquisa com dados reais (30/11)
+| Requisito | Evidência | Situação |
+|---|---|---|
+| Fotografia conferida e duas execuções iguais | `modelo/relatorios/2026-11-30-reproducao.txt` | ok |
+| Intervalo por blocos, correção para várias candidatas, Sharpe deflacionado, PBO | `modelo/relatorios/2026-11-30-rodada2-robustez.md` | ok (já existiam em 29/11) |
+| Estresses de execução e tempo necessário de prova | mesmo relatório, seção "Robustez" | ok |
+| Alguma estratégia aprovada | mesmo relatório | **não** |
+| Mesmos números de 29/11 | comparação | parcial: iguais nas 9 versões selecionadas; candidata da rodada 1 difere pouco, causa não confirmada |
+
