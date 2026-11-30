@@ -1,13 +1,14 @@
 <?php // Página de uma empresa. Incluída por index.php (acesso direto negado).
 $t = $emp; $e = pi_empresa($t);
-$c5 = pi_serie([$t], '5d', '5m', 120, "e5d-$t")['quotes'][$t] ?? [];
-$c1 = pi_serie([$t], '1y', '1d', 900, "e1a-$t")['quotes'][$t] ?? [];
+$c5 = pi_serie([$t], '5d', '5m', 15, "e5d-$t")['quotes'][$t] ?? [];
+$c1 = pi_serie([$t], '1y', '1d', 60, "e1a-$t")['quotes'][$t] ?? [];
 $cl = pi_serie([$t], '5y', '1wk', 21600, "e5a-$t")['quotes'][$t] ?? [];
 $preco = $cot[$t]['preco'] ?? $c5['price'] ?? $c1['price'] ?? null;
 if (!$preco && !$e && !isset($uni[$t])): ?>
 <h1 class="titulo-tela"><?= e($t) ?></h1><section class="cartao"><p class="vazio folga">Não encontrei cotação nem demonstrações para este código. Confira se está certo.</p></section>
 <?php return; endif;
 $series = pi_periodos($c5, $c1, $cl, $preco);
+$semNovo = $cot[$t]['cached'] ?? $c5['cached'] ?? false;   // a fonte não respondeu: o preço é o último guardado
 $anterior = $series['hoje'][1] ?? null; $dia = $preco && $anterior ? ($preco / $anterior - 1) * 100 : ($cot[$t]['dia'] ?? null);
 $hora = (int)($cot[$t]['hora'] ?? $c5['time'] ?? $c1['time'] ?? 0);
 $div = pi_dividendos($t); $i = pi_indices($t, $e, $preco, $div);
@@ -98,7 +99,7 @@ if ($div) {
   $res .= '</table><p class="vazio">Só recebe quem tinha a ação antes da data de corte. Fonte: Yahoo Finance.</p>';
 }
 if ($res === '<h2 class="so-pc">Resultados e proventos</h2>') $res .= '<p class="vazio">Sem resultados carregados para esta empresa.</p>';
-$not = '<h2 class="so-pc">Notícias</h2>' . noticias(pi_noticias_empresa($t)) . '<p class="vazio">Manchetes do Google Notícias. A marca “atenção” ou “favorável” é uma triagem pelo título e pode errar.</p>';
+$not = '<h2 class="so-pc">Notícias</h2>' . noticias(pi_noticias_empresa($t, 300)) . '<p class="vazio">Manchetes do Google Notícias. A marca “atenção” ou “favorável” é uma triagem pelo título e pode errar.</p>';
 ?>
 <header class="empresa-topo">
   <?= selo_acao($t, 'grande') ?>
@@ -107,6 +108,7 @@ $not = '<h2 class="so-pc">Notícias</h2>' . noticias(pi_noticias_empresa($t)) . 
 <section class="heroi">
   <p class="valor"><?= $preco ? valor_grande((float)$preco) : '—' ?></p>
   <?php if ($dia !== null): ?><p class="variacao"><b class="<?= cor($dia) ?>"><?= $anterior && $preco ? var_brl($preco - $anterior) . ' (' . number_format(abs($dia), 2, ',', '.') . '%)' : var_pct($dia) ?></b><?= $hora ? ' em ' . date('d/m', $hora) . ' às ' . date('H:i', $hora) : '' ?></p><?php endif; ?>
+  <?php if ($preco): ?><p class="fraco atraso"><?= $semNovo ? 'Não consegui buscar um preço novo agora. Este é o último guardado.' : (!$aberto ? 'Pregão fechado: este é o último preço da fonte.' : ($hora && date('Ymd', $hora) === date('Ymd') ? 'Preço com cerca de 15 minutos de atraso. Antes de mandar uma ordem, confira na Clear.' : 'A fonte ainda não tem negócio de hoje. Antes de mandar uma ordem, confira na Clear.')) ?></p><?php endif; ?>
 </section>
 
 <?php $ult = !empty($c1['barras']) ? end($c1['barras']) : null; $ants = $c1['points'] ?? []; $fechAnt = null;

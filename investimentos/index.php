@@ -213,6 +213,8 @@ if ($graf && in_array($aba, ['inicio', 'carteira', 'oportunidades', 'registrar',
 $historicoRef = $aba === 'carteira' && $graf ? pi_serie($graf, '5y', '1d', 10800, 'ref')['quotes'] : [];
 $referencia = fn(string $t, ?float $compra = null) => pi_metas($historicoRef[$t]['barras'] ?? [], $compra);
 $cart = pi_carteira(); $tickers = pi_tickers(); $cot = $tickers ? pi_cotacoes($tickers) : [];
+// na página de uma empresa, a cotação dela é buscada na hora (a cópia guardada vale só alguns segundos)
+if ($emp && ($naHora = pi_cotacoes([$emp], 15, "agora-$emp")[$emp] ?? null) && $naHora['hora'] >= ($cot[$emp]['hora'] ?? 0)) $cot[$emp] = $naHora;
 $periodos = fn(string $t) => pi_periodos($curtas[$t] ?? [], $ano[$t] ?? [], $longo[$t] ?? [], $cot[$t]['preco'] ?? ($ano[$t]['price'] ?? null));
 $regras = []; foreach (pi_sql('SELECT * FROM regras ORDER BY ticker') as $r) $regras[$r['ticker']] = $r;
 $ordens = pi_ordens_abertas(); $uni = pi_universo(); $caixa = pi_caixa();

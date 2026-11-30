@@ -227,4 +227,12 @@ $posta(['acao' => 'confirma_ordem', 'id' => (string)$o['id'], 'qtd' => '6', 'pre
 $h = $ve('?aba=carteira&v=ordens'); ok(!str_contains($h, 'JJJJ3, R$'), 'executada por inteiro, sai da lista');
 ok(str_contains($ve('?aba=carteira'), 'JJJJ3'), 'a ação aparece na carteira');
 
+caso('Página da empresa: busca a cotação na hora e diz de quando é o preço');
+foreach (glob("$dados/cot-agora-*.json") as $a) unlink($a);
+$h = $ve('?aba=empresa&t=VALE3'); ok(is_file("$dados/cot-agora-VALE3.json"), 'cotação própria da empresa aberta');
+ok(preg_match('/class="fraco atraso">(Preço com cerca de 15 minutos de atraso|Pregão fechado|A fonte ainda não tem negócio de hoje)/', $h) === 1, 'aviso junto do preço');
+ok(count(glob("$dados/cot-agora-*.json")) === 1, 'só a empresa aberta');
+$arq = "$dados/cot-agora-VALE3.json"; $j = json_decode((string)file_get_contents($arq), true); $j['fetched'] = time() - 20; $j['quotes']['VALE3']['price'] = 1234.0; file_put_contents($arq, json_encode($j));
+$h = $ve('?aba=empresa&t=VALE3'); ok(!str_contains($h, '1.234'), 'depois de 15 segundos, a cópia guardada não é mais usada');
+
 fim();
