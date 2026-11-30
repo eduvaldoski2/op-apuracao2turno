@@ -602,3 +602,13 @@ tr:last-child td{border-bottom:0}
 }
 @media (min-width:1024px) and (prefers-color-scheme:dark){:root{--canvas:#0B0D10;--borda:#242932}}
 
+
+/* ordens a confirmar e lançamentos estornados */
+.bloco{display:block}
+li.confirma{display:block;padding:12px 0}
+li.confirma .ajuste{margin:8px 0}
+li.confirma .botoes{justify-content:flex-start}
+tr.estornado td,li.estornado>.ativo{opacity:.55}
+tr.estornado td:nth-child(4),tr.estornado td:nth-child(5),tr.estornado td:nth-child(6),li.estornado b{text-decoration:line-through}
+li.confirma .ativo small,li.ordem .nm small{white-space:normal}
+@media (max-width:359px){.seg a{font-size:12px;padding-left:2px;padding-right:2px}}

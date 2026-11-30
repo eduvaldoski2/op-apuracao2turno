@@ -4,7 +4,7 @@ $mod = pi_modelo(); $sin = $mod ? pi_json('sinais') : []; $boas = array_values(a
 $emTeste = $mod && !pi_desempenho((float)pi_get('sim_capital', '8000'))['liberado'];
 $alertas = pi_alertas($cot, pi_json('noticias') ?? []);
 if ($desligado) $alertas[] = ['tom' => 'aviso', 'ticker' => null, 'titulo' => 'Ligar os avisos automáticos', 'texto' => 'A tarefa automática da hospedagem ainda não está rodando', 'aba' => 'avisos', 'ic' => 'relogio'];
-$vazio = !$cart['posicoes'] && !$ordens && $caixa <= 0 && !pi_sql('SELECT 1 FROM ops LIMIT 1')->fetch();
+$vazio = !$cart['posicoes'] && !$ordens && $caixa <= 0 && !pi_sql('SELECT 1 FROM ops_validas LIMIT 1')->fetch();
 $historia = array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 750')->fetchAll());
 $quando = $horaCot && date('Y-m-d', $horaCot) === date('Y-m-d') ? 'hoje' : 'no último pregão';
 $perto = $ordens; $dist = fn($o) => falta_ordem($o, $cot[$o['ticker']]['preco'] ?? null) ?? 1e9; usort($perto, fn($a, $b) => $dist($a) <=> $dist($b));
@@ -30,6 +30,7 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
       <div><span>Desde a compra</span><b class="<?= $custo > 0 ? cor($ganho) : 'zero' ?>"><?= $custo > 0 ? var_pct($ganho / $custo * 100) : '—' ?></b></div>
       <div class="so-pc"><span>Reservado em ordens</span><b><?= pi_brl($reservado) ?></b></div>
     </div>
+    <?php $liquidar = pi_a_liquidar() / 100; if ($caixa > 0 || $reservado > 0 || $liquidar): ?><p class="nota dinheiro">Do dinheiro, <b><?= pi_brl(max(0, $caixa - $reservado - max(0, $liquidar))) ?></b> está livre<?= $reservado > 0 ? ', <b>' . pi_brl($reservado) . '</b> está reservado em ordens' : '' ?><?= $liquidar ? ($liquidar > 0 ? ' e <b>' . pi_brl($liquidar) . '</b> de vendas ainda vai cair na conta (2 pregões)' : ' e <b>' . pi_brl(-$liquidar) . '</b> de compras ainda vai ser debitado (2 pregões)') : '' ?>.</p><?php endif; ?>
     <div class="curva so-pc"><?= pi_grafico_carteira($curva, 'carteira-pc') ?></div>
   </section>
 
@@ -56,7 +57,7 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
 
   <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Oportunidades<?php if ($boas): ?><span class="conta"><?= count($boas) ?></span><?php endif; ?></h2><a href="./?aba=oportunidades"><?= $boas ? 'Ver detalhes' : 'Como funcionam' ?></a></div>
   <?php if (!$mod): ?><p class="vazio">Calculando as oportunidades pela primeira vez.</p>
-  <?php elseif (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="vazio">Nenhuma regra passou no teste com dados históricos, então não há recomendação de compra. Em Sinais há o que observar.</p>
+  <?php elseif (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="vazio">Nenhuma regra está aprovada, então não há recomendação de compra. Em Sinais há o que observar.</p>
   <?php elseif (!$boas): ?><p class="vazio">Nenhuma oportunidade com os fechamentos até <?= !empty($sin['data']) ? date('d/m', strtotime($sin['data'])) : '—' ?>. Esperar também é uma decisão.</p>
   <?php else: if ($emTeste): ?><p class="aviso"><b>Em teste: não use dinheiro real.</b> As indicações ainda estão sendo conferidas numa carteira simulada.</p><?php endif; ?>
   <ul class="lista"><?php foreach (array_slice($boas, 0, 3) as $x): ?>

@@ -2,7 +2,7 @@
 <ul class="lista">
 <?php foreach ($lista as $o): $preco = $cot[$o['ticker']]['preco'] ?? null; $compra = $o['tipo'] === 'C'; $f = falta_ordem($o, $preco); ?>
 <li class="ordem">
-  <a class="cab ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span class="nm"><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= $compra ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?>, <?= pi_brl($o['qtd'] * $o['preco']) ?></small></span><span class="fim"><b><?= $f === null ? '—' : ($f <= 0 ? 'No preço' : number_format($f, 1, ',', '.') . '%') ?></b><small><?= $f === null ? 'sem cotação' : ($f <= 0 ? 'aguarda confirmar' : ($compra ? 'falta cair' : 'falta subir')) ?></small></span></a>
+  <a class="cab ativo" href="<?= link_empresa($o['ticker']) ?>"><?= selo_acao($o['ticker']) ?><span class="nm"><b><?= e(pi_nome($o['ticker'])) ?></b><small><?= $compra ? 'Compra' : 'Venda' ?> de <?= (int)$o['qtd'] ?> <?= e($o['ticker']) ?>, <?= pi_brl($o['qtd'] * $o['preco']) ?></small><small><?= validade_texto($o) ?></small><?= selo_ordem($o) ?></span><span class="fim"><b><?= $f === null ? '—' : ($f <= 0 ? 'No preço' : number_format($f, 1, ',', '.') . '%') ?></b><small><?= $f === null ? 'sem cotação' : ($f <= 0 ? 'no preço agora' : ($compra ? 'falta cair' : 'falta subir')) ?></small></span></a>
   <?= regua_ordem($f) ?>
   <div class="regua-l"><span>Ordem <?= pi_brl((float)$o['preco']) ?></span><span>Agora <?= $preco ? pi_brl((float)$preco) : '—' ?></span><?php if ($voltaOrdem !== ''): ?><?= form('del_ordem', $voltaOrdem) . oculto('id', (int)$o['id']) . oculto('ticker', $o['ticker']) . oculto('v', 'ordens') ?><button>Cancelar</button></form><?php endif; ?></div>
 </li>

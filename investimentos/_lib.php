@@ -2,38 +2,31 @@
 // Biblioteca do painel pessoal de ações. Usada por index.php e cron/vigia.php. Nenhum dado pessoal neste arquivo.
 declare(strict_types=1);
 
-const PI_DADOS = __DIR__ . '/dados';
+defined('PI_DADOS') || define('PI_DADOS', __DIR__ . '/dados');   // os testes apontam para uma pasta temporária
+require_once __DIR__ . '/_migra.php';
+require_once __DIR__ . '/_livro.php';
 
 function pi_db(): PDO {
   static $db = null; if ($db) return $db;
   if (!is_dir(PI_DADOS)) @mkdir(PI_DADOS, 0700, true);
   if (!is_file(PI_DADOS . '/.htaccess')) @file_put_contents(PI_DADOS . '/.htaccess', "Require all denied\n");
-  $db = new PDO('sqlite:' . PI_DADOS . '/painel.sqlite', null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
-  $db->exec('PRAGMA busy_timeout=5000');
-  // registro permanente de tudo o que o modelo indicou, com o que aconteceu depois
-  $db->exec("CREATE TABLE IF NOT EXISTS recs (id INTEGER PRIMARY KEY, data TEXT, ticker TEXT, entrada TEXT, nome TEXT, aprovada INTEGER, preco REAL, alvo REAL, perda REAL, prazo INTEGER, prob REAL, esperado REAL, status TEXT DEFAULT 'aguardando', compra_em TEXT, venda_em TEXT, resultado REAL, UNIQUE(data, ticker))");
-  $db->exec('CREATE TABLE IF NOT EXISTS noticias (data TEXT, ticker TEXT, titulo TEXT, url TEXT, tom TEXT, UNIQUE(ticker, url))');
-  $db->exec('CREATE TABLE IF NOT EXISTS historico (data TEXT PRIMARY KEY, patrimonio REAL, resultado REAL)');
-  $db->exec('CREATE TABLE IF NOT EXISTS ops (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, data TEXT, qtd INTEGER, preco REAL, taxas REAL DEFAULT 0)');
-  $db->exec('CREATE TABLE IF NOT EXISTS ordens (id INTEGER PRIMARY KEY, tipo TEXT, ticker TEXT, qtd INTEGER, preco REAL)');
-  $db->exec('CREATE TABLE IF NOT EXISTS regras (ticker TEXT PRIMARY KEY, compra REAL, alvo REAL, alvo2 REAL, limite REAL, prazo TEXT)');
-  $db->exec('CREATE TABLE IF NOT EXISTS config (k TEXT PRIMARY KEY, v TEXT)');
-  $db->exec('CREATE TABLE IF NOT EXISTS subs (endpoint TEXT PRIMARY KEY, criado TEXT)');
-  $db->exec('CREATE TABLE IF NOT EXISTS avisos (id INTEGER PRIMARY KEY, chave TEXT UNIQUE, criado TEXT, texto TEXT)');
-  $db->exec('CREATE TABLE IF NOT EXISTS envios (id INTEGER PRIMARY KEY, criado TEXT, titulo TEXT, texto TEXT, push INTEGER, email INTEGER)');
-  // colunas acrescentadas depois: quando a ordem foi anotada; e, na operação, quando o preço a confirmou
-  $cols = fn(string $tb) => array_column($db->query("PRAGMA table_info($tb)")->fetchAll(), 'name');
-  try {
-    if (!in_array('criado', $cols('ordens'), true)) { $db->exec('ALTER TABLE ordens ADD COLUMN criado INTEGER'); $db->exec('UPDATE ordens SET criado=' . pi_agora()); }
-    if (!in_array('auto', $cols('ops'), true)) { $db->exec('ALTER TABLE ops ADD COLUMN auto INTEGER'); $db->exec('ALTER TABLE ops ADD COLUMN exato INTEGER'); }
-  } catch (PDOException $e) { if (!str_contains($e->getMessage(), 'duplicate column')) throw $e; }
-  return $db;
+  $novo = pi_abre_arquivo(PI_DADOS . '/painel.sqlite');
+  $novo->exec('PRAGMA busy_timeout=5000');
+  pi_migra($novo);   // se a cópia de segurança ou a mudança falhar, o erro sobe e nada é usado pela metade
+  return $db = $novo;
+}
+function pi_audita(string $ator, string $acao, array $dados = []): void { pi_audita_em(pi_db(), $ator, $acao, $dados); }
+// tudo ou nada; se já houver uma transação aberta, quem a abriu decide
+function pi_atomico(callable $faz) {
+  $db = pi_db(); if ($db->inTransaction()) return $faz();
+  $db->beginTransaction();
+  try { $r = $faz(); $db->commit(); return $r; }
+  catch (Throwable $e) { if ($db->inTransaction()) $db->rollBack(); throw $e; }
 }
 function pi_agora(): int { return (int)($GLOBALS['PI_AGORA_TESTE'] ?? time()); }
 function pi_sql(string $sql, array $p = []): PDOStatement { $s = pi_db()->prepare($sql); $s->execute($p); return $s; }
 function pi_get(string $k, string $pad = ''): string { $v = pi_sql('SELECT v FROM config WHERE k=?', [$k])->fetchColumn(); return $v === false ? $pad : (string)$v; }
 function pi_set(string $k, string $v): void { pi_sql('INSERT INTO config (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', [$k, $v]); }
-function pi_caixa(): float { return (float)pi_get('caixa', '0'); }
 
 // "1.535,46" ou "1535.46" -> 1535.46; vazio/inválido -> null
 function pi_num($s): ?float {
@@ -51,101 +44,218 @@ function pi_data($s): ?string {
   return preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $s, $m) && checkdate((int)$m[2], (int)$m[3], (int)$m[1]) ? $s : null;
 }
 
-// posições por preço médio; ganho realizado; vendas do mês
+// posições por preço médio; ganho realizado; vendas do mês; proventos recebidos
 function pi_carteira(): array {
-  $pos = []; $realizado = 0.0; $vendidoMes = 0.0; $mes = date('Y-m');
-  foreach (pi_sql('SELECT * FROM ops ORDER BY data, id') as $o) {
+  $pos = []; $realizado = 0.0; $vendidoMes = 0.0; $proventos = 0.0; $mes = date('Y-m');
+  foreach (pi_sql("SELECT * FROM ops_validas WHERE portfolio_id='A' ORDER BY data, id") as $o) {
     $t = $o['ticker']; $pos[$t] ??= ['qtd' => 0, 'custo' => 0.0]; $q = (int)$o['qtd']; $v = $q * (float)$o['preco'];
+    if ($o['tipo'] === 'D') { $proventos += (float)$o['preco']; continue; }
+    if ($o['tipo'] === 'A') { $pos[$t]['qtd'] += $q; continue; }   // desdobramento ou grupamento: muda a quantidade, não o custo
     if ($o['tipo'] === 'C') { $pos[$t]['qtd'] += $q; $pos[$t]['custo'] += $v + (float)$o['taxas']; continue; }
     $medio = $pos[$t]['qtd'] > 0 ? $pos[$t]['custo'] / $pos[$t]['qtd'] : 0;
     $realizado += $v - (float)$o['taxas'] - $medio * $q; $pos[$t]['qtd'] -= $q; $pos[$t]['custo'] -= $medio * $q;
     if (str_starts_with((string)$o['data'], $mes)) $vendidoMes += $v;
   }
   $abertas = array_filter($pos, fn($p) => $p['qtd'] > 0); ksort($abertas);
-  return ['posicoes' => $abertas, 'realizado' => $realizado, 'vendido_mes' => $vendidoMes];
+  return ['posicoes' => $abertas, 'realizado' => $realizado, 'vendido_mes' => $vendidoMes, 'proventos' => $proventos];
 }
-function pi_qtd(string $t): int { return (int)pi_sql("SELECT COALESCE(SUM(CASE WHEN tipo='C' THEN qtd ELSE -qtd END),0) FROM ops WHERE ticker=?", [$t])->fetchColumn(); }
+function pi_qtd(string $t): int { return (int)pi_sql("SELECT COALESCE(SUM(CASE tipo WHEN 'C' THEN qtd WHEN 'V' THEN -qtd WHEN 'A' THEN qtd ELSE 0 END),0) FROM ops_validas WHERE portfolio_id='A' AND ticker=?", [$t])->fetchColumn(); }
 
 // registra compra/venda; $mexeCaixa ajusta o saldo. Devolve mensagem de erro ou null.
-function pi_operacao(string $tipo, ?string $t, ?int $q, ?float $preco, float $taxas, ?string $data, bool $mexeCaixa): ?string {
-  if (!in_array($tipo, ['C', 'V'], true) || !$t || !$q || $q < 1 || !$preco || $data === null) return 'Dados da operação incompletos ou inválidos.';
-  if ($tipo === 'V' && $q > pi_qtd($t)) return "Venda de $t maior que a posição registrada.";
-  pi_sql('INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas) VALUES (?,?,?,?,?,?)', [$tipo, $t, $data, $q, $preco, $taxas]);
-  if ($mexeCaixa) pi_set('caixa', (string)round(pi_caixa() + ($tipo === 'C' ? -($q * $preco + $taxas) : $q * $preco - $taxas), 2));
+function pi_operacao(string $tipo, ?string $t, ?int $q, ?float $preco, float $taxas, ?string $data, bool $mexeCaixa, string $origem = 'manual', ?int $ordemId = null): ?string {
+  if (!in_array($tipo, ['C', 'V'], true) || !$t || !$q || $q < 1 || !$preco) return 'Preencha ação, quantidade e preço.';
+  return pi_atomico(function () use ($tipo, $t, $q, $preco, $taxas, $data, $mexeCaixa, $origem, $ordemId) {
+  if ($tipo === 'V' && pi_qtd($t) < $q) return "Não há $q $t registradas para vender.";
+  pi_sql('INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,ordem_id,mexeu_caixa) VALUES (?,?,?,?,?,?,?,?,?)', [$tipo, $t, $data, $q, $preco, $taxas, $origem, $ordemId, (int)$mexeCaixa]);
+  $id = (int)pi_db()->lastInsertId();
+  pi_lanca("op:$id", pi_linhas_op(['tipo' => $tipo, 'ticker' => $t, 'qtd' => $q, 'preco' => $preco, 'taxas' => $taxas], $mexeCaixa), $origem, $data ?: null);
   pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]);
+  pi_audita('dono', 'lancamento', ['id' => $id, 'tipo' => $tipo, 'ticker' => $t, 'qtd' => $q, 'preco' => $preco, 'taxas' => $taxas, 'origem' => $origem, 'ordem' => $ordemId, 'saldo' => pi_caixa()]);
   return null;
+  });
+}
+// provento (dividendo, juros sobre capital): entra no caixa e conta como rendimento
+function pi_provento(?string $t, ?float $valor, ?string $data, bool $mexeCaixa): ?string {
+  if (!$t || !$valor || $data === null) return 'Preencha a ação e o valor recebido.';
+  return pi_atomico(function () use ($t, $valor, $data, $mexeCaixa) {
+    $data = $data ?: pi_hoje();
+    pi_sql("INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,mexeu_caixa) VALUES ('D',?,?,0,?,0,'manual',?)", [$t, $data, $valor, (int)$mexeCaixa]);
+    $id = (int)pi_db()->lastInsertId();
+    pi_lanca("op:$id", pi_linhas_op(['tipo' => 'D', 'ticker' => $t, 'qtd' => 0, 'preco' => $valor, 'taxas' => 0], $mexeCaixa), 'manual', $data);
+    pi_audita('dono', 'provento', ['id' => $id, 'ticker' => $t, 'valor' => $valor]);
+    return null;
+  });
+}
+// desdobramento, grupamento ou bonificação: informe quantas ações entraram (ou, com sinal de menos, saíram)
+function pi_ajusta_qtd(?string $t, int $dif, ?string $data): ?string {
+  if (!$t || !$dif || $data === null) return 'Informe a ação e quantas ações entraram ou saíram.';
+  return pi_atomico(function () use ($t, $dif, $data) {
+    $tem = pi_qtd($t);
+    if ($tem <= 0) return "Não há $t registradas.";
+    if ($tem + $dif < 0) return 'A quantidade ficaria negativa.';
+    $data = $data ?: pi_hoje();
+    pi_sql("INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,mexeu_caixa) VALUES ('A',?,?,?,0,0,'manual',0)", [$t, $data, $dif]);
+    $id = (int)pi_db()->lastInsertId();
+    pi_lanca("op:$id", pi_linhas_op(['tipo' => 'A', 'ticker' => $t, 'qtd' => $dif, 'preco' => 0, 'taxas' => 0], false), 'manual', $data);
+    pi_audita('dono', 'ajuste_de_quantidade', ['id' => $id, 'ticker' => $t, 'diferenca' => $dif]);
+    return null;
+  });
+}
+// Um lançamento errado não é apagado: é estornado, com o motivo. Se ele mexeu no saldo, o saldo volta.
+function pi_estorna(int $id, string $motivo): ?string {
+  return pi_atomico(function () use ($id, $motivo) {
+  $o = pi_sql('SELECT * FROM ops_validas WHERE id=?', [$id])->fetch(); if (!$o) return 'Lançamento não encontrado.';
+  if (($o['tipo'] === 'C' || ($o['tipo'] === 'A' && $o['qtd'] > 0)) && pi_qtd($o['ticker']) < $o['qtd']) return 'Estorne antes a venda que depende deste lançamento.';
+  pi_sql('UPDATE ops SET estornado_em=?, estorno_motivo=? WHERE id=?', [pi_agora(), mb_substr($motivo, 0, 200), $id]);
+  pi_estorna_livro("op:$id");
+  pi_audita('dono', 'estorno', ['id' => $id, 'ticker' => $o['ticker'], 'motivo' => $motivo, 'saldo_devolvido' => (int)$o['mexeu_caixa'] === 1, 'saldo' => pi_caixa()]);
+  return null;
+  });
 }
 
-function pi_nova_ordem(string $tipo, string $t, int $q, float $preco): void {
-  pi_sql('INSERT INTO ordens (tipo,ticker,qtd,preco,criado) VALUES (?,?,?,?,?)', [$tipo === 'V' ? 'V' : 'C', $t, $q, $preco, pi_agora()]);
-  pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]);
+// ---------- ordens anotadas ----------
+// Estados: anotada, provavel (o preço foi atingido; falta o dono confirmar), executada, cancelada, expirada. Nada é apagado.
+// Validade: 'cancelar' (até o dono cancelar), 'data' (até o dia informado) ou 'desconhecida' (ordem antiga, ainda não conferida).
+const PI_ABERTA_SQL = "(estado='provavel' OR (estado='anotada' AND (validade IS NULL OR validade >= ?)))";
+function pi_hoje(): string { return date('Y-m-d', pi_agora()); }
+function pi_ordens_abertas(): array { return pi_sql('SELECT * FROM ordens WHERE ' . PI_ABERTA_SQL . ' ORDER BY tipo, ticker, preco DESC', [pi_hoje()])->fetchAll(); }
+// vencidas nos últimos 30 dias, só para mostrar
+function pi_ordens_vencidas(): array {
+  return pi_sql("SELECT * FROM ordens WHERE validade IS NOT NULL AND validade < ? AND validade >= ? AND estado IN ('anotada','expirada') ORDER BY validade DESC", [pi_hoje(), date('Y-m-d', pi_agora() - 30 * 86400)])->fetchAll();
 }
-// Ordens cujo preço foi atingido viram operações. Só contam negócios feitos depois de a ordem ser anotada.
+function pi_reservado(): float { $r = 0.0; foreach (pi_ordens_abertas() as $o) if ($o['tipo'] === 'C') $r += $o['qtd'] * $o['preco']; return $r; }
+
+function pi_nova_ordem(string $tipo, string $t, int $q, float $preco, ?string $validade = null): int {
+  $tipo = $tipo === 'V' ? 'V' : 'C'; $validade = $validade ?: null;
+  pi_sql("INSERT INTO ordens (tipo,ticker,qtd,preco,criado,estado,validade_tipo,validade) VALUES (?,?,?,?,?,'anotada',?,?)", [$tipo, $t, $q, $preco, pi_agora(), $validade ? 'data' : 'cancelar', $validade]);
+  $id = (int)pi_db()->lastInsertId();
+  pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]);
+  pi_audita('dono', 'ordem_anotada', ['id' => $id, 'tipo' => $tipo, 'ticker' => $t, 'qtd' => $q, 'preco' => $preco, 'validade' => $validade ?? 'até cancelar']);
+  return $id;
+}
+function pi_fecha_ordem(int $id, string $estado, string $motivo): bool {
+  $n = pi_sql("UPDATE ordens SET estado=?, fechada_em=?, motivo=? WHERE id=? AND estado IN ('anotada','provavel','expirada')", [$estado, pi_agora(), $motivo, $id])->rowCount();
+  if ($n) pi_audita('dono', "ordem_$estado", ['id' => $id, 'motivo' => $motivo]);
+  return $n === 1;
+}
+// uma operação registrada (à mão ou por print) encerra a ordem igual a ela, se houver
+function pi_fecha_ordem_igual(string $tipo, string $t, int $q, float $preco): void {
+  $o = pi_sql('SELECT id FROM ordens WHERE tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<0.005 AND ' . PI_ABERTA_SQL . ' ORDER BY id LIMIT 1', [$tipo, $t, $q, $preco, pi_hoje()])->fetch();
+  if ($o) pi_fecha_ordem((int)$o['id'], 'executada', 'operação registrada');
+}
+// o dono confirma que a corretora executou (preço e quantidade reais). Só aqui a ordem mexe no saldo.
+function pi_confirma_ordem(int $id, ?float $preco, ?int $qtd, ?string $data, bool $mexeCaixa): ?string {
+  return pi_atomico(function () use ($id, $preco, $qtd, $data, $mexeCaixa) {
+    $o = pi_sql("SELECT * FROM ordens WHERE id=? AND estado IN ('anotada','provavel')", [$id])->fetch();
+    if (!$o) return 'Ordem não encontrada ou já encerrada.';
+    $preco = $preco ?: (float)$o['preco']; $qtd = $qtd ?: (int)$o['qtd'];
+    if ($qtd < 1 || $qtd > (int)$o['qtd']) return 'A quantidade executada não pode passar da quantidade da ordem.';
+    $data = $data ?: date('Y-m-d', (int)($o['provavel_em'] ?: pi_agora()));
+    $err = pi_operacao($o['tipo'], $o['ticker'], $qtd, $preco, 0.0, $data, $mexeCaixa, 'confirmada', $id);
+    if ($err) return $err;
+    if ($qtd === (int)$o['qtd']) pi_fecha_ordem($id, 'executada', 'confirmada pelo dono');
+    else {   // execução parcial: o que falta continua anotado
+      pi_sql("UPDATE ordens SET qtd=qtd-?, estado='anotada', provavel_em=NULL, provavel_exato=NULL, ignorar_ate=? WHERE id=?", [$qtd, pi_agora(), $id]);
+      pi_audita('dono', 'ordem_parcial', ['id' => $id, 'executada' => $qtd]);
+    }
+    return null;
+  });
+}
+// o preço foi atingido, mas a corretora não executou: a ordem volta a "anotada" e só vale o que vier depois
+function pi_nao_executou(int $id): ?string {
+  $n = pi_sql("UPDATE ordens SET estado='anotada', provavel_em=NULL, provavel_exato=NULL, ignorar_ate=? WHERE id=? AND estado='provavel'", [pi_agora(), $id])->rowCount();
+  if (!$n) return 'Ordem não encontrada.';
+  pi_audita('dono', 'ordem_nao_executou', ['id' => $id]); return null;
+}
+// o dono informa que as ordens antigas, sem validade, continuam valendo até cancelar
+function pi_valem_ate_cancelar(): int {
+  $n = pi_sql("UPDATE ordens SET validade_tipo='cancelar', ignorar_ate=? WHERE validade_tipo='desconhecida' AND estado='anotada'", [pi_agora()])->rowCount();
+  if ($n) pi_audita('dono', 'validade_informada', ['ordens' => $n, 'validade' => 'até cancelar']);
+  return $n;
+}
+
+// Marca como "provável" a ordem anotada cujo preço foi atingido. NÃO lança operação nem mexe no saldo.
+// Só valem negócios depois de a ordem ser anotada e dentro da validade. Ordem sem validade conhecida não é marcada.
 // $curtas: barras de 5 minutos dos últimos pregões; $diarias: barras diárias, para dias mais antigos. Devolve os textos de aviso.
 function pi_confere_ordens(array $curtas, array $diarias = []): array {
-  $achadas = [];
-  foreach (pi_sql('SELECT * FROM ordens ORDER BY id')->fetchAll() as $o) {
-    $t = $o['ticker']; $ini = (int)$o['criado']; if (!$ini) continue;
+  $avisos = [];
+  foreach (pi_sql("SELECT * FROM ordens WHERE estado='anotada' AND validade_tipo IN ('cancelar','data') ORDER BY id")->fetchAll() as $o) {
+    $t = $o['ticker']; $ini = max((int)$o['criado'], (int)$o['ignorar_ate']); if (!$ini) continue;
     $recentes = $curtas[$t]['barras'] ?? []; $corte = date('Y-m-d', $recentes ? $recentes[0][0] : pi_agora()); $barras = [];
     foreach ($diarias[$t]['barras'] ?? [] as $b) { $d = date('Y-m-d', $b[0]); if ($d > date('Y-m-d', $ini) && $d < $corte) $barras[] = $b; }
     foreach ($recentes as $b) if ($b[0] >= $ini) $barras[] = $b;
     $preco = (float)$o['preco']; $compra = $o['tipo'] === 'C'; $quando = null; $passou = false;
     foreach ($barras as [$ts, , $alta, $baixa, $fim]) {
+      if ($o['validade'] && date('Y-m-d', $ts) > $o['validade']) continue;   // depois de vencida, não conta
       if ($baixa < 0.8 * $fim || $alta > 1.25 * $fim) continue;   // ponto absurdo da fonte
       if ($compra ? $baixa > $preco + 0.0001 : $alta < $preco - 0.0001) continue;
       $quando ??= (int)$ts;
       if ($compra ? $baixa < $preco - 0.005 : $alta > $preco + 0.005) { $passou = true; break; }
     }
-    if ($quando !== null) $achadas[] = [$quando, $compra ? 1 : 0, $o, $passou];
+    if ($quando === null) continue;
+    if (pi_sql("UPDATE ordens SET estado='provavel', provavel_em=?, provavel_exato=? WHERE id=? AND estado='anotada'", [$quando, $passou ? 0 : 1, $o['id']])->rowCount() !== 1) continue;
+    pi_audita('sistema', 'ordem_provavel', ['id' => (int)$o['id'], 'quando' => $quando, 'so_encostou' => !$passou]);
+    $nome = ($compra ? 'compra' : 'venda') . " de {$o['qtd']} $t a " . pi_brl($preco);
+    $avisos[] = "Provável execução: $nome." . ($passou ? '' : ' O preço só encostou no seu.') . ' Confira na corretora e confirme na Carteira. O saldo não mudou.';
   }
-  usort($achadas, fn($a, $b) => [$a[0], $a[1]] <=> [$b[0], $b[1]]);   // na ordem do pregão; no mesmo instante, vendas primeiro
-  $db = pi_db(); $avisos = [];
-  foreach ($achadas as [$quando, , $o, $passou]) {
-    $nome = ($o['tipo'] === 'C' ? 'compra' : 'venda') . " de {$o['qtd']} {$o['ticker']} a " . pi_brl((float)$o['preco']);
-    $db->beginTransaction();
-    try {
-      if (pi_sql('DELETE FROM ordens WHERE id=?', [$o['id']])->rowCount() !== 1) { $db->rollBack(); continue; }   // outra execução chegou antes
-      $err = pi_operacao($o['tipo'], $o['ticker'], (int)$o['qtd'], (float)$o['preco'], 0.0, date('Y-m-d', $quando), true);
-      if ($err) {
-        $db->rollBack();
-        $s = pi_sql('INSERT OR IGNORE INTO avisos (chave,criado,texto) VALUES (?,?,?)', ["ordem{$o['id']}|semposicao", date('c'), $nome]);
-        if ($s->rowCount()) $avisos[] = "O preço da ordem de $nome foi atingido, mas o painel não tem ações suficientes registradas. Confira em Registrar.";
-        continue;
-      }
-      pi_sql('UPDATE ops SET auto=?, exato=? WHERE id=(SELECT MAX(id) FROM ops)', [$quando, $passou ? 0 : 1]);
-      $db->commit();
-    } catch (Throwable $e) { if ($db->inTransaction()) $db->rollBack(); error_log('painel: ordem não confirmada: ' . $e->getMessage()); continue; }
-    $avisos[] = "Ordem executada pelo preço: $nome." . ($passou ? '' : ' O preço só encostou no seu: confira na corretora.');
-  }
-  if ($avisos && pi_caixa() < 0) $avisos[] = 'O saldo no painel ficou negativo em ' . pi_brl(-pi_caixa()) . '. Confira o aporte antes da liquidação.';
   return $avisos;
 }
-// a corretora não executou: desfaz a operação, devolve o saldo e volta a ordem, valendo daqui para a frente
+// ordens com data de validade vencida passam a "expirada" (só a tarefa automática chama)
+function pi_expira_ordens(): array {
+  $avisos = [];
+  foreach (pi_sql("SELECT * FROM ordens WHERE estado='anotada' AND validade IS NOT NULL AND validade < ?", [pi_hoje()])->fetchAll() as $o) {
+    pi_sql("UPDATE ordens SET estado='expirada', fechada_em=? WHERE id=?", [pi_agora(), $o['id']]);
+    pi_audita('sistema', 'ordem_expirada', ['id' => (int)$o['id']]);
+    $avisos[] = 'Ordem vencida: ' . ($o['tipo'] === 'C' ? 'compra' : 'venda') . " de {$o['qtd']} {$o['ticker']} a " . pi_brl((float)$o['preco']) . ' valia até ' . date('d/m', strtotime($o['validade'])) . '.';
+  }
+  return $avisos;
+}
+// lançamentos que o painel antigo fez sozinho, pelo preço: o dono confirma ou desfaz
+function pi_a_conferir(): array { return pi_sql("SELECT * FROM ops_validas WHERE qualidade='a_conferir' ORDER BY id DESC")->fetchAll(); }
+function pi_conferido(int $id): ?string {
+  if (!pi_sql("UPDATE ops SET qualidade='confirmada' WHERE id=? AND qualidade='a_conferir' AND estornado_em IS NULL", [$id])->rowCount()) return 'Lançamento não encontrado.';
+  pi_audita('dono', 'lancamento_conferido', ['id' => $id]); return null;
+}
+// a corretora não executou: estorna o lançamento, devolve o saldo e reabre a ordem (sem validade até o dono informar)
 function pi_desfaz(int $id): ?string {
-  $o = pi_sql('SELECT * FROM ops WHERE id=? AND auto IS NOT NULL', [$id])->fetch(); if (!$o) return 'Lançamento não encontrado.';
-  if ($o['tipo'] === 'C' && pi_qtd($o['ticker']) < $o['qtd']) return 'Exclua antes a venda que depende desta compra.';
-  $db = pi_db(); $db->beginTransaction();
-  pi_sql('DELETE FROM ops WHERE id=?', [$id]);
-  pi_set('caixa', (string)round(pi_caixa() + ($o['tipo'] === 'C' ? 1 : -1) * $o['qtd'] * $o['preco'], 2));
-  pi_nova_ordem($o['tipo'], $o['ticker'], (int)$o['qtd'], (float)$o['preco']);
-  $db->commit(); return null;
+  return pi_atomico(function () use ($id) {
+    $o = pi_sql("SELECT * FROM ops_validas WHERE id=? AND qualidade='a_conferir'", [$id])->fetch(); if (!$o) return 'Lançamento não encontrado.';
+    $err = pi_estorna($id, 'a corretora não executou'); if ($err) return $err;
+    $nova = pi_nova_ordem($o['tipo'], $o['ticker'], (int)$o['qtd'], (float)$o['preco']);
+    pi_sql("UPDATE ordens SET validade_tipo='desconhecida' WHERE id=?", [$nova]);
+    return null;
+  });
 }
 
 // importação por texto: tudo ou nada
 function pi_importar(string $texto, bool $substituir): array {
-  $db = pi_db(); $db->beginTransaction(); $n = 0;
+  $db = pi_db(); $n = 0;
+  if ($substituir) {
+    try { pi_backup($db, 'antes-de-substituir'); }   // sem cópia conferida, nada é substituído
+    catch (RuntimeException $e) { error_log('painel: ' . $e->getMessage()); return [false, 'A cópia de segurança falhou. Nada foi alterado.']; }
+  }
+  $db->beginTransaction();
   try {
-    if ($substituir) { $db->exec('DELETE FROM ops'); $db->exec('DELETE FROM ordens'); }
+    if ($substituir) {
+      $antes = pi_caixa();
+      $velhas = pi_sql('SELECT id FROM ops_validas')->fetchAll(PDO::FETCH_COLUMN);
+      pi_sql("UPDATE ops SET estornado_em=?, estorno_motivo='substituído por importação' WHERE estornado_em IS NULL", [pi_agora()]);
+      foreach ($velhas as $v) pi_estorna_livro("op:$v", 'importacao');
+      pi_define_caixa($antes, 'importacao');   // substituir os lançamentos não muda o saldo; use a linha SALDO para mudar
+      pi_sql("UPDATE ordens SET estado='cancelada', fechada_em=?, motivo='substituída por importação' WHERE estado IN ('anotada','provavel')", [pi_agora()]);
+      pi_audita('dono', 'substituicao_por_importacao');
+    }
     foreach (preg_split('/\R/', $texto) as $i => $linha) {
       $linha = trim($linha); if ($linha === '' || $linha[0] === '#') continue;
       $c = array_map('trim', explode(';', $linha)); $tipo = strtoupper($c[0]); $erro = null;
-      if ($tipo === 'SALDO') { $v = pi_num($c[1] ?? ''); if ($v === null) $erro = 'saldo inválido'; else pi_set('caixa', (string)$v); }
+      if ($tipo === 'SALDO') { $v = pi_num($c[1] ?? ''); if ($v === null) $erro = 'saldo inválido'; else { pi_audita('dono', 'saldo_importado', ['antes' => pi_caixa(), 'depois' => $v]); pi_define_caixa($v, 'importacao'); } }
       elseif ($tipo === 'COMPRA' || $tipo === 'VENDA') {
         $erro = pi_operacao($tipo[0], pi_ticker($c[1] ?? ''), (int)($c[2] ?? 0), pi_num($c[3] ?? ''), 0.0, pi_data($c[4] ?? ''), false);
       } elseif ($tipo === 'ORDEM') {
         $o = strtoupper($c[1] ?? ''); $t = pi_ticker($c[2] ?? ''); $q = (int)($c[3] ?? 0); $p = pi_num($c[4] ?? '');
-        if (!in_array($o, ['COMPRA', 'VENDA'], true) || !$t || $q < 1 || !$p) $erro = 'ordem inválida';
-        else pi_nova_ordem($o[0], $t, $q, $p);
+        $v = pi_data($c[5] ?? '');
+        if (!in_array($o, ['COMPRA', 'VENDA'], true) || !$t || $q < 1 || !$p || $v === null) $erro = 'ordem inválida';
+        else pi_nova_ordem($o[0], $t, $q, $p, $v);
       } else $erro = 'comando desconhecido';
       if ($erro) throw new RuntimeException('Linha ' . ($i + 1) . ': ' . $erro);
       $n++;
@@ -228,10 +338,11 @@ function pi_periodos(array $curtas, array $ano, array $longo, ?float $preco): ar
 function pi_foto(array $cot): void {
   $c = pi_carteira(); $valor = 0.0; $custo = 0.0; $hora = 0;
   foreach ($c['posicoes'] as $t => $p) { if (!isset($cot[$t]) || !empty($cot[$t]['cached'])) return; $valor += $p['qtd'] * $cot[$t]['preco']; $custo += $p['custo']; $hora = max($hora, (int)($cot[$t]['hora'] ?? 0)); }
-  if (!$c['posicoes'] && !pi_sql('SELECT 1 FROM ops LIMIT 1')->fetch()) return;
+  if (!$c['posicoes'] && !pi_sql('SELECT 1 FROM ops_validas LIMIT 1')->fetch()) return;
   $hora = $hora ?: time(); if ((int)date('N', $hora) > 5) return;   // o dia é o do último negócio, não o de quem abriu a página
   pi_sql('INSERT INTO historico (data,patrimonio,resultado) VALUES (?,?,?) ON CONFLICT(data) DO UPDATE SET patrimonio=excluded.patrimonio, resultado=excluded.resultado',
-    [date('Y-m-d', $hora), round($valor + pi_caixa(), 2), round($c['realizado'] + $valor - $custo, 2)]);
+    [date('Y-m-d', $hora), round($valor + pi_caixa(), 2), round($c['realizado'] + $c['proventos'] + $valor - $custo, 2)]);
+  pi_grava_nav(date('Y-m-d', $hora), pi_centavos($valor) + pi_saldo_centavos());
 }
 
 // itens conferidos na tela depois da leitura de um print: tudo ou nada
@@ -252,28 +363,33 @@ function pi_importar_print(array $itens, bool $mexeCaixa): array {
         pi_nova_ordem($lado, $t, $q, $p);
       } elseif ($tipo === 'operacao') {
         // o painel já tinha confirmado pelo preço: o print só acerta o preço real, sem duplicar
-        $ja = pi_sql('SELECT * FROM ops WHERE auto IS NOT NULL AND tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<=? ORDER BY id LIMIT 1', [$lado, $t, $q, $p, $p * 0.02])->fetch();
-        if ($ja) {
-          pi_set('caixa', (string)round(pi_caixa() + ($lado === 'C' ? -1 : 1) * ($p - $ja['preco']) * $q, 2));
-          pi_sql('UPDATE ops SET preco=?, data=?, auto=NULL, exato=NULL WHERE id=?', [$p, $d, $ja['id']]); $n++; continue;
+        $ja = pi_sql("SELECT * FROM ops_validas WHERE qualidade='a_conferir' AND tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<=? ORDER BY id LIMIT 1", [$lado, $t, $q, $p, $p * 0.02])->fetch();
+        if ($ja) {   // ajuste por estorno: sai o lançamento inferido, entra o do print; o saldo acompanha a diferença
+          pi_sql("UPDATE ops SET estornado_em=?, estorno_motivo='ajustado pelo print' WHERE id=?", [pi_agora(), $ja['id']]);
+          pi_sql("INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,qualidade,mexeu_caixa) VALUES (?,?,?,?,?,0,'print','confirmada',1)", [$lado, $t, $d, $q, $p]);
+          $novo = (int)pi_db()->lastInsertId();
+          pi_estorna_livro("op:{$ja['id']}", 'print');
+          pi_lanca("op:$novo", pi_linhas_op(['tipo' => $lado, 'ticker' => $t, 'qtd' => $q, 'preco' => $p, 'taxas' => 0], true), 'print', $d);
+          pi_audita('dono', 'ajuste_pelo_print', ['estornado' => (int)$ja['id'], 'ticker' => $t, 'preco' => $p, 'saldo' => pi_caixa()]); $n++; continue;
         }
-        $err = pi_operacao($lado, $t, $q, $p, 0.0, $d, $mexeCaixa); if ($err) throw new RuntimeException($err);
-        pi_sql('DELETE FROM ordens WHERE id = (SELECT id FROM ordens WHERE tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<0.005 LIMIT 1)', [$lado, $t, $q, $p]);   // a ordem executada sai da lista
+        $err = pi_operacao($lado, $t, $q, $p, 0.0, $d, $mexeCaixa, 'print'); if ($err) throw new RuntimeException($err);
+        pi_fecha_ordem_igual($lado, $t, $q, $p);   // a ordem executada sai da lista
       } elseif ($tipo === 'posicao') {
         $tem = pi_qtd($t); if ($tem === $q) { $repetidos++; continue; }
         if ($tem > 0) throw new RuntimeException("$t já tem $tem ações registradas e o print mostra $q. Registre a compra ou venda que faltou, ou use “Não executou” na Carteira se alguma ordem foi confirmada por engano.");
-        $err = pi_operacao('C', $t, $q, $p, 0.0, '', false); if ($err) throw new RuntimeException($err);
+        $err = pi_operacao('C', $t, $q, $p, 0.0, '', false, 'posicao_do_print'); if ($err) throw new RuntimeException($err);
       } else throw new RuntimeException('tipo desconhecido');
       $n++;
     }
-    if ($saldo !== null) { pi_set('caixa', (string)round($saldo, 2)); $n++; }
+    if ($saldo !== null) { pi_audita('dono', 'saldo_do_print', ['antes' => pi_caixa(), 'depois' => round($saldo, 2)]); pi_define_caixa($saldo, 'print'); $n++; }
     $db->commit(); return [true, $n . ($n === 1 ? ' item registrado.' : ' itens registrados.') . ($repetidos ? " $repetidos já estavam." : '')];
   } catch (RuntimeException $e) { $db->rollBack(); return [false, $e->getMessage() . ' Nada foi registrado.']; }
 }
 
 function pi_tickers(): array {
   $t = [];
-  foreach (['SELECT ticker FROM regras', 'SELECT ticker FROM ordens'] as $s) foreach (pi_sql($s) as $r) $t[$r['ticker']] = 1;
+  foreach (pi_sql('SELECT ticker FROM regras') as $r) $t[$r['ticker']] = 1;
+  foreach (pi_ordens_abertas() as $r) $t[$r['ticker']] = 1;
   foreach (array_keys(pi_carteira()['posicoes']) as $k) $t[$k] = 1;
   $t = array_keys($t); sort($t); return array_slice($t, 0, 40);
 }
@@ -337,7 +453,12 @@ function pi_alertas(array $cot, array $noticias = []): array {
   $nm = fn(string $t) => function_exists('pi_nome') ? pi_nome($t) : $t;   // na tela, o nome da empresa vem antes do código
   $cart = pi_carteira(); $pos = $cart['posicoes']; $hoje = date('Y-m-d', pi_agora()); $mov = (float)pi_get('mov1', '3');
   $regras = []; foreach (pi_sql('SELECT * FROM regras') as $r) $regras[$r['ticker']] = $r;
-  $ordens = pi_sql('SELECT * FROM ordens')->fetchAll();
+  $ordens = pi_ordens_abertas();
+  // 0) o que só o dono pode resolver: prováveis execuções, lançamentos antigos a conferir, ordens sem validade
+  foreach ($ordens as $o) if ($o['estado'] === 'provavel')
+    $add('aviso', $o['ticker'], 'Confirme: ' . ($o['tipo'] === 'C' ? 'compra' : 'venda') . ' de ' . $nm($o['ticker']) . ' pode ter executado', $o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) . ', preço atingido em ' . date('d/m H:i', (int)$o['provavel_em']), 'ordens', 'relogio');
+  if ($n = count(pi_a_conferir())) $add('aviso', null, $n === 1 ? 'Um lançamento a conferir' : "$n lançamentos a conferir", 'O painel os registrou só pelo preço', 'ordens', 'relogio');
+  if ($n = count(array_filter($ordens, fn($o) => $o['validade_tipo'] === 'desconhecida'))) $add('aviso', null, $n === 1 ? 'Uma ordem sem validade' : "$n ordens sem validade", 'Informe se continuam valendo', 'ordens', 'relogio');
   // 1) o plano de venda ou de compra foi alcançado
   foreach ($regras as $t => $r) {
     $p = $cot[$t]['preco'] ?? null; if (!$p) continue;
@@ -348,9 +469,7 @@ function pi_alertas(array $cot, array $noticias = []): array {
     }
     if (!empty($r['compra']) && $p <= $r['compra']) $add('bom', $t, $nm($t) . ' no seu preço de compra', 'Agora ' . pi_brl($p) . ', você queria até ' . pi_brl((float)$r['compra']));
   }
-  // 2) ordens confirmadas há pouco e dinheiro
-  foreach (pi_sql('SELECT * FROM ops WHERE auto IS NOT NULL AND auto >= ? ORDER BY auto DESC', [pi_agora() - 3 * 86400]) as $o)
-    $add('info', $o['ticker'], ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . $nm($o['ticker']) . ' executada', $o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) . ' em ' . date('d/m H:i', (int)$o['auto']) . ($o['exato'] ? '. O preço só encostou: confira' : ''), 'historico', 'ok');
+  // 2) dinheiro
   if (pi_caixa() < 0) $add('ruim', null, 'Saldo negativo no painel', 'Faltam ' . pi_brl(-pi_caixa()) . '. Confira o aporte antes da liquidação', 'saldo', 'saldo');
   // 3) movimento forte no dia, no que você tem ou quer comprar
   $meus = array_unique(array_merge(array_keys($pos), array_column($ordens, 'ticker')));
@@ -358,7 +477,7 @@ function pi_alertas(array $cot, array $noticias = []): array {
   // 4) ordens a até 2% de executar, da mais perto para a mais longe
   $perto = [];
   foreach ($ordens as $o) {
-    $p = $cot[$o['ticker']]['preco'] ?? null; if (!$p) continue;
+    $p = $cot[$o['ticker']]['preco'] ?? null; if (!$p || $o['estado'] === 'provavel') continue;
     $falta = ($o['tipo'] === 'C' ? $p - $o['preco'] : $o['preco'] - $p) / $p * 100;
     if ($falta <= 2) $perto[] = [$falta, $o, $p];
   }
@@ -378,10 +497,13 @@ function pi_alertas(array $cot, array $noticias = []): array {
   return $a;
 }
 
+// por padrão, o que sai do servidor (celular e e-mail) não leva dados da carteira; o dono liga os detalhes em Ajustes
+const PI_AVISO_DISCRETO = 'Há um aviso novo. Abra o painel para ver.';
+function pi_com_detalhe(): bool { return pi_get('aviso_detalhe') === '1'; }
 function pi_enviar(string $titulo, string $texto): array {
   // o texto é gravado antes do sinal, porque o celular o busca no servidor ao recebê-lo
   pi_sql('INSERT INTO envios (criado,titulo,texto,push,email) VALUES (?,?,?,0,0)', [date('c'), $titulo, $texto]); $id = pi_db()->lastInsertId();
-  $push = pi_push_todos(); $email = pi_email($titulo, $texto);
+  $push = pi_push_todos(); $email = pi_com_detalhe() ? pi_email($titulo, $texto) : pi_email('Aviso do painel', PI_AVISO_DISCRETO);
   pi_sql('UPDATE envios SET push=?, email=? WHERE id=?', [$push, (int)$email, $id]);
   return ['push' => $push, 'email' => $email];
 }
