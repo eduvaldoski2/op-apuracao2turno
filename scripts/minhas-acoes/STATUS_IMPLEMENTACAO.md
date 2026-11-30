@@ -20,12 +20,13 @@ Estado das estratégias: **nenhuma aprovada**. Sem aprovação, o painel não re
 ## Testes executados em 29/11/2026
 | Comando | Resultado |
 |---|---|
-| `sh tests/painel/roda.sh` (PHP 8.3.6, SQLite 3.45.1) | integridade 91, laboratório 90, livro 78, simulação 115, telas 126: **500 verificações, nenhuma falha** |
+| `sh tests/painel/roda.sh` (PHP 8.3.6, SQLite 3.45.1) | integridade 91, laboratório 90, livro 78, simulação 116, telas 126: **501 verificações, nenhuma falha** |
 | `scripts/modelo/tests/test_laboratorio.py` | 22, nenhuma falha |
 | `scripts/modelo/tests/test_snapshot.py` | 23, nenhuma falha |
 | `test_casos.py`, `test_ranking.py`, `test_papel.py` | sem falha |
 | `vazamento.py`, `vazamento2.py`, `test_saude.py`, `conferencia2.py` (dados artificiais) | nenhum critério mudou com dados futuros; padrão plantado encontrado; ruído sem candidata |
 | Telas no Chromium (computador e celular) | sem erro de console, sem rolagem lateral |
+| Dias completos da tarefa automática (dados artificiais, 01/12/2026 a 05/01/2027, preços parados) | 88 ciclos do piloto sem falha, conciliação sem divergência; 4 compras e 4 saídas por prazo, contando só pregões; sem sinal atualizado, abstenção. Achou e levou à correção da barra contada duas vezes |
 
 ## Não executado
 - Nada no servidor da hospedagem (cópia de segurança, migração, cron, tela).

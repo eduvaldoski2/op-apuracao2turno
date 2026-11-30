@@ -27,7 +27,8 @@ class PiCorretoraSimulada implements PiCorretora {
   public function __construct(string $arquivo, protected string $conta = 'SIM', protected float $custoLado = 0.001, protected ?int $relogio = null) {
     $this->db = new PDO('sqlite:' . $arquivo, null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
     $this->db->exec('PRAGMA busy_timeout=5000');
-    $this->db->exec('CREATE TABLE IF NOT EXISTS ordens (client_order_id TEXT PRIMARY KEY, broker_order_id TEXT, conta TEXT, instrument_id TEXT, side TEXT, quantity INTEGER, limit_minor INTEGER, filled INTEGER DEFAULT 0, status TEXT, enviado INTEGER)');
+    $this->db->exec('CREATE TABLE IF NOT EXISTS ordens (client_order_id TEXT PRIMARY KEY, broker_order_id TEXT, conta TEXT, instrument_id TEXT, side TEXT, quantity INTEGER, limit_minor INTEGER, filled INTEGER DEFAULT 0, status TEXT, enviado INTEGER, ultima_barra INTEGER DEFAULT 0)');
+    if (!in_array('ultima_barra', array_column($this->db->query('PRAGMA table_info(ordens)')->fetchAll(), 'name'), true)) $this->db->exec('ALTER TABLE ordens ADD COLUMN ultima_barra INTEGER DEFAULT 0');
     $this->db->exec('CREATE TABLE IF NOT EXISTS eventos (seq INTEGER PRIMARY KEY AUTOINCREMENT, conta TEXT, corpo TEXT)');
     $this->db->exec('CREATE TABLE IF NOT EXISTS contas (conta TEXT PRIMARY KEY, caixa INTEGER)');
     $this->db->prepare('INSERT OR IGNORE INTO contas VALUES (?,0)')->execute([$conta]);
@@ -75,12 +76,13 @@ class PiCorretoraSimulada implements PiCorretora {
     $this->evento(['tipo' => 'cancelado', 'client_order_id' => $clientId]);
     return ['ok' => true];
   }
-  // $barras: [ação => [[hora, abertura, alta, baixa, fechamento, volume?]]]. Só valem barras que começaram depois do envio.
+  // $barras: [ação => [[hora, abertura, alta, baixa, fechamento, volume?]]]. Só valem barras que começaram depois do envio,
+  // e cada barra executa uma vez só por ordem (os ciclos seguintes recebem as mesmas barras de novo).
   public function simula(array $barras, float $parteDoVolume = 0.01): void {
     foreach ($this->q("SELECT * FROM ordens WHERE conta=? AND status='aberta' ORDER BY enviado", [$this->conta])->fetchAll() as $o) {
       foreach ($barras[$o['instrument_id']] ?? [] as $b) {
         [$ts, $ab, $alta, $baixa] = $b; $vol = $b[5] ?? null;
-        if ($ts < (int)$o['enviado'] || date('Y-m-d', $ts) !== date('Y-m-d', (int)$o['enviado'])) continue;
+        if ($ts < (int)$o['enviado'] || $ts <= (int)$o['ultima_barra'] || date('Y-m-d', $ts) !== date('Y-m-d', (int)$o['enviado'])) continue;
         $compra = $o['side'] === 'buy'; $lim = (int)$o['limit_minor'];
         if ($compra ? (int)round($baixa * 100) > $lim : (int)round($alta * 100) < $lim) continue;   // preço não chegou
         $resto = (int)$o['quantity'] - (int)$o['filled'];
@@ -94,7 +96,7 @@ class PiCorretoraSimulada implements PiCorretora {
   }
   protected function executa(array $o, int $q, int $preco, int $ts): void {
     $total = (int)$o['filled'] + $q; $taxas = (int)ceil($q * $preco * $this->custoLado);
-    $this->q('UPDATE ordens SET filled=?, status=? WHERE client_order_id=?', [$total, $total >= (int)$o['quantity'] ? 'executada' : 'aberta', $o['client_order_id']]);
+    $this->q('UPDATE ordens SET filled=?, status=?, ultima_barra=? WHERE client_order_id=?', [$total, $total >= (int)$o['quantity'] ? 'executada' : 'aberta', $ts, $o['client_order_id']]);
     $this->q('UPDATE contas SET caixa=caixa+? WHERE conta=?', [($o['side'] === 'buy' ? -1 : 1) * $q * $preco - $taxas, $this->conta]);
     $this->evento(['tipo' => 'execucao', 'client_order_id' => $o['client_order_id'], 'exec_id' => $o['broker_order_id'] . "-$total", 'qty' => $q, 'price_minor' => $preco, 'fees_minor' => $taxas, 'negocio' => $ts]);
   }

@@ -6,5 +6,6 @@
 - F4: corretora de mentira, motor de risco, ordens, conciliação, chave de parar, piloto e tela Automação.
 - F5: registro de tentativas, sete portões, degraus, tela Pesquisa; laboratório isolado em Python.
 - Sinais: situação, versão da regra e fonte em cada indicação.
+- Correção (achada na simulação de dias completos): a corretora de mentira contava a mesma barra de 5 minutos em ciclos seguidos quando a ordem saía em partes, inflando a execução. Cada barra agora vale uma vez por ordem.
 
 Pesquisa e modelo: `scripts/modelo/CHANGELOG.md`.

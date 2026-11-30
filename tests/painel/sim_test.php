@@ -98,6 +98,7 @@ igual(pi_sim_caixa_livre('B'), PI_SIM_CAPITAL['B'], 'a reserva é devolvida'); i
 $br = novo(); $cid = envia($br, 'x3', 100); pi_sincroniza('B', $br);
 $br->simula(['AAAA3' => [bar(300, 9.98, 4000)]]); pi_sincroniza('B', $br);   // 1% de 4.000 = 40 ações
 igual(estado($cid), 'PARCIAL', 'execução parcial'); igual(pi_sim_posicoes('B'), ['AAAA3' => 40], 'posição parcial');
+$br->simula(['AAAA3' => [bar(300, 9.98, 4000)]]); pi_sincroniza('B', $br); igual(pi_sim_posicoes('B'), ['AAAA3' => 40], 'a mesma barra, vista no ciclo seguinte, não executa de novo');
 ok(pi_sim_caixa_livre('B') < pi_sim_caixa('B'), 'o resto continua reservado');
 $br->falha = ['duplica' => true, 'embaralha' => true]; pi_sim_set('cursor_B', '0'); pi_sincroniza('B', $br); pi_sincroniza('B', $br); $br->falha = [];
 igual(pi_sim_posicoes('B'), ['AAAA3' => 40], 'eventos repetidos não contam duas vezes');
