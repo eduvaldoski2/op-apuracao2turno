@@ -17,6 +17,7 @@ import carteira
 import carteira_ranking as cr
 import modelos
 import ranking_ml
+import robustez
 import rodar
 import rotulos
 import sinais
@@ -140,7 +141,7 @@ def grade(rapido):
 def digitais(pasta):
     out = {}
     for a in sorted(Path(pasta, "bruto").iterdir()):
-        if a.is_file() and a.suffix != ".tmp" and not a.name.startswith("CONGELADO"):
+        if a.is_file() and a.suffix != ".tmp" and a.name != "origens.json" and not a.name.startswith("CONGELADO"):
             out[a.name] = hashlib.sha256(a.read_bytes()).hexdigest()
     return out
 
@@ -166,6 +167,7 @@ def main():
     ap.add_argument("--saida", default="saida")
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--rapido", action="store_true")
+    ap.add_argument("--so-baixar", action="store_true", help="baixa os arquivos e para, para a fotografia dos dados")
     args = ap.parse_args()
     saida = Path(args.saida)
     saida.mkdir(parents=True, exist_ok=True)
@@ -175,6 +177,12 @@ def main():
     fontes = Fontes(args.dados, args.offline or congelado, ate)
     log("dados congelados: reutilizando os arquivos" if congelado else "primeira execução da rodada: baixando e congelando")
     t, m, datas = rodar.prepara(fontes)
+    if args.so_baixar:
+        fontes.relato()
+        if not congelado:                      # o download é o congelamento: as próximas execuções não rebaixam
+            marca.write_text(dt.datetime.now(dt.timezone.utc).isoformat())
+        log("arquivos prontos; a fotografia é o próximo passo")
+        return
     if not congelado and not args.rapido:
         marca.write_text(dt.datetime.now(dt.timezone.utc).isoformat())
 
@@ -255,6 +263,9 @@ def main():
         barreira[n] = x
         log(f"segunda barreira: {n}: excesso {100 * x['excesso_anual']:+.2f}% candidata={x['candidata']}")
     resultado["barreira"] = barreira
+    resultado["robustez"] = robustez.roda(E, selecionadas, {n: res[n]["v"] for n in selecionadas},
+                                          {"desenvolvimento": (i0, f0), "barreira": (i1, f1)}, mensais,
+                                          sorteios=5 if args.rapido else None)
 
     def grava():
         resultado["avisos"] = AVISOS + fontes.falhas[:30]
@@ -320,6 +331,8 @@ def relatorio(r):
             L.append(f"- {periodo}: ao ano {pct(x['anual'])}, excesso {pct(x['excesso_anual'])}, queda {pct(-x['queda_max'])}, "
                      f"{x['operacoes']} operações, investido {100 * x['exposicao']:.0f}%, p do acaso {x['acaso']['p']:.3f}; falhou: "
                      + ("; ".join(k for k, ok in x["testes"].items() if not ok) or "nada"))
+    if r.get("robustez"):
+        L += robustez.relatorio(r["robustez"], pct)
     L += ["", "## Avisos", ""] + [f"- {a}" for a in r["avisos"]]
     return "\n".join(L) + "\n"
 

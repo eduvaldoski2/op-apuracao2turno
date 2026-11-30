@@ -28,6 +28,7 @@ class Matrizes:
         fecha = quadro(t.aj_fechamento.to_numpy())
         self.ultimo = pd.DataFrame(fecha).ffill().to_numpy()       # papel que some sai pelo último preço
         liq = pd.DataFrame(quadro(t.liq.to_numpy())).ffill().to_numpy()
+        self.liq = liq
         self.custo = custo_por_lado(liq)
         _, primeiro = np.unique(tk, return_index=True)
         self.raiz = pd.factorize(t.raiz.to_numpy()[primeiro])[0]
@@ -36,13 +37,23 @@ class Matrizes:
         self.acum = np.r_[0.0, np.cumsum(self.log_cdi)]
 
 
-def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=None, sorteio=None, rng=None):
+def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=None, sorteio=None, rng=None, estresse=None):
     """decisoes: lista de (dia do sinal, vetor de ações em ordem de preferência, ligado). Negocia na abertura seguinte.
 
     sorteio: lista de (vendidas, mantidas_depois) de uma execução anterior; então as trocas são ao acaso entre
-    as ações do vetor, com o mesmo número de vendas e de posições."""
+    as ações do vetor, com o mesmo número de vendas e de posições.
+
+    estresse (protocolo_robustez.json), tudo opcional; sem ele a conta é a de sempre:
+    custo_extra por lado; salto=(fracao, tamanho) e sem_execucao=chance, sorteados com rng_estresse;
+    capital e teto_do_volume (compra limitada a essa parte do volume diário mediano da véspera)."""
     cfg = P2["carteira"]
-    capital, reserva = float(cfg["capital"]), cfg["reserva_min"]
+    es = estresse or {}
+    rng_e = es.get("rng_estresse")
+    custo_extra = es.get("custo_extra", 0.0)
+    salto = es.get("salto")
+    falha = es.get("sem_execucao", 0.0)
+    teto = es.get("teto_do_volume")
+    capital, reserva = float(es.get("capital", cfg["capital"])), cfg["reserva_min"]
     peso = min((1 - reserva) / n, cfg["max_empresa"])
     por_setor = max(1, int(cfg["max_setor"] / peso + 1e-9))
     manter = int(np.ceil(n * cfg["folga_para_manter"]))
@@ -66,6 +77,9 @@ def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=No
         q, pago, _, entrou = pos.pop(k)
         c = M.custo[dia, k] * custo_x
         c = 0.005 if not np.isfinite(c) else c
+        c += custo_extra
+        if salto and rng_e.random() < salto[0]:
+            preco = preco * (1 - salto[1])
         bruto = q * preco
         liquido = bruto * (1 - c)
         mes = mes_de[dia]
@@ -118,8 +132,9 @@ def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=No
                 raizes = {M.raiz[k] for k in pos}
                 candidatas = lista if sorteio is None else rng.permutation(lista)
                 vend = set(vendidas)
+                perdidas = 0                  # ordens que não executaram: a vaga fica vazia até a próxima troca
                 for k in candidatas:
-                    if len(pos) >= alvo_n:
+                    if len(pos) + perdidas >= alvo_n:
                         break
                     k = int(k)
                     p = M.abre[e, k]
@@ -130,6 +145,18 @@ def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=No
                         break
                     c = M.custo[e, k] * custo_x
                     c = 0.005 if not np.isfinite(c) else c
+                    c += custo_extra
+                    if teto:
+                        volume = M.liq[max(e - 1, 0), k]
+                        valor = min(valor, teto * volume) if np.isfinite(volume) else 0.0
+                        if valor <= 0:
+                            continue
+                    if falha and rng_e.random() < falha:
+                        perdidas += 1
+                        raizes.add(M.raiz[k])
+                        continue
+                    if salto and rng_e.random() < salto[0]:
+                        p = p * (1 + salto[1])
                     pos[k] = [valor / (p * (1 + c)), valor, p, e]
                     caixa -= valor
                     raizes.add(M.raiz[k])
@@ -166,13 +193,13 @@ def simula(M, decisoes, di_ini, di_fim, n, perda=None, custo_x=1.0, fora_raiz=No
         caixa = float(dinheiro[-1])
         impostos(mes_de[fim - 1])
 
-    r = resume(M, curva, ops, investido_soma / len(curva), di_ini, di_fim)
+    r = resume(M, curva, ops, investido_soma / len(curva), di_ini, di_fim, capital)
     r["abertas"] = list(pos)
     return r, trocas
 
 
-def resume(M, curva, ops, exposicao, di_ini, di_fim):
-    capital = P2["carteira"]["capital"]
+def resume(M, curva, ops, exposicao, di_ini, di_fim, capital=None):
+    capital = capital or P2["carteira"]["capital"]
     datas = M.datas[di_ini:di_fim + 1]
     cdi = np.exp(M.acum[di_ini + 1:di_fim + 2] - M.acum[di_ini]) * capital
     anos = max(len(curva) / 252, 1 / 252)

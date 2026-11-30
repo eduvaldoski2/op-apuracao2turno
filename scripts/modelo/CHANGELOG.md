@@ -1,5 +1,12 @@
 # Mudanças no modelo de ações
 
+## Resistência dos resultados e tempo de prova (30/11/2026, ramo de desenvolvimento)
+Nenhuma estratégia nova, nenhum portão afrouxado, nenhuma operação real. As regras foram gravadas em `protocolo_robustez.json` antes de qualquer resultado.
+- `robustez.py`: atraso de um pregão, preço pior nos dois lados, saltos de preço, ordens que não executam, limite pela liquidez, e quantos meses de teste seriam precisos para distinguir uma vantagem da sorte. Só eliminam ou informam.
+- `carteira_ranking.py`: aceita os estresses; sem eles a conta é a mesma de antes (conferido).
+- `tarefa.sh`: dados reais passam por fotografia conferida, duas execuções comparadas e registro que não é apagado.
+- `politica_fontes.json`: fontes obrigatórias e reservas aceitas.
+
 ## Laboratório de pesquisa (29/11/2026, ramo de desenvolvimento)
 Nenhuma estratégia aprovada, nenhum portão afrouxado, nenhuma operação real.
 - `laboratorio.py`: hipótese registrada antes de rodar (campos fixos, repetição recusada, registro encadeado), só estudos já existentes, com cotas.
