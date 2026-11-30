@@ -612,3 +612,14 @@ tr.estornado td,li.estornado>.ativo{opacity:.55}
 tr.estornado td:nth-child(4),tr.estornado td:nth-child(5),tr.estornado td:nth-child(6),li.estornado b{text-decoration:line-through}
 li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 @media (max-width:359px){.seg a{font-size:12px;padding-left:2px;padding-right:2px}}
+
+/* alvo de venda das compras em aberto */
+.alvo-linha{margin:8px 0 0;font-size:13px}
+.ordem .alvo-ordem>summary{padding:6px 0}
+.col-alvo{white-space:nowrap}
+.col-alvo small{display:block}
+.col-alvo .alvo-ordem>summary{padding:2px 0;font-size:12px}
+.col-alvo .campos{grid-template-columns:1fr;min-width:150px;white-space:normal}
+.col-alvo .alvo-ordem p{white-space:normal;max-width:220px;margin-left:auto}
+.alvo-mini{display:none}
+@media (min-width:1024px) and (max-width:1359px){.alvo-mini{display:block;font-size:11.5px;color:var(--up)}}

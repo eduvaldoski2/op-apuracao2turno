@@ -70,6 +70,8 @@ function pi_operacao(string $tipo, ?string $t, ?int $q, ?float $preco, float $ta
   $id = (int)pi_db()->lastInsertId();
   pi_lanca("op:$id", pi_linhas_op(['tipo' => $tipo, 'ticker' => $t, 'qtd' => $q, 'preco' => $preco, 'taxas' => $taxas], $mexeCaixa), $origem, $data ?: null);
   pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)', [$t]);
+  // vendeu tudo e não há compra em aberto: o alvo daquela posição não vale para a próxima
+  if ($tipo === 'V' && pi_qtd($t) === 0 && !array_filter(pi_ordens_abertas(), fn($o) => $o['ticker'] === $t && $o['tipo'] === 'C')) pi_sql('UPDATE regras SET alvo=NULL, alvo2=NULL, limite=NULL, prazo=NULL WHERE ticker=?', [$t]);
   pi_audita('dono', 'lancamento', ['id' => $id, 'tipo' => $tipo, 'ticker' => $t, 'qtd' => $q, 'preco' => $preco, 'taxas' => $taxas, 'origem' => $origem, 'ordem' => $ordemId, 'saldo' => pi_caixa()]);
   return null;
   });
