@@ -27,4 +27,13 @@ igual(pi_referencia($s, 9.0, $agora), null, 'a ordem nunca teria executado: sem 
 caso('Queda de 10% no caminho é contada');
 $r = pi_referencia($serie(400, fn($i) => [$i % 5 === 0 ? 8.9 : 9.9, 10.2]), null, $agora); ok($r['caiu10'] == 1.0, 'toda janela de 20 pregões tem uma queda');
 
+caso('Prazos curtos: cada um olha só os seus pregões');
+$s = $serie(400, fn($i) => [9.5, $i % 5 === 0 ? 11.0 : 10.1]);
+$dois = pi_referencia($s, null, $agora, 2); $cinco = pi_referencia($s, null, $agora, 5);
+ok(abs($dois['alta'] - 0.01) < 1e-9, 'em 2 pregões, na metade das vezes só vai a 1%'); ok(abs($cinco['alta'] - 0.10) < 1e-9, 'em 5 pregões sempre passa por um pico de 10%');
+ok(abs($dois['queda'] + 0.05) < 1e-9 && $dois['preco_queda'] == 9.5, 'queda típica no prazo');
+$m = pi_metas($s, null, $agora); igual(array_keys($m), [2, 5, 10, 20], 'quatro prazos');
+igual(pi_metas($serie(200, fn() => [9.5, 10.5]), null, $agora), null, 'sem história, sem metas');
+$m = pi_metas($serie(400, fn() => [9.5, 10.0]), null, $agora); igual($m, null, 'se nunca sobe, não inventa meta');
+
 fim();

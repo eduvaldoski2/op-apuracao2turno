@@ -143,9 +143,9 @@ $posta(['acao' => 'op', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '10', 'prec
 $posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'HHHH3', 'qtd' => '10', 'preco' => '5,00', 'validade' => '']);
 $posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '5', 'preco' => '1000,00', 'validade' => '']);
 $posta(['acao' => 'regra', 'ticker' => 'GGGG3', 'limite' => '18,00', 'volta' => 'carteira']);
-$b = $bloco(); ok(str_contains($b, 'Referência de venda em 1 mês') && str_contains($b, 'como alvo') && str_contains($b, 'Não é previsão nem recomendação'), 'posição mostra a referência, o botão e o aviso');
-ok(str_contains($b, 'Referência R$'), 'resumo da posição sem alvo mostra a referência');
-$antesRef = $foto(); $h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Referência de venda:'), 'ordem de compra mostra a referência');
+$b = $bloco(); ok(str_contains($b, 'Metas de venda por prazo') && str_contains($b, '2 dias') && str_contains($b, '1 semana') && str_contains($b, 'se cair:') && str_contains($b, 'como alvo') && str_contains($b, 'Não é previsão nem recomendação'), 'posição mostra as metas por prazo, o botão e o aviso');
+ok(str_contains($b, 'Meta de 2 dias: R$'), 'resumo da posição sem alvo mostra a meta curta');
+$antesRef = $foto(); $h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Meta de 2 dias:'), 'ordem de compra mostra as metas');
 $depoisRef = $foto(); igual($depoisRef['ordens'], $antesRef['ordens'], 'abrir não muda ordens');
 preg_match('/class="usar-ref">(.*?)<\/form>/s', $bloco(), $m); preg_match_all('/name="([a-z]+)" value="([^"]*)"/', $m[1] ?? '', $c);
 $campos = array_combine($c[1], $c[2]) ?: [];
@@ -153,6 +153,6 @@ ok(($campos['alvo'] ?? '') !== '' && ($campos['limite'] ?? '') === '18,00', 'o b
 $posta($campos);
 ok(abs((float)$regra()['alvo'] - (float)str_replace(',', '.', $campos['alvo'])) < 0.001, 'alvo gravado');
 igual((float)$regra()['limite'], 18.0, 'limite preservado');
-$b = $bloco(); ok(str_contains($b, 'Alvo R$') && !str_contains($b, 'class="usar-ref"'), 'depois de usar, mostra o alvo e o botão some');
+$b = $bloco(); ok(str_contains($b, 'Alvo R$') && str_contains($b, 'seu alvo'), 'depois de usar, mostra o alvo e marca o prazo escolhido');
 
 fim();

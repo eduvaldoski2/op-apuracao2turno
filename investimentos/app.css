@@ -626,11 +626,16 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 /* referência de venda pelo histórico */
 .referencia{margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
 .ref-titulo{margin:0;font-size:13px;color:var(--mute)}
-.ref-preco{margin:2px 0 4px;font-size:22px;letter-spacing:-.012em}
-.ref-preco small{display:block;font-size:13px;letter-spacing:0}
+.metas{list-style:none;margin:6px 0 4px;padding:0}
+.metas li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);text-align:left;white-space:normal}
+.meta-prazo{flex:0 0 70px;font-size:13px;color:var(--mute)}
+.meta-num{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.meta-num b{font-size:16px}
+.meta-num small{font-size:12px}
+.metas .usar-ref{margin:0;flex:none}
 .referencia .fraco{margin:0 0 6px;font-size:13px}
+.metas .meta-num .fraco{margin:0;font-size:12px}
 .ref-ordem>summary{padding:6px 0;font-size:13px}
 .ref-ordem .frases,.referencia .frases{font-size:13px;white-space:normal;text-align:left}
-.usar-ref{margin:8px 0 4px}
 .col-alvo .ref-ordem>summary{padding:2px 0;font-size:12px}
-.col-alvo .ref-ordem .frases{max-width:260px;margin-left:auto}
+.col-alvo .ref-ordem .frases,.col-alvo .ref-ordem .metas{max-width:340px;min-width:300px;margin-left:auto}
