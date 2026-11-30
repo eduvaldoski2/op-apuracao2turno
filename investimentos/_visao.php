@@ -173,6 +173,27 @@ function regua_ordem(?float $falta): string {
   if ($falta !== null) $h .= '<rect class="vao" x="' . $p . '%" y="5" width="' . round(99 - $p, 2) . '%" height="4"/><circle class="anel" cx="' . $p . '%" cy="7" r="5"/><circle class="agora" cx="99%" cy="7" r="' . ($falta <= 0 ? 3 : 5) . '"/>';
   return $h . '</svg>';
 }
+// preço de venda de uma ação em carteira: o da ordem de venda anotada (a mais baixa, que executa primeiro); sem ordem, o alvo que o dono escreveu
+function pi_alvo_venda(string $t, array $regras, array $ordens): array {
+  $v = []; foreach ($ordens as $o) if ($o['ticker'] === $t && $o['tipo'] === 'V') $v[] = (float)$o['preco'];
+  if ($v) return [min($v), 'ordem'];
+  return !empty($regras[$t]['alvo']) ? [(float)$regras[$t]['alvo'], 'plano'] : [null, ''];
+}
+function pi_alvo_texto(?float $alvo, string $origem): string { return $alvo === null ? 'Sem alvo' : ($origem === 'ordem' ? 'Venda ' : 'Alvo ') . pi_brl($alvo); }
+// alvo de venda de uma compra ainda em aberto: o valor, a distância sobre o preço da ordem e o formulário para mudar
+function pi_alvo_compra(array $o, array $regras): string {
+  $alvo = !empty($regras[$o['ticker']]['alvo']) ? (float)$regras[$o['ticker']]['alvo'] : null;
+  if ($alvo === null) return '<span class="fraco">Sem alvo de venda</span>';
+  $p = ($alvo / (float)$o['preco'] - 1) * 100;
+  return 'Vender em <b>' . pi_brl($alvo) . '</b> <small class="' . cor($p) . '">' . pi_pct($p) . ' sobre a compra</small>';
+}
+function pi_form_alvo(string $t, array $regras, string $volta): string {
+  $r = $regras[$t] ?? []; $alvo = !empty($r['alvo']) ? (float)$r['alvo'] : null; $nota = '';
+  foreach (pi_json('sinais')['itens'] ?? [] as $s) if ($s['ticker'] === $t) { $nota = '<p class="fraco">O sinal de ' . date('d/m', strtotime($s['data'])) . ' indicava vender em ' . pi_brl((float)$s['alvo']) . ($s['aprovada'] ? '.' : ' (regra sem aprovação).') . '</p>'; break; }
+  return '<details class="ajuste alvo-ordem"><summary>' . ($alvo ? 'Mudar o alvo de venda' : 'Definir o alvo de venda') . '</summary>' . form('regra', $volta) . oculto('ticker', $t) . oculto('v', 'ordens')
+    . oculto('compra', nbr(isset($r['compra']) ? (float)$r['compra'] : null)) . oculto('prazo', $r['prazo'] ?? '')
+    . '<div class="campos">' . campo('Vender em (R$)', 'alvo', nbr($alvo), 'inputmode="decimal"') . campo('Sair se cair a (R$)', 'limite', nbr(isset($r['limite']) ? (float)$r['limite'] : null), 'inputmode="decimal"') . '</div><button>Salvar</button></form>' . $nota . '</details>';
+}
 // régua de uma posição: traço no preço médio, ponto no preço de agora e traço verde no alvo (se houver)
 function regua_posicao(float $medio, float $agora, ?float $alvo): string {
   $v = array_filter([$medio, $agora, $alvo]); $lo = min($v) * 0.97; $hi = max($v) * 1.03;
