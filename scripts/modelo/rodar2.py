@@ -262,6 +262,12 @@ def main():
         (saida / "relatorio2.md").write_text(relatorio(resultado), encoding="utf-8")
 
     grava()                       # o que já está pronto não se perde se o resto falhar
+    exames = [*ex.values(), *barreira.values()]
+    # resumo lido por registro.py: sem todos os portões, é reprovado; sem operações bastantes, inconclusivo
+    (saida / "estado.json").write_text(json.dumps({
+        "testes": {"alguma versão passou nos portões do desenvolvimento": bool(selecionadas),
+                   "alguma versão passou na segunda barreira": any(x["candidata"] for x in barreira.values())},
+        "amostra": max((x["operacoes"] for x in exames), default=0), "amostra_minima": a["operacoes_min"]}, ensure_ascii=False), encoding="utf-8")
     if not args.rapido:
         resultado["arquivos"] = digitais(args.dados)
         resultado["candidata_rodada_1"] = candidata_rodada_1(

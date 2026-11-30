@@ -7,6 +7,7 @@ pip install --quiet -r "$aqui/requirements.txt" pytest
 python3 -u "$aqui/tests/test_casos.py"
 python3 -u "$aqui/tests/test_ranking.py"
 python3 -u "$aqui/tests/test_papel.py"
+python3 -u "$aqui/tests/test_snapshot.py"
 python3 -u "$aqui/tests/sintetico.py" /tmp/sint 0.025
 python3 -u "$aqui/tests/vazamento.py" /tmp/sint
 python3 -u "$aqui/tests/vazamento2.py" /tmp/sint

@@ -1,5 +1,27 @@
 # Mudanças no modelo de ações
 
+## Pesquisa reproduzível (29/11/2026, ramo de desenvolvimento)
+Nenhuma mudança de regra, protocolo, portão ou resultado.
+- `snapshot.py`: fotografia dos arquivos brutos com manifesto (SHA-256, tamanho, origem, horário, falhas, reservas, versões fixadas, commit). Um byte diferente, arquivo a mais ou a menos bloqueia o experimento.
+- `registro.py`: todas as tentativas (reprovadas, inconclusivas, interrompidas, adiadas e repetidas) em registro encadeado, com log e saída por execução; reprodução compara o resumo da saída; `--abre-teste` é recusado.
+- `fontes.py` passou a anotar a origem de cada download, as falhas e o uso de fonte reserva. Fonte obrigatória ausente ou reserva não prevista: o experimento é **adiado**.
+- `rodar2.py` grava `estado.json` (testes e amostra) para o registro. Aprovação em pesquisa não autoriza operação.
+- Substitui a marca `CONGELADO_r2` como garantia de dados congelados: a marca só evitava baixar de novo, sem conferir conteúdo.
+
+### Como usar
+```
+python3 rodar2.py --dados DADOS --saida /tmp/primeira          # baixa as fontes
+python3 snapshot.py criar --dados DADOS --destino FOTOS        # congela
+python3 registro.py executar --foto FOTOS/<id> --registro REG --hipotese "..." --semente 1 \
+    -- python3 $PWD/rodar2.py --dados {dados} --saida {saida} --offline
+python3 registro.py reproduzir --registro REG --execucao <id>
+python3 registro.py conferir --registro REG
+```
+
+### Limites
+- Conferido só com dados artificiais: o ambiente de desenvolvimento não alcança a B3, e a fotografia de dados reais ainda não foi feita.
+- Os arquivos ficam no computador onde a foto foi criada; não há cópia externa. O registro encadeado revela alteração, mas não a impede.
+
 ## 1.0-referencia (29/11/2026)
 Protocolo registrado antes de qualquer execução com dados reais: universo, saídas, experimentos, período de teste final e critérios de aprovação em `protocolo.json`.
 
