@@ -45,3 +45,11 @@ O que está escrito abaixo vem de páginas públicas, não é resposta oficial d
 > 10. É possível separar o dinheiro e as ações usados pela automação (subconta)?
 > 11. Que controles de risco a corretora aplica a ordens automáticas?
 > 12. Qual o canal de suporte em caso de falha?
+
+## MetaTrader 5 como fonte só de preço (consulta de 30/11/2026, não testado)
+
+- A página da Clear diz que o MT5 é gratuito na conta real: https://corretora.clear.com.br/plataformas/metatrader/
+- Um manual antigo da Clear diz que o MT5 é só para day trade e sem robôs: https://www.clear.com.br/site/pubfiles/ebook/eBook-Instalacao-MetaTrader5.pdf. Confirmar o que vale hoje.
+- Ideia: programa MQL5 **sem nenhuma função de ordem**, que envia cotações ao painel por `WebRequest` (o endereço precisa ser liberado no terminal), com um segredo próprio do painel. Nenhuma chave da Clear no servidor.
+- Limites: computador ligado e MT5 aberto no pregão; no Mac roda via Wine; sem o MT5, o painel continua com a fonte atual (15 min de atraso).
+- Antes de construir: escolha dele, resposta da Clear sobre o uso e autorização específica.
