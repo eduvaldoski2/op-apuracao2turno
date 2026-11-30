@@ -203,7 +203,7 @@ $posta(['acao' => 'op', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '10', 'prec
 $posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'HHHH3', 'qtd' => '10', 'preco' => '5,00', 'validade' => '']);
 $posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'GGGG3', 'qtd' => '5', 'preco' => '1000,00', 'validade' => '']);
 $posta(['acao' => 'regra', 'ticker' => 'GGGG3', 'limite' => '18,00', 'volta' => 'carteira']);
-$b = $bloco(); ok(str_contains($b, 'Metas de venda por prazo') && str_contains($b, '2 dias') && str_contains($b, '1 semana') && str_contains($b, 'se cair:') && str_contains($b, 'como alvo') && str_contains($b, 'Não é previsão nem recomendação'), 'posição mostra as metas por prazo, o botão e o aviso');
+$b = $bloco(); ok(str_contains($b, 'Metas de venda por prazo') && str_contains($b, '2 dias') && str_contains($b, '1 semana') && str_contains($b, 'se cair:') && str_contains($b, 'class="usar-ref"') && str_contains($b, 'como alvo') && str_contains($b, 'Não é previsão nem recomendação'), 'posição mostra as metas por prazo, o botão e o aviso');
 ok(str_contains($b, 'Meta de 2 dias: R$'), 'resumo da posição sem alvo mostra a meta curta');
 $antesRef = $foto(); $h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Meta de 2 dias:'), 'ordem de compra mostra as metas');
 $depoisRef = $foto(); igual($depoisRef['ordens'], $antesRef['ordens'], 'abrir não muda ordens');
@@ -214,5 +214,17 @@ $posta($campos);
 ok(abs((float)$regra()['alvo'] - (float)str_replace(',', '.', $campos['alvo'])) < 0.001, 'alvo gravado');
 igual((float)$regra()['limite'], 18.0, 'limite preservado');
 $b = $bloco(); ok(str_contains($b, 'Alvo R$') && str_contains($b, 'seu alvo'), 'depois de usar, mostra o alvo e marca o prazo escolhido');
+
+caso('Executou: qualquer ordem aberta pode ser registrada na própria lista');
+$posta(['acao' => 'deposito', 'valor' => '1000,00']);
+$posta(['acao' => 'ordem', 'tipo' => 'C', 'ticker' => 'JJJJ3', 'qtd' => '10', 'preco' => '7,00', 'validade' => '']);
+$h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, '<summary>Executou</summary>') && str_contains($h, 'value="confirma_ordem"'), 'cada ordem tem o botão Executou');
+ok(str_contains($h, 'popovertarget="executou-') && str_contains($h, 'class="janela"'), 'no computador o formulário abre em janela, sem alargar a tabela');
+$o = $db()->query("SELECT * FROM ordens WHERE ticker='JJJJ3'")->fetch();
+$posta(['acao' => 'confirma_ordem', 'id' => (string)$o['id'], 'qtd' => '4', 'preco' => '6,90', 'data' => date('Y-m-d'), 'mexe' => '1']);
+$h = $ve('?aba=carteira&v=ordens'); ok(str_contains($h, 'Compra de 6 JJJJ3'), 'execução parcial deixa o restante em aberto');
+$posta(['acao' => 'confirma_ordem', 'id' => (string)$o['id'], 'qtd' => '6', 'preco' => '7,00', 'data' => date('Y-m-d'), 'mexe' => '1']);
+$h = $ve('?aba=carteira&v=ordens'); ok(!str_contains($h, 'JJJJ3, R$'), 'executada por inteiro, sai da lista');
+ok(str_contains($ve('?aba=carteira'), 'JJJJ3'), 'a ação aparece na carteira');
 
 fim();

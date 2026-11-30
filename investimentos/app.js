@@ -164,10 +164,15 @@
       if (document.hidden || d.getDay() % 6 === 0 || hora < 10 || hora > 18 || Date.now() - ultima < 55000) return;
       // só espera quando há alguém digitando; o que estava aberto e o período escolhido são mantidos
       const vivo = $('#vivo'), foco = document.activeElement; if (!vivo || foco && vivo.contains(foco) && foco.matches('input:not([type=radio]),select,textarea')) return;
+      // quem está registrando uma execução não é interrompido
+      const aberto = s => { try { return !!vivo.querySelector(s); } catch (_) { return false; } };
+      if (aberto('details.executou[open]') || aberto('.janela:popover-open')) return;
       ultima = Date.now();
       try {
         const r = await fetch(location.href, { cache: 'no-store', credentials: 'same-origin' }); if (!r.ok) return;
         const novo = new DOMParser().parseFromString(await r.text(), 'text/html').querySelector('#vivo'); if (!novo) return;
+        const metas = n => n.querySelectorAll('.ref-ordem, .ref-ordem details'), antigas = metas(vivo), novas = metas(novo);
+        if (antigas.length === novas.length) antigas.forEach((d, i) => { novas[i].open = d.open; });
         for (const det of vivo.querySelectorAll('details[id]')) { const n = novo.querySelector('#' + CSS.escape(det.id)); if (n) n.open = det.open; }
         aplicarPeriodos(novo);
         for (const m of vivo.querySelectorAll('.periodos>input:checked')) { const n = novo.querySelector('#' + CSS.escape(m.id)); if (n) n.checked = true; }
@@ -259,11 +264,11 @@
     const lista = [...arquivos].filter(a => a.type.startsWith('image/')); if (!lista.length) return;
     if (!window.Tesseract || !window.LerPrint) { andamento.textContent = 'O leitor não carregou. Atualize a página.'; return; }
     fila = fila.then(async () => {
-      let achados = 0; const vazios = []; contador = itens.filter(i => i.tipo !== 'saldo').length;
+      let achados = 0; const vazios = [], avisos = []; contador = itens.filter(i => i.tipo !== 'saldo').length;
       for (let i = 0; i < lista.length; i++) {
         try {
           const r = await ler(lista[i], i + 1, lista.length);
-          if (!r.itens.length) { vazios.push(i + 1); continue; }
+          if (!r.itens.length) { if (r.aviso) avisos.push(`Imagem ${i + 1}: ${r.aviso}.`); else vazios.push(i + 1); continue; }
           marcaRepetidos(r.itens);
           for (const it of r.itens) { itens.push(it); lidos.append(cartaoItem(it)); achados++; }
         } catch (e) { console.error(e); vazios.push(i + 1); }
@@ -275,6 +280,7 @@
         mexe.checked = temNegocio && !temSaldo; mexe.closest('label').hidden = !temNegocio;
       }
       andamento.textContent = (achados ? `${achados} ${achados === 1 ? 'item lido' : 'itens lidos'}. Confira antes de confirmar.` : '')
+        + (avisos.length ? ' ' + avisos.join(' ') : '')
         + (vazios.length ? ` Não reconheci nada na imagem ${vazios.join(', ')}: envie a tela inteira, sem cortes, ou preencha à mão.` : '');
     });
   }

@@ -194,6 +194,17 @@ function pi_form_alvo(string $t, array $regras, string $volta): string {
     . oculto('compra', nbr(isset($r['compra']) ? (float)$r['compra'] : null)) . oculto('prazo', $r['prazo'] ?? '')
     . '<div class="campos">' . campo('Vender em (R$)', 'alvo', nbr($alvo), 'inputmode="decimal"') . campo('Sair se cair a (R$)', 'limite', nbr(isset($r['limite']) ? (float)$r['limite'] : null), 'inputmode="decimal"') . '</div><button>Salvar</button></form>' . $nota . '</details>';
 }
+// o dono diz que a corretora executou, em qualquer ordem aberta (não depende de o painel ter visto o preço)
+function pi_form_executou(array $o, string $volta, bool $janela = false): string {
+  $form = form('confirma_ordem', $volta) . oculto('id', (int)$o['id']) . oculto('ticker', $o['ticker']) . oculto('v', 'ordens')
+    . '<div class="campos">' . campo('Quantidade executada', 'qtd', (int)$o['qtd'], 'required inputmode="numeric"') . campo('Preço (R$)', 'preco', nbr((float)$o['preco']), 'required inputmode="decimal"') . campo('Data', 'data', pi_hoje(), 'type="date" required') . '</div>'
+    . '<label class="marcar"><input type="checkbox" name="mexe" value="1" checked>Atualizar o saldo</label><button class="cheio">Registrar execução</button></form>';
+  if (!$janela) return '<details class="ajuste executou"><summary>Executou</summary>' . $form . '</details>';
+  // na tabela do computador o formulário abre numa janela por cima, para não alargar a tabela
+  $id = 'executou-' . (int)$o['id'];
+  return '<button type="button" class="mini" popovertarget="' . $id . '">Executou</button><div popover id="' . $id . '" class="janela"><h3>' . ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . e($o['ticker']) . ' executada</h3>' . $form
+    . '<button type="button" class="link" popovertarget="' . $id . '" popovertargetaction="hide">Fechar</button></div>';
+}
 // régua de uma posição: traço no preço médio, ponto no preço de agora e traço verde no alvo (se houver)
 function regua_posicao(float $medio, float $agora, ?float $alvo): string {
   $v = array_filter([$medio, $agora, $alvo]); $lo = min($v) * 0.97; $hi = max($v) * 1.03;

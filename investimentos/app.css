@@ -586,6 +586,8 @@ tr:last-child td{border-bottom:0}
   .larga{display:none!important}
   .grade-pos{grid-template-columns:minmax(170px,1.6fr) repeat(7,minmax(0,1fr)) 20px}
   .tabela th,.tabela td{padding-left:7px;padding-right:7px}
+  .rolagem .tabela th:first-child,.rolagem .tabela td:first-child{min-width:150px}
+  .col-acoes .mini{padding-left:10px;padding-right:10px}
   .indices>div{grid-template-columns:minmax(0,1fr);grid-template-areas:"n" "v" "d"}
   .indices .mini-g{display:none}
   .patrimonio .divisao{gap:22px}
@@ -668,5 +670,14 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 .metas .meta-num .fraco{margin:0;font-size:12px}
 .ref-ordem>summary{padding:6px 0;font-size:13px}
 .ref-ordem .frases,.referencia .frases{font-size:13px;white-space:normal;text-align:left}
-.col-alvo .ref-ordem>summary{padding:2px 0;font-size:12px}
-.col-alvo .ref-ordem .frases,.col-alvo .ref-ordem .metas{max-width:340px;min-width:300px;margin-left:auto}
+.col-alvo .ref-link{display:block;margin-left:auto;padding:2px 0;font-size:12px;text-align:right}
+/* "Executou" em cada ordem aberta */
+.executou>summary{padding:6px 0;font-weight:600}
+.col-acoes{white-space:nowrap}
+.col-acoes>form{margin-top:6px}
+.janela .frases{text-align:left}
+.janela{position:fixed;inset:0;margin:auto;width:min(340px,calc(100vw - 32px));height:max-content;max-height:calc(100vh - 32px);overflow:auto;padding:20px;border:1px solid var(--rule);border-radius:16px;background:var(--panel);color:var(--ink);text-align:left;white-space:normal;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.janela::backdrop{background:rgba(0,0,0,.45)}
+.janela h3{margin-bottom:12px}
+.janela .campos{grid-template-columns:1fr}
+.janela>button{margin-top:10px}
