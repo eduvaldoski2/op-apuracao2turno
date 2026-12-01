@@ -202,7 +202,16 @@ function pi_radar_candidatos(bool $comTeste = true): array {
         $score=100*min(.25,max(0,-$ab20))+100*min(.15,max(0,-$ab5))+100*min(.25,-$dd)+100*$gain-7*count($risks);
         $rows[]=['t'=>$t,'setor'=>$setor,'p'=>$p,'entrada'=>$entry,'alvo'=>$target,'stop'=>$sl,'gain'=>$gain,'loss'=>$loss,'ab5'=>$ab5,'ab20'=>$ab20,'dd'=>$dd,'risks'=>$risks,'score'=>$score,'data'=>$data,'ref'=>$e['ref'],'dy'=>pi_dy($h),'dist'=>1-$entry/$p];
     }
-    usort($rows,fn($a,$b)=>$b['score']<=>$a['score']);
+    // Ordena pela mesma nota exibida nas estrelas; dados incompletos ficam por último.
+    $notas=pi_notas();
+    usort($rows,function($a,$b) use ($notas) {
+        $x=pi_radar_nota($notas['itens'][$a['t']]??null,$a['data']);
+        $y=pi_radar_nota($notas['itens'][$b['t']]??null,$b['data']);
+        if ($x===null && $y!==null) return 1;
+        if ($x!==null && $y===null) return -1;
+        if ($x!==null && $y!==null && $x!==$y) return $y<=>$x;
+        return ($b['score']<=>$a['score']) ?: strcmp($a['t'],$b['t']);
+    });
     $out=[]; $seen=[];
     foreach ($rows as $r) {
         $issuer=substr($r['t'],0,4); if (isset($seen[$issuer])) continue; $seen[$issuer]=true;
@@ -214,12 +223,17 @@ function pi_radar_candidatos(bool $comTeste = true): array {
 }
 // Resumo consultivo: o universo e as referências vêm do fechamento; apenas a cotação é atualizada.
 // As estrelas traduzem somente a nota parcial da ficha; não são chance de acerto.
+function pi_radar_nota(?array $nota, string $dia): ?float {
+    if (!$nota || !isset($nota['total'], $nota['data']) || !empty($nota['faltas']) || $nota['data'] !== $dia || !is_numeric($nota['total'])) return null;
+    return max(0.0,min(65.0,(float)$nota['total']));
+}
 function pi_inicio_estrelas(?array $nota, string $dia): string {
-    if (!$nota || !isset($nota['total'], $nota['data']) || !empty($nota['faltas']) || $nota['data'] !== $dia) return '<span class="op-stars-na">Sem nota atual</span>';
-    $total=max(0.0,min(65.0,(float)$nota['total']));
-    $estrelas=(int)floor($total/13.0);
-    $titulo='Triagem: '.$estrelas.' de 5 estrelas; '.number_format($total,1,',','.').' de 65 pontos disponíveis. Não é chance de ganho.';
-    return '<span class="op-rating" aria-label="'.e($titulo).'"><span class="op-stars" aria-hidden="true">'.str_repeat('★',$estrelas).'<span class="op-stars-empty">'.str_repeat('★',5-$estrelas).'</span></span><span class="op-rating-count">'.$estrelas.'/5</span></span>';
+    $total=pi_radar_nota($nota,$dia);
+    if ($total===null) return '<span class="op-stars-na">Sem nota atual</span>';
+    $meias=(int)round($total/65*10); $estrelas=$meias/2;
+    $inteiras=intdiv($meias,2); $meia=$meias%2; $vazias=5-$inteiras-$meia;
+    $titulo='Triagem: '.number_format($estrelas,1,',','.').' de 5 estrelas; '.number_format($total,1,',','.').' de 65 pontos. Não é chance de ganho.';
+    return '<span class="op-rating" aria-label="'.e($titulo).'"><span class="op-stars" aria-hidden="true">'.str_repeat('★',$inteiras).($meia?'<span class="op-star-half">★</span>':'').'<span class="op-stars-empty">'.str_repeat('★',$vazias).'</span></span><span class="op-rating-count">'.number_format($estrelas,1,',','.').'/5</span><span class="op-score">'.number_format($total,1,',','.').'/65</span></span>';
 }
 function pi_inicio_radar(): string {
     $rows=pi_radar_candidatos(false); $cart=pi_carteira(); $ordens=pi_ordens_abertas(); $notas=pi_notas();
@@ -253,7 +267,7 @@ function pi_inicio_radar(): string {
         }
         $h.='</div><p class="op-caption">Ordens anotadas devem ser conferidas na corretora.</p></div>';
     }
-    $h.='<div class="op-section"><div class="op-section-title"><h3>Novas empresas para estudar</h3><span>TRIAGEM</span></div><p class="op-caption">Sem posições ou ordens no mesmo emissor.</p>';
+    $h.='<div class="op-section"><div class="op-section-title"><h3>Novas empresas para estudar</h3><span>TRIAGEM</span></div><p class="op-caption">Sem posições ou ordens no mesmo emissor; ordenadas pela nota de triagem.</p>';
     if (!$novos) return $h.'<p class="vazio">Nenhuma nova empresa nesta triagem.</p></div>';
     $novos=array_slice($novos,0,5); $quotes=pi_cotacoes(array_column($novos,'t'),120,'inicio-radar'); $h.='<div class="op-cards">';
     foreach ($novos as $r) {
@@ -261,22 +275,29 @@ function pi_inicio_radar(): string {
         $sem=!$q || $preco<=0 || !$hora || !empty($q['cached']) || (pi_pregao_em_andamento(pi_agora()) && (date('Y-m-d',$hora)!==pi_hoje() || pi_agora()-$hora>2700));
         $situacao=$sem?'Cotação indisponível ou defasada':($preco<=$r['stop']?'Revisar risco':($preco>=$r['alvo']?'Revisar saída':($preco<=$r['entrada']?'Na faixa indicativa':'Aguardar entrada')));
         $alertas=$r['risks'] ? implode('; ',$r['risks']) : 'Sem alertas nos filtros limitados';
+        $nota=$notas['itens'][$t]??null;
+        if (!empty($nota['fato'])) $alertas.='; há fato relevante recente para conferir';
+        $curto=floor($r['entrada']*1.02*100)/100;
+        $curtoOk=$curto<=$r['alvo'] && $curto>$r['entrada'];
         $h.='<article class="op-card"><div class="op-card-head">'.selo_acao($t,'',true).'<div class="op-company"><b>'.e(pi_nome($t)).'</b><span>'.e($t).' · '.e($r['setor']).'</span></div><div class="op-rating-wrap">'.pi_inicio_estrelas($notas['itens'][$t]??null,$r['data']).'<small>triagem</small></div></div>';
         $h.='<div class="op-market"><span class="op-badge">'.e($situacao).'</span><span class="op-current">'.($preco>0?pi_brl($preco):'—').'<small>'.($hora?e(date('d/m H:i',$hora)):'sem cotação').'</small></span></div>';
         $h.='<div class="op-levels"><div><span>Entrada até</span><b>'.pi_brl($r['entrada']).'</b></div><div><span>Saída referência</span><b>'.pi_brl($r['alvo']).'</b></div><div><span>Revisar risco</span><b>'.pi_brl($r['stop']).'</b></div></div>';
+        if ($curtoOk) $h.='<p class="op-caption">Cenário curto: '.pi_brl($curto).' ('.var_pct(100*($curto/$r['entrada']-1)).' bruto desde a entrada). Não é previsão.</p>';
         $h.='<p class="op-risk">'.e($alertas).'</p><a class="op-action" href="'.link_empresa($t).'">Analisar empresa</a></article>';
     }
-    return $h.'</div><details class="op-method"><summary>O que significam as estrelas?</summary><p>Triagem parcial: saúde financeira (25 pontos), desconto (20), gatilhos (10), proventos históricos (5) e liquidez (5). Cada 13 pontos completos equivale a uma estrela, de 0 a 5; dados incompletos ou defasados ficam sem nota. A nota não mede chance de alta, não estima lucro e não é recomendação validada. Os testes disponíveis ainda não comprovaram poder preditivo.</p></details><p class="op-caption">Confira notícias, fundamentos, book, custos e preço fracionário antes de decidir. Níveis são referências.</p></div>';
+    return $h.'</div><details class="op-method"><summary>O que significam as estrelas?</summary><p>Triagem parcial: saúde financeira (25 pontos), desconto (20), gatilhos (10), proventos históricos (5) e liquidez (5). A nota é exibida de 0 a 65 pontos; as estrelas vão de 0 a 5, arredondadas para a meia estrela mais próxima; dados incompletos ou defasados ficam sem nota. A nota não mede chance de alta, não estima lucro e não é recomendação validada. Os testes disponíveis ainda não comprovaram poder preditivo.</p></details><p class="op-caption">Confira notícias, fundamentos, book, custos e preço fracionário antes de decidir. Níveis são referências.</p></div>';
 }
 
 function pi_radar_exploratorio(array $cart, array $ordens, float $livre, float $pat): string {
     global $cot;
-    $rows=pi_radar_candidatos();
-    $h='<section class="cartao folga"><h2>Radar de recuperação — estudo</h2><p class="fraco">Triagem exploratória de ações lucrativas, líquidas, em correção pontual ou descontadas e com meta ancorada nos últimos 60 fechamentos. Não é regra aprovada nem ordem de corretora. Revisar notícias, resultados e book antes de decidir. Saldo livre registrado: '.e(pi_brl(max(0,$livre))).'.</p>';
+    $rows=pi_radar_candidatos(); $notas=pi_notas();
+    $livre=max(0.0,$livre-max(0.0,pi_a_liquidar()/100));
+    $h='<section class="cartao folga" id="inicio-radar"><h2>Radar de recuperação — estudo</h2><p class="fraco">Triagem exploratória de ações lucrativas, líquidas, em correção pontual ou descontadas e com meta ancorada nos últimos 60 fechamentos. Não é regra aprovada nem ordem de corretora. Revisar notícias, resultados e book antes de decidir. Saldo livre registrado: '.e(pi_brl(max(0,$livre))).'.</p>';
     if (!$rows) return $h.'<p class="vazio">Sem candidatos com dados suficientes nesta atualização.</p></section>';
+    $h.='<p class="op-caption">Ordenação pela nota de triagem de 0 a 65; estrelas de 0 a 5. Não mede probabilidade de alta. Balanços, notícias, proventos previstos, dados atuais e book exigem conferência.</p>';
     $h.='<p class="fraco">Fechamento de '.e($rows[0]['data']).'. Entrada limitada a cerca de 0,5%–2,5% abaixo do fechamento (arredondamento por centavo); referência de venda = percentil 70 dos últimos 60 fechamentos, limitada a 15% sobre a entrada. Stop indicativo pela amplitude recente. Proventos históricos, não previstos.</p>';
     foreach($rows as $r) {
-        $t=$r['t']; $test=$r['teste']; $existing=false; $pending=false; $exposure=0.0; $sector=0.0; $cotacoesCompletas=true;
+        $t=$r['t']; $test=$r['teste']; $existing=false; $pending=false; $sellPending=false; $exposure=0.0; $sector=0.0; $cotacoesCompletas=true;
         foreach($cart['posicoes']??[] as $s=>$pos){
             $qpos=(float)($pos['qtd']??0); $preco=$cot[$s]['preco']??null;
             if (!is_numeric($preco) || $preco<=0 || !empty($cot[$s]['cached'])) { $cotacoesCompletas=false; continue; }
@@ -284,18 +305,24 @@ function pi_radar_exploratorio(array $cart, array $ordens, float $livre, float $
             if(substr($s,0,4)===substr($t,0,4)) { $existing=true; $exposure+=$v; }
             if(pi_setor($s)===$r['setor']) $sector+=$v;
         }
-        foreach($ordens as $o) if($o['tipo']==='C') { $v=$o['qtd']*$o['preco']; if(substr($o['ticker'],0,4)===substr($t,0,4)){ $pending=true;$exposure+=$v;} if(pi_setor($o['ticker'])===$r['setor']) $sector+=$v; }
+        foreach($ordens as $o) {
+            $mesmo=substr($o['ticker'],0,4)===substr($t,0,4);
+            if($o['tipo']==='V' && $mesmo) $sellPending=true;
+            if($o['tipo']==='C') { $v=$o['qtd']*$o['preco']; if($mesmo){ $pending=true;$exposure+=$v;} if(pi_setor($o['ticker'])===$r['setor']) $sector+=$v; }
+        }
         $budget=max(0,min($livre,$pat*.10-$exposure,$pat*.25-$sector,$pat*.05));
         $q=(int)floor($budget/($r['entrada']*(1+PI_CUSTO)));
-        $watch=!$cotacoesCompletas || $r['risks'] || $r['gain']/$r['loss']<1.5 || $test['fill']<30 || $test['media']===null || $test['media']<=0 || $pending || $existing || !$q;
-        $h.='<details class="ajuste"><summary><span class="ativo"><span><b>'.e($t).' — '.e(pi_nome($t)).'</b><small>'.e($r['setor']).' · '.($watch?'Monitorar / revisar':'Candidato para estudo').'</small></span></span> <b>'.var_pct($r['gain']*100).'</b></summary>';
+        $watch=!$cotacoesCompletas || $r['risks'] || $r['gain']/$r['loss']<1.5 || $test['fill']<30 || $test['media']===null || $test['media']<=0 || $pending || $sellPending || $existing || !$q;
+        $h.='<details class="ajuste"><summary><span class="ativo">'.selo_acao($t,'',true).'<span><b>'.e($t).' — '.e(pi_nome($t)).'</b><small>'.e($r['setor']).' · '.($watch?'Monitorar / revisar':'Candidato para estudo').'</small></span></span> '.pi_inicio_estrelas($notas['itens'][$t]??null,$r['data']).'</summary>';
+        $curto=floor($r['entrada']*1.02*100)/100;
+        if($curto>$r['entrada'] && $curto<=$r['alvo']) $h.='<p class="fraco">Cenário curto: '.pi_brl($curto).' ('.var_pct(100*($curto/$r['entrada']-1)).' bruto desde a entrada). É uma referência exploratória, sem prazo ou resultado garantido.</p>';
         $h.='<dl class="dados tres"><div><dt>Fechamento</dt><dd>'.pi_brl($r['p']).'</dd></div><div><dt>Compra indicativa</dt><dd>'.pi_brl($r['entrada']).'</dd><small>'.var_pct(-100*$r['dist']).' do fechamento</small></div><div><dt>Meta de saída</dt><dd>'.pi_brl($r['alvo']).'</dd><small>'.var_pct(100*$r['gain']).' bruto</small></div><div><dt>Revisão defensiva</dt><dd>'.pi_brl($r['stop']).'</dd><small>'.var_pct(-100*$r['loss']).'</small></div><div><dt>Diferença vs B3 (20 pregões)</dt><dd>'.number_format(100*$r['ab20'],2,',','.').' p.p.</dd></div><div><dt>Desconto da máxima de 52 semanas</dt><dd>'.var_pct(100*$r['dd']).'</dd></div></dl>';
         $h.='<p class="fraco">Proventos históricos: '.e($r['dy']===null?'indisponíveis':number_format($r['dy'],1,',','.').'%').' · CVM: '.e($r['ref']).'. '.e($r['risks']?implode('; ',$r['risks']):'Lucro e patrimônio positivos; sem alertas nos poucos filtros disponíveis.').'</p>';
         if($test['n']>=30) $h.='<p>Histórico em dias de queda de 1% ou mais, ou retorno negativo em 5 pregões: '.(int)$test['fill'].'/'.(int)$test['n'].' ordens teriam tocado o limite em 3 pregões ('.round(100*$test['fill']/$test['n']).'%). '.($test['fill']>=30?'Após entrada: '.round(100*$test['hit']/$test['fill']).'% atingiram meta, '.round(100*$test['stop']/$test['fill']).'% atingiram stop; retorno médio ilustrativo '.var_pct(100*$test['media']).' em até 20 pregões.':'Amostra de entradas insuficiente.').'</p>';
         $h.='<p class="fraco">Frequências descritivas com amostras sobrepostas, sem validação fora da amostra; tocar o preço não garante execução. Custos simulados 0,1% por lado, sem IR ou proventos; stop pode falhar em gaps.</p>';
         if($r['curtos']) { $h.='<h3 class="sub">Giros curtos versus CDB (referência bruta de 14% a.a.)</h3><p class="fraco">Cenários exploratórios, sem escolher vencedor pelo mesmo histórico. A espera da compra entra no prazo; a média é condicional à compra, não mede o retorno agregado da carteira. Não inclui tributação nem restrições de carteira simultânea.</p><table><tr><th>Prazo após compra</th><th>Venda</th><th>Meta</th><th>Toque do alvo</th><th>Excesso médio vs CDB</th></tr>'; foreach($r['curtos'] as $v) { $s=$v['teste']; if($s['fill']<30) continue; $h.='<tr><td>'.$v['prazo'].' pregões</td><td>'.pi_brl($v['alvo']).'</td><td>'.var_pct(100*$v['gain']).'</td><td>'.round(100*$s['hit']/$s['fill']).'%</td><td>'.var_pct(100*$s['excesso']).'</td></tr>'; } $h.='</table>'; }
         if(!$cotacoesCompletas) $h.='<p class="aviso">Não foi possível conferir todas as cotações atuais da carteira; limite de posição indisponível até a atualização.</p>';
-        if($pending||$existing) $h.='<p class="aviso">Já existe posição ou compra aberta neste emissor; revisar concentração antes de aumentar.</p>';
+        if($pending||$sellPending||$existing) $h.='<p class="aviso">Já existe posição ou ordem aberta neste emissor; revisar a operação e a concentração antes de aumentar.</p>';
         if($q&&!$watch) $h.='<p>Limite ilustrativo de nova posição: '.$q.' ações ('.pi_brl($q*$r['entrada']).'). Limite de 5% do patrimônio por nova ideia, 10% por emissor e 25% por setor (parâmetros iniciais); não comprometer esse saldo em todas as ideias ao mesmo tempo.</p>';
         $h.='<p><a class="botao leve" href="'.link_empresa($t).'">Analisar empresa e gráfico</a></p></details>';
     }

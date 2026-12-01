@@ -692,3 +692,12 @@ li.confirma .ativo small,li.ordem .nm small{white-space:normal}
 #inicio-radar .op-method{margin:12px 0;font-size:12px;line-height:1.5;color:var(--mute,#6b7280)}
 #inicio-radar .op-method summary{cursor:pointer;font-weight:700;color:inherit}
 @media(max-width:360px){#inicio-radar .op-levels{grid-template-columns:1fr 1fr}#inicio-radar .op-detail-grid{grid-template-columns:1fr}#inicio-radar .op-company>span{font-size:11px}}
+
+/* Nota da triagem: meia estrela e pontuação legíveis também em Sinais. */
+.op-rating{white-space:nowrap;display:inline-flex;gap:5px;align-items:center}
+.op-stars{color:#c78916;letter-spacing:1px;font-size:14px}
+.op-stars-empty{color:#b7bdc7}
+.op-star-half{background:linear-gradient(90deg,#c78916 50%,#b7bdc7 50%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.op-rating-count{font-size:12px;font-weight:700}
+.op-score{font-size:11px;color:var(--mute)}
+.op-stars-na{font-size:11px;color:var(--mute)}
