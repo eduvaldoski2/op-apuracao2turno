@@ -21,6 +21,26 @@
   const sair = $('#sair-op');
   if (sair) sair.addEventListener('click', async () => { try { await conta({ acao: 'sair' }); } finally { location.href = './'; } });
 
+  // Atualiza apenas o resumo, preservando o restante da página e os dados da carteira.
+  const inicioRadar = $('#inicio-radar');
+  if (inicioRadar) {
+    let atualizando = false;
+    setInterval(async () => {
+      if (document.hidden || atualizando) return;
+      atualizando = true;
+      try {
+        const r = await fetch('./?inicio_radar=1', { credentials: 'same-origin', cache: 'no-store' });
+        if (!r.ok) throw Error('resposta indisponível');
+        const j = await r.json();
+        if (typeof j.html === 'string') inicioRadar.innerHTML = j.html;
+      } catch (_) {
+        let aviso = inicioRadar.querySelector('[data-falha-atualizacao]');
+        if (!aviso) { aviso = document.createElement('p'); aviso.className = 'aviso'; aviso.dataset.falhaAtualizacao = '1'; inicioRadar.prepend(aviso); }
+        aviso.textContent = 'Não foi possível atualizar agora. Confira o horário das cotações.';
+      } finally { atualizando = false; }
+    }, 180000);
+  }
+
   // ---------- notificações ----------
   const botao = $('#ativar');
   if (botao) botao.addEventListener('click', async () => {

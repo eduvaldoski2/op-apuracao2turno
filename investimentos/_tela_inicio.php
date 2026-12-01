@@ -1,5 +1,6 @@
 <?php // Tela Início: quanto tenho, o que pede ação, como estão as ações. Incluída por index.php (acesso direto negado).
 require __DIR__ . '/_posicoes.php';
+require_once __DIR__ . '/_comparativos_radar.php';
 $mod = pi_modelo(); $sin = $mod ? pi_json('sinais') : []; $boas = array_values(array_filter($sin['itens'] ?? [], fn($x) => $x['aprovada']));
 $emTeste = $mod && !pi_desempenho((float)pi_get('sim_capital', '8000'))['liberado'];
 $alertas = pi_alertas($cot, pi_json('noticias') ?? []);
@@ -55,15 +56,8 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
   <section class="cartao perto so-pc o4"><div class="titulo"><h2>Ordens mais perto de executar</h2><a href="./?aba=carteira&amp;v=ordens">Ver <?= count($ordens) === 1 ? 'a ordem' : 'as ' . count($ordens) . ' ordens' ?></a></div><div class="rolagem"><?= pi_tabela_ordens(array_slice($perto, 0, 6), $cot, '', true) ?></div></section>
   <?php endif; ?>
 
-  <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Oportunidades<?php if ($boas): ?><span class="conta"><?= count($boas) ?></span><?php endif; ?></h2><a href="./?aba=oportunidades"><?= $boas ? 'Ver detalhes' : 'Como funcionam' ?></a></div>
-  <?php if (!$mod): ?><p class="vazio">Calculando as oportunidades pela primeira vez.</p>
-  <?php elseif (!array_filter($mod['regras'], fn($r) => $r['aprovada'])): ?><p class="vazio">Nenhuma regra está aprovada, então não há recomendação de compra. Em Sinais há o que observar.</p>
-  <?php elseif (!$boas): ?><p class="vazio">Nenhuma oportunidade com os fechamentos até <?= !empty($sin['data']) ? date('d/m', strtotime($sin['data'])) : '—' ?>. Esperar também é uma decisão.</p>
-  <?php else: if ($emTeste): ?><p class="aviso"><b>Em teste: não use dinheiro real.</b> As indicações ainda estão sendo conferidas numa carteira simulada.</p><?php endif; ?>
-  <ul class="lista"><?php foreach (array_slice($boas, 0, 3) as $x): ?>
-    <li><a class="linha-acao" href="./?aba=oportunidades"><span class="ativo"><?= selo_acao($x['ticker']) ?><span><b><?= e(pi_nome($x['ticker'])) ?></b><small>Comprar até <?= pi_brl($x['preco'] * (1 + PI_GAP_MAX)) ?></small></span></span><span class="meio"></span><span class="fim"><b class="sobe"><?= pi_brl($x['alvo']) ?></b><small>vender em</small></span></a></li>
-  <?php endforeach; ?></ul>
-  <?php endif; ?>
+  <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Oportunidades para acompanhar</h2><a href="./?aba=oportunidades">Ver análise completa</a></div>
+  <div id="inicio-radar" aria-live="polite"><?= pi_inicio_radar() ?></div>
   </section>
 
   <section class="cartao so-cel o6"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado($historia) ?></section>

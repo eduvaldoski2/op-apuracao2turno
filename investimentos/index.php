@@ -135,6 +135,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
 $csrf = $_SESSION['csrf']; session_write_close();
+if (isset($_GET['inicio_radar'])) {
+  require_once __DIR__ . '/_comparativos_radar.php';
+  responde(['html' => pi_inicio_radar()]);
+}
 
 // quem digita um código na procura vai direto para a empresa
 $procura = $aba === 'empresas' ? trim(substr((string)($_GET['q'] ?? ''), 0, 40)) : '';

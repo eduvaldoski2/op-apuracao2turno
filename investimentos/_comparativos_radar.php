@@ -166,7 +166,7 @@ function pi_radar_teste(array $h, float $dist, float $gain, float $loss, int $pr
     }
     return ['n'=>$total,'fill'=>$fill,'hit'=>$hit,'stop'=>$stop,'media'=>$fill?$sum/$fill:null,'dias'=>$fill?$dias/$fill:null,'excesso'=>$fill?$excesso/$fill:null,'eficiencia'=>$dias?$excesso/$dias:null];
 }
-function pi_radar_candidatos(): array {
+function pi_radar_candidatos(bool $comTeste = true): array {
     $ib=pi_hist('^BVSP'); if (!$ib || count($ib['c'])<65) return [];
     $data=end($ib['d']); if (pi_agora()-strtotime($data)>7*86400) return [];
     $b=pi_cmp_mapa($ib); $rows=[];
@@ -206,11 +206,28 @@ function pi_radar_candidatos(): array {
     $out=[]; $seen=[];
     foreach ($rows as $r) {
         $issuer=substr($r['t'],0,4); if (isset($seen[$issuer])) continue; $seen[$issuer]=true;
+        if (!$comTeste) { $out[]=$r; if(count($out)>=12) break; continue; }
         $hist=pi_hist($r['t']); $r['teste']=pi_radar_teste($hist,$r['dist'],$r['gain'],$r['loss']); $r['curtos']=[]; foreach([1,2,5,10] as $pz) foreach([.015,.02,.03,.05,.08] as $g) { $alvo=floor($r['entrada']*(1+$g)*100)/100; if($alvo>$r['alvo'] || $alvo<=$r['entrada']) continue; $gg=$alvo/$r['entrada']-1; $st=pi_radar_teste($hist,$r['dist'],$gg,$r['loss'],$pz); $r['curtos'][]=['prazo'=>$pz,'alvo'=>$alvo,'gain'=>$gg,'teste'=>$st]; }
         $out[]=$r; if(count($out)>=12) break;
     }
     return $out;
 }
+// Resumo consultivo: o universo e as referências vêm do fechamento; apenas a cotação é atualizada.
+function pi_inicio_radar(): string {
+    $rows=pi_radar_candidatos(false);
+    $h='<p class="fraco">Estudo exploratório, não é ordem nem recomendação validada. Seleção e níveis calculados com o último fechamento; preços Yahoo sujeitos a atraso. Confira fundamentos, notícias e book.</p>';
+    if (!$rows) return $h.'<p class="vazio">Sem candidatos com dados suficientes na última atualização.</p>';
+    $quotes=pi_cotacoes(array_column($rows,'t'),120,'inicio-radar');
+    $h.='<p class="fraco">Referência do estudo: fechamento de '.e(date('d/m/Y',strtotime($rows[0]['data']))).'. Atualização automática a cada 3 minutos com a página aberta.</p><ul class="lista">';
+    foreach (array_slice($rows,0,5) as $r) {
+        $t=$r['t']; $q=$quotes[$t]??null; $preco=(float)($q['preco']??0); $hora=(int)($q['hora']??0);
+        $sem=!$q || $preco<=0 || !$hora || !empty($q['cached']) || (pi_pregao_em_andamento(pi_agora()) && (date('Y-m-d',$hora)!==pi_hoje() || pi_agora()-$hora>2700));
+        $situacao=$sem?'Cotação indisponível ou defasada':($preco<=$r['stop']?'Revisar: abaixo da referência de risco':($preco>=$r['alvo']?'Revisar: referência de saída atingida':($preco<=$r['entrada']?'Na faixa de entrada indicativa':'Aguardar faixa de entrada')));
+        $h.='<li><a class="linha-acao" href="'.link_empresa($t).'"><span class="ativo"><span><b>'.e($t).' — '.e(pi_nome($t)).'</b><small>'.e($situacao).'</small><small>Entrada até '.pi_brl($r['entrada']).' · saída '.pi_brl($r['alvo']).' · risco '.pi_brl($r['stop']).'</small></span></span><span class="fim"><b>'.($preco>0?pi_brl($preco):'—').'</b><small>'.($hora?e(date('d/m H:i',$hora)):'sem cotação').'</small></span></a></li>';
+    }
+    return $h.'</ul><p class="fraco">Os níveis são referências de estudo e podem deixar de valer. A cotação não garante execução; confira o mercado fracionário antes de operar.</p>';
+}
+
 function pi_radar_exploratorio(array $cart, array $ordens, float $livre, float $pat): string {
     global $cot;
     $rows=pi_radar_candidatos();
