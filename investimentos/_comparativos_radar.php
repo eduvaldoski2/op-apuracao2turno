@@ -116,6 +116,8 @@ function pi_cmp_empresa(string $t, array $c5): string {
     foreach ($codigos as $s) $pares[$s]=pi_cmp_mapa(pi_hist($s));
     $fallback=[]; $tkDiario=array_values(array_unique(array_merge([$t],$b3?['^BVSP']:[],$codigos)));
     $latest=array_key_last($a); $need=count($a)<22 || ($b3 && (!isset($ib[$latest]) || count($ib)<22));
+    $dataCot = !empty($c5['time']) ? date('Y-m-d',(int)$c5['time']) : null;
+    if ($latest && $dataCot && strtotime($dataCot)-strtotime($latest)>3*86400) $need=true;
     foreach ($pares as $m) if (count($m)<22 || !isset($m[$latest])) $need=true;
     if ($need) {
         $q=pi_serie($tkDiario,'5y','1d',21600,'cmp-diario-'.$t.'-'.$modo)['quotes']??[];
@@ -135,7 +137,7 @@ function pi_cmp_empresa(string $t, array $c5): string {
         if ($fallback) {
             $fp=[]; foreach($codigos as $s) if(isset($fallback[$s])) $fp[$s]=$fallback[$s];
             $alt=pi_cmp_periodo($fallback[$t]??[],$fallback['^BVSP']??[],$fp,$n,$b3,$setor);
-            if ($alt && (!$r || (isset($r['faltou']) && !isset($alt['faltou'])) || (isset($r['faltou'])===isset($alt['faltou']) && end($alt['datas'])>=end($r['datas']) && count($alt['pares'])>count($r['pares'])))) {
+            if ($alt && (!$r || (isset($r['faltou']) && !isset($alt['faltou'])) || (isset($r['faltou'])===isset($alt['faltou']) && (end($alt['datas'])>end($r['datas']) || (end($alt['datas'])===end($r['datas']) && count($alt['pares'])>count($r['pares'])))))) {
                 $r=$alt; $tipo='Preços de fechamento do Yahoo (base de contingência, sem ajuste explícito de proventos)';
             }
         }
