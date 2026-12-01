@@ -33,12 +33,21 @@ function analisar(man, S, horas) {
     const tk = toks(it.t); if (tk.length < 3) return;
     pos.push({ fonte: base(f.nome), nome: f.nome, tipo: f.tipo, pos: i, t: it.t.replace(/&#x27;|&#39;/g, "'"), url: it.url, tk });
   }));
-  // agrupa manchetes sobre o mesmo fato (≥3 termos em comum, ou ≥2 se forem raros e a manchete curta)
+  // Compare cada chamada com a primeira manchete do grupo, não com a união
+  // crescente dos termos: a união causava associações em cadeia entre fatos distintos.
   const grupos = [];
   pos.forEach(h => {
-    let g = grupos.find(g => g.tk.filter(t => h.tk.includes(t)).length >= 3);
-    if (!g) { g = { tk: [], itens: [] }; grupos.push(g); }
-    g.itens.push(h); g.tk = [...new Set(g.tk.concat(h.tk))];
+    let melhor = null, pontuacao = 0;
+    for (const g of grupos) {
+      const ancora = g.itens[0].tk;
+      const comuns = ancora.filter(t => h.tk.includes(t)).length;
+      const proporcao = comuns / Math.min(ancora.length, h.tk.length);
+      if (comuns >= 3 && proporcao >= 0.5 && comuns > pontuacao) {
+        melhor = g; pontuacao = comuns;
+      }
+    }
+    if (!melhor) { melhor = { itens: [] }; grupos.push(melhor); }
+    melhor.itens.push(h);
   });
   const todas = Object.keys(S).filter(i => !S[i].velha).map(i => ({ id: i, tk: new Set(toks(textoMateria(S[i]))) }));
   const mats = Object.keys(S).filter(i => !S[i].velha && (!horas || horas.includes(S[i].hora))).map(i => ({ id: i, tk: new Set(toks(textoMateria(S[i]))), hora: S[i].hora }));
@@ -56,7 +65,8 @@ function analisar(man, S, horas) {
     let antiga = { id: null, n: 0 };
     if (!coberta) todas.forEach(m => { const n = nucleo.filter(t => m.tk.has(t)).length; if (n > antiga.n) antiga = { id: m.id, n }; });
     const acao = coberta ? 'coberta' : (antiga.n >= lim ? 'atualizar' : 'nova');
-    return { titulo: g.itens.slice().sort((a, b) => b.t.length - a.t.length)[0].t, fontes, nfontes: fontes.length, capas: [...new Set(capas)], url: g.itens[0].url, coberta, acao, materia: coberta ? melhor.id : antiga.id, casou: melhor.n, nucleo };
+    const representante = g.itens.slice().sort((a, b) => b.t.length - a.t.length)[0];
+    return { titulo: representante.t, fontes, nfontes: fontes.length, capas: [...new Set(capas)], url: representante.url, coberta, acao, materia: coberta ? melhor.id : antiga.id, casou: melhor.n, nucleo };
   });
   const grandes = res.filter(r => !r.coberta && (r.nfontes >= 3 || (r.nfontes >= 2 && r.capas.length >= 1) || r.capas.length >= 2));
   grandes.sort((a, b) => b.nfontes - a.nfontes || b.capas.length - a.capas.length);
