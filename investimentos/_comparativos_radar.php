@@ -214,18 +214,39 @@ function pi_radar_candidatos(bool $comTeste = true): array {
 }
 // Resumo consultivo: o universo e as referências vêm do fechamento; apenas a cotação é atualizada.
 function pi_inicio_radar(): string {
-    $rows=pi_radar_candidatos(false);
-    $h='<p class="fraco">Estudo exploratório, não é ordem nem recomendação validada. Seleção e níveis calculados com o último fechamento; preços Yahoo sujeitos a atraso. Confira fundamentos, notícias e book.</p>';
+    $rows=pi_radar_candidatos(false); $cart=pi_carteira(); $ordens=pi_ordens_abertas();
+    $h='<p class="fraco">Estudo exploratório, sem regra validada. Níveis calculados com o último fechamento; preços Yahoo podem ter atraso. Confira fundamentos, notícias e book.</p>';
     if (!$rows) return $h.'<p class="vazio">Sem candidatos com dados suficientes na última atualização.</p>';
-    $quotes=pi_cotacoes(array_column($rows,'t'),120,'inicio-radar');
-    $h.='<p class="fraco">Referência do estudo: fechamento de '.e(date('d/m/Y',strtotime($rows[0]['data']))).'. Atualização automática a cada 3 minutos com a página aberta.</p><ul class="lista">';
-    foreach (array_slice($rows,0,5) as $r) {
+    $pos=$cart['posicoes']??[]; $vinculados=[]; $novos=[];
+    foreach ($rows as $r) {
+        $prefixo=substr($r['t'],0,4); $tem=false;
+        foreach ($pos as $ticker=>$p) if (substr($ticker,0,4)===$prefixo) { $tem=true; break; }
+        foreach ($ordens as $o) if (substr($o['ticker'],0,4)===$prefixo) { $tem=true; break; }
+        if ($tem) $vinculados[$prefixo]=$r; else $novos[]=$r;
+    }
+    $h.='<p class="fraco">Estudo com fechamento de '.e(date('d/m/Y',strtotime($rows[0]['data']))).'. Cotações atualizadas a cada 3 minutos com a página aberta.</p>';
+    if ($vinculados) {
+        $h.='<h3 class="sub">Você já acompanha ou possui</h3><p class="fraco">Revise sua posição e suas ordens antes de acrescentar outra ação da mesma empresa. Nenhuma ordem é alterada aqui.</p><ul class="lista">';
+        foreach ($vinculados as $prefixo=>$r) {
+            $detalhes=[];
+            foreach ($pos as $ticker=>$p) if (substr($ticker,0,4)===$prefixo) $detalhes[]='Carteira: '.(int)$p['qtd'].' '.e($ticker).' · preço médio '.pi_brl((float)$p['custo']/(int)$p['qtd']);
+            foreach ($ordens as $o) if (substr($o['ticker'],0,4)===$prefixo) $detalhes[]='Ordem anotada: '.($o['tipo']==='V'?'venda':'compra').' de '.(int)$o['qtd'].' '.e($o['ticker']).' a '.pi_brl((float)$o['preco']);
+            $h.='<li><a class="linha-acao" href="./?aba=carteira&amp;v=ordens"><span class="ativo"><span><b>Revisar '.e(pi_nome($r['t'])).'</b><small>O estudo encontrou '.e($r['t']).'; você já tem posição ou ordem no mesmo emissor.</small><small>'.implode('<br>', $detalhes).'</small></span></span></a></li>';
+        }
+        $h.='</ul><p class="fraco">Ordens anotadas precisam ser conferidas na corretora. Referências de uma classe de ações não são transferidas para outra.</p>';
+    }
+    $h.='<h3 class="sub">Novas empresas para estudar</h3><p class="fraco">A lista abaixo exclui emissores em que você já tem posição ou ordem anotada. Não são indicações de compra imediata.</p>';
+    if (!$novos) return $h.'<p class="vazio">Nenhuma nova empresa nesta triagem.</p>';
+    $novos=array_slice($novos,0,5); $quotes=pi_cotacoes(array_column($novos,'t'),120,'inicio-radar');
+    $h.='<ul class="lista">';
+    foreach ($novos as $r) {
         $t=$r['t']; $q=$quotes[$t]??null; $preco=(float)($q['preco']??0); $hora=(int)($q['hora']??0);
         $sem=!$q || $preco<=0 || !$hora || !empty($q['cached']) || (pi_pregao_em_andamento(pi_agora()) && (date('Y-m-d',$hora)!==pi_hoje() || pi_agora()-$hora>2700));
         $situacao=$sem?'Cotação indisponível ou defasada':($preco<=$r['stop']?'Revisar: abaixo da referência de risco':($preco>=$r['alvo']?'Revisar: referência de saída atingida':($preco<=$r['entrada']?'Na faixa de entrada indicativa':'Aguardar faixa de entrada')));
-        $h.='<li><a class="linha-acao" href="'.link_empresa($t).'"><span class="ativo"><span><b>'.e($t).' — '.e(pi_nome($t)).'</b><small>'.e($situacao).'</small><small>Entrada até '.pi_brl($r['entrada']).' · saída '.pi_brl($r['alvo']).' · risco '.pi_brl($r['stop']).'</small></span></span><span class="fim"><b>'.($preco>0?pi_brl($preco):'—').'</b><small>'.($hora?e(date('d/m H:i',$hora)):'sem cotação').'</small></span></a></li>';
+        $alertas=$r['risks'] ? implode('; ',$r['risks']) : 'Sem alertas nos filtros limitados do estudo';
+        $h.='<li><a class="linha-acao" href="'.link_empresa($t).'"><span class="ativo"><span><b>'.e($t).' — '.e(pi_nome($t)).'</b><small>'.e($situacao).'</small><small>Entrada até '.pi_brl($r['entrada']).' · saída '.pi_brl($r['alvo']).' · risco '.pi_brl($r['stop']).'</small><small>'.e($alertas).'</small></span></span><span class="fim"><b>'.($preco>0?pi_brl($preco):'—').'</b><small>'.($hora?e(date('d/m H:i',$hora)):'sem cotação').'</small></span></a></li>';
     }
-    return $h.'</ul><p class="fraco">Os níveis são referências de estudo e podem deixar de valer. A cotação não garante execução; confira o mercado fracionário antes de operar.</p>';
+    return $h.'</ul><p class="fraco">Preços e níveis são referências de estudo; confira o mercado fracionário e custos antes de operar.</p>';
 }
 
 function pi_radar_exploratorio(array $cart, array $ordens, float $livre, float $pat): string {
