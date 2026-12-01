@@ -111,7 +111,7 @@ function pi_cmp_empresa(string $t, array $c5): string {
 function pi_radar_teste(array $h, float $dist, float $gain, float $loss, int $prazo = 20): array {
     $c=$h['c']; $n=count($c); $total=0; $fill=0; $hit=0; $stop=0; $sum=0.0; $dias=0; $excesso=0.0; $brutoCdb=.14;
     for ($i=max(5,$n-505); $i+3+$prazo<$n; $i++) {
-        if ($c[$i]<=0 || $c[$i-5]<=0 || $c[$i]/$c[$i-5]-1>=0) continue;
+        if ($c[$i]<=0 || $c[$i-5]<=0 || ($c[$i]/$c[$i-5]-1>=0 && $c[$i]/$c[$i-1]-1>-.01)) continue;
         $total++; $lim=$c[$i]*(1-$dist); $j=null; $entry=0.0;
         for ($k=$i+1;$k<=$i+3;$k++) if ($h['l'][$k]<=$lim) { $j=$k; $entry=min($lim,$h['o'][$k]); break; }
         if ($j===null || $entry<=0) continue; $fill++;
@@ -138,7 +138,8 @@ function pi_radar_candidatos(): array {
         $ab5=$r5-($b[$data]/$b[$h['d'][$u-5]]-1);
         $ab20=$r20-($b[$data]/$b[$h['d'][$u-20]]-1);
         $dd=$last/max(array_slice($c,-252))-1;
-        if (($r5>=0 && $r20>=0) || ($dd>-.10 && $ab20>-.04)) continue;
+        $r1=$last/$c[$u-1]-1;
+        if ($r1>-.01 && $r5>=0 && $r20>=0) continue; // também correções pontuais, sem exigir desconto anual
         $vol=array_sum(array_slice($h['v'],-20))/20; if ($vol<PI_LIQUIDEZ) continue;
         $e=pi_empresa($t); if (!$e || empty($e['ref']) || pi_agora()-strtotime($e['ref'])>185*86400) continue;
         if (($e['ttm']['lucro_ctrl']??0)<=0 || ($e['balanco']['pl']??0)<=0) continue;
@@ -165,14 +166,14 @@ function pi_radar_candidatos(): array {
     $out=[]; $seen=[];
     foreach ($rows as $r) {
         $issuer=substr($r['t'],0,4); if (isset($seen[$issuer])) continue; $seen[$issuer]=true;
-        $hist=pi_hist($r['t']); $r['teste']=pi_radar_teste($hist,$r['dist'],$r['gain'],$r['loss']); $r['curtos']=[]; foreach([2,5,10] as $pz) foreach([.02,.03,.05,.08] as $g) { $alvo=floor($r['entrada']*(1+$g)*100)/100; if($alvo>$r['alvo'] || $alvo<=$r['entrada']) continue; $gg=$alvo/$r['entrada']-1; $st=pi_radar_teste($hist,$r['dist'],$gg,$r['loss'],$pz); $r['curtos'][]=['prazo'=>$pz,'alvo'=>$alvo,'gain'=>$gg,'teste'=>$st]; }
+        $hist=pi_hist($r['t']); $r['teste']=pi_radar_teste($hist,$r['dist'],$r['gain'],$r['loss']); $r['curtos']=[]; foreach([1,2,5,10] as $pz) foreach([.015,.02,.03,.05,.08] as $g) { $alvo=floor($r['entrada']*(1+$g)*100)/100; if($alvo>$r['alvo'] || $alvo<=$r['entrada']) continue; $gg=$alvo/$r['entrada']-1; $st=pi_radar_teste($hist,$r['dist'],$gg,$r['loss'],$pz); $r['curtos'][]=['prazo'=>$pz,'alvo'=>$alvo,'gain'=>$gg,'teste'=>$st]; }
         $out[]=$r; if(count($out)>=12) break;
     }
     return $out;
 }
 function pi_radar_exploratorio(array $cart, array $ordens, float $livre, float $pat): string {
     $rows=pi_radar_candidatos();
-    $h='<section class="cartao folga"><h2>Radar de recuperação — estudo</h2><p class="fraco">Triagem exploratória de ações lucrativas, líquidas, descontadas e com meta ancorada nos últimos 60 fechamentos. Não é regra aprovada nem ordem de corretora. Revisar notícias, resultados e book antes de decidir. Saldo livre registrado: '.e(pi_brl(max(0,$livre))).'.</p>';
+    $h='<section class="cartao folga"><h2>Radar de recuperação — estudo</h2><p class="fraco">Triagem exploratória de ações lucrativas, líquidas, em correção pontual ou descontadas e com meta ancorada nos últimos 60 fechamentos. Não é regra aprovada nem ordem de corretora. Revisar notícias, resultados e book antes de decidir. Saldo livre registrado: '.e(pi_brl(max(0,$livre))).'.</p>';
     if (!$rows) return $h.'<p class="vazio">Sem candidatos com dados suficientes nesta atualização.</p></section>';
     $h.='<p class="fraco">Fechamento de '.e($rows[0]['data']).'. Entrada limitada a cerca de 0,5%–2,5% abaixo do fechamento (arredondamento por centavo); referência de venda = percentil 70 dos últimos 60 fechamentos, limitada a 15% sobre a entrada. Stop indicativo pela amplitude recente. Proventos históricos, não previstos.</p>';
     foreach($rows as $r) {
@@ -185,11 +186,11 @@ function pi_radar_exploratorio(array $cart, array $ordens, float $livre, float $
         $h.='<details class="ajuste"><summary><span class="ativo"><span><b>'.e($t).' — '.e(pi_nome($t)).'</b><small>'.e($r['setor']).' · '.($watch?'Monitorar / revisar':'Candidato para estudo').'</small></span></span> <b>'.var_pct($r['gain']*100).'</b></summary>';
         $h.='<dl class="dados tres"><div><dt>Fechamento</dt><dd>'.pi_brl($r['p']).'</dd></div><div><dt>Compra indicativa</dt><dd>'.pi_brl($r['entrada']).'</dd><small>'.var_pct(-100*$r['dist']).' do fechamento</small></div><div><dt>Meta de saída</dt><dd>'.pi_brl($r['alvo']).'</dd><small>'.var_pct(100*$r['gain']).' bruto</small></div><div><dt>Revisão defensiva</dt><dd>'.pi_brl($r['stop']).'</dd><small>'.var_pct(-100*$r['loss']).'</small></div><div><dt>Diferença vs B3 (20 pregões)</dt><dd>'.number_format(100*$r['ab20'],2,',','.').' p.p.</dd></div><div><dt>Desconto da máxima de 52 semanas</dt><dd>'.var_pct(100*$r['dd']).'</dd></div></dl>';
         $h.='<p class="fraco">Proventos históricos: '.e($r['dy']===null?'indisponíveis':number_format($r['dy'],1,',','.').'%').' · CVM: '.e($r['ref']).'. '.e($r['risks']?implode('; ',$r['risks']):'Lucro e patrimônio positivos; sem alertas nos poucos filtros disponíveis.').'</p>';
-        if($test['n']>=30) $h.='<p>Histórico em dias de queda em 5 pregões: '.(int)$test['fill'].'/'.(int)$test['n'].' ordens teriam tocado o limite em 3 pregões ('.round(100*$test['fill']/$test['n']).'%). '.($test['fill']>=30?'Após entrada: '.round(100*$test['hit']/$test['fill']).'% atingiram meta, '.round(100*$test['stop']/$test['fill']).'% atingiram stop; retorno médio ilustrativo '.var_pct(100*$test['media']).' em até 20 pregões.':'Amostra de entradas insuficiente.').'</p>';
+        if($test['n']>=30) $h.='<p>Histórico em dias de queda de 1% ou mais, ou retorno negativo em 5 pregões: '.(int)$test['fill'].'/'.(int)$test['n'].' ordens teriam tocado o limite em 3 pregões ('.round(100*$test['fill']/$test['n']).'%). '.($test['fill']>=30?'Após entrada: '.round(100*$test['hit']/$test['fill']).'% atingiram meta, '.round(100*$test['stop']/$test['fill']).'% atingiram stop; retorno médio ilustrativo '.var_pct(100*$test['media']).' em até 20 pregões.':'Amostra de entradas insuficiente.').'</p>';
         $h.='<p class="fraco">Frequências descritivas com amostras sobrepostas, sem validação fora da amostra; tocar o preço não garante execução. Custos simulados 0,1% por lado, sem IR ou proventos; stop pode falhar em gaps.</p>';
-        if($r['curtos']) { $h.='<h3 class="sub">Giros curtos versus CDB (referência bruta de 14% a.a.)</h3><p class="fraco">Cenários exploratórios, sem escolher vencedor pelo mesmo histórico. A espera da compra entra no prazo; ordens não tocadas mantêm capital livre na comparação idealizada. Não inclui tributação nem restrições de carteira simultânea.</p><table><tr><th>Prazo após compra</th><th>Venda</th><th>Meta</th><th>Toque do alvo</th><th>Excesso médio vs CDB</th></tr>'; foreach($r['curtos'] as $v) { $s=$v['teste']; if($s['fill']<30) continue; $h.='<tr><td>'.$v['prazo'].' pregões</td><td>'.pi_brl($v['alvo']).'</td><td>'.var_pct(100*$v['gain']).'</td><td>'.round(100*$s['hit']/$s['fill']).'%</td><td>'.var_pct(100*$s['excesso']).'</td></tr>'; } $h.='</table>'; }
+        if($r['curtos']) { $h.='<h3 class="sub">Giros curtos versus CDB (referência bruta de 14% a.a.)</h3><p class="fraco">Cenários exploratórios, sem escolher vencedor pelo mesmo histórico. A espera da compra entra no prazo; a média é condicional à compra, não mede o retorno agregado da carteira. Não inclui tributação nem restrições de carteira simultânea.</p><table><tr><th>Prazo após compra</th><th>Venda</th><th>Meta</th><th>Toque do alvo</th><th>Excesso médio vs CDB</th></tr>'; foreach($r['curtos'] as $v) { $s=$v['teste']; if($s['fill']<30) continue; $h.='<tr><td>'.$v['prazo'].' pregões</td><td>'.pi_brl($v['alvo']).'</td><td>'.var_pct(100*$v['gain']).'</td><td>'.round(100*$s['hit']/$s['fill']).'%</td><td>'.var_pct(100*$s['excesso']).'</td></tr>'; } $h.='</table>'; }
         if($pending||$existing) $h.='<p class="aviso">Já existe posição ou compra aberta neste emissor; revisar concentração antes de aumentar.</p>';
-        if($q&&!$watch) $h.='<p>Limite ilustrativo de nova posição: '.$q.' ações ('.pi_brl($q*$r['entrada']).'). Não comprometer esse saldo em todas as ideias ao mesmo tempo.</p>';
+        if($q&&!$watch) $h.='<p>Limite ilustrativo de nova posição: '.$q.' ações ('.pi_brl($q*$r['entrada']).'). Limite de 5% do patrimônio por nova ideia, 10% por emissor e 25% por setor (parâmetros iniciais); não comprometer esse saldo em todas as ideias ao mesmo tempo.</p>';
         $h.='<p><a class="botao leve" href="'.link_empresa($t).'">Analisar empresa e gráfico</a></p></details>';
     }
     return $h.'</section>';
