@@ -7,6 +7,7 @@
    "prio": "P0",
    "aberta": true,
    "materias": [
+    "ueno_docs_rey_01_12",
     "milei_viagem_asuncion_alliana_25",
     "paraguai_procurador_18",
     "paraguai",
@@ -17,10 +18,10 @@
     "itaipu_ueno_18",
     "itaipu_diretor_destituido_20"
    ],
-   "verificada": "2026-11-30-11h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo desde a prisão preventiva de Valdovinos, em 28/11.",
-   "proximo": "Alliana com Lula previsto para 4/12."
+   "verificada": "2026-12-01-15h",
+   "fato_novo": true,
+   "ultimo_fato": "A defesa de Julio Rey anunciou novos documentos sobre o Ueno.",
+   "proximo": "Acompanhar entrega à promotoria e prazo do BCP em 2/12."
   },
   {
    "id": "transicao-lula",
@@ -28,6 +29,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "boulos_migracao_pt_01_12",
     "camilo_alckmin_anuncio_30",
     "bastidor_centrao_pt_pastas_30",
     "bastidor_stf_mulher_edilene_29",
@@ -77,10 +79,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: o governo deve oficializar Camilo na Casa Civil e Alckmin na Segurança nesta semana; Trabuco aceitou a Fazenda na quinta (27).",
-   "proximo": "Anúncios até quinta (3), antes da cúpula do Mercosul em Montevidéu (3 e 4/12)."
+   "ultimo_fato": "Boulos decidiu trocar o PSOL pelo PT e Trabuco discursou na Febraban.",
+   "proximo": "Reunião com o PT paulista e anúncio da composição ministerial."
   },
   {
    "id": "tse-acoes",
@@ -97,10 +99,10 @@
     "toffoli_contas_campanha_lula_14_11",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo datado nas ações até a manhã de 30/11.",
-   "proximo": "Instrução das ações na Corregedoria."
+   "ultimo_fato": "Consulta às publicações do TSE sem nova decisão localizada no caso da ação do Novo contra Lula e Alckmin.",
+   "proximo": "Acompanhar atos do corregedor e calendário da diplomação."
   },
   {
    "id": "flavio-senado",
@@ -108,6 +110,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "flavio_passaporte_maioria_30",
     "flavio_carlos_gabinete_30",
     "flavio_sem_mandato_carlos_porta_voz_25",
     "flavio_emendas_dino_28",
@@ -122,10 +125,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: Dino suspendeu em liminar as emendas de Flávio para 2027; ele e o Senado devem explicar a atuação dele ao STF.",
-   "proximo": "Respostas ao STF."
+   "ultimo_fato": "Primeira Turma confirmou por unanimidade a manutenção das cautelares sobre passaportes nesta terça.",
+   "proximo": "Acompanhar manifestações sobre exercício do mandato e próximas decisões do STF."
   },
   {
    "id": "congresso-novo",
@@ -184,10 +187,10 @@
     "sus_piso_saude_ajuste_23",
     "gilmar_sumula_pautas_bomba_28"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: morreu Eunício Oliveira, aos 74 anos; Alcolumbre decretou luto de três dias.",
-   "proximo": "Luto no Congresso e orçamento de 2027."
+   "ultimo_fato": "Congresso velou Eunício Oliveira no Salão Negro com Lula, Motta e Alcolumbre.",
+   "proximo": "Aguardar divulgação das novas pautas após o luto."
   },
   {
    "id": "seguranca-publica",
@@ -226,10 +229,10 @@
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: Alckmin deve assumir o futuro Ministério da Segurança Pública, segundo O Globo.",
-   "proximo": "Oficialização nesta semana."
+   "ultimo_fato": "Tarcísio reagiu à indicação de Alckmin e cobrou medidas federais de integração.",
+   "proximo": "Acompanhar desenho da pasta e composição da equipe."
   },
   {
    "id": "escala-6x1",
@@ -245,10 +248,10 @@
     "escala_6x1_20",
     "hora_extra_divisor_21"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo desde 26/11.",
-   "proximo": "Vigência em 16/12."
+   "ultimo_fato": "Rechecadas a promulgação de outubro e a regulamentação federal de novembro; sem novo ato localizado na busca desta tarde.",
+   "proximo": "Acompanhar implementação em dezembro e tramitação das ações."
   },
   {
    "id": "economia-mercado",
@@ -357,10 +360,10 @@
     "malha_fina_lote_30",
     "rotativo_cartao_30"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: a dívida bruta subiu a 83,7% do PIB em outubro, segundo o BC; estatais tiveram déficit de R$ 404 milhões.",
-   "proximo": "Orçamento de 2027 e ajuste fiscal, com Trabuco indicado para a Fazenda."
+   "ultimo_fato": "Trabuco defendeu meta fiscal e contenção de despesas em discurso na Febraban.",
+   "proximo": "Acompanhar fechamento da B3 e PIB do terceiro trimestre."
   },
   {
    "id": "eua-meio-mandato",
@@ -440,10 +443,10 @@
     "israel_coalizao_20",
     "israel_eisenkot_governo_23"
    ],
-   "verificada": "2026-11-30-11h",
+   "verificada": "2026-12-01-15h",
    "fato_novo": true,
-   "ultimo_fato": "30/11: a promotoria de Israel vai pedir pela primeira vez pena de morte com base na lei aprovada em março.",
-   "proximo": "Decisão do tribunal sobre a denúncia."
+   "ultimo_fato": "Eisenkot fechou acordo com Bennett e conversou com Donald Trump.",
+   "proximo": "Prazo inicial para compor governo termina em 6/12."
   },
   {
    "id": "ira-oriente-medio",
@@ -473,8 +476,8 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-11-30-11h",
-   "achado": "Duterte, ex-presidente das Filipinas, declara-se inocente no TPI; sem queda ou golpe de chefe de Estado verificado nesta passada."
+   "feita": "2026-12-01-15h",
+   "achado": "Feijóo negocia formação de governo na Espanha e Sánchez prepara transição."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
@@ -488,38 +491,38 @@
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-11-30-11h",
-   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado."
+   "feita": "2026-12-01-15h",
+   "achado": "Reunião de Xi e Kim em Pequim e negociações espanholas para investidura."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado.",
-   "feita": "2026-11-30-11h"
+   "achado": "BC paraguaio mantém trabalho de resolução do Ueno até o prazo informado de 2/12.",
+   "feita": "2026-12-01-15h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-11-30-11h",
-   "achado": "Camilo e Alckmin devem ser oficializados nesta semana; Valdemar cancela encontro com Lula."
+   "feita": "2026-12-01-15h",
+   "achado": "Boulos aceitou convite para o PT, Trabuco discursou e Tarcísio reagiu à escolha de Alckmin."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-11-30-11h",
-   "achado": "Morte de Eunício Oliveira; luto de três dias; STF quer reajustar salário dos ministros."
+   "feita": "2026-12-01-15h",
+   "achado": "Pela Câmara e pelo Senado, velório de Eunício e cancelamento das atividades legislativas do dia."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-11-30-11h",
-   "achado": "Dosimetria pode ser julgada nesta semana ou em dezembro; Fachin critica indicação de nomes pelo presidente do STF."
+   "feita": "2026-12-01-15h",
+   "achado": "STF manteve cautelares de Flávio e Dino cobrou relatórios sobre incêndios; defesa reagiu no inquérito Master."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-11-30-11h",
-   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado."
+   "feita": "2026-12-01-15h",
+   "achado": "Boulos negocia filiação ao PT, Justiça Eleitoral lembra prazo do primeiro turno."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-11-30-11h",
-   "achado": "Dívida bruta sobe a 83,7% do PIB; malha fina paga R$ 666,28 mi; rotativo do cartão terá limites reduzidos a partir de julho de 2027."
+   "feita": "2026-12-01-15h",
+   "achado": "Discurso de Trabuco, indicadores de mercado e participação de Galípolo no almoço da Febraban."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
