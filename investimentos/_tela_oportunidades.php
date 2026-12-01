@@ -1,10 +1,12 @@
 <?php // Tela Sinais: oportunidades do modelo. Incluída por index.php (acesso direto negado).
+require_once __DIR__ . '/_comparativos_radar.php';
 $sin = pi_json('sinais'); $mod = pi_modelo(); $not = pi_json('noticias');
 $boas = $mod ? array_values(array_filter($sin['itens'] ?? [], fn($s) => $s['aprovada'])) : [];
 $ruins = $mod ? array_values(array_filter($sin['itens'] ?? [], fn($s) => !$s['aprovada'])) : [];
 $des = $mod ? pi_desempenho((float)pi_get('sim_capital', '8000')) : null; ?>
 <h1 class="titulo-tela">Sinais</h1>
 <?php require __DIR__ . '/_seg_sinais.php'; ?>
+<?= pi_radar_exploratorio($cart, $ordens, (float)$livre, (float)$pat) ?>
 <?php $emPregao = pi_pregao_em_andamento(pi_agora());
 if (!$mod): ?><section class="cartao"><p class="vazio folga">O primeiro cálculo está em andamento: ele baixa o histórico desde 2012 e testa as regras. Esta página se atualiza sozinha quando terminar.</p></section>
 <?php else: ?>
