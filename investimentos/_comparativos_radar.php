@@ -13,6 +13,8 @@ function pi_cmp_mapa(?array $h): array {
 }
 function pi_cmp_pares(string $t): array {
     $setor = pi_setor($t); $out = []; $vistos = [substr($t,0,4) => true];
+    $educacao = ['YDUQ3','COGN3','ANIM3','SEER3','CSED3','VTRU3'];
+    if (in_array($t,$educacao,true)) return array_values(array_diff($educacao,[$t]));
     if ($setor === '') return [];
     foreach (pi_universo() as $s => $u) {
         $emissor = substr($s,0,4);
@@ -44,7 +46,7 @@ function pi_cmp_curvas(array $acao, array $ib, array $pares, int $n, bool $b3, b
             if (count($comum) < max(2, ceil($orig*0.7))) continue;
             $acao = $comum; $usados[$s] = $m;
         }
-        if (count($usados) < 3) return null;
+        if (!$usados) return null; // setores pequenos: um par real e identificado é melhor que uma tela vazia
     }
     if (count($acao) < max(2, ceil($orig*0.7))) return null;
     $datas = array_keys($acao); $base = $datas[0];
@@ -62,7 +64,7 @@ function pi_cmp_curvas(array $acao, array $ib, array $pares, int $n, bool $b3, b
 function pi_cmp_svg(array $r, string $t, string $nota): string {
     $linhas = [$t=>[$r['acao'],'#64748b']];
     if ($r['b3']) $linhas['Ibovespa'] = [$r['b3'],'#2563eb'];
-    if ($r['setor']) $linhas['Setor (cesta)'] = [$r['setor'],'#059669'];
+    if ($r['setor']) $linhas[count($r['pares'])===1 ? 'Par: '.$r['pares'][0] : 'Setor (cesta)'] = [$r['setor'],'#059669'];
     $todos=[0.0]; foreach ($linhas as [$v]) $todos=array_merge($todos,$v);
     $lo=min($todos); $hi=max($todos); $f=max(0.5,($hi-$lo)*0.08);
     $lo-=$f; $hi+=$f; $n=count($r['datas']); $x=fn($i)=>round(12+($i/max(1,$n-1))*528,2); $y=fn($v)=>round(12+($hi-$v)/($hi-$lo)*180,2);
@@ -76,10 +78,32 @@ function pi_cmp_svg(array $r, string $t, string $nota): string {
     foreach ($linhas as $nome=>[$v,$cor]) $h.='<div><dt><svg width="13" height="10" aria-hidden="true"><rect width="13" height="8" fill="'.$cor.'"/></svg> '.e($nome).'</dt><dd class="'.cor((float)end($v)).'">'.var_pct((float)end($v)).'</dd></div>';
     $h.='</dl><p class="fraco">';
     if ($r['b3']) $h.='Diferença ação × Ibovespa: '.e(number_format(end($r['acao'])-end($r['b3']),2,',','.')).' p.p. ';
-    if ($r['setor']) $h.='Diferença ação × setor: '.e(number_format(end($r['acao'])-end($r['setor']),2,',','.')).' p.p. ';
+    if ($r['setor']) $h.=(count($r['pares'])===1?'Diferença ação × par: ':'Diferença ação × setor: ').e(number_format(end($r['acao'])-end($r['setor']),2,',','.')).' p.p. ';
     $h.=e($nota).'</p>';
-    if ($r['pares']) $h.='<p class="fraco">Cesta própria, não índice oficial B3. Pesos iguais na data inicial, sem a própria empresa. Pares: '.e(implode(', ',$r['pares'])).'.</p>';
+    if ($r['pares']) $h.='<p class="fraco">'.(count($r['pares'])===1?'Apenas um par disponível: comparação individual, não representa todo o setor.':'Cesta própria, não índice oficial B3. Pesos iguais na data inicial, sem a própria empresa.').' Pares utilizados ('.count($r['pares']).'): '.e(implode(', ',$r['pares'])).'.</p>';
     return $h;
+}
+// Alternativa quando o cache do modelo não cobre a empresa ou todos os pares.
+// Usa a mesma base de preços de fechamento para TODAS as curvas; nunca mistura séries ajustadas e não ajustadas.
+function pi_cmp_fechamentos(array $quotes): array {
+    $out=[];
+    foreach ($quotes as $s=>$q) {
+        foreach ($q['points']??[] as [$ts,$p]) if (is_numeric($p) && $p>0) $out[$s][date('Y-m-d',(int)$ts)]=(float)$p;
+        if (!empty($out[$s])) ksort($out[$s]);
+    }
+    return $out;
+}
+function pi_cmp_periodo(array $a,array $ib,array $pares,int $n,bool $b3,bool $setor): ?array {
+    $r=pi_cmp_curvas($a,$ib,$pares,$n,$b3,$setor);
+    if (!$r && $b3 && $setor) {
+        $r=pi_cmp_curvas($a,$ib,[],$n,true,false);
+        if ($r) $r['faltou']='Setor indisponível neste período; mostrando apenas ação e Ibovespa.';
+        else {
+            $r=pi_cmp_curvas($a,[],$pares,$n,false,true);
+            if ($r) $r['faltou']='Ibovespa indisponível neste período; mostrando apenas ação e pares.';
+        }
+    }
+    return $r;
 }
 function pi_cmp_empresa(string $t, array $c5): string {
     $modo = $_GET['cmp'] ?? ''; if (!is_string($modo) || !in_array($modo,['b3','setor','ambos'],true)) $modo='';
@@ -90,18 +114,32 @@ function pi_cmp_empresa(string $t, array $c5): string {
     $a=pi_cmp_mapa(pi_hist($t)); $ib=$b3?pi_cmp_mapa(pi_hist('^BVSP')):[]; $pares=[];
     $codigos=$setor?pi_cmp_pares($t):[];
     foreach ($codigos as $s) $pares[$s]=pi_cmp_mapa(pi_hist($s));
+    $fallback=[]; $tkDiario=array_values(array_unique(array_merge([$t],$b3?['^BVSP']:[],$codigos)));
+    $latest=array_key_last($a); $need=count($a)<22 || ($b3 && (!isset($ib[$latest]) || count($ib)<22));
+    foreach ($pares as $m) if (count($m)<22 || !isset($m[$latest])) $need=true;
+    if ($need) {
+        $q=pi_serie($tkDiario,'5y','1d',21600,'cmp-diario-'.$t.'-'.$modo)['quotes']??[];
+        $fallback=pi_cmp_fechamentos($q);
+    }
     $itens=[]; $dia=date('Y-m-d',(int)($c5['time']??pi_agora()) ?: pi_agora());
     $tk=array_merge($b3?['^BVSP']:[],$codigos);
     if ($tk && !empty($c5['points'])) {
         $quotes=pi_serie($tk,'5d','5m',180,'cmp-'.$t.'-'.$modo)['quotes']??[];
         $quotes[$t]=$c5; $m=pi_cmp_intraday($quotes,$dia);
         $p=[]; foreach ($codigos as $s) if (isset($m[$s])) $p[$s]=$m[$s];
-        $r=pi_cmp_curvas($m[$t]??[],$m['^BVSP']??[],$p,120,$b3,$setor);
-        $itens['hoje']=['Hoje',$r?pi_cmp_svg($r,$t,'Intradiário de '.date('d/m/Y',strtotime($dia)).', base = primeiro intervalo comum; Yahoo, com atraso.'): '<p class="vazio">Sem intervalos intradiários comuns suficientes. Use o histórico diário.</p>'];
+        $r=pi_cmp_periodo($m[$t]??[],$m['^BVSP']??[],$p,120,$b3,$setor);
+        $itens['hoje']=['Hoje',$r?pi_cmp_svg($r,$t,'Intradiário de '.date('d/m/Y',strtotime($dia)).', base = primeiro intervalo comum; Yahoo, com atraso. '.($r['faltou']??'')): '<p class="vazio">Sem intervalos intradiários comuns suficientes. Use o histórico diário.</p>'];
     }
     foreach (['1s'=>['1S',6],'1m'=>['1M',22],'3m'=>['3M',64],'6m'=>['6M',127],'1a'=>['1A',252],'5a'=>['5A',1260]] as $k=>[$nome,$n]) {
-        $r=pi_cmp_curvas($a,$ib,$pares,$n,$b3,$setor);
-        $itens[$k]=[$nome,$r?pi_cmp_svg($r,$t,'Fechamentos históricos ajustados do Yahoo, base zero na primeira data comum. Até '.end($r['datas']).'. Cesta ilustrativa de pares atuais, não retrospectiva oficial.'): '<p class="vazio">Histórico comum insuficiente ou desatualizado para a comparação. Nenhum dado inventado.</p>'];
+        $r=pi_cmp_periodo($a,$ib,$pares,$n,$b3,$setor); $tipo='Fechamentos históricos ajustados do Yahoo';
+        if ($fallback) {
+            $fp=[]; foreach($codigos as $s) if(isset($fallback[$s])) $fp[$s]=$fallback[$s];
+            $alt=pi_cmp_periodo($fallback[$t]??[],$fallback['^BVSP']??[],$fp,$n,$b3,$setor);
+            if ($alt && (!$r || (isset($r['faltou']) && !isset($alt['faltou'])) || (isset($r['faltou'])===isset($alt['faltou']) && end($alt['datas'])>=end($r['datas']) && count($alt['pares'])>count($r['pares'])))) {
+                $r=$alt; $tipo='Preços de fechamento do Yahoo (base de contingência, sem ajuste explícito de proventos)';
+            }
+        }
+        $itens[$k]=[$nome,$r?pi_cmp_svg($r,$t,$tipo.', base zero na primeira data comum. Até '.end($r['datas']).'. '.($r['faltou']??'').' Cesta ilustrativa de pares atuais, não retrospectiva oficial.'): '<p class="vazio">Não há datas comuns suficientes entre as séries disponíveis neste período. Tente outro período ou consulte o gráfico de preço.</p>'];
     }
     return $html.'<h3 class="sub">Desempenho relativo (%)</h3>'.periodos('cmp-'.$t.'-'.$modo,$itens,'1m');
 }
