@@ -1,4 +1,5 @@
 <?php // Página de uma empresa. Incluída por index.php (acesso direto negado).
+require_once __DIR__ . '/_comparativos_radar.php';
 $t = $emp; $e = pi_empresa($t);
 $c5 = pi_serie([$t], '5d', '5m', 15, "e5d-$t")['quotes'][$t] ?? [];
 $c1 = pi_serie([$t], '1y', '1d', 60, "e1a-$t")['quotes'][$t] ?? [];
@@ -117,7 +118,7 @@ $max52 = !empty($c1['barras']) ? max(array_column($c1['barras'], 2)) : null; $mi
 <?php if ($ult): ?><section class="faixa-numeros so-pc"><?php foreach (['Abertura' => $ult[1], 'Máxima do dia' => $ult[2], 'Mínima do dia' => $ult[3], 'Fechamento anterior' => $fechAnt, 'Mínima em 1 ano' => $min52, 'Máxima em 1 ano' => $max52] as $n => $x): ?><div><span><?= $n ?></span><b><?= $x ? pi_brl((float)$x) : '—' ?></b></div><?php endforeach; ?></section><?php endif; ?>
 <div class="colunas">
 <div class="principal">
-  <section class="cartao folga o1"><?= grafico_preco($t, $series, ['medio' => $pos ? $pos['custo'] / $pos['qtd'] : null, 'alvo' => !empty($r['alvo']) ? (float)$r['alvo'] : null, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null, 'compra' => $compras ? (float)max($compras) : (!empty($r['compra']) ? (float)$r['compra'] : null)], '-emp') ?></section>
+  <section class="cartao folga o1"><?= pi_cmp_empresa($t, $c5) ?><?php if (!in_array($_GET['cmp'] ?? '', ['b3', 'setor', 'ambos'], true)): ?><?= grafico_preco($t, $series, ['medio' => $pos ? $pos['custo'] / $pos['qtd'] : null, 'alvo' => !empty($r['alvo']) ? (float)$r['alvo'] : null, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null, 'compra' => $compras ? (float)max($compras) : (!empty($r['compra']) ? (float)$r['compra'] : null)], '-emp') ?><?php endif; ?></section>
   <?php require __DIR__ . '/_nota_empresa.php'; ?>
   <section class="cartao folga o5"><h2 class="so-leitor">Sobre os números</h2><?= periodos("emp-$t", ['resumo' => ['Resumo', $resumo], 'ind' => ['Indicadores', $ind], 'res' => ['Resultados', $res], 'not' => ['Notícias', $not]], 'resumo', 'segmentado') ?></section>
 </div>
