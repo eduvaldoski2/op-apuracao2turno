@@ -58,6 +58,14 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
 
   <section class="cartao sinais-hoje o5<?= $perto ? '' : ' sozinho' ?>"><div class="titulo"><h2>Oportunidades para acompanhar</h2><a href="./?aba=oportunidades">Ver análise completa</a></div>
   <div id="inicio-radar" aria-live="polite"><?= pi_inicio_radar() ?></div>
+  <?php if ($boas): ?>
+  <h3 class="sub">Sinais das regras aprovadas</h3>
+  <p class="fraco">Calculados com os fechamentos até <?= !empty($sin['data']) ? date('d/m/Y', strtotime($sin['data'])) : '—' ?>.</p>
+  <?php if ($emTeste): ?><p class="aviso">Em teste: confira os resultados em simulação.</p><?php endif; ?>
+  <ul class="lista"><?php foreach (array_slice($boas, 0, 3) as $x): ?>
+    <li><a class="linha-acao" href="./?aba=oportunidades"><span class="ativo"><span><b><?= e(pi_nome($x['ticker'])) ?></b><small>Comprar até <?= pi_brl($x['preco'] * (1 + PI_GAP_MAX)) ?></small></span></span><span class="fim"><b><?= pi_brl($x['alvo']) ?></b><small>referência de venda</small></span></a></li>
+  <?php endforeach; ?></ul>
+  <?php endif; ?>
   </section>
 
   <section class="cartao so-cel o6"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado($historia) ?></section>
