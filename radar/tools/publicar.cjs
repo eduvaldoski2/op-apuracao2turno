@@ -27,7 +27,9 @@ const die = (m) => {
 };
 if (!/^\d{4}-\d{2}-\d{2}$/.test(data || '') || !/^(0[0-9]|1[0-9]|2[0-3])h$/.test(hh || '')) dieFatal('uso: node radar/tools/publicar.cjs AAAA-MM-DD HHh');
 const nome = data + '-' + hh;
-process.on('exit', (c) => { if (c === 0 && PENDENCIAS.length) console.log('\n=== EDIÇÃO PUBLICADA COM ' + PENDENCIAS.length + ' PENDÊNCIA(S). PASSADA 2 OBRIGATÓRIA: pesquise, escreva e rode publicar.cjs de novo na mesma edição até zerar: ===\n - ' + PENDENCIAS.join('\n - ')); });
+const dia = new Date(data + 'T12:00:00Z');
+if (!Number.isFinite(dia.getTime()) || dia.toISOString().slice(0, 10) !== data) dieFatal('data de publicação inválida: ' + data);
+process.on('exit', (c) => { if (c === 0 && PENDENCIAS.length) console.log('\n=== ARQUIVOS GERADOS COM ' + PENDENCIAS.length + ' PENDÊNCIA(S). PASSADA 2 OBRIGATÓRIA: pesquise, escreva e rode publicar.cjs de novo na mesma edição até zerar: ===\n - ' + PENDENCIAS.join('\n - ')); });
 
 function carregar(txt) {
   const corpo = txt.replace(/^<\?php.*?\?>\s*/s, '');
@@ -35,7 +37,18 @@ function carregar(txt) {
 }
 const txt = fs.readFileSync(fonte, 'utf8');
 if (!/^<\?php if \(!defined\('RADAR_OK'\)\)/.test(txt)) dieFatal('primeira linha do _edicao.php foi alterada');
+const fimDosDados = '/* ===== FIM DOS DADOS ===== */';
+if (!txt.includes(fimDosDados)) dieFatal('marcador FIM DOS DADOS ausente');
 let d; try { d = carregar(txt); } catch (e) { dieFatal("sintaxe: " + e.message + " " + String(e.stack).split("\n").slice(0,4).join(" | ")); }
+
+const dataLonga = new Intl.DateTimeFormat('pt-BR', {
+  timeZone: 'UTC', day: '2-digit', month: 'long', year: 'numeric',
+}).format(dia);
+const dataDaEdicao = String(d.EDICAO?.data || '').split(',').pop().trim().toLowerCase().replace(/^(\d) de /, '0$1 de ');
+if (dataDaEdicao !== dataLonga) dieFatal('EDICAO.data (' + d.EDICAO?.data + ') difere de ' + data);
+
+const lista = fs.existsSync(arq) ? fs.readdirSync(arq).filter(f => /^\d{4}-\d{2}-\d{2}-\d{2}h\.php$/.test(f)).map(f => f.slice(0, -4)).sort() : [];
+if (lista.at(-1) > nome) dieFatal('já existe uma edição mais recente (' + lista.at(-1) + '). Gerar ' + nome + ' substituiria a edição atual.');
 
 // validação
 const regs = ['rj', 'sp', 'mg', 'ne', 'sul', 'norte', 'co'], erros = [], errosEd = [];
@@ -82,7 +95,6 @@ if (errosEd.length) die('\n - ' + errosEd.join('\n - '));
 }
 
 // edição anterior = a mais recente do arquivo, anterior a esta
-const lista = fs.existsSync(arq) ? fs.readdirSync(arq).filter(f => /^\d{4}-\d{2}-\d{2}-\d{2}h\.php$/.test(f)).map(f => f.slice(0, -4)).sort() : [];
 const ant = lista.filter(n => n < nome).pop();
 const hash = s => crypto.createHash('sha1').update(JSON.stringify([s.t, s.sub, s.resumo, s.fundo, (s.fontes || []).map(f => f[1])])).digest('hex');
 const flags = {};
@@ -322,8 +334,7 @@ if (NOVAS) {
 }
 const bloco = '/* FLAGS (gerado por publicar.js; não editar) */\nvar FLAGS = ' + JSON.stringify(flags) + ';\nvar GIRO_FLAGS = ' + JSON.stringify(giroFlags) + ';\nvar HIST = ' + JSON.stringify(HIST) + ';\n';
 let novo = txt.replace(/\/\* FLAGS \(gerado[^\n]*\nvar FLAGS = [^\n]*\n(var GIRO_FLAGS = [^\n]*\n)?(var HIST = [^\n]*\n)?/, '');
-if (!novo.includes('/* ===== FIM DOS DADOS ===== */')) die('marcador FIM DOS DADOS ausente');
-novo = novo.replace('/* ===== FIM DOS DADOS ===== */', bloco + '/* ===== FIM DOS DADOS ===== */');
+novo = novo.replace(fimDosDados, bloco + fimDosDados);
 fs.mkdirSync(arq, { recursive: true });
 fs.writeFileSync(fonte, novo);
 fs.writeFileSync(path.join(arq, nome + '.php'), novo);
@@ -338,4 +349,6 @@ catch (e) { console.warn('AVISO: resumo do dia não gerado (' + e.message + '); 
   Object.keys(d.S).forEach(i => { const s = d.S[i]; mail.stories[i] = { ed: s.ed, reg: s.reg || '', t: s.t, sub: s.sub }; });
   fs.writeFileSync(path.join(raiz, '_dados_email.php'), "<?php if (!defined('RADAR_OK')) { http_response_code(404); exit; } ?>\n" + JSON.stringify(mail).replace(/</g, '\\u003c')); }
 const n = Object.values(flags).filter(v => v === 'novo').length, a = Object.values(flags).filter(v => v === 'atualizada').length;
+const estado = { edicao: nome, sha256: crypto.createHash('sha256').update(novo).digest('hex') };
+fs.writeFileSync(path.join(raiz, 'edicao-atual.json'), JSON.stringify(estado) + '\n');
 console.log('OK ' + nome + ': ' + Object.keys(d.S).length + ' matérias, ' + n + ' NOVO, ' + a + ' ATUALIZADA' + (ant ? ' (vs ' + ant + ')' : ' (sem edição anterior)'));
