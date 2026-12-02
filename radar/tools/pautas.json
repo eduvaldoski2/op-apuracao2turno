@@ -8,6 +8,7 @@
    "aberta": true,
    "materias": [
     "paraguai_ocampos_ueno_02",
+    "itaipu_ueno_18",
     "ueno_docs_rey_01_12",
     "milei_viagem_asuncion_alliana_25",
     "paraguai_procurador_18",
@@ -16,13 +17,12 @@
     "paraguai_cupula",
     "pena_cofre",
     "ueno_pagamentos",
-    "itaipu_ueno_18",
     "itaipu_diretor_destituido_20"
    ],
    "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 1º/12, a investigação sobre o Ueno levou à detenção da ex-primeira-dama Leticia Ocampos, com apreensão de seu telefone. O governo de Pedro Alliana anunciou um plano para os correntistas acima do limite do seguro.",
-   "proximo": "Acompanhar o depoimento de Ocampos, a etapa de verificação do Banco Central com prazo em 2/12 e os detalhes do plano para os correntistas."
+   "ultimo_fato": "Em 1º/12, a investigação do Ueno levou à detenção da ex-primeira-dama Leticia Ocampos. Itaipu abriu auditoria sobre credenciamento e aplicações no banco.",
+   "proximo": "Acompanhar o depoimento de Ocampos, a etapa com prazo de 2/12 no Banco Central e a auditoria de Itaipu."
   },
   {
    "id": "transicao-lula",
@@ -91,19 +91,20 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "toffoli_contas_campanha_lula_14_11",
+    "tse_video_lula_liminar_01_12",
     "estela_aranha_tse_26",
     "tse_novo",
     "tse_aije9",
     "tse_psol_se",
     "tse_21_acoes",
     "dallagnol_tse_pauta",
-    "toffoli_contas_campanha_lula_14_11",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
    "verificada": "2026-12-02-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Consulta de 2/12 à cobertura do TSE e à decisão de admissão da ação do Novo contra Lula e Alckmin sem novo julgamento localizado. O calendário eleitoral limita a diplomação a 18/12.",
-   "proximo": "Acompanhar os atos do corregedor-geral e o anúncio da sessão de diplomação."
+   "fato_novo": true,
+   "ultimo_fato": "Verificação de 2/12 não localizou novo julgamento da AIJE do Novo, admitida em novembro. O TSE marcou para 4/12 atos distintos sobre as contas da chapa reeleita e um vídeo eleitoral.",
+   "proximo": "Acompanhar a sessão de contas em 4/12, a análise virtual do vídeo até 10/12 e a diplomação até 18/12."
   },
   {
    "id": "flavio-senado",
@@ -516,6 +517,32 @@
    "aberta": true,
    "verificada": "2026-12-02-07h",
    "fato_novo": true
+  },
+  {
+   "id": "minas-teto-propag",
+   "tema": "Teto de gastos e adesão de Minas ao Propag",
+   "prio": "P1",
+   "materias": [
+    "mg_propag_teto_plenario_02"
+   ],
+   "ultimo_fato": "O projeto passou na Comissão de Fiscalização Financeira e ficou pronto para o primeiro turno no plenário.",
+   "proximo": "Acompanhar a votação do teto e a repartição entre os Poderes.",
+   "aberta": true,
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true
+  },
+  {
+   "id": "rj-plantao-upas",
+   "tema": "Mobilização dos médicos das UPAs estaduais do Rio",
+   "prio": "P2",
+   "materias": [
+    "rj_upas_estaduais_restricao_02"
+   ],
+   "ultimo_fato": "Em 1º/12 a primeira reunião terminou sem acordo e a restrição continuou.",
+   "proximo": "Acompanhar planilhas de custo e a reunião de 7/12 às 11h.",
+   "aberta": true,
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true
   }
  ],
  "varredura": [
@@ -557,7 +584,7 @@
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
    "feita": "2026-12-02-07h",
-   "achado": "Procuradoria pediu complementação da investigação sobre menções a ministros do STF no caso Master. Busca no TSE teve como referência o processo do Novo contra a chapa reeleita."
+   "achado": "Procuradoria pediu complementação da investigação sobre menções a ministros do STF no Master. TSE pautou atos sobre as contas da chapa reeleita e um vídeo eleitoral para 4/12."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -572,7 +599,7 @@
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
    "feita": "2026-12-02-07h",
-   "achado": "RJ: Ponte Rio–Niterói e Câmara de Petrópolis. SP: auditoria do Natal e Sorocaba. MG: presidência da Cemig. NE: Bahiagás e racionamento em Sergipe. Sul: Orçamento do RS e Copel no PR. Norte: Câmara de Manaus e concurso da Caer em RR. CO: BRT de Goiânia e reforma administrativa de Goiás."
+   "achado": "RJ: Ponte Rio–Niterói e Câmara de Petrópolis. SP: auditoria do Natal e Sorocaba. MG: presidência da Cemig. NE: Bahiagás e racionamento em Sergipe. Sul: Orçamento do RS e Copel no PR. Norte: Câmara de Manaus e concurso da Caer em RR. CO: BRT de Goiânia e reforma administrativa de Goiás. A revisão incluiu UPAs do Rio, Sabesp, teto de Minas, IPVA em Pernambuco, tempo no RS, suspensão de aulas no Amazonas e a LDO de Cuiabá."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
