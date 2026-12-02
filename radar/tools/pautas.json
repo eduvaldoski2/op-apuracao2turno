@@ -7,6 +7,7 @@
    "prio": "P0",
    "aberta": true,
    "materias": [
+    "paraguai_ocampos_ueno_02",
     "ueno_docs_rey_01_12",
     "milei_viagem_asuncion_alliana_25",
     "paraguai_procurador_18",
@@ -18,10 +19,10 @@
     "itaipu_ueno_18",
     "itaipu_diretor_destituido_20"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "A defesa de Julio Rey anunciou novos documentos sobre o Ueno.",
-   "proximo": "Acompanhar entrega à promotoria e prazo do BCP em 2/12."
+   "ultimo_fato": "Em 1º/12, a investigação sobre o Ueno levou à detenção da ex-primeira-dama Leticia Ocampos, com apreensão de seu telefone. O governo de Pedro Alliana anunciou um plano para os correntistas acima do limite do seguro.",
+   "proximo": "Acompanhar o depoimento de Ocampos, a etapa de verificação do Banco Central com prazo em 2/12 e os detalhes do plano para os correntistas."
   },
   {
    "id": "transicao-lula",
@@ -79,10 +80,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "Boulos decidiu trocar o PSOL pelo PT e Trabuco discursou na Febraban.",
-   "proximo": "Reunião com o PT paulista e anúncio da composição ministerial."
+   "ultimo_fato": "Na noite de 1º/12, o PSOL confirmou que Guilherme Boulos e Natália Szermeta comunicaram a saída do partido. Boulos aceitou o convite para ingressar no PT.",
+   "proximo": "Aguardar formalização da filiação, reunião com o PT paulista e próximos anúncios ministeriais."
   },
   {
    "id": "tse-acoes",
@@ -99,10 +100,10 @@
     "toffoli_contas_campanha_lula_14_11",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": false,
-   "ultimo_fato": "Consulta às publicações do TSE sem nova decisão localizada no caso da ação do Novo contra Lula e Alckmin.",
-   "proximo": "Acompanhar atos do corregedor e calendário da diplomação."
+   "ultimo_fato": "Consulta de 2/12 à cobertura do TSE e à decisão de admissão da ação do Novo contra Lula e Alckmin sem novo julgamento localizado. O calendário eleitoral limita a diplomação a 18/12.",
+   "proximo": "Acompanhar os atos do corregedor-geral e o anúncio da sessão de diplomação."
   },
   {
    "id": "flavio-senado",
@@ -125,10 +126,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-12-01-15h",
-   "fato_novo": true,
-   "ultimo_fato": "Primeira Turma confirmou por unanimidade a manutenção das cautelares sobre passaportes nesta terça.",
-   "proximo": "Acompanhar manifestações sobre exercício do mandato e próximas decisões do STF."
+   "verificada": "2026-12-02-07h",
+   "fato_novo": false,
+   "ultimo_fato": "A Primeira Turma do STF manteve por unanimidade o cancelamento dos passaportes de Flávio Bolsonaro em 1º/12. A busca da manhã não localizou nova decisão sobre essas medidas.",
+   "proximo": "Acompanhar o processo no STF e manifestações sobre o exercício do mandato."
   },
   {
    "id": "congresso-novo",
@@ -136,6 +137,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "pec_seguranca_guarda_civil_policias_municipais_23",
     "orcamento_2027_emendas_30",
     "eunicio_oliveira_morte_30",
     "psdb_declinio_federacao_mdb_29",
@@ -187,10 +189,10 @@
     "sus_piso_saude_ajuste_23",
     "gilmar_sumula_pautas_bomba_28"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "Congresso velou Eunício Oliveira no Salão Negro com Lula, Motta e Alcolumbre.",
-   "proximo": "Aguardar divulgação das novas pautas após o luto."
+   "ultimo_fato": "A Câmara anunciou na tarde de 1º/12 que a emenda constitucional da Segurança Pública será promulgada em 3/12 às 10h.",
+   "proximo": "Acompanhar o retorno da pauta do Congresso após luto por Eunício Oliveira e a sessão de promulgação."
   },
   {
    "id": "seguranca-publica",
@@ -198,6 +200,8 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "pec_seguranca_guarda_civil_policias_municipais_23",
+    "interpol_forca_tarefa_sul_01_12",
     "camilo_alckmin_anuncio_30",
     "haddad_casa_civil_disputa_25",
     "pf_prende_augusto_lima_29",
@@ -226,13 +230,12 @@
     "galipolo_20",
     "gilmar_sigilo_relatorios_stf_21",
     "galipolo_pf_vorcaro_20",
-    "pec_seguranca_guarda_civil_policias_municipais_23",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "Tarcísio reagiu à indicação de Alckmin e cobrou medidas federais de integração.",
-   "proximo": "Acompanhar desenho da pasta e composição da equipe."
+   "ultimo_fato": "Na tarde de 1º/12 a Câmara divulgou a data de promulgação da PEC. A PF também informou que assinou acordo para uma força-tarefa da Interpol com 12 países sul-americanos.",
+   "proximo": "Acompanhar a promulgação em 3/12, o desenho da nova pasta federal e a instalação da coordenação internacional."
   },
   {
    "id": "escala-6x1",
@@ -240,18 +243,18 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "escala_6x1_20",
     "decreto_6x1_19",
     "dec_6x1_18",
     "dino_6x1",
     "dino_5x2_plenario_presencial_17_11",
     "seis1x1",
-    "escala_6x1_20",
     "hora_extra_divisor_21"
    ],
-   "verificada": "2026-12-01-15h",
-   "fato_novo": false,
-   "ultimo_fato": "Rechecadas a promulgação de outubro e a regulamentação federal de novembro; sem novo ato localizado na busca desta tarde.",
-   "proximo": "Acompanhar implementação em dezembro e tramitação das ações."
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 1º/12, o eSocial informou a disponibilidade de novos códigos para registrar as jornadas após a Emenda Constitucional 141.",
+   "proximo": "Acompanhar o início da nova jornada e os ajustes do módulo doméstico em 16/12. Prazo de informação de alterações vai até 15/01."
   },
   {
    "id": "economia-mercado",
@@ -259,6 +262,8 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "bolsa_fechamento_novembro_30",
+    "agenda_semana_pib_30_11_28b",
     "reforma_cbs_empresas_29",
     "trabuco_selic_cortes_30",
     "decimo_terceiro_prazo_30",
@@ -273,7 +278,6 @@
     "black_friday_vendas_online_28b",
     "brb_liquidante_master_ressarcimento_28b",
     "opep_reuniao_cotas_2027_28b",
-    "agenda_semana_pib_30_11_28b",
     "desemprego_outubro_51_28",
     "superavit_outubro_52bi_28",
     "fachin_brb_316mi_28",
@@ -360,10 +364,10 @@
     "malha_fina_lote_30",
     "rotativo_cartao_30"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "Trabuco defendeu meta fiscal e contenção de despesas em discurso na Febraban.",
-   "proximo": "Acompanhar fechamento da B3 e PIB do terceiro trimestre."
+   "ultimo_fato": "O Ibovespa fechou 1º/12 em queda de 2,08%, a 174.631,18 pontos. O IBGE divulga o PIB do terceiro trimestre às 9h de 2/12.",
+   "proximo": "Acompanhar o PIB, o próximo pregão e a reunião do Copom na semana seguinte."
   },
   {
    "id": "eua-meio-mandato",
@@ -371,6 +375,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "eua_schumer_lider_senado_02",
     "eua_trump_cidadania_acao_gracas_28",
     "eua_secao301_capacidade_25",
     "eua",
@@ -386,10 +391,10 @@
     "eua_delta_atlanta_atrasos_22",
     "eua_tarifas_china_ue_subsidios_25"
    ],
-   "verificada": "2026-11-30-11h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo desde 26-27/11.",
-   "proximo": "Posse do novo Congresso em janeiro."
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Na terça-feira, 1º/12, a bancada democrata reelegeu Chuck Schumer para liderar a futura maioria no Senado, por 38 a 12.",
+   "proximo": "Acompanhar o início da legislatura em janeiro e a relação da maioria com a Casa Branca."
   },
   {
    "id": "ucrania-paz",
@@ -397,6 +402,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "ucrania_kharkiv_terminal_02",
     "ucrania_mar_negro_tregua_28b",
     "zelensky_bbc_trump_putin_28",
     "ucrania_drones_recorde_28",
@@ -423,10 +429,10 @@
     "ucrania_navio_russo_libia_23",
     "ucrania_zelensky_prazo_janeiro_25"
    ],
-   "verificada": "2026-11-30-11h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo verificado nesta passada.",
-   "proximo": ""
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 2/12, um ataque russo contra um terminal logístico em Kharkiv matou seis pessoas e deixou 13 feridas, segundo autoridades ucranianas. A busca não apontou novo acordo de paz.",
+   "proximo": "Acompanhar a apuração do ataque, as reparações da rede de energia e as negociações sobre o Mar Negro."
   },
   {
    "id": "israel-governo",
@@ -434,8 +440,8 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
-    "israel_pena_de_morte_primeiro_pedido_30",
     "israel_eisenkot_netanyahu_sem_acordo_29",
+    "israel_pena_de_morte_primeiro_pedido_30",
     "israel_netanyahu_rodizio_28b",
     "knesset_kahana_18",
     "israel",
@@ -443,10 +449,10 @@
     "israel_coalizao_20",
     "israel_eisenkot_governo_23"
    ],
-   "verificada": "2026-12-01-15h",
+   "verificada": "2026-12-02-07h",
    "fato_novo": true,
-   "ultimo_fato": "Eisenkot fechou acordo com Bennett e conversou com Donald Trump.",
-   "proximo": "Prazo inicial para compor governo termina em 6/12."
+   "ultimo_fato": "Em 2/12, os líderes espirituais do Judaísmo Unido da Torá discutem a proposta sobre alistamento após o acordo de Eisenkot com Bennett e Lapid. O bloco reúne 48 das 120 cadeiras.",
+   "proximo": "Acompanhar posição do Judaísmo Unido da Torá e prazo inicial de 6/12 para a composição do governo."
   },
   {
    "id": "ira-oriente-medio",
@@ -471,68 +477,107 @@
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo verificado nesta passada.",
    "proximo": ""
+  },
+  {
+   "id": "equipe-interpol-sul",
+   "tema": "Força-tarefa da Interpol contra o crime organizado na América do Sul",
+   "prio": "P1",
+   "materias": [
+    "interpol_forca_tarefa_sul_01_12"
+   ],
+   "ultimo_fato": "Em 1º/12 a Polícia Federal confirmou assinatura de acordo para integrar 12 países da região numa força-tarefa da Interpol.",
+   "proximo": "Acompanhar a instalação da coordenação em Buenos Aires e os primeiros atos do grupo.",
+   "aberta": true,
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true
+  },
+  {
+   "id": "transicao-bc-chile",
+   "tema": "Renúncia de Rosanna Costa e sucessão no Banco Central do Chile",
+   "prio": "P1",
+   "materias": [
+    "chile_bc_rosanna_costa_02"
+   ],
+   "ultimo_fato": "Em 1º/12 o Banco Central do Chile confirmou a renúncia de Costa a partir de 3/02/2027.",
+   "proximo": "Acompanhar indicação de sucessor e a transição até fevereiro.",
+   "aberta": true,
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true
+  },
+  {
+   "id": "indultos-venezuela",
+   "tema": "Indultos anunciados pelo governo interino venezuelano",
+   "prio": "P1",
+   "materias": [
+    "venezuela_indultos_delcy_02"
+   ],
+   "ultimo_fato": "Delcy Rodríguez anunciou indultos em 1º/12, sem informar nomes ou número de beneficiários.",
+   "proximo": "Acompanhar publicação das medidas e identificação dos beneficiários.",
+   "aberta": true,
+   "verificada": "2026-12-02-07h",
+   "fato_novo": true
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-01-15h",
-   "achado": "Feijóo negocia formação de governo na Espanha e Sánchez prepara transição."
+   "feita": "2026-12-02-07h",
+   "achado": "Paraguai: detenção de Leticia Ocampos no caso Ueno. Chile: renúncia da presidente do Banco Central ao conselho, efetiva em fevereiro."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-11-30-11h",
-   "achado": "Milei diz não ter interesse em ser convidado para a posse de Lula; Mercosul reúne presidentes em Montevidéu."
+   "feita": "2026-12-02-07h",
+   "achado": "Paraguai: investigação no Ueno. Venezuela: Delcy Rodríguez anunciou indultos sem divulgar a lista. Chile: renúncia de Rosanna Costa e prazo de transição."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-11-30-11h",
-   "achado": "Pesquisa parcial nesta passada: Israel pedirá pena de morte pela primeira vez com base na lei de março."
+   "feita": "2026-12-02-07h",
+   "achado": "Ataque russo em terminal de Kharkiv em 2/12 e negociação israelense sobre o alistamento. ONU documentou violações na guerra entre Israel e Hezbollah."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-01-15h",
-   "achado": "Reunião de Xi e Kim em Pequim e negociações espanholas para investidura."
+   "feita": "2026-12-02-07h",
+   "achado": "EUA: escolha de Schumer; Espanha: calendário das Cortes em 23/12; China: prorrogação da isenção de vistos com o Brasil."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "BC paraguaio mantém trabalho de resolução do Ueno até o prazo informado de 2/12.",
-   "feita": "2026-12-01-15h"
+   "achado": "Morte de Warren Buffett, sucessão na Berkshire e renúncia de Rosanna Costa ao conselho do Banco Central do Chile.",
+   "feita": "2026-12-02-07h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-01-15h",
-   "achado": "Boulos aceitou convite para o PT, Trabuco discursou e Tarcísio reagiu à escolha de Alckmin."
+   "feita": "2026-12-02-07h",
+   "achado": "PSOL confirmou a saída de Boulos e Natália Szermeta. A área de segurança do governo tem promulgação prevista para 3/12."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-01-15h",
-   "achado": "Pela Câmara e pelo Senado, velório de Eunício e cancelamento das atividades legislativas do dia."
+   "feita": "2026-12-02-07h",
+   "achado": "Agências Câmara e Senado consultadas na retomada da pauta após o luto. Promulgação da emenda da Segurança marcada para quinta-feira."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-01-15h",
-   "achado": "STF manteve cautelares de Flávio e Dino cobrou relatórios sobre incêndios; defesa reagiu no inquérito Master."
+   "feita": "2026-12-02-07h",
+   "achado": "Procuradoria pediu complementação da investigação sobre menções a ministros do STF no caso Master. Busca no TSE teve como referência o processo do Novo contra a chapa reeleita."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-01-15h",
-   "achado": "Boulos negocia filiação ao PT, Justiça Eleitoral lembra prazo do primeiro turno."
+   "feita": "2026-12-02-07h",
+   "achado": "Confirmação da saída de Boulos do PSOL à noite. Consultas sobre o calendário eleitoral e os próximos atos no TSE."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-01-15h",
-   "achado": "Discurso de Trabuco, indicadores de mercado e participação de Galípolo no almoço da Febraban."
+   "feita": "2026-12-02-07h",
+   "achado": "Fechamento da Bolsa, PIB às 9h, leilão de baterias às 10h, estudo da Firjan sobre El Niño, Warren Buffett e novos códigos do eSocial."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-11-30-11h",
-   "achado": "Poços de Caldas em emergência; Juiz de Fora em alerta máximo; free flow na Anchieta-Imigrantes; garimpo e tráfico na Amazônia."
+   "feita": "2026-12-02-07h",
+   "achado": "RJ: Ponte Rio–Niterói e Câmara de Petrópolis. SP: auditoria do Natal e Sorocaba. MG: presidência da Cemig. NE: Bahiagás e racionamento em Sergipe. Sul: Orçamento do RS e Copel no PR. Norte: Câmara de Manaus e concurso da Caer em RR. CO: BRT de Goiânia e reforma administrativa de Goiás."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-11-30-11h",
-   "achado": "Pesquisa parcial nesta passada; sem achado verificado além do já publicado."
+   "feita": "2026-12-02-07h",
+   "achado": "Revisadas pautas P0 e P1 sobre Paraguai, transição, eleitoral, STF, Congresso, segurança, jornada, mercado, EUA, Ucrânia e Israel. Os desdobramentos confirmados constam nos registros de cada pauta."
   }
  ]
 }
