@@ -21,7 +21,8 @@ jobs:
             radar/_edicao.php
             radar/_publico.php
             radar/_dados_email.php
-            radar/edicao-atual.json
+            radar/_estado_edicao.json
+            radar/edicao-atual.php
             radar/tools
             radar/arquivo
           sparse-checkout-cone-mode: false
@@ -31,8 +32,8 @@ jobs:
       - name: Confirmar a versão no site
         if: steps.publicar.outputs.publicado == 'true'
         run: |
-          url="https://oficinapolitica.com.br/radar/edicao-atual.json"
-          estado=$(cat radar/edicao-atual.json)
+          url="https://oficinapolitica.com.br/radar/edicao-atual.php"
+          estado=$(cat radar/_estado_edicao.json)
           for tentativa in {1..12}; do
             remoto=$(curl -fsS --max-time 10 -H 'Cache-Control: no-cache' "$url?v=$GITHUB_RUN_ID-$tentativa") || remoto=
             if [[ "$remoto" == "$estado" ]]; then

@@ -350,5 +350,5 @@ catch (e) { console.warn('AVISO: resumo do dia não gerado (' + e.message + '); 
   fs.writeFileSync(path.join(raiz, '_dados_email.php'), "<?php if (!defined('RADAR_OK')) { http_response_code(404); exit; } ?>\n" + JSON.stringify(mail).replace(/</g, '\\u003c')); }
 const n = Object.values(flags).filter(v => v === 'novo').length, a = Object.values(flags).filter(v => v === 'atualizada').length;
 const estado = { edicao: nome, sha256: crypto.createHash('sha256').update(novo).digest('hex') };
-fs.writeFileSync(path.join(raiz, 'edicao-atual.json'), JSON.stringify(estado) + '\n');
+fs.writeFileSync(path.join(raiz, '_estado_edicao.json'), JSON.stringify(estado) + '\n');
 console.log('OK ' + nome + ': ' + Object.keys(d.S).length + ' matérias, ' + n + ' NOVO, ' + a + ' ATUALIZADA' + (ant ? ' (vs ' + ant + ')' : ' (sem edição anterior)'));

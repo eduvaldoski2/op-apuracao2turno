@@ -43,7 +43,7 @@ fi
 
 node radar/tools/publicar.cjs "$dia" "$hora"
 if command -v php >/dev/null; then
-  for arquivo in radar/_edicao.php radar/_publico.php radar/_dados_email.php "radar/arquivo/$dia-$hora.php"; do
+  for arquivo in radar/_edicao.php radar/_publico.php radar/_dados_email.php radar/edicao-atual.php "radar/arquivo/$dia-$hora.php"; do
     php -l "$arquivo"
   done
 fi
@@ -53,7 +53,7 @@ if [[ "$simular" == true ]]; then
   exit 0
 fi
 
-git add -- radar/_edicao.php radar/_publico.php radar/_dados_email.php radar/edicao-atual.json \
+git add -- radar/_edicao.php radar/_publico.php radar/_dados_email.php radar/_estado_edicao.json \
   "radar/arquivo/$dia-$hora.php" radar/tools/pautas.json
 if [[ -f radar/arquivo/_avisos.log ]]; then git add -- radar/arquivo/_avisos.log; fi
 if ! git diff --cached --quiet; then
