@@ -1,0 +1,1 @@
+{"base":"8b730d855c128030b4dfdbd0ffa7f5b6ba218f67","dia":"2026-12-01","hora":"15h","simular":true,"patch":"diff --git a/radar/_edicao.php b/radar/_edicao.php\nindex 3a2a8ac..203d758 100644\n--- a/radar/_edicao.php\n+++ b/radar/_edicao.php\n@@ -68144 +68144,3 @@ TRENDS = [];\n COLUNAS = [];\n+\n+// Simulação do fluxo de publicação, exclusiva do GitHub Actions.\n"}
