@@ -98,6 +98,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       if ($tipo === 'C') pi_sql('UPDATE regras SET alvo=COALESCE(?,alvo), limite=COALESCE(?,limite), prazo=COALESCE(?,prazo) WHERE ticker=?', [pi_num($p('alvo')), pi_num($p('limite')), pi_data($p('prazo')) ?: null, $t]);
       pi_fecha_ordem_igual($tipo, $t, (int)$p('qtd'), (float)pi_num($p('preco')));   // se havia a ordem, ela sai
       $msg = ($tipo === 'C' ? 'Compra' : 'Venda') . " de $t registrada."; break;
+    case 'corrige_compra':
+      $err = pi_corrige_compra((int)$p('id'), pi_num($p('preco')));
+      if ($err) { $ok = false; $msg = $err; } else $msg = 'Preço de compra corrigido. Confira a posição e o saldo.'; break;
     case 'estorna': $err = pi_estorna((int)$p('id'), 'estornado pelo dono'); if ($err) { $ok = false; $msg = $err; } else $msg = 'Lançamento estornado. Ele continua no histórico, riscado. Confira o saldo.'; break;
     case 'ordem':
       $t = pi_ticker($p('ticker')); $q = (int)$p('qtd'); $v = pi_num($p('preco')); $ate = pi_data($p('validade'));
@@ -131,6 +134,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $_SESSION['flash'] = [$ok, $msg];
   $destino = $p('volta') === 'empresa' && pi_ticker($p('ticker')) ? 'empresa&t=' . pi_ticker($p('ticker')) : $volta;
   if ($destino === 'carteira' && in_array($p('v'), ['ordens', 'historico', 'rendimento'], true)) $destino .= '&v=' . $p('v');
+  if ($acao === 'corrige_compra' && $destino === 'carteira' && ($t = pi_ticker($p('ticker')))) $destino .= '#pos-' . $t;
   header('Location: ./?aba=' . $destino); exit;
 }
 $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);

@@ -69,6 +69,16 @@ $nums = match ($v) {
     <div class="det-graf"><?= grafico_preco($t, $periodos($t), ['medio' => $medio, 'alvo' => $alvo, 'sair' => !empty($r['limite']) ? (float)$r['limite'] : null]) ?></div>
     <div class="det-plano">
     <details class="ajuste" id="plano-<?= e($t) ?>"><summary><?= $plano ? 'Editar alvo e limite' : 'Definir alvo de venda e limite' ?></summary><?= form('regra', 'carteira') . oculto('ticker', $t) . oculto('compra', nbr(isset($r['compra']) ? (float)$r['compra'] : null)) ?><div class="campos"><?= campo('Vender em (R$)', 'alvo', nbr($plano), 'inputmode="decimal"') ?><?= campo('Sair se cair a (R$)', 'limite', nbr(isset($r['limite']) ? (float)$r['limite'] : null), 'inputmode="decimal"') ?><?= campo('Vender até', 'prazo', $r['prazo'] ?? '', 'type="date"') ?></div><button>Salvar</button></form></details>
+    <details class="ajuste executou" id="editar-pos-<?= e($t) ?>"><summary>Editar posição / preço de compra</summary>
+    <p class="fraco">Escolha a compra que foi registrada com preço incorreto. A quantidade, a data e as ordens da corretora não mudam. O preço médio e o resultado são recalculados; se a compra mexeu no saldo, a diferença é ajustada no caixa do painel.</p>
+    <?php $compras = pi_sql("SELECT * FROM ops_validas WHERE portfolio_id='A' AND ticker=? AND tipo='C' ORDER BY data DESC, COALESCE(ordem_original,id) DESC", [$t])->fetchAll(); ?>
+    <?php if (!$compras): ?><p class="fraco">Nenhuma compra para corrigir.</p><?php endif; ?>
+    <?php foreach ($compras as $compra): ?>
+      <details class="ajuste" id="editar-compra-<?= (int)$compra['id'] ?>"><summary><?= $compra['data'] ? e(date('d/m/Y', strtotime($compra['data']))) : 'Posição inicial (sem data)' ?> · <?= (int)$compra['qtd'] ?> ações a <?= pi_brl((float)$compra['preco']) ?></summary>
+      <?= form('corrige_compra', 'carteira') . oculto('id', (int)$compra['id']) . oculto('ticker', $t) ?>
+      <div class="campos"><?= campo('Preço correto por ação (R$)', 'preco', str_replace('.', ',', (string)$compra['preco']), 'required inputmode="decimal"') ?></div>
+      <p class="fraco">O lançamento anterior ficará no histórico como estornado. Nenhuma ordem será enviada.</p><button>Salvar correção</button></form></details>
+    <?php endforeach; ?></details>
     <p class="ligacoes"><a href="<?= link_empresa($t) ?>">Ver a empresa</a><a href="./?aba=registrar&amp;ticker=<?= e($t) ?>#compra">Registrar venda ou compra</a></p>
     </div>
   </div>

@@ -20,7 +20,7 @@ $n1 = pi_contagens(pi_db()); foreach ($n0 as $t => $n) if ($t !== 'config') igua
 igual(pi_sql('SELECT group_concat(id) FROM (SELECT id FROM ops ORDER BY id)')->fetchColumn(), $ids0, 'ids dos lançamentos');
 igual(pi_caixa(), 1000.0, 'saldo');
 $c = pi_carteira(); igual($c['posicoes']['AAAA3']['qtd'], 60, 'posição AAAA3'); igual($c['posicoes']['BBBB4']['qtd'], 10, 'posição BBBB4');
-igual((int)pi_sql('SELECT COUNT(*) FROM schema_migrations')->fetchColumn(), 3, 'todas as versões registradas');
+igual((int)pi_sql('SELECT COUNT(*) FROM schema_migrations')->fetchColumn(), 4, 'todas as versões registradas');
 $copias = glob(PI_DADOS . '/backups/*antes-v*.sqlite'); igual(count($copias), 1, 'uma cópia antes de migrar');
 ok(pi_backup_valido($copias[0]), 'a cópia confere');
 igual(pi_contagens(pi_abre_arquivo($copias[0]))['ops'], 3, 'a cópia tem o banco antigo');

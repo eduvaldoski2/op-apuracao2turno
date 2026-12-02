@@ -110,6 +110,7 @@ function pi_migracoes(): array {
       $db->exec('CREATE TABLE IF NOT EXISTS job_runs (id INTEGER PRIMARY KEY, job TEXT NOT NULL, inicio TEXT NOT NULL, fim TEXT, ok INTEGER, resultado TEXT)');
     }],
     3 => ['carteiras e livro-caixa', 'pi_migra_carteiras'],
+    4 => ['ordem cronológica de lançamentos corrigidos', function (PDO $db): void { pi_coluna($db, 'ops', 'ordem_original', 'INTEGER'); }],
   ];
 }
 

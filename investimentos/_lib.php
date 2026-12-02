@@ -47,7 +47,7 @@ function pi_data($s): ?string {
 // posições por preço médio; ganho realizado; vendas do mês; proventos recebidos
 function pi_carteira(): array {
   $pos = []; $realizado = 0.0; $vendidoMes = 0.0; $proventos = 0.0; $mes = date('Y-m');
-  foreach (pi_sql("SELECT * FROM ops_validas WHERE portfolio_id='A' ORDER BY data, id") as $o) {
+  foreach (pi_sql("SELECT * FROM ops_validas WHERE portfolio_id='A' ORDER BY data, COALESCE(ordem_original,id), id") as $o) {
     $t = $o['ticker']; $pos[$t] ??= ['qtd' => 0, 'custo' => 0.0]; $q = (int)$o['qtd']; $v = $q * (float)$o['preco'];
     if ($o['tipo'] === 'D') { $proventos += (float)$o['preco']; continue; }
     if ($o['tipo'] === 'A') { $pos[$t]['qtd'] += $q; continue; }   // desdobramento ou grupamento: muda a quantidade, não o custo
@@ -112,6 +112,27 @@ function pi_estorna(int $id, string $motivo): ?string {
   pi_estorna_livro("op:$id");
   pi_audita('dono', 'estorno', ['id' => $id, 'ticker' => $o['ticker'], 'motivo' => $motivo, 'saldo_devolvido' => (int)$o['mexeu_caixa'] === 1, 'saldo' => pi_caixa()]);
   return null;
+  });
+}
+
+// Corrige o preço de uma compra existente, sem simular nova negociação.
+function pi_corrige_compra(int $id, ?float $preco): ?string {
+  if ($preco === null || !is_finite($preco) || $preco <= 0 || $preco > 1000000) return 'Informe um preço de compra válido.';
+  return pi_atomico(function () use ($id, $preco) {
+    $o = pi_sql("SELECT * FROM ops_validas WHERE id=? AND tipo='C' AND portfolio_id='A'", [$id])->fetch();
+    if (!$o) return 'Compra não encontrada ou já corrigida. Atualize a carteira.';
+    if (abs((float)$o['preco'] - $preco) < 0.00000001) return null;
+    if (!pi_sql('SELECT 1 FROM ledger_entries WHERE event_id=? AND portfolio_id=? LIMIT 1', ["op:$id", 'A'])->fetchColumn()) return 'Compra sem lançamento no livro. Não foi alterada.';
+    // A quantidade e a data permanecem iguais, inclusive quando já houve vendas parciais.
+    if (!pi_sql("UPDATE ops SET estornado_em=?, estorno_motivo='preço corrigido pelo dono' WHERE id=? AND estornado_em IS NULL", [pi_agora(), $id])->rowCount()) return 'Compra já corrigida. Atualize a carteira.';
+    pi_estorna_livro("op:$id", 'correcao');
+    pi_sql("INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,qualidade,ordem_id,mexeu_caixa,portfolio_id,ordem_original,auto,exato) VALUES ('C',?,?,?,?,?,?,?,?,?,'A',?,?,?)",
+      [$o['ticker'], $o['data'], $o['qtd'], $preco, $o['taxas'], $o['origem'], $o['qualidade'], $o['ordem_id'], $o['mexeu_caixa'], $o['ordem_original'] ?? $id, $o['auto'], $o['exato']]);
+    $novo = (int)pi_db()->lastInsertId();
+    $ajustada = $o; $ajustada['preco'] = $preco;
+    pi_lanca("op:$novo", pi_linhas_op($ajustada, (int)$o['mexeu_caixa'] === 1), 'correcao', $o['data'] ?: null);
+    pi_audita('dono', 'preco_compra_corrigido', ['anterior' => $id, 'novo' => $novo, 'ticker' => $o['ticker'], 'preco_anterior' => (float)$o['preco'], 'preco_novo' => $preco, 'qtd' => (int)$o['qtd'], 'saldo' => pi_caixa()]);
+    return null;
   });
 }
 
