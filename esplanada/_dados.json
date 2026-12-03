@@ -226,7 +226,15 @@
           "hoje": "",
           "nova": false,
           "nota": "Pode ser fundido a Transportes; o Centrão tem interesse em manter as pastas separadas (O Globo, 19/11).",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Silvio Costa Filho",
+              "status": "rumor",
+              "partido": "Republicanos-PE",
+              "obs": "O retorno à pasta é uma das possibilidades em discussão no Republicanos.",
+              "fonte": "CNN Brasil (03/12)"
+            }
+          ]
         },
         {
           "nome": "Cidades",
@@ -238,8 +246,8 @@
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "Cotado para a pasta.",
-              "fonte": "Transmissão Política, Revista Oeste"
+              "obs": "O PSD indica seu presidente nacional para Cidades. MDB e PT disputam espaço, e a nomeação aguarda anúncio.",
+              "fonte": "CNN Brasil (02/12), Folha (03/12)"
             }
           ]
         },
@@ -263,7 +271,15 @@
           "hoje": "",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Pedro Lucas Fernandes",
+              "status": "rumor",
+              "partido": "União Brasil-MA",
+              "obs": "Indicado pelo União Brasil. A escolha ainda enfrenta resistência de petistas e aguarda anúncio.",
+              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+            }
+          ]
         },
         {
           "nome": "Comunicações",
@@ -283,6 +299,13 @@
           "nova": false,
           "nota": "",
           "nomes": [
+            {
+              "nome": "Domingos Neto",
+              "status": "rumor",
+              "partido": "PSD-CE",
+              "obs": "Indicação da bancada do PSD na Câmara. O atual ministro, André de Paula, também foi citado para a pasta.",
+              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+            },
             {
               "nome": "André de Paula",
               "status": "rumor",
@@ -304,7 +327,15 @@
           "hoje": "",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "André de Paula",
+              "status": "rumor",
+              "partido": "PSD-PE",
+              "obs": "O atual ministro da Agricultura também é citado para a Pesca na negociação do PSD.",
+              "fonte": "CNN Brasil (03/12)"
+            }
+          ]
         },
         {
           "nome": "Meio Ambiente e Mudança do Clima",
@@ -433,7 +464,15 @@
           "hoje": "",
           "nova": false,
           "nota": "Hoje nas mãos do PP. Hugo Motta pode pedir a pasta, que ganha peso com a Copa do Mundo Feminina de 2027 (Veja).",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Cláudio Cajado",
+              "status": "rumor",
+              "partido": "PP-BA",
+              "obs": "O PP articula a indicação do deputado, que foi relator do arcabouço fiscal.",
+              "fonte": "CNN Brasil (02/12)"
+            }
+          ]
         },
         {
           "nome": "Turismo",
@@ -441,6 +480,13 @@
           "nova": false,
           "nota": "",
           "nomes": [
+            {
+              "nome": "Moses Rodrigues",
+              "status": "rumor",
+              "partido": "União Brasil-CE",
+              "obs": "Indicado pelo União Brasil nas negociações para o quarto mandato.",
+              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+            },
             {
               "nome": "Gustavo Feliciano",
               "status": "rumor",
@@ -596,7 +642,7 @@
           "nome": "Negociações em curso",
           "hoje": "",
           "nova": false,
-          "nota": "Segundo apuração de 2/12 da CNN Brasil, MDB, PSD, União Brasil, PP e Republicanos somariam 11 pastas. A divisão integra as negociações e o anúncio das indicações segue pendente.",
+          "nota": "A CNN Brasil apurou 11 pastas para MDB, PSD, União Brasil, PP e Republicanos em 2/12. No dia seguinte, o Painel da Folha falou em duas pastas para cada partido. Os números refletem relatos sobre negociações em curso.",
           "nomes": [
             {
               "nome": "Antonio Carlos Rodrigues",
@@ -646,6 +692,14 @@
       "t": "Rui Costa é apontado para Minas e Energia e Wellington César para seguir na Justiça",
       "fina": "Camilo Santana continua apontado para a Casa Civil. Os nomes aguardam anúncio formal.",
       "url": "https://www.cnnbrasil.com.br/politica/lula-avanca-em-desenho-da-esplanada-enquanto-calibra-timing-de-anuncios/",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "União Brasil e PSD encaminham indicações para Turismo, Integração, Cidades e Agricultura",
+      "fina": "Moses Rodrigues, Pedro Lucas Fernandes, Gilberto Kassab e Domingos Neto são citados nas negociações. Nenhuma dessas nomeações foi anunciada.",
+      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-nao-pretende-vetar-nomes-indicados-pelo-centrao-para-comandar-ministerios.shtml",
       "materia": ""
     },
     {
