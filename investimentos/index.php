@@ -18,7 +18,7 @@ $auth = pi_e_dono($u);
 if (isset($_GET['push'])) {
   $j = json_decode((string)file_get_contents('php://input', false, null, 0, 2000), true); $ep = is_array($j) ? (string)($j['endpoint'] ?? '') : '';
   if (!$auth || $_SERVER['REQUEST_METHOD'] !== 'POST' || $ep === '' || !pi_sql('SELECT 1 FROM subs WHERE endpoint=?', [$ep])->fetch()) responde(['erro' => 'não autorizado'], 403);
-  $a = pi_sql("SELECT titulo, texto FROM envios ORDER BY id DESC LIMIT 1")->fetch();
+  $a = pi_sql("SELECT titulo, texto FROM envios WHERE titulo NOT LIKE 'Proventos —%' ORDER BY id DESC LIMIT 1")->fetch();
   if ($a && !pi_com_detalhe()) $a = ['titulo' => 'Aviso do painel', 'texto' => PI_AVISO_DISCRETO];
   responde($a ?: new stdClass());
 }
