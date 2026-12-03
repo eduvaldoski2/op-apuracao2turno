@@ -89,9 +89,9 @@
             {
               "nome": "Guilherme Boulos",
               "status": "rumor",
-              "partido": "PSOL-SP",
-              "obs": "A permanência é apontada nas negociações do novo governo. Em 1º/12, a Folha informou que Boulos decidiu se filiar ao PT a convite de Lula. A reportagem trata a desfiliação e a nova filiação como etapas a formalizar.",
-              "fonte": "SBT News (02/12), Folha (01/12)"
+              "partido": "Em transição para o PT",
+              "obs": "A permanência no cargo é apontada nas negociações do novo governo. O PSOL confirmou a saída política de Boulos. O PT prepara um ato de filiação em São Paulo, com 18/12 como data provisória.",
+              "fonte": "Metrópoles (01/12), Folha (03/12), SBT News (02/12)"
             },
             {
               "nome": "Gleisi Hoffmann",
@@ -700,6 +700,14 @@
       "t": "União Brasil e PSD encaminham indicações para Turismo, Integração, Cidades e Agricultura",
       "fina": "Moses Rodrigues, Pedro Lucas Fernandes, Gilberto Kassab e Domingos Neto são citados nas negociações. Nenhuma dessas nomeações foi anunciada.",
       "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-nao-pretende-vetar-nomes-indicados-pelo-centrao-para-comandar-ministerios.shtml",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "PT prepara ato de filiação de Guilherme Boulos em São Paulo",
+      "fina": "A data de 18 de dezembro está em discussão. O ministro da Secretaria-Geral decidiu aceitar o convite para ingressar no partido.",
+      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/boulos-deve-se-filiar-ao-pt-em-ato-em-sp-em-18-de-dezembro.shtml",
       "materia": ""
     },
     {
