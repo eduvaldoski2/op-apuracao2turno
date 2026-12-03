@@ -30,6 +30,8 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "rui_costa_minas_energia_02_12",
+    "stf_vaga_alcolumbre_messias_26",
     "boulos_migracao_pt_01_12",
     "camilo_alckmin_anuncio_30",
     "bastidor_centrao_pt_pastas_30",
@@ -81,9 +83,9 @@
     "pe_de_meia_universitario_28"
    ],
    "verificada": "2026-12-03-07h",
-   "fato_novo": false,
-   "ultimo_fato": "A transição ministerial segue em curso. Depois da conversa de Erika Hilton sobre permanecer no PSOL, a apuração desta quinta também acompanha as novas indicações do Planalto.",
-   "proximo": "Acompanhar anúncios oficiais e formalização de filiações."
+   "fato_novo": true,
+   "ultimo_fato": "Na tarde de 2/12, aliados de Lula comunicaram à imprensa a escolha de Rui Costa para Minas e Energia. O presidente do Senado anunciou que a indicação ao STF ficará para 2027.",
+   "proximo": "Acompanhar anúncio oficial da composição ministerial e formalização das indicações."
   },
   {
    "id": "tse-acoes",
@@ -127,10 +129,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": false,
-   "ultimo_fato": "A Primeira Turma manteve as cautelares em 1º/12. A busca desta quarta não encontrou decisão posterior sobre os passaportes.",
-   "proximo": "Acompanhar despachos no Supremo e manifestações sobre o exercício do mandato."
+   "ultimo_fato": "O julgamento que manteve as cautelares ocorreu em 1º/12. A busca de 3/12 não encontrou nova decisão sobre os passaportes.",
+   "proximo": "Acompanhar despachos no STF sobre as cautelares."
   },
   {
    "id": "congresso-novo",
@@ -139,13 +141,13 @@
    "aberta": true,
    "materias": [
     "maioridade",
+    "senado_quarentena_agencias_29",
     "orcamento_2027_emendas_30",
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "eunicio_oliveira_morte_30",
     "psdb_declinio_federacao_mdb_29",
     "valdemar_lula_indulto_29",
     "dosimetria_virtual_20",
-    "senado_quarentena_agencias_29",
     "motta_cargos_esplanada_28b",
     "camara_protocolo_racismo_escolas_28",
     "stf_vaga_alcolumbre_messias_26",
@@ -201,10 +203,11 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "lula_paaf_contratos_publicos_02_12",
+    "camilo_alckmin_anuncio_30",
     "maioridade",
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "interpol_forca_tarefa_sul_01_12",
-    "camilo_alckmin_anuncio_30",
     "haddad_casa_civil_disputa_25",
     "pf_prende_augusto_lima_29",
     "alckmin_seguranca_28",
@@ -235,8 +238,8 @@
    ],
    "verificada": "2026-12-03-07h",
    "fato_novo": true,
-   "ultimo_fato": "A promulgação da emenda da Segurança permanece na agenda de 3/12 às 10h. A Câmara adiou a análise do parecer sobre maioridade penal, em processo separado.",
-   "proximo": "Acompanhar promulgação, desenho ministerial e retomada da comissão."
+   "ultimo_fato": "O Executivo encaminhou em 2/12 projeto para conter a infiltração de organizações criminosas em contratos e na administração pública. A promulgação da PEC da Segurança segue marcada para 3/12 às 10h.",
+   "proximo": "Acompanhar a promulgação e a tramitação do projeto na Câmara."
   },
   {
    "id": "escala-6x1",
@@ -252,10 +255,10 @@
     "seis1x1",
     "hora_extra_divisor_21"
    ],
-   "verificada": "2026-12-02-15h",
-   "fato_novo": true,
-   "ultimo_fato": "Nesta quarta-feira (2), Flávio Dino deu cinco dias a órgãos do Executivo e do Legislativo para prestar esclarecimentos sobre a regulamentação da redução de jornada.",
-   "proximo": "Acompanhar respostas ao STF e a vigência da nova jornada prevista para 16/12."
+   "verificada": "2026-12-03-07h",
+   "fato_novo": false,
+   "ultimo_fato": "O despacho de 2/12 deu cinco dias para esclarecimentos sobre a transição. Consulta da manhã de 3/12 não encontrou resposta formal publicada.",
+   "proximo": "Acompanhar a resposta do Executivo e do Legislativo e a vigência da jornada em 16/12."
   },
   {
    "id": "economia-mercado",
@@ -264,9 +267,9 @@
    "aberta": true,
    "materias": [
     "leilao_baterias_aneel_02_12",
-    "agenda_semana_pib_30_11_28b",
-    "trabuco_fazenda_26",
     "bolsa_fechamento_novembro_30",
+    "trabuco_fazenda_26",
+    "agenda_semana_pib_30_11_28b",
     "reforma_cbs_empresas_29",
     "trabuco_selic_cortes_30",
     "decimo_terceiro_prazo_30",
@@ -393,10 +396,10 @@
     "eua_delta_atlanta_atrasos_22",
     "eua_tarifas_china_ue_subsidios_25"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": false,
-   "ultimo_fato": "A busca de 2/12 não localizou mudança na liderança democrata eleita ontem. No Congresso em exercício, o Senado enviou à Casa Branca o projeto sobre acesso à Justiça ligado aos arquivos Epstein.",
-   "proximo": "Acompanhar a decisão da Casa Branca e a instalação do novo Congresso em janeiro."
+   "ultimo_fato": "O Senado enviou em 2/12 à Casa Branca o projeto ligado aos arquivos Epstein. A busca de 3/12 não indicou mudança na liderança democrata já escolhida.",
+   "proximo": "Acompanhar a manifestação da Casa Branca e a instalação do novo Congresso."
   },
   {
    "id": "ucrania-paz",
@@ -487,10 +490,10 @@
    "materias": [
     "interpol_forca_tarefa_sul_01_12"
    ],
-   "ultimo_fato": "Acordo para força-tarefa de 12 países foi assinado em 1º/12. Na busca de quarta não apareceu nova data pública para a instalação da coordenação.",
-   "proximo": "Acompanhar instalação em Buenos Aires e cronograma de atuação.",
+   "ultimo_fato": "A Polícia Federal confirmou em 1º/12 a assinatura do acordo de 12 países da América do Sul. A busca de 3/12 não trouxe novo cronograma oficial.",
+   "proximo": "Acompanhar a instalação da coordenação em Buenos Aires.",
    "aberta": true,
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": false
   },
   {
@@ -500,11 +503,11 @@
    "materias": [
     "chile_bc_rosanna_costa_02"
    ],
-   "ultimo_fato": "Em 2/12, imprensa chilena citou possíveis nomes para a sucessão de Rosanna Costa. A renúncia ao conselho continua prevista para 3/02/2027.",
-   "proximo": "Acompanhar confirmação oficial do nome e atos da transição.",
+   "ultimo_fato": "O ministro Jorge Quiroz abriu conversas com senadores sobre a sucessão de Rosanna Costa em 2/12 à tarde. Ainda não há indicação oficial.",
+   "proximo": "Acompanhar o envio do nome ao Senado e a transição prevista para fevereiro.",
    "aberta": true,
-   "verificada": "2026-12-02-15h",
-   "fato_novo": false
+   "verificada": "2026-12-03-07h",
+   "fato_novo": true
   },
   {
    "id": "indultos-venezuela",
@@ -513,10 +516,10 @@
    "materias": [
     "venezuela_indultos_delcy_02"
    ],
-   "ultimo_fato": "Cobertura local de 2/12 registra o anúncio de Delcy Rodríguez sobre indultos sem lista de beneficiários divulgada.",
-   "proximo": "Acompanhar publicação de atos e identificação dos beneficiários.",
+   "ultimo_fato": "O anúncio de 1º/12 sobre indultos ainda não foi acompanhado de lista de beneficiários nas fontes locais consultadas em 3/12.",
+   "proximo": "Acompanhar publicação de atos e identificação dos eventuais beneficiários.",
    "aberta": true,
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": false
   },
   {
@@ -552,10 +555,10 @@
    "materias": [
     "sp_pastelaria_pcc_contratos_02"
    ],
-   "ultimo_fato": "Em 2/12, Gaeco cumpriu mandados e a Justiça determinou prisões preventivas e afastamentos.",
-   "proximo": "Acompanhar manifestações das administrações, cumprimento das cautelares e análise dos documentos apreendidos.",
+   "ultimo_fato": "À noite, em 2/12, a cobertura revelou investigação sobre repasse de R$ 1,5 milhão a empresa do secretário de Esportes de Osasco e de seu pai. A Prefeitura anunciou sindicância.",
+   "proximo": "Acompanhar a sindicância e a análise dos documentos pela Promotoria.",
    "aberta": true,
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true
   },
   {
@@ -570,6 +573,32 @@
    "aberta": true,
    "verificada": "2026-12-03-07h",
    "fato_novo": true
+  },
+  {
+   "id": "projeto-antifaccoes-contratos",
+   "tema": "Projeto contra infiltração de organizações criminosas na administração pública",
+   "prio": "P1",
+   "materias": [
+    "lula_paaf_contratos_publicos_02_12"
+   ],
+   "ultimo_fato": "Executivo encaminhou projeto em 2/12.",
+   "proximo": "Acompanhar protocolo, distribuição e análise na Câmara.",
+   "aberta": true,
+   "verificada": "2026-12-03-07h",
+   "fato_novo": true
+  },
+  {
+   "id": "rj-repasse-saude",
+   "tema": "Projeto de repasse de R$ 250 milhões à saúde municipal do Rio",
+   "prio": "P1",
+   "materias": [
+    "rj_alerj_saude_municipios_250mi_02"
+   ],
+   "ultimo_fato": "Alerj aprovou em discussão única em 2/12.",
+   "proximo": "Acompanhar sanção e transferências aos 92 municípios.",
+   "aberta": true,
+   "verificada": "2026-12-03-07h",
+   "fato_novo": true
   }
  ],
  "varredura": [
@@ -581,7 +610,7 @@
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
    "feita": "2026-12-03-07h",
-   "achado": "Paraguai recebeu ofertas por carteiras do Ueno. A cobertura acompanhou a agenda do Mercosul no Uruguai e a sucessão do Banco Central chileno."
+   "achado": "Paraguai: prisão domiciliar e ofertas por carteiras do Ueno. Bolívia: condenação de Juan José Zúñiga. Uruguai: fórum Mercosul–UE e reunião ministerial prevista para 3/12. Chile: conversas sobre sucessão."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
@@ -601,7 +630,7 @@
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
    "feita": "2026-12-03-07h",
-   "achado": "Planalto: preparativos para a PEC da Segurança, tramitação da agenda fiscal e negociações da transição ministerial."
+   "achado": "Aliados relataram escolha de Rui Costa para Minas e Energia. Planalto discutiu ajuste com os presidentes da Câmara e do Senado. Executivo encaminhou projeto sobre infiltração de facções."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
@@ -611,7 +640,7 @@
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
    "feita": "2026-12-03-07h",
-   "achado": "Parecer eleitoral sobre contas da chapa de Lula e Alckmin. Consultas à agenda do STF e ao encaminhamento das ações do TSE."
+   "achado": "Parecer no TSE sobre contas da chapa reeleita, indicação ao STF adiada para 2027 e eleição de Jorge Oliveira no TCU."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -626,7 +655,7 @@
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
    "feita": "2026-12-03-07h",
-   "achado": "RJ aprovou repasse para saúde; SP aprovou orçamento em primeiro turno; Minas aprovou teto do Propag em primeiro turno. Revisadas fontes locais das demais sub-regiões."
+   "achado": "RJ: repasse em saúde. SP: orçamento, Corregedoria da Guarda e Operação Pastelaria. MG: primeiro turno do Propag. DF: acordo nos ônibus; GO: reforma administrativa; TO: Câmara de Palmas; PR e SC: agendas legislativas; RN: apuração sobre segurança; AP: emergência nos municípios."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
