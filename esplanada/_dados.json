@@ -1,6 +1,6 @@
 {
-  "atualizado": "30/11/2026",
-  "edicao": "19h",
+  "atualizado": "03/12/2026",
+  "edicao": "14h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -17,8 +17,8 @@
               "nome": "Camilo Santana",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Escolha encaminhada: teria aceitado o convite, segundo a Band (27/11). O anúncio oficial é esperado antes de 3/12. Fernando Haddad, que disse só aceitar esta pasta, deve ficar fora do governo.",
-              "fonte": "Band, Folha, Estadão, O Globo"
+              "obs": "É o nome apontado para a Casa Civil nas apurações de 2 e 3/12. O anúncio formal segue pendente.",
+              "fonte": "CNN Brasil (03/12), SBT News (02/12)"
             }
           ]
         },
@@ -82,7 +82,7 @@
         },
         {
           "nome": "Secretaria-Geral da Presidência",
-          "hoje": "",
+          "hoje": "Guilherme Boulos",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -90,8 +90,8 @@
               "nome": "Guilherme Boulos",
               "status": "rumor",
               "partido": "PSOL-SP",
-              "obs": "Tratado como possível permanência.",
-              "fonte": "Transmissão Política"
+              "obs": "A permanência é apontada nas negociações do novo governo. Em 1º/12, a Folha informou que Boulos decidiu se filiar ao PT a convite de Lula. A reportagem trata a desfiliação e a nova filiação como etapas a formalizar.",
+              "fonte": "SBT News (02/12), Folha (01/12)"
             },
             {
               "nome": "Gleisi Hoffmann",
@@ -138,8 +138,8 @@
               "nome": "Luiz Carlos Trabuco",
               "status": "confirmado",
               "partido": "",
-              "obs": "Presidente do Conselho do Bradesco. Aceitou o convite em 26/11 e Lula o confirmou; é o primeiro ministro definido do quarto mandato. A transição com a equipe de Dario Durigan começa na próxima semana.",
-              "fonte": "Presidência, Bradesco, Radar"
+              "obs": "Confirmado por Lula em 26/11 para assumir em 2027. No primeiro discurso após a escolha, em 1º/12, defendeu conter o avanço das despesas e estabilizar a dívida pública.",
+              "fonte": "CNN Brasil (29/11), Folha (01/12)"
             }
           ]
         },
@@ -153,8 +153,8 @@
               "nome": "Bruno Moretti",
               "status": "rumor",
               "partido": "",
-              "obs": "Deve continuar no cargo, segundo a Band e o Estadão.",
-              "fonte": "Band, Estadão, Valor"
+              "obs": "Apontado para permanecer no comando do Planejamento no quarto mandato.",
+              "fonte": "SBT News (02/12), Band, Estadão"
             },
             {
               "nome": "Miriam Belchior",
@@ -253,8 +253,8 @@
               "nome": "Rui Costa",
               "status": "rumor",
               "partido": "PT-BA",
-              "obs": "Esperado na pasta, segundo relatos de 27/11.",
-              "fonte": "Transmissão Política, Radar"
+              "obs": "Interlocutores do Planalto apontam o ex-chefe da Casa Civil para Minas e Energia, em movimento que atende a um pleito do PT da Bahia. O anúncio formal segue pendente.",
+              "fonte": "CNN Brasil (03/12)"
             }
           ]
         },
@@ -509,30 +509,38 @@
           "nome": "Ministério da Segurança Pública",
           "hoje": "",
           "nova": true,
-          "nota": "A criação da pasta foi vinculada à promulgação da PEC da Segurança Pública.",
+          "nota": "Lula assinou em 3/12 a medida provisória de criação da pasta, após a promulgação da Emenda Constitucional 142/2026. O comando de Alckmin está previsto para o novo mandato.",
           "nomes": [
             {
               "nome": "Geraldo Alckmin",
               "status": "confirmado",
               "partido": "PSB",
-              "obs": "Lula confirmou o vice-presidente para comandar a futura pasta em 30/11. A criação do ministério foi vinculada à promulgação da PEC da Segurança.",
-              "fonte": "Planalto, UOL, Reuters (30/11)"
+              "obs": "Lula confirmou o vice-presidente em 30/11 para comandar a pasta no quarto mandato. Em 3/12, assinou a medida provisória de criação do ministério na sessão de promulgação da emenda da Segurança Pública.",
+              "fonte": "Agência Brasil (30/11), Câmara dos Deputados, Folha e UOL (03/12)"
             },
             {
               "nome": "Lincoln Gakiya",
               "status": "rumor",
               "partido": "",
-              "obs": "O promotor de Justiça foi citado entre as opções.",
-              "fonte": "Folha"
+              "obs": "O promotor de Justiça é citado para uma secretaria da nova estrutura. A escolha segue em aberto.",
+              "fonte": "Folha (03/12)"
             }
           ]
         },
         {
           "nome": "Justiça e Segurança Pública",
-          "hoje": "",
+          "hoje": "Wellington César Lima e Silva",
           "nova": false,
-          "nota": "Perde atribuições com a nova pasta da Segurança; pode absorver Direitos Humanos.",
-          "nomes": []
+          "nota": "A medida provisória assinada em 3/12 cria uma pasta própria para a Segurança Pública, até aqui vinculada à Justiça.",
+          "nomes": [
+            {
+              "nome": "Wellington César Lima e Silva",
+              "status": "rumor",
+              "partido": "",
+              "obs": "A permanência do atual ministro na Justiça é apontada por interlocutores do Planalto. A confirmação segue pendente.",
+              "fonte": "CNN Brasil (03/12)"
+            }
+          ]
         },
         {
           "nome": "Defesa",
@@ -588,7 +596,7 @@
           "nome": "Negociações em curso",
           "hoje": "",
           "nova": false,
-          "nota": "O União Brasil de Davi Alcolumbre pede três ministérios; PP, Republicanos, PSD e MDB também disputam espaço. Lula quer fechar os ministérios estratégicos antes de abrir a conta do Centrão.",
+          "nota": "Segundo apuração de 2/12 da CNN Brasil, MDB, PSD, União Brasil, PP e Republicanos somariam 11 pastas. A divisão integra as negociações e o anúncio das indicações segue pendente.",
           "nomes": [
             {
               "nome": "Antonio Carlos Rodrigues",
@@ -624,6 +632,38 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "Congresso promulga a emenda da Segurança e Lula assina a criação do ministério",
+      "fina": "A Emenda Constitucional 142/2026 integra o Sistema Único de Segurança Pública à Constituição. Lula assinou a medida provisória que separa a Segurança da Justiça. Alckmin foi escolhido para a nova pasta.",
+      "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-promulga-pec-da-seguranca-e-abre-caminho-para-lula-criar-ministerio-de-alckmin.shtml",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "Rui Costa é apontado para Minas e Energia e Wellington César para seguir na Justiça",
+      "fina": "Camilo Santana continua apontado para a Casa Civil. Os nomes aguardam anúncio formal.",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-avanca-em-desenho-da-esplanada-enquanto-calibra-timing-de-anuncios/",
+      "materia": ""
+    },
+    {
+      "data": "02/12",
+      "edicao": "14h",
+      "t": "Negociação do Planalto projeta 11 pastas para cinco partidos do Centrão",
+      "fina": "A divisão apurada prevê três pastas para o MDB e duas para cada um dos outros quatro partidos. Os nomes e as pastas seguem em negociação.",
+      "url": "https://www.cnnbrasil.com.br/politica/planalto-fecha-mapa-de-ministerios-com-centrao-que-deve-comandar-11-pastas/",
+      "materia": ""
+    },
+    {
+      "data": "01/12",
+      "edicao": "14h",
+      "t": "Trabuco defende conter despesas e estabilizar a dívida em primeiro discurso após escolha",
+      "fina": "O futuro ministro da Fazenda falou em almoço da Federação Brasileira de Bancos e defendeu coordenação entre a política fiscal e a monetária.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml",
+      "materia": ""
+    },
     {
       "data": "30/11",
       "edicao": "19h",
