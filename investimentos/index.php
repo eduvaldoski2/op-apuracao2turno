@@ -126,7 +126,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     case 'importar': [$ok, $msg] = pi_importar((string)($_POST['texto'] ?? ''), $p('substituir') === '1'); $volta = $ok ? 'inicio' : 'registrar'; break;
     case 'config':
       $m = $p('email'); if ($m !== '' && !filter_var($m, FILTER_VALIDATE_EMAIL)) { $ok = false; $msg = 'E-mail inválido.'; break; }
-      pi_set('email', $m); pi_set('email_inicial', '1'); pi_set('mov1', (string)(pi_num($p('mov1')) ?? 0)); pi_set('mov2', (string)(pi_num($p('mov2')) ?? 0)); pi_set('aviso_detalhe', $p('detalhe') === '1' ? '1' : '0'); $msg = 'Avisos salvos.'; break;
+      pi_set('email', $m); pi_set('email_inicial', '1'); pi_set('mov1', (string)(pi_num($p('mov1')) ?? 0)); pi_set('mov2', (string)(pi_num($p('mov2')) ?? 0)); pi_set('aviso_detalhe', $p('detalhe') === '1' ? '1' : '0'); pi_set('email_detalhe', $p('email_detalhe') === '1' ? '1' : '0'); $msg = 'Avisos salvos.'; break;
     case 'importar_print':
       $itens = json_decode((string)($_POST['itens'] ?? ''), true);
       [$ok, $msg] = pi_importar_print(is_array($itens) ? $itens : [], $p('mexe') === '1'); $volta = $ok ? 'inicio' : 'registrar'; break;

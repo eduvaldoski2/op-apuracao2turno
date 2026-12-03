@@ -5,6 +5,7 @@ declare(strict_types=1);
 defined('PI_DADOS') || define('PI_DADOS', __DIR__ . '/dados');   // os testes apontam para uma pasta temporária
 require_once __DIR__ . '/_migra.php';
 require_once __DIR__ . '/_livro.php';
+require_once __DIR__ . '/_email_painel.php';
 
 function pi_db(): PDO {
   static $db = null; if ($db) return $db;
@@ -526,7 +527,7 @@ function pi_com_detalhe(): bool { return pi_get('aviso_detalhe') === '1'; }
 function pi_enviar(string $titulo, string $texto): array {
   // o texto é gravado antes do sinal, porque o celular o busca no servidor ao recebê-lo
   pi_sql('INSERT INTO envios (criado,titulo,texto,push,email) VALUES (?,?,?,0,0)', [date('c'), $titulo, $texto]); $id = pi_db()->lastInsertId();
-  $push = pi_push_todos(); $email = pi_com_detalhe() ? pi_email($titulo, $texto) : pi_email('Aviso do painel', PI_AVISO_DISCRETO);
+  $push = pi_push_todos(); $email = pi_email_detalhe() ? pi_email(pi_assunto_avisos($titulo, $texto), pi_contexto_avisos($texto)) : pi_email('Aviso do painel', PI_AVISO_DISCRETO);
   pi_sql('UPDATE envios SET push=?, email=? WHERE id=?', [$push, (int)$email, $id]);
   return ['push' => $push, 'email' => $email];
 }
@@ -554,7 +555,9 @@ function pi_manda(string $para, string $titulo, string $texto): bool {
   $c = cfg('CONTA', []); $de = $c['email_de'] ?? 'contato@oficinapolitica.com.br';
   if (!filter_var($de, FILTER_VALIDATE_EMAIL) || !filter_var($para, FILTER_VALIDATE_EMAIL)) return false;
   if (!empty($c['teste'])) return true;
-  $h = 'From: ' . mb_encode_mimeheader('Minhas ações', 'UTF-8', 'B') . " <$de>\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\nX-Auto-Response-Suppress: All\r\n";
+  $limite = 'pi-' . bin2hex(random_bytes(16));
+  $texto = pi_email_multipart($limite, $texto, pi_email_html($titulo, $texto));
+  $h = 'From: ' . mb_encode_mimeheader('Minhas ações', 'UTF-8', 'B') . " <$de>\r\nMIME-Version: 1.0\r\nContent-Type: multipart/alternative; boundary=\"$limite\"\r\nX-Auto-Response-Suppress: All\r\n";
   $assunto = mb_encode_mimeheader($titulo, 'UTF-8', 'B', "\r\n"); $sm = $c['smtp'] ?? [];
   if (!empty($sm['host']) && !empty($sm['user']) && !empty($sm['pass'])) return smtp_envia($sm, $de, $para, $assunto, $h, $texto);
   return @mail($para, $assunto, $texto, $h, '-f' . $de);
