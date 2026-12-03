@@ -30,6 +30,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "esplanada_nomes_03_12",
     "rui_costa_minas_energia_02_12",
     "stf_vaga_alcolumbre_messias_26",
     "boulos_migracao_pt_01_12",
@@ -82,10 +83,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-12-03-07h",
+   "verificada": "2026-12-03-11h",
    "fato_novo": true,
-   "ultimo_fato": "Na tarde de 2/12, aliados de Lula comunicaram à imprensa a escolha de Rui Costa para Minas e Energia. O presidente do Senado anunciou que a indicação ao STF ficará para 2027.",
-   "proximo": "Acompanhar anúncio oficial da composição ministerial e formalização das indicações."
+   "ultimo_fato": "Apuração de 3/12 aponta Rui Costa em Minas e Energia e Wellington César na Justiça. A criação da pasta de Alckmin avançou com a MP.",
+   "proximo": "Acompanhar os anúncios formais do Planalto e a distribuição das demais pastas."
   },
   {
    "id": "tse-acoes",
@@ -203,10 +204,10 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "pec_seguranca_guarda_civil_policias_municipais_23",
     "lula_paaf_contratos_publicos_02_12",
     "camilo_alckmin_anuncio_30",
     "maioridade",
-    "pec_seguranca_guarda_civil_policias_municipais_23",
     "interpol_forca_tarefa_sul_01_12",
     "haddad_casa_civil_disputa_25",
     "pf_prende_augusto_lima_29",
@@ -236,10 +237,10 @@
     "galipolo_pf_vorcaro_20",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-12-03-07h",
+   "verificada": "2026-12-03-11h",
    "fato_novo": true,
-   "ultimo_fato": "O Executivo encaminhou em 2/12 projeto para conter a infiltração de organizações criminosas em contratos e na administração pública. A promulgação da PEC da Segurança segue marcada para 3/12 às 10h.",
-   "proximo": "Acompanhar a promulgação e a tramitação do projeto na Câmara."
+   "ultimo_fato": "Congresso promulgou a Emenda Constitucional 142 em 3/12. Lula assinou a MP de criação da pasta da Segurança.",
+   "proximo": "Acompanhar a publicação e a tramitação da MP e a organização da equipe ministerial."
   },
   {
    "id": "escala-6x1",
@@ -266,6 +267,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "agenda_producao_industrial_outubro_03_12",
     "leilao_baterias_aneel_02_12",
     "bolsa_fechamento_novembro_30",
     "trabuco_fazenda_26",
@@ -369,10 +371,10 @@
     "malha_fina_lote_30",
     "rotativo_cartao_30"
    ],
-   "verificada": "2026-12-03-07h",
+   "verificada": "2026-12-03-11h",
    "fato_novo": true,
-   "ultimo_fato": "Na noite de 2/12, o primeiro leilão de baterias contratou 2.172,6 MW em 69 projetos. Os investimentos estimados somaram R$ 14,9 bilhões.",
-   "proximo": "Acompanhar homologação, fechamento seguinte da B3 e reunião do Copom."
+   "ultimo_fato": "IBGE informou em 3/12 que a produção industrial recuou 0,2% na margem. Câmbio e Bolsa mostraram piora pela manhã.",
+   "proximo": "Acompanhar o fechamento do mercado e o calendário de tramitação do pacote fiscal."
   },
   {
    "id": "eua-meio-mandato",
@@ -609,8 +611,8 @@
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-03-07h",
-   "achado": "Paraguai: prisão domiciliar e ofertas por carteiras do Ueno. Bolívia: condenação de Juan José Zúñiga. Uruguai: fórum Mercosul–UE e reunião ministerial prevista para 3/12. Chile: conversas sobre sucessão."
+   "feita": "2026-12-03-11h",
+   "achado": "Montevidéu recebe conselho ministerial Mercosul–UE. Revisada a cobertura sobre a decisão judicial paraguaia no caso Ocampos."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
@@ -619,8 +621,8 @@
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-03-07h",
-   "achado": "Consultadas fontes sobre Congresso dos EUA, negociações na Europa e transição política em Israel."
+   "feita": "2026-12-03-11h",
+   "achado": "PP e Vox abrem negociação de governo na Espanha."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
@@ -629,13 +631,13 @@
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-03-07h",
-   "achado": "Aliados relataram escolha de Rui Costa para Minas e Energia. Planalto discutiu ajuste com os presidentes da Câmara e do Senado. Executivo encaminhou projeto sobre infiltração de facções."
+   "feita": "2026-12-03-11h",
+   "achado": "Lula assinou a MP de criação do Ministério da Segurança. A transição avança nas negociações de Justiça, Minas e Energia e Casa Civil."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-03-07h",
-   "achado": "Câmara adiou a análise da maioridade. Senado alterou a agenda de votação sobre agências reguladoras."
+   "feita": "2026-12-03-11h",
+   "achado": "Congresso promulgou a reforma da segurança pública. Senado volta a discutir quarentena para dirigentes de agências."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
@@ -644,13 +646,13 @@
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-03-07h",
-   "achado": "Consultadas a cobertura de partidos, a transição e os processos eleitorais em andamento."
+   "feita": "2026-12-03-11h",
+   "achado": "Consultadas as apurações sobre indicações ministeriais e o prazo para justificar a ausência eleitoral."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-03-07h",
-   "achado": "Revisados resultado do leilão de baterias, fechamento da Bolsa e desdobramentos do PIB e da Fazenda."
+   "feita": "2026-12-03-11h",
+   "achado": "Produção industrial recuou 0,2% de setembro para outubro. Abertura mostra pressão no câmbio e no mercado de ações."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
