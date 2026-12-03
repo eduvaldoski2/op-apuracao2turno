@@ -28,7 +28,7 @@ if (isset($_GET['logo'])) {   // imagem guardada no servidor, só para o dono
   header('Content-Security-Policy: default-src \'none\'; style-src \'unsafe-inline\'; sandbox'); header('Cache-Control: private, max-age=604800');
   header('Content-Type: ' . $logo[1]); readfile($logo[0]); exit;
 }
-$abas = ['inicio' => 'Início', 'carteira' => 'Carteira', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Ajustes', 'modelo' => 'Como decide', 'fichas' => 'Notas'];
+$abas = ['inicio' => 'Início', 'carteira' => 'Carteira', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais', 'registrar' => 'Registrar', 'desempenho' => 'Desempenho', 'avisos' => 'Ajustes', 'modelo' => 'Como decide', 'fichas' => 'Notas', 'proventos' => 'Proventos'];
 $aba = isset($abas[$_GET['aba'] ?? '']) ? $_GET['aba'] : 'inicio';
 // página de uma empresa: ?aba=empresa&t=XXXX3
 $emp = ($_GET['aba'] ?? '') === 'empresa' ? pi_ticker($_GET['t'] ?? '') : null; if ($emp) $aba = 'empresa';
@@ -126,7 +126,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     case 'importar': [$ok, $msg] = pi_importar((string)($_POST['texto'] ?? ''), $p('substituir') === '1'); $volta = $ok ? 'inicio' : 'registrar'; break;
     case 'config':
       $m = $p('email'); if ($m !== '' && !filter_var($m, FILTER_VALIDATE_EMAIL)) { $ok = false; $msg = 'E-mail inválido.'; break; }
-      pi_set('email', $m); pi_set('email_inicial', '1'); pi_set('mov1', (string)(pi_num($p('mov1')) ?? 0)); pi_set('mov2', (string)(pi_num($p('mov2')) ?? 0)); pi_set('aviso_detalhe', $p('detalhe') === '1' ? '1' : '0'); pi_set('email_detalhe', $p('email_detalhe') === '1' ? '1' : '0'); $msg = 'Avisos salvos.'; break;
+      pi_set('email', $m); pi_set('email_inicial', '1'); pi_set('mov1', (string)(pi_num($p('mov1')) ?? 0)); pi_set('mov2', (string)(pi_num($p('mov2')) ?? 0)); pi_set('aviso_detalhe', $p('detalhe') === '1' ? '1' : '0'); pi_set('email_detalhe', $p('email_detalhe') === '1' ? '1' : '0'); pi_set('email_proventos', $p('email_proventos') === '1' ? '1' : '0'); $msg = 'Avisos salvos.'; break;
     case 'importar_print':
       $itens = json_decode((string)($_POST['itens'] ?? ''), true);
       [$ok, $msg] = pi_importar_print(is_array($itens) ? $itens : [], $p('mexe') === '1'); $volta = $ok ? 'inicio' : 'registrar'; break;
@@ -238,6 +238,7 @@ echo $topo; ?>
     <a class="mi<?= $k === $ativa ? ' ativa' : '' ?>" href="<?= $url ?>"<?= $k === $aba ? ' aria-current="page"' : '' ?>><?= icone($ic) ?><span><?= $n ?></span><?php if ($k === 'carteira' && $ordens): ?><em title="ordens em aberto"><?= count($ordens) ?></em><?php endif; ?></a>
   <?php endforeach; ?></nav>
   <div class="pe">
+    <a class="mi<?= $aba === 'proventos' ? ' ativa' : '' ?>" href="./?aba=proventos"><?= icone('carteira') ?><span>Proventos</span></a>
     <a class="mi<?= $aba === 'avisos' ? ' ativa' : '' ?>" href="./?aba=avisos"><?= icone('ajustes') ?><span>Ajustes</span></a>
     <p class="mercado<?= $aberto ? ' aberto' : '' ?>"><i></i><span><?= $aberto ? 'Pregão aberto' : 'Pregão fechado' ?><?= $horaCot ? '<br>Preços de ' . date('d/m', $horaCot) . ' às ' . date('H:i', $horaCot) : '' ?><?= $aberto ? ' (15 min de atraso)' : '' ?></span></p>
   </div>

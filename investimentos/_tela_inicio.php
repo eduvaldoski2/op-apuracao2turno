@@ -10,6 +10,7 @@ $historia = array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY
 $quando = $horaCot && date('Y-m-d', $horaCot) === date('Y-m-d') ? 'hoje' : 'no último pregão';
 $perto = $ordens; $dist = fn($o) => falta_ordem($o, $cot[$o['ticker']]['preco'] ?? null) ?? 1e9; usort($perto, fn($a, $b) => $dist($a) <=> $dist($b));
 $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices_mercado(); ?>
+<p><a class="leve" href="./?aba=proventos">Ver calendário de dividendos e JCP →</a></p>
 <h1 class="titulo-tela so-pc">Início</h1>
 <h1 class="so-leitor so-cel">Início</h1>
 <?php if ($vazio): ?><section class="cartao folga"><h2>Comece pelo print</h2><p class="vazio">Envie as telas da sua corretora com a posição, as ordens e o saldo. O painel lê, você confere e confirma.</p><a class="botao grande cheio" href="./?aba=registrar"><?= icone('camera') ?>Enviar prints</a></section><?php endif; ?>

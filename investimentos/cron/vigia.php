@@ -28,6 +28,12 @@ set_exception_handler(function (Throwable $e): void {
 pi_db();
 $h = (int)date('G', $agora); $min = $h * 60 + (int)date('i', $agora); $util = (int)date('N', $agora) <= 5; $hoje = date('Y-m-d', $agora);
 $feito = []; $certo = true;
+require_once dirname(__DIR__) . '/_proventos.php';
+// Depois das 8h, uma vez por hora. Falhas de proventos não interrompem as ordens.
+if ($min >= 8*60 && $min < 20*60 && pi_get('proventos_tentativa') !== date('Y-m-d H', $agora)) {
+  pi_set('proventos_tentativa', date('Y-m-d H', $agora));
+  try { $feito[] = pi_prov_vigia(); } catch (Throwable $e) { error_log('proventos: ' . $e->getMessage()); $feito[] = 'proventos: falha; nova tentativa na próxima hora'; }
+}
 
 // 0) Cópia de segurança do dia e ordens vencidas
 if (pi_get('copia_dia') !== $hoje) {
