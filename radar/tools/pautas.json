@@ -19,10 +19,10 @@
     "ueno_pagamentos",
     "itaipu_diretor_destituido_20"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 2/12, o Ministério Público paraguaio imputou a Leticia Ocampos lavagem de dinheiro e participação em suposto enriquecimento ilícito no caso Ueno.",
-   "proximo": "Acompanhar a decisão sobre a cautelar e os comunicados do Banco Central sobre a resolução do Ueno."
+   "ultimo_fato": "Em 2/12 à noite, a Justiça paraguaia concedeu prisão domiciliar com monitoramento a Leticia Ocampos. O Banco Central recebeu ofertas por carteiras do Ueno.",
+   "proximo": "Acompanhar a análise das ofertas em 3/12 e as medidas cautelares."
   },
   {
    "id": "transicao-lula",
@@ -80,10 +80,10 @@
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": false,
-   "ultimo_fato": "Na manhã de 2/12, Erika Hilton afirmou que segue no PSOL e confirmou conversas com o PT, após a saída de Boulos e Natália Szermeta.",
-   "proximo": "Acompanhar formalização da filiação de Boulos e os próximos nomes da transição."
+   "ultimo_fato": "A transição ministerial segue em curso. Depois da conversa de Erika Hilton sobre permanecer no PSOL, a apuração desta quinta também acompanha as novas indicações do Planalto.",
+   "proximo": "Acompanhar anúncios oficiais e formalização de filiações."
   },
   {
    "id": "tse-acoes",
@@ -101,10 +101,10 @@
     "dallagnol_tse_pauta",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
-   "verificada": "2026-12-02-15h",
-   "fato_novo": false,
-   "ultimo_fato": "Verificação de 2/12 mantém como último ato localizado na AIJE do Novo a admissão em novembro. As contas de Lula e Alckmin e a análise virtual do vídeo seguem na agenda de 4/12.",
-   "proximo": "Acompanhar sessão das contas em 4/12, julgamento virtual do vídeo até 10/12 e diplomação até 18/12."
+   "verificada": "2026-12-03-07h",
+   "fato_novo": true,
+   "ultimo_fato": "O parecer da Procuradoria-Geral Eleitoral sobre as contas da chapa reeleita tornou-se público à noite em 2/12, com pedido de devolução de R$ 394,8 mil. A AIJE do Novo tramita em outro processo.",
+   "proximo": "Acompanhar sessão de 4/12, julgamento virtual do vídeo e diplomação."
   },
   {
    "id": "flavio-senado",
@@ -138,12 +138,12 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "maioridade",
     "orcamento_2027_emendas_30",
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "eunicio_oliveira_morte_30",
     "psdb_declinio_federacao_mdb_29",
     "valdemar_lula_indulto_29",
-    "maioridade",
     "dosimetria_virtual_20",
     "senado_quarentena_agencias_29",
     "motta_cargos_esplanada_28b",
@@ -190,10 +190,10 @@
     "sus_piso_saude_ajuste_23",
     "gilmar_sumula_pautas_bomba_28"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 2/12, Eduardo Braga reiterou que fechar a proposta de Orçamento de 2027 depende da aprovação de novas medidas fiscais. A agenda do Congresso inclui relatórios setoriais.",
-   "proximo": "Acompanhar os relatórios setoriais, a preparação do relatório geral e a promulgação da PEC da Segurança em 3/12."
+   "ultimo_fato": "Em 2/12, a comissão da Câmara adiou a análise do relatório sobre redução da maioridade penal após pedido de vista.",
+   "proximo": "Acompanhar a próxima reunião, a promulgação da PEC da Segurança e a tramitação orçamentária."
   },
   {
    "id": "seguranca-publica",
@@ -201,6 +201,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "maioridade",
     "pec_seguranca_guarda_civil_policias_municipais_23",
     "interpol_forca_tarefa_sul_01_12",
     "camilo_alckmin_anuncio_30",
@@ -216,7 +217,6 @@
     "pf_fachin_pgr_19",
     "pf_andrei_ccj_18",
     "ms_seg",
-    "maioridade",
     "maioridade_audiencias",
     "seguranca_ministerio_crise_pf_13_11",
     "stf_ministros_relatorios_pf_vorcaro_14_11",
@@ -233,10 +233,10 @@
     "galipolo_pf_vorcaro_20",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-12-02-15h",
-   "fato_novo": false,
-   "ultimo_fato": "A promulgação da PEC da Segurança segue prevista para quinta-feira (3) às 10h. As buscas de quarta também localizaram especulações sobre a equipe da futura pasta federal.",
-   "proximo": "Acompanhar a sessão de promulgação e eventuais anúncios oficiais sobre a estrutura e os nomes da equipe."
+   "verificada": "2026-12-03-07h",
+   "fato_novo": true,
+   "ultimo_fato": "A promulgação da emenda da Segurança permanece na agenda de 3/12 às 10h. A Câmara adiou a análise do parecer sobre maioridade penal, em processo separado.",
+   "proximo": "Acompanhar promulgação, desenho ministerial e retomada da comissão."
   },
   {
    "id": "escala-6x1",
@@ -263,6 +263,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "leilao_baterias_aneel_02_12",
     "agenda_semana_pib_30_11_28b",
     "trabuco_fazenda_26",
     "bolsa_fechamento_novembro_30",
@@ -365,10 +366,10 @@
     "malha_fina_lote_30",
     "rotativo_cartao_30"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true,
-   "ultimo_fato": "O IBGE divulgou às 9h de 2/12 queda de 0,4% no PIB do terceiro trimestre ante o trimestre anterior. A Fazenda manteve projeção anual de 1,9% com viés de baixa.",
-   "proximo": "Acompanhar o fechamento da B3, os próximos indicadores e a reunião do Copom."
+   "ultimo_fato": "Na noite de 2/12, o primeiro leilão de baterias contratou 2.172,6 MW em 69 projetos. Os investimentos estimados somaram R$ 14,9 bilhões.",
+   "proximo": "Acompanhar homologação, fechamento seguinte da B3 e reunião do Copom."
   },
   {
    "id": "eua-meio-mandato",
@@ -430,10 +431,10 @@
     "ucrania_navio_russo_libia_23",
     "ucrania_zelensky_prazo_janeiro_25"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 2/12, autoridades divulgaram novas vítimas de ataques russos em diferentes cidades. Em Kiev, a cobertura da tarde atualizou para nove mortos e registrou danos a edifício diplomático alemão.",
-   "proximo": "Acompanhar novas contagens, reparos e iniciativas diplomáticas."
+   "ultimo_fato": "Em 3/12, a imprensa internacional informou novo ataque russo em Kiev com quatro mortos, no terceiro dia consecutivo de ataques.",
+   "proximo": "Acompanhar balanços, reparos e iniciativas diplomáticas."
   },
   {
    "id": "israel-governo",
@@ -450,10 +451,10 @@
     "israel_coalizao_20",
     "israel_eisenkot_governo_23"
    ],
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 2/12, Mansour Abbas declarou que o Ra'am pode apoiar a formação de governo sob condições, enquanto Eisenkot avalia construir uma maioria ou obter apoio externo.",
-   "proximo": "Acompanhar apoios e o prazo inicial de 6/12."
+   "ultimo_fato": "Na noite de 2/12, aliado de Gadi Eisenkot rejeitou governo minoritário apoiado por partidos árabes, segundo a Reuters.",
+   "proximo": "Acompanhar a busca de maioria e o prazo inicial de 6/12."
   },
   {
    "id": "ira-oriente-medio",
@@ -525,11 +526,11 @@
    "materias": [
     "mg_propag_teto_plenario_02"
    ],
-   "ultimo_fato": "O substitutivo do teto para o Propag foi aprovado na comissão em 30/11. A consulta à pauta de 2/12 não confirmou votação concluída do projeto no plenário.",
-   "proximo": "Acompanhar a inclusão ou votação do PLC 71/2025 e a repartição entre Poderes.",
+   "ultimo_fato": "Em 2/12 à tarde, o plenário da Assembleia aprovou em primeiro turno, por unanimidade, o teto do Propag.",
+   "proximo": "Acompanhar a segunda votação e eventual envio à sanção.",
    "aberta": true,
-   "verificada": "2026-12-02-15h",
-   "fato_novo": false
+   "verificada": "2026-12-03-07h",
+   "fato_novo": true
   },
   {
    "id": "rj-plantao-upas",
@@ -564,73 +565,73 @@
    "materias": [
     "leilao_baterias_aneel_02_12"
    ],
-   "ultimo_fato": "Em 2/12, a CCEE retomou o leilão após interrupção pela manhã.",
-   "proximo": "Acompanhar resultado da sessão e homologação dos projetos.",
+   "ultimo_fato": "Em 2/12, a CCEE concluiu o primeiro leilão de baterias às 19h52 após interrupção e retomada durante o dia.",
+   "proximo": "Acompanhar homologação e cronograma dos projetos.",
    "aberta": true,
-   "verificada": "2026-12-02-15h",
+   "verificada": "2026-12-03-07h",
    "fato_novo": true
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-02-15h",
-   "achado": "Paraguai: Ministério Público imputou crimes a Leticia Ocampos. Israel: negociação da coalizão prossegue. Verificadas capas internacionais e veículos do Cone Sul."
+   "feita": "2026-12-03-07h",
+   "achado": "Justiça paraguaia concedeu prisão domiciliar a Leticia Ocampos e Israel segue sem governo formado."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-02-15h",
-   "achado": "Ocampos e Ueno no Paraguai; transição no Banco Central do Chile; cobertura venezuelana sobre indultos. Consulta à pauta do Mercosul em Montevidéu."
+   "feita": "2026-12-03-07h",
+   "achado": "Paraguai recebeu ofertas por carteiras do Ueno. A cobertura acompanhou a agenda do Mercosul no Uruguai e a sucessão do Banco Central chileno."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-02-15h",
-   "achado": "Novos balanços de vítimas de ataques russos em Kiev e outras cidades; negociações de governo em Israel sob impasse; consulta a fontes internacionais sobre Oriente Médio."
+   "feita": "2026-12-03-07h",
+   "achado": "Novo ataque russo em Kiev durante a madrugada. Negociação de governo israelense teve nova objeção ao apoio parlamentar externo."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-02-15h",
-   "achado": "Senado dos EUA aprovou projeto ligado aos arquivos Epstein. Verificadas também a sucessão em Israel e a cobertura de EUA, China e Europa."
+   "feita": "2026-12-03-07h",
+   "achado": "Consultadas fontes sobre Congresso dos EUA, negociações na Europa e transição política em Israel."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Resolução do Ueno e nomes cogitados na imprensa para a sucessão de Rosanna Costa no Banco Central do Chile.",
-   "feita": "2026-12-02-15h"
+   "achado": "Ueno: Banco Central começa a analisar ofertas. Revisadas notícias sobre a transição no Banco Central chileno.",
+   "feita": "2026-12-03-07h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-02-15h",
-   "achado": "Transição: declarações de Erika Hilton, preparação da equipe econômica e diálogo sobre a estrutura da futura pasta de Segurança."
+   "feita": "2026-12-03-07h",
+   "achado": "Planalto: preparativos para a PEC da Segurança, tramitação da agenda fiscal e negociações da transição ministerial."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-02-15h",
-   "achado": "Congresso: votação de relatórios setoriais do Orçamento, agenda sobre maioridade penal e acompanhamento da promulgação da PEC da Segurança."
+   "feita": "2026-12-03-07h",
+   "achado": "Câmara adiou a análise da maioridade. Senado alterou a agenda de votação sobre agências reguladoras."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-02-15h",
-   "achado": "STF pediu informações sobre a regulamentação do fim da escala 6x1; PF executou buscas sobre emendas a hospitais do Rio Grande do Sul."
+   "feita": "2026-12-03-07h",
+   "achado": "Parecer eleitoral sobre contas da chapa de Lula e Alckmin. Consultas à agenda do STF e ao encaminhamento das ações do TSE."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-02-15h",
-   "achado": "AtlasIntel/Bloomberg divulgou avaliação do governo; verificação de agenda do TSE e dos desdobramentos de Boulos e Erika Hilton."
+   "feita": "2026-12-03-07h",
+   "achado": "Consultadas a cobertura de partidos, a transição e os processos eleitorais em andamento."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-02-15h",
-   "achado": "PIB do terceiro trimestre caiu 0,4% na margem, Fazenda mantém projeção anual com viés de baixa, leilão de baterias foi interrompido e retomado."
+   "feita": "2026-12-03-07h",
+   "achado": "Revisados resultado do leilão de baterias, fechamento da Bolsa e desdobramentos do PIB e da Fazenda."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-02-15h",
-   "achado": "RJ: pauta de repasses da Alerj; SP: investigação de contratos em Osasco e Barueri e votação orçamentária; MG: energia na Grande BH. NE: IPVA em PE; Norte: fumaça em Santarém; Sul: granizo no RS; CO: paralisação de ônibus no DF."
+   "feita": "2026-12-03-07h",
+   "achado": "RJ aprovou repasse para saúde; SP aprovou orçamento em primeiro turno; Minas aprovou teto do Propag em primeiro turno. Revisadas fontes locais das demais sub-regiões."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-02-15h",
-   "achado": "Pautas ativas verificadas em fontes oficiais e imprensa após a edição das 07h. As novas matérias foram associadas às pautas correspondentes."
+   "feita": "2026-12-03-07h",
+   "achado": "Atualizadas no livro as pautas com desdobramento identificado, com registro das próximas decisões."
   }
  ]
 }
