@@ -7,6 +7,7 @@
       "prio": "P0",
       "aberta": true,
       "materias": [
+        "paraguai_pena_declaracao_05",
         "paraguai_ocampos_ueno_02",
         "itaipu_ueno_18",
         "ueno_docs_rey_01_12",
@@ -19,10 +20,10 @@
         "ueno_pagamentos",
         "itaipu_diretor_destituido_20"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "Em 2/12 à noite, a Justiça paraguaia concedeu prisão domiciliar com monitoramento a Leticia Ocampos. O Banco Central recebeu ofertas por carteiras do Ueno.",
-      "proximo": "Acompanhar a análise das ofertas em 3/12 e as medidas cautelares."
+      "ultimo_fato": "Em 4/12 a defesa anunciou que Santiago Peña voltará a depor ao Ministério Público, ainda sem data.",
+      "proximo": "Acompanhar a data do depoimento e a análise das ofertas pelas carteiras do Ueno."
     },
     {
       "id": "transicao-lula",
@@ -30,6 +31,10 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "stf_ministra_negra_lula_05",
+        "posse_lula_roger_waters_05",
+        "bb_presidencia_cotados_05",
+        "lula_prerrogativas_janones_05",
         "esplanada_nomes_03_12",
         "rui_costa_minas_energia_02_12",
         "stf_vaga_alcolumbre_messias_26",
@@ -83,10 +88,10 @@
         "quirno_milei_desconvidado_posse_24",
         "pe_de_meia_universitario_28"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "Apuração de 3/12 aponta Rui Costa em Minas e Energia e Wellington César na Justiça. A criação da pasta de Alckmin avançou com a MP.",
-      "proximo": "Acompanhar os anúncios formais do Planalto e a distribuição das demais pastas."
+      "ultimo_fato": "Em 4/12 Lula disse que não precisa ter pressa sobre uma ministra negra no STF; o Planalto detalhou atrações da posse; apurações apontam cotados para o Banco do Brasil.",
+      "proximo": "Acompanhar anúncios formais de ministros e estatais."
     },
     {
       "id": "tse-acoes",
@@ -94,6 +99,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "tse_contas_lula_alckmin_04_12",
         "toffoli_contas_campanha_lula_14_11",
         "tse_video_lula_liminar_01_12",
         "estela_aranha_tse_26",
@@ -104,10 +110,10 @@
         "dallagnol_tse_pauta",
         "tse_lula_flavio_mil_acoes_campanha_23"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "O parecer da Procuradoria-Geral Eleitoral sobre as contas da chapa reeleita tornou-se público à noite em 2/12, com pedido de devolução de R$ 394,8 mil. A AIJE do Novo tramita em outro processo.",
-      "proximo": "Acompanhar sessão de 4/12, julgamento virtual do vídeo e diplomação."
+      "ultimo_fato": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da chapa Lula-Alckmin.",
+      "proximo": "Acompanhar a diplomação e as ações de investigação eleitoral."
     },
     {
       "id": "flavio-senado",
@@ -130,7 +136,7 @@
         "pl_flavio_motta_consulta_121_deputados_17_11",
         "rockbridge_flavio_pf_18"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": false,
       "ultimo_fato": "O julgamento que manteve as cautelares ocorreu em 1º/12. A busca de 3/12 não encontrou nova decisão sobre os passaportes.",
       "proximo": "Acompanhar despachos no STF sobre as cautelares."
@@ -141,6 +147,8 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "pec_violencia_mulher_cargos_05",
+        "dino_6x1",
         "maioridade",
         "senado_quarentena_agencias_29",
         "orcamento_2027_emendas_30",
@@ -193,10 +201,10 @@
         "sus_piso_saude_ajuste_23",
         "gilmar_sumula_pautas_bomba_28"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "Em 2/12, a comissão da Câmara adiou a análise do relatório sobre redução da maioridade penal após pedido de vista.",
-      "proximo": "Acompanhar a próxima reunião, a promulgação da PEC da Segurança e a tramitação orçamentária."
+      "ultimo_fato": "Em 4/12 foi noticiada PEC que veda cargos públicos a condenados por violência contra mulheres.",
+      "proximo": "Acompanhar a tramitação, a reunião sobre maioridade penal e o Orçamento."
     },
     {
       "id": "seguranca-publica",
@@ -237,8 +245,8 @@
         "galipolo_pf_vorcaro_20",
         "moraes_suspeito_interferencia_24"
       ],
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true,
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false,
       "ultimo_fato": "Congresso promulgou a Emenda Constitucional 142 em 3/12. Lula assinou a MP de criação da pasta da Segurança.",
       "proximo": "Acompanhar a publicação e a tramitação da MP e a organização da equipe ministerial."
     },
@@ -256,10 +264,10 @@
         "seis1x1",
         "hora_extra_divisor_21"
       ],
-      "verificada": "2026-12-04-19h",
-      "fato_novo": false,
-      "ultimo_fato": "O despacho de 2/12 deu cinco dias para esclarecimentos sobre a transição. Consulta da manhã de 3/12 não encontrou resposta formal publicada.",
-      "proximo": "Acompanhar a resposta do Executivo e do Legislativo e a vigência da jornada em 16/12."
+      "verificada": "2026-12-05-07h",
+      "fato_novo": true,
+      "ultimo_fato": "Em 4/12 o governo publicou portaria com regras de transição da escala 6x1 para categorias específicas.",
+      "proximo": "Acompanhar a vigência da jornada em 16/12 e as ações no STF."
     },
     {
       "id": "economia-mercado",
@@ -267,6 +275,10 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "mercado_fechamento_04_12_19",
+        "copom_superquarta_dezembro_05",
+        "payroll_eua_novembro_05",
+        "ibge_pobreza_2025_04",
         "agenda_producao_industrial_outubro_03_12",
         "leilao_baterias_aneel_02_12",
         "bolsa_fechamento_novembro_30",
@@ -371,10 +383,10 @@
         "malha_fina_lote_30",
         "rotativo_cartao_30"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "IBGE informou em 3/12 que a produção industrial recuou 0,2% na margem. Câmbio e Bolsa mostraram piora pela manhã.",
-      "proximo": "Acompanhar o fechamento do mercado e o calendário de tramitação do pacote fiscal."
+      "ultimo_fato": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal.",
+      "proximo": "Acompanhar a decisão do Copom e do Fed na próxima semana e o pacote fiscal."
     },
     {
       "id": "eua-meio-mandato",
@@ -382,6 +394,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "waltz_porta_voz_05",
         "eua_schumer_lider_senado_02",
         "eua_trump_cidadania_acao_gracas_28",
         "eua_secao301_capacidade_25",
@@ -398,10 +411,10 @@
         "eua_delta_atlanta_atrasos_22",
         "eua_tarifas_china_ue_subsidios_25"
       ],
-      "verificada": "2026-12-04-19h",
-      "fato_novo": false,
-      "ultimo_fato": "O Senado enviou em 2/12 à Casa Branca o projeto ligado aos arquivos Epstein. A busca de 3/12 não indicou mudança na liderança democrata já escolhida.",
-      "proximo": "Acompanhar a manifestação da Casa Branca e a instalação do novo Congresso."
+      "verificada": "2026-12-05-07h",
+      "fato_novo": true,
+      "ultimo_fato": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca a partir de 1º/1.",
+      "proximo": "Acompanhar a instalação do novo Congresso e mudanças no governo."
     },
     {
       "id": "ucrania-paz",
@@ -409,6 +422,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "ucrania_paz_kiev_05",
         "ucrania_kharkiv_terminal_02",
         "ucrania_mar_negro_tregua_28b",
         "zelensky_bbc_trump_putin_28",
@@ -436,10 +450,10 @@
         "ucrania_navio_russo_libia_23",
         "ucrania_zelensky_prazo_janeiro_25"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "Em 3/12, a imprensa internacional informou novo ataque russo em Kiev com quatro mortos, no terceiro dia consecutivo de ataques.",
-      "proximo": "Acompanhar balanços, reparos e iniciativas diplomáticas."
+      "ultimo_fato": "Na madrugada de 5/12 novo ataque a Kiev feriu ao menos cinco, no quinto dia seguido; na véspera, aliados cobraram de Moscou data para negociar.",
+      "proximo": "Acompanhar a resposta russa e os balanços."
     },
     {
       "id": "israel-governo",
@@ -447,6 +461,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "israel_governo_prazo_05",
         "israel_eisenkot_netanyahu_sem_acordo_29",
         "israel_pena_de_morte_primeiro_pedido_30",
         "israel_netanyahu_rodizio_28b",
@@ -456,10 +471,10 @@
         "israel_coalizao_20",
         "israel_eisenkot_governo_23"
       ],
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": true,
-      "ultimo_fato": "Na noite de 2/12, aliado de Gadi Eisenkot rejeitou governo minoritário apoiado por partidos árabes, segundo a Reuters.",
-      "proximo": "Acompanhar a busca de maioria e o prazo inicial de 6/12."
+      "ultimo_fato": "Em 4/12 Eisenkot recusou a união proposta por Netanyahu e prometeu governo na próxima semana.",
+      "proximo": "Mandato inicial vence em 6/12, com extensão possível de 14 dias."
     },
     {
       "id": "ira-oriente-medio",
@@ -467,6 +482,7 @@
       "prio": "P2",
       "aberta": true,
       "materias": [
+        "f16_ormuz_05",
         "ira_rial_recorde_29",
         "ira_petroleiro_mina_ormuz_29",
         "ira_bloqueio_pacific_archer_28",
@@ -480,10 +496,10 @@
         "houthis_pif_tower_20",
         "ira_cantora_chibatadas_24"
       ],
-      "verificada": "2026-12-04-19h",
-      "fato_novo": false,
-      "ultimo_fato": "Sem fato novo verificado nesta passada.",
-      "proximo": ""
+      "verificada": "2026-12-05-07h",
+      "fato_novo": true,
+      "ultimo_fato": "Em 4/12 um F-16 dos EUA caiu perto do Estreito de Ormuz; causa sob investigação.",
+      "proximo": "Acompanhar a investigação e as ações no Golfo."
     },
     {
       "id": "equipe-interpol-sul",
@@ -495,7 +511,7 @@
       "ultimo_fato": "A Polícia Federal confirmou em 1º/12 a assinatura do acordo de 12 países da América do Sul. A busca de 3/12 não trouxe novo cronograma oficial.",
       "proximo": "Acompanhar a instalação da coordenação em Buenos Aires.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": false
     },
     {
@@ -508,8 +524,8 @@
       "ultimo_fato": "O ministro Jorge Quiroz abriu conversas com senadores sobre a sucessão de Rosanna Costa em 2/12 à tarde. Ainda não há indicação oficial.",
       "proximo": "Acompanhar o envio do nome ao Senado e a transição prevista para fevereiro.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false
     },
     {
       "id": "indultos-venezuela",
@@ -521,7 +537,7 @@
       "ultimo_fato": "O anúncio de 1º/12 sobre indultos ainda não foi acompanhado de lista de beneficiários nas fontes locais consultadas em 3/12.",
       "proximo": "Acompanhar publicação de atos e identificação dos eventuais beneficiários.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": false
     },
     {
@@ -534,8 +550,8 @@
       "ultimo_fato": "Em 2/12 à tarde, o plenário da Assembleia aprovou em primeiro turno, por unanimidade, o teto do Propag.",
       "proximo": "Acompanhar a segunda votação e eventual envio à sanção.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false
     },
     {
       "id": "rj-plantao-upas",
@@ -547,7 +563,7 @@
       "ultimo_fato": "Em 2/12, o próximo encontro entre fundação, empresas e sindicato seguia previsto para 7/12, após a reunião sem acordo sobre plantões.",
       "proximo": "Acompanhar planilhas de custo, condições do atendimento e a reunião de 7/12 às 11h.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
+      "verificada": "2026-12-05-07h",
       "fato_novo": false
     },
     {
@@ -560,8 +576,8 @@
       "ultimo_fato": "À noite, em 2/12, a cobertura revelou investigação sobre repasse de R$ 1,5 milhão a empresa do secretário de Esportes de Osasco e de seu pai. A Prefeitura anunciou sindicância.",
       "proximo": "Acompanhar a sindicância e a análise dos documentos pela Promotoria.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false
     },
     {
       "id": "leilao-baterias-2026",
@@ -573,8 +589,8 @@
       "ultimo_fato": "Em 2/12, a CCEE concluiu o primeiro leilão de baterias às 19h52 após interrupção e retomada durante o dia.",
       "proximo": "Acompanhar homologação e cronograma dos projetos.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false
     },
     {
       "id": "projeto-antifaccoes-contratos",
@@ -586,8 +602,8 @@
       "ultimo_fato": "Executivo encaminhou projeto em 2/12.",
       "proximo": "Acompanhar protocolo, distribuição e análise na Câmara.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false
     },
     {
       "id": "rj-repasse-saude",
@@ -599,70 +615,70 @@
       "ultimo_fato": "Alerj aprovou em discussão única em 2/12.",
       "proximo": "Acompanhar sanção e transferências aos 92 municípios.",
       "aberta": true,
-      "verificada": "2026-12-04-19h",
-      "fato_novo": true
+      "verificada": "2026-12-05-07h",
+      "fato_novo": false
     }
   ],
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-04-19h",
-      "achado": "Justiça paraguaia concedeu prisão domiciliar a Leticia Ocampos e Israel segue sem governo formado."
+      "feita": "2026-12-05-07h",
+      "achado": "Paraguai: Peña voltará a depor; EUA: Trump troca porta-voz."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-04-19h",
-      "achado": "Montevidéu recebe conselho ministerial Mercosul–UE. Revisada a cobertura sobre a decisão judicial paraguaia no caso Ocampos."
+      "feita": "2026-12-05-07h",
+      "achado": "Cúpula do Mercosul termina com choque Lula–Milei; Paraguai: depoimento de Peña; Venezuela: Edmundo González."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-04-19h",
-      "achado": "Novo ataque russo em Kiev durante a madrugada. Negociação de governo israelense teve nova objeção ao apoio parlamentar externo."
+      "feita": "2026-12-05-07h",
+      "achado": "Quinto dia de ataques a Kiev; F-16 cai perto de Ormuz; impasse em Israel."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-04-19h",
-      "achado": "PP e Vox abrem negociação de governo na Espanha."
+      "feita": "2026-12-05-07h",
+      "achado": "Waltz porta-voz, execução de Nidal Hasan marcada, Bolton condenado, Lagarde no Fórum Econômico Mundial."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Ueno: Banco Central começa a analisar ofertas. Revisadas notícias sobre a transição no Banco Central chileno.",
-      "feita": "2026-12-04-19h"
+      "achado": "Payroll dos EUA, Superquarta à frente, trigo no Mar Negro.",
+      "feita": "2026-12-05-07h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-04-19h",
-      "achado": "Lula assinou a MP de criação do Ministério da Segurança. A transição avança nas negociações de Justiça, Minas e Energia e Casa Civil."
+      "feita": "2026-12-05-07h",
+      "achado": "Lula fala sobre vaga no STF, vai ao jantar do Prerrogativas; planos da posse."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-04-19h",
-      "achado": "Congresso promulgou a reforma da segurança pública. Senado volta a discutir quarentena para dirigentes de agências."
+      "feita": "2026-12-05-07h",
+      "achado": "PEC sobre condenados por violência contra mulheres; Estatuto do Aprendiz no Senado."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-04-19h",
-      "achado": "Parecer no TSE sobre contas da chapa reeleita, indicação ao STF adiada para 2027 e eleição de Jorge Oliveira no TCU."
+      "feita": "2026-12-05-07h",
+      "achado": "Dosimetria no STF, contas da chapa no TSE, denúncia da PGR no caso INSS, caso Master, Ciro no TRE-CE."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-04-19h",
-      "achado": "Consultadas as apurações sobre indicações ministeriais e o prazo para justificar a ausência eleitoral."
+      "feita": "2026-12-05-07h",
+      "achado": "Cotados para o Banco do Brasil e bastidor do caso Master."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-04-19h",
-      "achado": "Produção industrial recuou 0,2% de setembro para outubro. Abertura mostra pressão no câmbio e no mercado de ações."
+      "feita": "2026-12-05-07h",
+      "achado": "Dólar na casa de R$ 5,70, pobreza (IBGE), balança, FGC, bets, 6x1."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-04-19h",
-      "achado": "Nesta revisão, verificadas notícias de RJ (Camorim e Avenida Brasil), SP (CCXP e orçamento), MG (alerta meteorológico), Nordeste (racionamento em Sergipe), Sul (Defesa Civil do RS), Norte (alerta no Pará e seca em Roraima) e Centro-Oeste (reforma em Goiás e ônibus no DF)."
+      "feita": "2026-12-05-07h",
+      "achado": "RJ, SP, MG, Centro-Oeste, Nordeste, Sul e Norte com matérias novas de veículos locais."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-04-19h",
-      "achado": "Atualizadas no livro as pautas com desdobramento identificado, com registro das próximas decisões."
+      "feita": "2026-12-05-07h",
+      "achado": "Pautas revisadas; sem fato novo verificado em segurança pública, Flávio/Senado, Interpol, Chile, indultos, Propag, UPAs e saúde no Rio."
     }
   ]
 }
