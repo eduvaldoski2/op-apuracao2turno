@@ -4,7 +4,7 @@ _UO('bb_presidencia_cotados_05', {
  t:'Sucessão no Banco do Brasil opõe nomes de Maranhão e Caffarelli',
  sub:'Dois ex-presidentes do banco aparecem como favoritos para o quarto mandato de Lula, após queda de 66,5% no lucro trimestral.',
  resumo:'A troca no comando do Banco do Brasil no próximo mandato de Lula já movimenta os bastidores. Coluna publicada neste sábado aponta Rossano Maranhão, ex-presidente da instituição, como grande favorito para suceder Tarciana Medeiros. Dias antes, outras apurações davam a dianteira a Paulo Caffarelli, que comandou o banco entre 2016 e 2018. Não há anúncio oficial. O próximo presidente herdará um lucro trimestral 66,5% menor e inadimplência em alta, puxada pelo agronegócio.',
- fundo:`A escolha de quem vai comandar o Banco do Brasil (BB) no quarto mandato do presidente Luiz Inácio Lula da Silva (PT, esquerda) tem mais de um favorito. A coluna de Lauro Jardim, no jornal O Globo, informa neste sábado (5) que Rossano Maranhão é hoje o nome mais forte para substituir a atual presidente, Tarciana Medeiros.
+ fundo:`A escolha de quem vai comandar o Banco do Brasil (BB) no quarto mandato do presidente Luiz Inácio Lula da Silva (PT, esquerda) tem mais de um favorito. Informação publicada neste sábado (5) pela coluna de Lauro Jardim indica que Rossano Maranhão é hoje o nome mais forte para substituir a atual presidente, Tarciana Medeiros.
 
 Maranhão, de 68 anos, é funcionário de carreira do banco, já o presidiu no primeiro governo Lula e, na década passada, foi presidente-executivo do Banco Safra. Segundo a coluna, sua missão seria recuperar o balanço da instituição, que o texto associa a problemas na gestão atual.
 

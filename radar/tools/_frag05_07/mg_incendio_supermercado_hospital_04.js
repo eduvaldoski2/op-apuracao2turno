@@ -9,7 +9,7 @@ _UO('mg_incendio_supermercado_hospital_04', {
 
 O fogo começou na tarde de quinta-feira (3) no prédio da Avenida Francisco Sales, que reunia o supermercado e uma unidade da academia Smart Fit. A fumaça levou ao esvaziamento preventivo de três ambulatórios do Hospital das Clínicas da Universidade Federal de Minas Gerais, com cerca de mil pessoas remanejadas. Catorze pessoas precisaram de atendimento por inalação, uma delas em estado grave.
 
-## Documento que faltava
+## A licença do prédio
 
 O Corpo de Bombeiros confirmou que a academia, aberta havia menos de 100 dias, operava sem o Auto de Vistoria do Corpo de Bombeiros (AVCB), certificado de que o local cumpre as regras de prevenção contra incêndio. O complexo e o Assaí tinham o documento, o do supermercado válido até 2028, mas a unidade da Smart Fit não havia concluído as etapas para obter o seu e já tinha sido notificada a regularizar o processo.
 

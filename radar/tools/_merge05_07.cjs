@@ -19,6 +19,7 @@ const g=i=>{const o=N[i];return [cut(o.t,90),cut(o.sub||'',170),o.fontes[0][0].r
 const pick=['stf_dosimetria_inicio_04_12','ucrania_paz_kiev_05','waltz_porta_voz_05','f16_ormuz_05','stf_ministra_negra_lula_05','mercado_fechamento_04_12_19','fgc_daniel_lima_04','pgr_denuncia_inss_stefanutto_05','israel_governo_prazo_05','posse_lula_roger_waters_05','hasan_fuzilamento_05','master_ministros_prazo_2027_05','bets_pesquisa_febrafar_05','mg_tjmg_vazamento_sigilosos_05'].filter(i=>N[i]).map(g);
 code+="GIRO = "+JSON.stringify(pick)+".concat(GIRO).slice(0,20);\n";
 [['sp_linha_trem_falha_03_12','superada por sp_linha12_falha_04'],['dosimetria_stf_30','superada por stf_dosimetria_inicio_04_12'],['pgr_relatorio_master_ministros_03_12','superada por master_ministros_prazo_2027_05'],['bolsa_fechamento_novembro_30','superada por mercado_fechamento_04_12_19'],['agenda_mercado_04_12','fato encerrado']].forEach(([i,m])=>{code+=`if(S[${JSON.stringify(i)}]){S[${JSON.stringify(i)}].velha=true;S[${JSON.stringify(i)}].velhaMotivo=${JSON.stringify(m)};}\n`;});
+if(fs.existsSync('radar/tools/_aposentar05.json'))JSON.parse(fs.readFileSync('radar/tools/_aposentar05.json','utf8')).forEach(([i,m])=>{if(!N[i])code+='if(S['+JSON.stringify(i)+']){S['+JSON.stringify(i)+'].velha=true;S['+JSON.stringify(i)+'].velhaMotivo='+JSON.stringify(m)+';}\n';});
 code+=fim+"\n";
 const at=src.indexOf('var FLAGS =');
 src=src.slice(0,at)+code.replace(/^\n/,'\n')+src.slice(at);

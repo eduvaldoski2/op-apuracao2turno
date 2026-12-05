@@ -20,7 +20,7 @@ Pela regra federal citada no voto, o manejo dessas espécies depende de autoriza
 
 Os desembargadores também apontaram violação à proibição de retrocesso ambiental e ao dever de proteger a fauna. A classificação genérica como nocivos, combinada com uma autorização ampla para intervenções, não se apoiava em estudos técnicos conclusivos. O julgamento aplicou entendimento do Supremo Tribunal Federal (STF) sobre os limites da competência ambiental dos municípios.
 
-## O que acontece agora
+## A situação na lagoa
 
 A decisão não impede que problemas concretos sejam enfrentados. Segundo o tribunal, riscos sanitários e perdas econômicas devem ser tratados com os instrumentos ambientais e de saúde já existentes, com avaliação dos órgãos especializados. Na prática, qualquer intervenção sobre as espécies volta a depender de análise técnica e autorização prévia.
 

@@ -8,7 +8,7 @@ _UO('rj_divida_bb_cofiex_05', {
 
 A operação alcança dois dos contratos mais caros do estado. Pelo desenho apresentado pela Secretaria de Fazenda, a dívida passa a ter juros menores e prazo de pagamento mais longo, com redução de mais da metade da taxa fixa cobrada hoje. A projeção oficial é de um alívio de aproximadamente R$ 4 bilhões no caixa ao longo de cinco anos.
 
-## O que falta para o dinheiro aparecer
+## O caminho até o dinheiro
 
 O aval é uma etapa, e não a assinatura do negócio. O estado ainda precisa concluir os termos com o Banco Mundial e levar a proposta à Secretaria do Tesouro Nacional. A economia só se confirma com a formalização da operação, e não há cronograma divulgado para a análise federal nem para a assinatura. Também não foram informadas a nova taxa de juros e a duração do prazo estendido.
 

@@ -16,7 +16,7 @@ O cerco ao patrimônio não se limita a esse processo. Em novembro, a Justiça b
 
 O BRB afirma que as ações reforçam seu protagonismo na proteção da instituição. As acusações ainda serão julgadas, e os bloqueios são cautelares, para garantir eventual ressarcimento.
 
-## O buraco que falta cobrir
+## O tamanho do rombo
 
 A recuperação do dinheiro por via judicial é lenta, e o problema imediato é o capital. O banco vive a maior crise de sua história, e as alternativas anunciadas ainda não saíram do papel em volume suficiente. O empréstimo de R$ 6,6 bilhões, que passa pelo Fundo Garantidor de Créditos (FGC), entidade mantida pelos bancos para proteger depositantes, esbarra em disputa judicial. O governo local tentou transferir nove imóveis públicos para o BRB, e no fim de novembro o Supremo Tribunal Federal liberou R$ 316,4 milhões ao banco.
 
