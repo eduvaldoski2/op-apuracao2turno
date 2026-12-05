@@ -1,20 +1,4 @@
 // ED: politica
-_UO("pgr_denuncia_inss_stefanutto_05", {ed:"politica", k:"Operação Sem Desconto", hora:"04/12",
-t:"PGR denuncia ex-presidente do INSS Alessandro Stefanutto e mais 19 por fraudes contra aposentados",
-sub:"Primeira denúncia da Operação Sem Desconto acusa lavagem de dinheiro e organização criminosa; defesas ainda não se manifestaram.",
-resumo:"A Procuradoria-Geral da República denunciou o ex-presidente do INSS Alessandro Stefanutto e outros 19 investigados por lavagem de dinheiro, organização criminosa e inserção de dados falsos em sistemas. Entre os denunciados estão um deputado federal e um ex-ministro do governo Bolsonaro. A defesa de Stefanutto nega irregularidades e pede a soltura dele, que está em prisão preventiva.",
-upd:"A PGR apresentou a primeira denúncia da Operação Sem Desconto, com 20 denunciados no total.",
-fundo:[
-["p","A Procuradoria-Geral da República apresentou a primeira denúncia da Operação Sem Desconto, investigação que apura cobranças ilegais feitas a aposentados e pensionistas. O ex-presidente do INSS Alessandro Stefanutto, que chefiou a autarquia até abril do ano passado, é acusado de lavagem de dinheiro, organização criminosa e inserção de dados falsos em sistemas de informações. A denúncia atinge outros 19 investigados."],
-["p","Entre eles estão o ex-procurador-chefe do órgão Virgilio Antonio Ribeiro de Oliveira Filho, o ex-diretor de Benefícios Paulo Fidelix, o deputado federal Euclydes Pettersen (Republicanos-MG) e o ex-ministro de Trabalho e Previdência José Carlos Oliveira, que exerceu o cargo no mandato de Jair Bolsonaro. Segundo o Estadão, as mesmas infrações penais foram imputadas aos denunciados."],
-["h","A defesa e a prisão"],
-["p","A Folha informa que a defesa de Stefanutto nega irregularidades e pede a soltura do ex-presidente, que está em prisão preventiva. Até a publicação das reportagens, as defesas dos demais denunciados não haviam se manifestado publicamente."],
-["p","A Polícia Federal já havia indiciado o ex-presidente e outras dezenas de pessoas no mesmo caso, segundo o Istoé. A denúncia da PGR é o passo que leva o caso ao Judiciário com acusações formais."],
-["h","O que vem agora"],
-["p","Cabe à Justiça decidir se recebe a denúncia, o que transforma os denunciados em réus. Se aceita, a ação penal passa a correr contra cada um dos 20 investigados."]
-],
-fontes:[["Estadão","https://www.estadao.com.br/politica/blog-do-fausto-macedo/pgr-denuncia-ex-presidente-do-inss-por-lavagem-de-dinheiro-e-organizacao-criminosa/"],["Folha","https://www1.folha.uol.com.br/mercado/2026/12/pgr-acusa-ex-presidente-do-inss-e-mais-19-em-1a-denuncia-da-operacao-sem-desconto.shtml"],["Valor Econômico","https://valor.globo.com/politica/noticia/2026/12/04/pgr-denuncia-ex-presidente-do-inss-ex-ministro-de-bolsonaro-e-mais-18-por-fraudes-contra-aposentados.ghtml"]]});
-
 _UO("tse_contas_lula_alckmin_04_12", {ed:"politica", k:"Eleições 2026", hora:"04/12",
 t:"TSE aprova por unanimidade as contas da campanha de Lula e Alckmin; diplomação está prevista para 10 de dezembro",
 sub:"O relator, Dias Toffoli, considerou regular o uso de R$ 688,8 mil do fundo eleitoral em conteúdo audiovisual sobre agendas oficiais.",
@@ -30,10 +14,11 @@ fundo:[
 ],
 fontes:[["A Tarde","https://atarde.com.br/politica/tse-forma-unanimidade-para-aprovar-contas-de-lula-e-alckmin-1411758"],["Folha","https://www1.folha.uol.com.br/poder/2026/12/tse-forma-maioria-para-validar-prestacao-de-contas-da-chapa-lula-alckmin-nas-eleicoes-de-2026.shtml"]]});
 
-_UO("ciro_tre_inelegivel_05", {ed:"politica", k:"Justiça eleitoral", hora:"04/12",
+_UO("moraes_ciro_violencia_genero_03_12", {ed:"politica", k:"Justiça Eleitoral", hora:"04/12",
 t:"TRE-CE mantém condenação e inelegibilidade de Ciro Gomes por violência política de gênero",
 sub:"Por 5 votos a 1, o tribunal confirmou a decisão contra o ex-governador pelas falas contra a prefeita de Crateús, Janaína Farias (PT).",
 resumo:"O Tribunal Regional Eleitoral do Ceará manteve a condenação do ex-governador e ex-ministro Ciro Gomes (PSDB) por violência política de gênero contra Janaína Farias (PT), e a inelegibilidade dele pelo prazo de oito anos. A pena de um ano e quatro meses de reclusão, em regime inicial aberto, foi substituída por prestações pecuniárias.",
+upd:"TRE-CE manteve a condenação e a inelegibilidade de Ciro Gomes por cinco votos a um.",
 fundo:[
 ["p","O Tribunal Regional Eleitoral do Ceará (TRE-CE) manteve a condenação do ex-governador e ex-ministro Ciro Gomes (PSDB) por violência política de gênero. O placar foi de cinco votos a um, e prevaleceu o entendimento da relatora, Arsênia Breckenfeld. Com a decisão, Ciro continua inelegível pelo prazo de oito anos, segundo o Diário do Nordeste."],
 ["p","As falas que motivaram a condenação foram dirigidas a Janaína Farias, do PT, em 2024, quando ela assumiu a suplência no Senado. Hoje ela é prefeita de Crateús (CE). O Correio do Povo registra que a decisão confirma a sentença de primeira instância."],

@@ -110,10 +110,11 @@
         "dallagnol_tse_pauta",
         "tse_lula_flavio_mil_acoes_campanha_23"
       ],
-      "verificada": "2026-12-05-07h",
+      "verificada": "2026-12-05-11h",
       "fato_novo": true,
       "ultimo_fato": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da chapa Lula-Alckmin.",
-      "proximo": "Acompanhar a diplomação e as ações de investigação eleitoral."
+      "proximo": "Acompanhar a diplomação em 10/12 e as ações de investigação eleitoral.",
+      "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
     },
     {
       "id": "flavio-senado",
@@ -245,10 +246,11 @@
         "galipolo_pf_vorcaro_20",
         "moraes_suspeito_interferencia_24"
       ],
-      "verificada": "2026-12-05-07h",
-      "fato_novo": false,
+      "verificada": "2026-12-05-11h",
+      "fato_novo": true,
       "ultimo_fato": "Congresso promulgou a Emenda Constitucional 142 em 3/12. Lula assinou a MP de criação da pasta da Segurança.",
-      "proximo": "Acompanhar a publicação e a tramitação da MP e a organização da equipe ministerial."
+      "proximo": "Acompanhar a votação da MP no Congresso e a estrutura da pasta.",
+      "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
     },
     {
       "id": "escala-6x1",
@@ -383,10 +385,11 @@
         "malha_fina_lote_30",
         "rotativo_cartao_30"
       ],
-      "verificada": "2026-12-05-07h",
+      "verificada": "2026-12-05-11h",
       "fato_novo": true,
       "ultimo_fato": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal.",
-      "proximo": "Acompanhar a decisão do Copom e do Fed na próxima semana e o pacote fiscal."
+      "proximo": "Acompanhar as decisões do Copom e do Fed na próxima semana e o pacote fiscal.",
+      "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
       "id": "eua-meio-mandato",
@@ -411,10 +414,11 @@
         "eua_delta_atlanta_atrasos_22",
         "eua_tarifas_china_ue_subsidios_25"
       ],
-      "verificada": "2026-12-05-07h",
+      "verificada": "2026-12-05-11h",
       "fato_novo": true,
       "ultimo_fato": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca a partir de 1º/1.",
-      "proximo": "Acompanhar a instalação do novo Congresso e mudanças no governo."
+      "proximo": "Acompanhar a posse de Waltz e a instalação do novo Congresso.",
+      "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
     },
     {
       "id": "ucrania-paz",
