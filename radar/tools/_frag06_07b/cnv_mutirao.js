@@ -1,0 +1,18 @@
+// ED: politica
+_UO('cnv_lgbt_anistia_04', {ed:'politica', k:'Política · Direitos humanos', hora:'5/12',
+ t:'Comissão de Anistia reconhece perseguição a LGBTQIA+ na ditadura e concede anistia coletiva à Antra e à ABGLT',
+ sub:'A decisão, tomada na sexta (4), abre caminho para pedidos individuais de reparação e para políticas de não repetição; a ministra dos Direitos Humanos pediu desculpas em nome do Estado.',
+ dado:{n:'1964-1985', l:'período da ditadura militar abrangido pelo reconhecimento da perseguição a LGBTQIA+'},
+ resumo:'A Comissão de Anistia, colegiado do Ministério dos Direitos Humanos e da Cidadania, reconheceu na sexta-feira (4), em Brasília, a perseguição política do Estado a pessoas LGBTQIA+ durante a ditadura militar e concedeu anistia coletiva à Antra e à ABGLT, autoras do pedido. A decisão prevê investigação da memória das vítimas, revisão de leis repressoras e políticas de não repetição. A indenização individual não é concedida por ela, mas sobreviventes poderão pedi-la.',
+ fundo:[
+  ['p','A Comissão de Anistia reconheceu na sexta-feira (4), em sessão plenária em Brasília, a perseguição política e institucional do Estado brasileiro a pessoas LGBTQIA+ durante a ditadura militar, de 1964 a 1985. O colegiado, ligado ao Ministério dos Direitos Humanos e da Cidadania, concedeu anistia política coletiva à Associação Nacional de Travestis e Transexuais (Antra), à Associação Brasileira de Lésbicas, Gays, Bissexuais, Travestis, Transexuais e Intersexos (ABGLT) e a seus associados.'],
+  ['p','O pedido partiu das duas entidades e se apoia no relatório final da Comissão Nacional da Verdade, que apurou violações de direitos humanos no período. O SBT News informa que a ministra dos Direitos Humanos e da Cidadania, Janine Mello, anunciou a decisão e pediu desculpas em nome do Estado. Para ela, o gesto “não é um mero gesto formal” e representa “um ato democrático de coragem”. Outros veículos descrevem a decisão como um avanço rumo a um pedido formal de desculpas do Estado.'],
+  ['h','O que a perseguição incluiu'],
+  ['p','A reportagem cita operações policiais dos anos 1980 contra a população LGBTQIA+ em São Paulo, entre elas as chamadas Rondão e Sapatão, com prisões arbitrárias, violência policial, tortura, exílio e mortes. Há ainda registros de censura ao grupo teatral Dzi Croquettes, de vigilância sobre o jornal Lampião da Esquina e de perseguição no ambiente profissional. A Antra concentra a atuação em travestis e mulheres transexuais, e a ABGLT também assina o requerimento.'],
+  ['h','O efeito prático'],
+  ['p','A anistia coletiva reconhece oficialmente a condição de perseguidos políticos, mas não paga indenização por si só. A decisão prevê investigações sobre a memória das vítimas, reanálise de leis repressoras e políticas de não repetição. Segundo Bruna Bonevides, presidenta da Antra, a expectativa é que sobreviventes possam, com base no reconhecimento coletivo, pedir reparação individual ao Estado.'],
+  ['p','Não há número de pessoas ou de processos abrangidos, e os veículos consultados não detalham quem votou nem quem relatou o caso. O que vem agora: a abertura dos pedidos individuais e a definição das políticas de não repetição. O que ainda não está confirmado é o valor de eventuais reparações e o calendário.']
+ ],
+ fontes:[['SBT News','https://sbtnews.sbt.com.br/noticia/politica/brasil-reconhece-perseguicao-a-lgb-ts-na-ditadura-militar'],['Acessa.com','https://www.acessa.com/noticias/2026/12/345560-comissao-de-anistia-reconhece-perseguicao-a-populacao-lgbt-na-ditadura.html']],
+ upd:'O texto agora traz o pedido de desculpas da ministra Janine Mello, as operações citadas, o papel da Antra e da ABGLT e o que a anistia coletiva permite pedir.'
+});

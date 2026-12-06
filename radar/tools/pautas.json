@@ -20,10 +20,10 @@
     "ueno_pagamentos",
     "itaipu_diretor_destituido_20"
    ],
-   "verificada": "2026-12-05-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 4/12 a defesa anunciou que Santiago Peña voltará a depor ao Ministério Público, ainda sem data.",
-   "proximo": "Acompanhar a data do depoimento e a análise das ofertas pelas carteiras do Ueno."
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 4/12 o BCP começou a transferir carteiras do Ueno Bank; a segunda licitação será adjudicada na quarta (9); o governo Alliana completou um mês (5-6/12).",
+   "proximo": "Acompanhar a adjudicação de quarta (9) e a nova data de depoimento de Peña."
   },
   {
    "id": "transicao-lula",
@@ -114,10 +114,10 @@
     "dallagnol_tse_pauta",
     "tse_lula_flavio_mil_acoes_campanha_23"
    ],
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": false,
-   "ultimo_fato": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da chapa Lula-Alckmin.",
-   "proximo": "Acompanhar a diplomação em 10/12 e as ações de investigação eleitoral.",
+   "ultimo_fato": "Em 4/12 o TSE aprovou por unanimidade as contas da chapa Lula-Alckmin; em 5/12 o plenário validou também a totalização dos votos, relator Nunes Marques.",
+   "proximo": "Acompanhar a diplomação e as ações de investigação eleitoral.",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -141,10 +141,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-12-05-07h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": false,
-   "ultimo_fato": "O julgamento que manteve as cautelares ocorreu em 1º/12. A busca de 3/12 não encontrou nova decisão sobre os passaportes.",
-   "proximo": "Acompanhar despachos no STF sobre as cautelares."
+   "ultimo_fato": "Sem decisão nova em 5-6/12; a pauta aparece só em bastidores do PL.",
+   "proximo": "Acompanhar despachos de Moraes e a posição do Senado."
   },
   {
    "id": "congresso-novo",
@@ -205,12 +205,13 @@
     "tereza_cristina_marinho_oposicao_senado_23",
     "sus_piso_saude_ajuste_23",
     "gilmar_sumula_pautas_bomba_28",
-    "pl_biblia_05"
+    "pl_biblia_05",
+    "alcolumbre_cactvs_microcredito_06b"
    ],
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 4/12 o Congresso aprovou o projeto que proíbe alterações no texto da Bíblia, que chega à mesa de Lula (Folha).",
-   "proximo": "Acompanhar a tramitação, a reunião sobre maioridade penal e o Orçamento."
+   "ultimo_fato": "Em 5-6/12 a Folha revelou que a Cactvs, ligada a aliado de Alcolumbre, lucra com o microcrédito da Caixa; a vaga de Barroso ficou para 2027.",
+   "proximo": "Acompanhar a segunda etapa do ajuste fiscal na segunda (7) e o recesso a partir de 23/12."
   },
   {
    "id": "seguranca-publica",
@@ -251,10 +252,10 @@
     "galipolo_pf_vorcaro_20",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-12-05-15h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": false,
-   "ultimo_fato": "Em 4/12 o governo criou 2.200 cargos efetivos e mil comissionados no Ministério da Segurança Pública, em vigor após publicação no DOU; Wellington César Lima foi nomeado interino.",
-   "proximo": "Acompanhar a votação da MP no Congresso e a estrutura da pasta.",
+   "ultimo_fato": "A EC da Segurança Pública foi promulgada em 3/12; em 5/12 o MP-SP identificou o PCC em 36 países; sem fato novo de política.",
+   "proximo": "Acompanhar a estrutura do Ministério da Segurança sob Alckmin.",
    "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
   },
   {
@@ -269,12 +270,13 @@
     "dec_6x1_18",
     "dino_5x2_plenario_presencial_17_11",
     "seis1x1",
-    "hora_extra_divisor_21"
+    "hora_extra_divisor_21",
+    "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-05-19h",
-   "fato_novo": false,
-   "ultimo_fato": "Portaria do Ministério do Trabalho, publicada em 3/12, define regras de transição da escala 6x1 para categorias como telemarketing e motoristas (g1).",
-   "proximo": "Acompanhar a vigência da jornada em 16/12 e as ações no STF."
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 5-6/12 auditores-fiscais cobram quadro para fiscalizar a transição e o comércio contrata temporários antes da jornada de 42 horas em 16/12.",
+   "proximo": "Acompanhar 16/12 e as ações no STF."
   },
   {
    "id": "economia-mercado",
@@ -419,12 +421,13 @@
     "jeffries_20",
     "eua_democratas_258_camara_22",
     "eua_delta_atlanta_atrasos_22",
-    "eua_tarifas_china_ue_subsidios_25"
+    "eua_tarifas_china_ue_subsidios_25",
+    "eua_waltz_porta_voz_06"
    ],
-   "verificada": "2026-12-05-11h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca a partir de 1º/1.",
-   "proximo": "Acompanhar a posse de Waltz e a instalação do novo Congresso.",
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 5/12 Trump anunciou Mike Waltz, embaixador na ONU, como secretário de imprensa da Casa Branca a partir de 1º/1/2027.",
+   "proximo": "Acompanhar a posse em 1º/1 e a definição do cargo de Katie Zacharia.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
   },
   {
@@ -464,9 +467,9 @@
     "franca_vistos_russos_06"
    ],
    "verificada": "2026-12-06-07h",
-   "fato_novo": true,
-   "ultimo_fato": "A França se comprometeu a cortar vistos de turista a russos em 2027; a UE não fixa cotas comuns.",
-   "proximo": "Acompanhar a posição da UE."
+   "fato_novo": false,
+   "ultimo_fato": "Sem fato novo de negociação de paz em 5-6/12; a França se comprometeu a cortar vistos de turismo a russos em 2027.",
+   "proximo": "Acompanhar a posição da UE e novos ataques à energia."
   },
   {
    "id": "israel-governo",
@@ -522,10 +525,10 @@
    "materias": [
     "interpol_forca_tarefa_sul_01_12"
    ],
-   "ultimo_fato": "Em 1º/12 a PF anunciou força-tarefa com 12 países sul-americanos contra o crime organizado, com liderança do Brasil (O Liberal).",
-   "proximo": "Acompanhar a instalação da coordenação em Buenos Aires.",
+   "ultimo_fato": "Em 1º/12 a PF firmou com a Interpol, em Hong Kong, a força-tarefa de 12 países com sede em Buenos Aires; sem fato novo em 5-6/12.",
+   "proximo": "Acompanhar operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": false
   },
   {
@@ -563,11 +566,11 @@
    "materias": [
     "mg_propag_teto_plenario_02"
    ],
-   "ultimo_fato": "O teto de gastos atrelado ao Propag foi aprovado em 1º turno na ALMG, e a adesão está pronta para o 2º turno (Itatiaia).",
-   "proximo": "Acompanhar a segunda votação e eventual envio à sanção.",
+   "ultimo_fato": "Em 3/12 a comissão de Fiscalização Financeira deu parecer favorável ao 2º turno do Propag na ALMG; a votação ainda não ocorreu.",
+   "proximo": "Votação do 2º turno na semana de 8/12.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
-   "fato_novo": false
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true
   },
   {
    "id": "rj-plantao-upas",
@@ -589,11 +592,11 @@
    "materias": [
     "sp_pastelaria_pcc_contratos_02"
    ],
-   "ultimo_fato": "Em 3/12 a Promotoria mirou rede de propinas do PCC ligada a prefeituras de Osasco e Barueri, com R$ 316 milhões em contratos (ICL Notícias).",
-   "proximo": "Acompanhar a sindicância e a análise dos documentos pela Promotoria.",
+   "ultimo_fato": "Em 4/12 Osasco exonerou servidores sem divulgar nomes; propina de R$ 25 mil a ex-secretário-adjunto no pregão de viaturas (3/12).",
+   "proximo": "Acompanhar denúncia, novas prisões e sindicância.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
-   "fato_novo": false
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true
   },
   {
    "id": "leilao-baterias-2026",
@@ -616,10 +619,10 @@
    "materias": [
     "lula_paaf_contratos_publicos_02_12"
    ],
-   "ultimo_fato": "Em dezembro, Lula assinou projeto que institui processo administrativo antifacção para barrar contratos e crédito público a empresas ligadas a facções (Agência Gov).",
-   "proximo": "Acompanhar protocolo, distribuição e análise na Câmara.",
+   "ultimo_fato": "Lula assinou o projeto em 2/12; segue sem protocolo ou relator no Congresso.",
+   "proximo": "Acompanhar protocolo e distribuição.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": false
   },
   {
@@ -629,10 +632,10 @@
    "materias": [
     "rj_alerj_saude_municipios_250mi_02"
    ],
-   "ultimo_fato": "Em dezembro, a Alerj aprovou repasse de R$ 250 milhões para a saúde dos 92 municípios (Correio da Manhã).",
-   "proximo": "Acompanhar sanção e transferências aos 92 municípios.",
+   "ultimo_fato": "A Alerj aprovou em 2/12 o repasse de R$ 250 milhões; o projeto aguarda sanção ou veto.",
+   "proximo": "Acompanhar sanção ou veto.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": false
   }
  ],
