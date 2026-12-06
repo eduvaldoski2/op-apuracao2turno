@@ -1,0 +1,22 @@
+// ED: mundo
+_UO('milei_posse_lula_30', {ed:'mundo', k:'Mundo', hora:'4/12',
+ t:'Milei assume a presidência do Mercosul e Lula fala em "linha vermelha" cruzada, na cúpula de Montevidéu',
+ sub:'Argentino defende liberdade para negociar acordos fora do bloco; brasileiro diz que o Brasil negociará sozinho se os sócios seguirem isoladamente; os dois nem se cumprimentaram.',
+ dado:{n:'"linha vermelha"', l:'expressão de Lula sobre negociações isoladas de sócios com terceiros'},
+ resumo:'Na cúpula do Mercosul em Montevidéu, na sexta-feira (4), o presidente argentino Javier Milei recebeu do uruguaio Yamandú Orsi a presidência rotativa do bloco e defendeu que cada sócio possa negociar acordos com outros países. O presidente Lula disse que uma "linha vermelha" está sendo cruzada, que é inaceitável negociar separadamente sem o Brasil à mesa e que o Brasil pode negociar sozinho, com a Reuters apontando conversas com o Canadá. Os dois não se cumprimentaram nem na foto oficial.',
+ fundo:[
+  ['p','O presidente da Argentina, Javier Milei, assumiu na sexta-feira (4) a presidência rotativa do Mercosul, em cúpula em Montevidéu, e disputou com o presidente Luiz Inácio Lula da Silva (PT) a regra do bloco: se os sócios podem negociar acordos comerciais com países de fora. Lula disse que uma "linha vermelha" está sendo cruzada.'],
+  ['p','A reunião foi sediada pelo presidente do Uruguai, Yamandú Orsi, que passou a presidência a Milei. Os dois líderes não se cumprimentaram nem na foto de abertura, relata o Buenos Aires Times. Ao assumir, Milei quebrou o martelo cerimonial.'],
+  ['h','O que Milei defendeu'],
+  ['p','Milei disse que cada Estado conserva o direito de definir seus interesses comerciais e rejeitou o veto de qualquer sócio às negociações da Argentina. Para o presidente argentino, o Mercosul ficou protecionista e perdeu espaço, e a Tarifa Externa Comum, imposta aos importados de fora do bloco, deve ser revista, sobretudo em tecnologia e insumos industriais, informa o Buenos Aires Times.'],
+  ['p','Segundo o Dolarhoy, ele fixou três prioridades: um mecanismo de transparência para que os sócios conheçam as regras de negociação e possam aderir depois aos acordos bilaterais; a conclusão da zona de livre comércio dentro do bloco e a revisão da tarifa; e uma comissão de segurança contra o crime organizado transnacional. Milei também chamou a questão das Malvinas de prioridade irrenunciável e criticou o projeto petrolífero Sea Lion, na região, como ilegal.'],
+  ['h','A resposta de Lula'],
+  ['p','Lula chamou de "inaceitável" que sócios negociem separadamente com terceiros sem o Brasil à mesa e invocou o Tratado de Assunção, que prevê negociação conjunta. Disse que o Brasil pode negociar sozinho e deixar a porta aberta para os demais, e, segundo o Buenos Aires Times, que o interesse de Argentina e Uruguai no CPTPP, o acordo comercial transpacífico, gera insegurança. Se as conversas isoladas continuarem, o Brasil revisaria regras de origem e reforçaria controles de fronteira, por temor de que mercadorias cheguem ao mercado brasileiro por via argentina.'],
+  ['p','O Dolarhoy, citando a Reuters, informa que o Brasil estuda conversas comerciais com o Canadá. A agência atribui o impasse também a "animosidades pessoais dos líderes", enquanto o comércio entre os dois países segue praticamente estável. O bloco negocia ainda com Canadá e Japão e trabalha para implementar o acordo com a União Europeia, fechado após 25 anos de conversas.'],
+  ['p','O Paraguai, tradicional aliado do Brasil nessa discussão, esteve representado pelo presidente recém-empossado, Pedro Alliana. Na Argentina, o governo avança num acordo comercial com os Estados Unidos, já enviado ao Congresso, segundo o Buenos Aires Times.'],
+  ['nums',[['4/12','cúpula em Montevidéu'],['25 anos','de negociação do acordo com a UE'],['3','prioridades de Milei na presidência do bloco']]]],
+ fontes:[
+  ['Buenos Aires Times (Argentina)','https://batimes.com.ar/news/economy/mercosur-fracture-laid-bare-as-lula-milei-clash-over-trade.phtml'],
+  ['Dolarhoy (Argentina, com a Reuters)','https://dolarhoy.com/internacional/milei-asumio-la-presidencia-del-mercosur-y-choco-con-lula-por-la-libertad-de-negociar-acuerdos-por-fuera-del-bloque-202612415390']],
+ upd:'A cúpula de Montevidéu transferiu a presidência rotativa a Milei; Lula disse que uma linha vermelha foi cruzada e que o Brasil pode negociar sozinho.'
+});

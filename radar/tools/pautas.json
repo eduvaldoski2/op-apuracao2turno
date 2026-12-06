@@ -87,12 +87,15 @@
     "lula_bc_diretoria_mercado_24",
     "quirno_milei_desconvidado_posse_24",
     "pe_de_meia_universitario_28",
-    "lula_live_domingo_05"
+    "lula_live_domingo_05",
+    "lula_cirurgia_palpebras_06",
+    "bastidor_lula_presidenciaveis_06",
+    "bastidor_pp_mdic_aguinaldo_06"
    ],
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 5/12 o Planalto anunciou transmissão ao vivo de Lula no domingo (6), às 11h, com expectativa de anúncio de ministros (Poder360).",
-   "proximo": "Acompanhar anúncios formais de ministros e estatais."
+   "ultimo_fato": "Em 5/12 Lula retirou lesão basocelular do braço e operou as pálpebras no Sírio-Libanês, sem complicações; a live de domingo (6), às 11h, segue anunciada, sem lista de ministros confirmada.",
+   "proximo": "Acompanhar a transmissão de domingo (6) e anúncios de ministros; Lula volta à agenda na segunda (7)."
   },
   {
    "id": "tse-acoes",
@@ -386,12 +389,13 @@
     "divida_bruta_83_7_30",
     "malha_fina_lote_30",
     "rotativo_cartao_30",
-    "dolar_semana_05"
+    "dolar_semana_05",
+    "dolar_bolsa_semana_06"
    ],
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 4/12 o dólar fechou acima de R$ 5,70, com alta de 3,5% na semana, e a Bolsa caiu pelo quarto pregão (Agência Brasil).",
-   "proximo": "Acompanhar as decisões do Copom e do Fed na próxima semana e o pacote fiscal.",
+   "ultimo_fato": "Na semana encerrada em 4/12 o dólar voltou a R$ 5,71 e o Ibovespa perdeu 3,55%, com Selic e ajuste fiscal no centro da próxima.",
+   "proximo": "Acompanhar a agenda da semana de 7 a 11/12 (Copom e Fed na quarta, 9).",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -456,12 +460,13 @@
     "russia_bomba_atomica_espaco_24",
     "ucrania_navio_russo_libia_23",
     "ucrania_zelensky_prazo_janeiro_25",
-    "franca_vistos_russia_05"
+    "franca_vistos_russia_05",
+    "franca_vistos_russos_06"
    ],
-   "verificada": "2026-12-05-19h",
+   "verificada": "2026-12-06-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 5/12 a França anunciou a redução pela metade dos vistos de turismo para russos a partir do ano que vem, em retaliação à guerra (Folha).",
-   "proximo": "Acompanhar a resposta russa e os balanços."
+   "ultimo_fato": "A França se comprometeu a cortar vistos de turista a russos em 2027; a UE não fixa cotas comuns.",
+   "proximo": "Acompanhar a posição da UE."
   },
   {
    "id": "israel-governo",
@@ -477,12 +482,13 @@
     "israel",
     "israel_oposicao_acusa_netanyahu_golpe_16_11",
     "israel_coalizao_20",
-    "israel_eisenkot_governo_23"
+    "israel_eisenkot_governo_23",
+    "israel_eisenkot_governo_06"
    ],
-   "verificada": "2026-12-05-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 4/12 Eisenkot recusou a união proposta por Netanyahu e prometeu governo na próxima semana.",
-   "proximo": "Mandato inicial vence em 6/12, com extensão possível de 14 dias."
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Eisenkot chega ao prazo de domingo (6) para formar governo sem Netanyahu, sem maioria e com ultraortodoxos em dúvida.",
+   "proximo": "Acompanhar o anúncio de governo ou pedido de prorrogação."
   },
   {
    "id": "ira-oriente-medio",
@@ -527,26 +533,28 @@
    "tema": "Renúncia de Rosanna Costa e sucessão no Banco Central do Chile",
    "prio": "P1",
    "materias": [
-    "chile_bc_rosanna_costa_02"
+    "chile_bc_rosanna_costa_02",
+    "chile_bc_sucessao_costa_06"
    ],
-   "ultimo_fato": "O ministro Jorge Quiroz abriu conversas com senadores sobre a sucessão de Rosanna Costa em 2/12 à tarde. Ainda não há indicação oficial.",
-   "proximo": "Acompanhar o envio do nome ao Senado e a transição prevista para fevereiro.",
+   "ultimo_fato": "Rosanna Costa renunciou ao BC do Chile, com efeito em 3/2/2027, e o governo Kast abre a disputa pela sucessão.",
+   "proximo": "Acompanhar a indicação ao Senado.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
-   "fato_novo": false
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true
   },
   {
    "id": "indultos-venezuela",
    "tema": "Indultos anunciados pelo governo interino venezuelano",
    "prio": "P1",
    "materias": [
-    "venezuela_indultos_delcy_02"
+    "venezuela_indultos_delcy_02",
+    "venezuela_indultos_delcy_06"
    ],
-   "ultimo_fato": "Em 2/12 Delcy Rodríguez anunciou indultos a presos políticos para este mês de dezembro (DW e El Heraldo).",
-   "proximo": "Acompanhar publicação de atos e identificação dos eventuais beneficiários.",
+   "ultimo_fato": "Delcy Rodríguez prometeu indultos em dezembro e plano para renegociar dívida de 242% do PIB.",
+   "proximo": "Acompanhar a lista de beneficiados.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
-   "fato_novo": false
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true
   },
   {
    "id": "minas-teto-propag",
@@ -592,13 +600,14 @@
    "tema": "Primeiro leilão brasileiro de armazenamento de energia em baterias",
    "prio": "P1",
    "materias": [
-    "leilao_baterias_aneel_02_12"
+    "leilao_baterias_aneel_02_12",
+    "leilao_baterias_06"
    ],
-   "ultimo_fato": "O segundo leilão de baterias contratou 824 MW de potência (Tribuna do Norte).",
-   "proximo": "Acompanhar homologação e cronograma dos projetos.",
+   "ultimo_fato": "O primeiro leilão de baterias contratou 2,17 mil MW com deságio de 53,58% e R$ 14,9 bi em investimentos.",
+   "proximo": "Acompanhar a homologação e os contratos.",
    "aberta": true,
-   "verificada": "2026-12-05-19h",
-   "fato_novo": false
+   "verificada": "2026-12-06-07h",
+   "fato_novo": true
   },
   {
    "id": "projeto-antifaccoes-contratos",
@@ -630,63 +639,63 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-05-19h",
-   "achado": "Trump e indultos (Billie Holiday, 63 no lote); Delcy Rodríguez anunciou indultos a presos políticos; sem queda de chefe de Estado nas fontes lidas."
+   "feita": "2026-12-06-07h",
+   "achado": "Delcy Rodríguez promete indultos em dezembro; Eisenkot no prazo de 6/12 em Israel; Rosanna Costa renuncia ao BC do Chile; sem queda de chefe de Estado nas fontes lidas."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-05-19h",
-   "achado": "Lula acusa sócios do Mercosul de violar regras; Milei e Trump; Venezuela com indultos; Paraguai sem fato novo nas buscas desta passagem."
+   "feita": "2026-12-06-07h",
+   "achado": "Chile (sucessão no BC) e Venezuela (indultos e dívida); Mercosul com Milei na presidência pro tempore; sem fato novo do Paraguai nas buscas."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-05-19h",
-   "achado": "França reduz vistos de turismo para russos em retaliação à guerra na Ucrânia; sem fato novo de guerra no Oriente Médio nas buscas."
+   "feita": "2026-12-06-07h",
+   "achado": "França corta vistos a russos em 2027; sem fato novo de guerra no Oriente Médio; Israel em prazo para formar governo."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-05-19h",
-   "achado": "Incêndio em túnel na China (26 mortos); execução de Nidal Hasan; Trump e indultos; Waltz porta-voz."
+   "feita": "2026-12-06-07h",
+   "achado": "EUA executam Nidal Hasan por fuzilamento; sem eleição ou protesto novo nas fontes lidas."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Dólar, Bolsa e petróleo em queda na sexta com dados fracos de emprego nos EUA; IDH do Brasil sobe duas posições (ONU).",
-   "feita": "2026-12-05-19h"
+   "achado": "Dólar a R$ 5,71 e Ibovespa -3,55% na semana; Rosanna Costa deixa o BC chileno.",
+   "feita": "2026-12-06-07h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-05-19h",
-   "achado": "Lula faz live no domingo (6), às 11h; posse com Roger Waters, Daniela Mercury e Diogo Nogueira; ministros em negociação."
+   "feita": "2026-12-06-07h",
+   "achado": "Cirurgia de Lula no Sírio-Libanês (5/12); Alckmin nomeia interino na Segurança; live de domingo anunciada."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-05-19h",
-   "achado": "PL da Bíblia aprovado e chega à mesa de Lula; PEC que veda cargos a condenados por violência contra mulheres (4/12)."
+   "feita": "2026-12-06-07h",
+   "achado": "Sem votação nova no fim de semana; Câmara e Senado em recesso de domingo."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-05-19h",
-   "achado": "Moraes pede vista na escola cívico-militar; dosimetria em 5 a 0; contas da chapa Lula-Alckmin aprovadas no TSE."
+   "feita": "2026-12-06-07h",
+   "achado": "STF: 5 a 0 pela Lei da Dosimetria (até 15/12); Moraes pede vista em escola cívico-militar de SP; 2 a 0 no STF contra segundo turno no Rio."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-05-19h",
-   "achado": "Cleitinho promete matar criminosos e diz que será pior que Bukele; Marília Campos (PT) reafirma oposição a Cleitinho."
+   "feita": "2026-12-06-07h",
+   "achado": "Bastidores: Lula e possíveis sucessores no governo; PP no MDIC; sem pesquisa nova."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-05-19h",
-   "achado": "Dólar acima de R$ 5,70; balança com superávit de US$ 7,7 bi em novembro; Mais Médicos Especialistas chega a 2.036."
+   "feita": "2026-12-06-07h",
+   "achado": "Dólar, Bolsa, pobreza do IBGE (24,8%) e leilão de baterias; agenda da semana (Copom e Fed na quarta, 9)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-05-19h",
-   "achado": "RJ: repasse de R$ 250 mi aos 92 municípios e assalto na UFRJ; SP: escola cívico-militar e PCC em prefeituras; NE: Ceará com maior arrecadação; Norte: IPVA no Amazonas; Sul e Centro-Oeste sem fato novo verificado nesta passagem."
+   "feita": "2026-12-06-07h",
+   "achado": "Matérias em RJ, SP, MG, Sul, Nordeste, Norte e Centro-Oeste, com 3 ou mais veículos por sub-região."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-05-19h",
-   "achado": "Fato novo com matéria em transição de Lula, Congresso, câmbio e Ucrânia; sem fato novo verificado em Flávio, segurança pública, Israel e EUA."
+   "feita": "2026-12-06-07h",
+   "achado": "Pautas P0/P1 revisadas; fato novo em transição Lula, mercado, Israel, Chile, Venezuela, baterias e Ucrânia."
   }
  ]
 }
