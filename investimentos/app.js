@@ -235,6 +235,29 @@
     const min = w * h * 0.015; return verde > min && verde > vermelho * 2 ? 'C' : vermelho > min && vermelho > verde * 2 ? 'V' : null;
   }
 
+  // Em capturas longas, identifica os cartões cinza pelas margens laterais.
+  // Cada cartão é relido separadamente quando a primeira leitura deixa ativos de fora.
+  function cartoesClear(c) {
+    if (c.height < c.width * 2.2) return [];
+    const ctx = c.getContext('2d'), w = c.width, h = c.height;
+    const xs = [.06,.075,.925,.94].map(f=>Math.round(w*f));
+    const faixas = xs.map(x=>ctx.getImageData(x,0,1,h).data);
+    const intervalos = []; let inicio=-1, ultimo=-1;
+    for (let y=0;y<h;y++) {
+      const votos=faixas.filter(a=>{const i=y*4,r=a[i],g=a[i+1],b=a[i+2],m=(r+g+b)/3;return Math.max(r,g,b)-Math.min(r,g,b)<16&&m>=205&&m<=248;}).length;
+      if (votos>=2) {
+        if(inicio<0||y-ultimo>Math.max(3,w*.045)){if(inicio>=0)intervalos.push([inicio,ultimo+1]);inicio=y;}
+        ultimo=y;
+      }
+    }
+    if(inicio>=0)intervalos.push([inicio,ultimo+1]);
+    return intervalos.filter(([a,b])=>b-a>=w*.55&&b-a<=w*1.65).map(([a,b])=>[Math.max(0,a-Math.round(w*.035)),Math.min(h,b+Math.round(w*.035))]);
+  }
+  function recorteClear(c,a,b) {
+    const d=document.createElement('canvas'), escala=Math.min(5,Math.max(1,1000/c.width));
+    d.width=Math.round(c.width*escala);d.height=Math.round((b-a)*escala);
+    const ctx=d.getContext('2d');ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(c,0,a,c.width,b-a,0,0,d.width,d.height);return d;
+  }
   async function ler(arquivo, n, total, modo = 'auto') {
     rotulo = total > 1 ? `imagem ${n} de ${total}` : 'a imagem';
     andamento.textContent = `Preparando a leitura de ${rotulo}…`;
@@ -256,6 +279,33 @@
         const alternativo = LerPrint.entende(segunda.data.text, conhecidos, null, 'posicoes');
         if (alternativo.itens.length) r = alternativo;
       } finally { await w.setParameters({tessedit_pageseg_mode:'6'}); }
+    }
+    if (modo === 'posicoes' || r.formato === 'posições') {
+      const blocos=cartoesClear(c);
+      const unicos=new Set(r.itens.filter(i=>i.tipo==='posicao').map(i=>i.ticker));
+      if(blocos.length>=2 && blocos.length>unicos.size && blocos.length<=40) {
+        const locais=[]; let falhas=0;
+        try {
+          await w.setParameters({tessedit_pageseg_mode:'6'});
+          for(let i=0;i<blocos.length;i++){
+            rotulo='posição '+(i+1)+' de '+blocos.length;
+            const [a,b]=blocos[i], d=recorteClear(c,a,b);
+            let x=LerPrint.entende((await w.recognize(d)).data.text,conhecidos,null,'posicoes');
+            if(x.itens.length!==1){
+              await w.setParameters({tessedit_pageseg_mode:'11'});
+              x=LerPrint.entende((await w.recognize(d)).data.text,conhecidos,null,'posicoes');
+              await w.setParameters({tessedit_pageseg_mode:'6'});
+            }
+            if(x.itens.length===1)locais.push(x.itens[0]);else falhas++;
+          }
+        } finally { await w.setParameters({tessedit_pageseg_mode:'6'}); }
+        // Preserva o resultado inicial; divergências entre leituras exigem conferência.
+        const mapa=new Map(r.itens.map(i=>[i.ticker,i]));
+        for(const i of locais){const j=mapa.get(i.ticker);if(!j)mapa.set(i.ticker,i);else if(j.qtd!==i.qtd||Math.abs(j.preco-i.preco)>.005){j.marcar=false;i.marcar=false;j.nota.push('Leituras divergentes do mesmo cartão; confira quantidade e médio.');i.nota.push('Leituras divergentes do mesmo cartão; confira quantidade e médio.');}}
+        r.itens=[...mapa.values()];
+        if(locais.length===blocos.length&&new Set(locais.map(i=>i.ticker)).size===blocos.length)r.itens=locais;
+        if(r.itens.length<blocos.length||falhas)r.aviso='Detectados '+blocos.length+' possíveis cartões; '+r.itens.length+' ativos lidos. Confira o total e acrescente manualmente os faltantes.';
+      }
     }
     return r;
   }
@@ -316,7 +366,7 @@
   area.querySelectorAll('[data-print-filtro]').forEach(b=>b.addEventListener('click',()=>{filtroPrint=b.dataset.printFiltro;filtrarPrint();}));
   limpar.addEventListener('click',()=> {
     if (pendentes || !window.confirm('Limpar os itens lidos sem salvar?')) return;
-    itens.length=0; contador=0; filtroPrint='todos'; lidos.replaceChildren();
+    itens.length=0; contador=0; filtroPrint='todos'; lidos.replaceChildren(); $('#total-posicoes-print').value=''; $('#pos-completa').disabled=true;
     form.hidden=true; $('#pos-completa').checked=false; $('#ord-completa').checked=false; mexe.checked=false;
     andamento.textContent='Seleção limpa. Envie novas imagens.'; etapa(1);
   });
@@ -331,6 +381,7 @@
       for (let i = 0; i < lista.length; i++) {
         try {
           const r = await ler(lista[i], i + 1, lista.length, modo);
+          if (r.itens.length && r.aviso) avisos.push('Imagem '+(i+1)+': '+r.aviso);
           if (!r.itens.length) { if (r.aviso) avisos.push(`Imagem ${i + 1}: ${r.aviso}.`); else vazios.push(i + 1); continue; }
           marcaRepetidos(r.itens, r.formato);
           for (const it of r.itens) { itens.push(it); lidos.append(cartaoItem(it)); achados++; }
@@ -355,6 +406,11 @@
   for (const t of ['dragenter', 'dragover']) soltar.addEventListener(t, ev => { ev.preventDefault(); soltar.classList.add('sobre'); });
   for (const t of ['dragleave', 'drop']) soltar.addEventListener(t, ev => { ev.preventDefault(); soltar.classList.remove('sobre'); });
   soltar.addEventListener('drop', ev => receber(ev.dataTransfer.files));
+  // Uma posição não reconhecida pode ser completada na mesma importação.
+  $('#adicionar-posicao-print').addEventListener('click',()=>{
+    const it={tipo:'posicao',ticker:'',lado:'C',qtd:0,preco:0,marcar:true,nota:['Preencha os três campos conforme a Clear.']};
+    itens.push(it);lidos.append(cartaoItem(it));form.hidden=false;filtroPrint='posicao';etapa(2);previa();it.no.scrollIntoView({block:'nearest'});it.no.querySelector('input[maxlength]')?.focus();
+  });
   function previa() {
     const selecionados = itens.map(i => i.valores()).filter(Boolean);
     const pos = selecionados.filter(i => i.tipo === 'posicao');
@@ -368,10 +424,18 @@
     const texto = 'Posições selecionadas: ' + pos.length + '. Ordens novas: ' + novas + '.'
       + (retirarPos.length ? ' Retirar posições: ' + retirarPos.join(', ') + '.' : '')
       + (retirarOrd.length ? ' Retirar ordens: ' + retirarOrd.map(o=>o.split('|').join(' · ')).join('; ') + '.' : '');
-    $('#previa-clear').textContent = texto;
+    const esperado=Number($('#total-posicoes-print').value)||0;
+    const contagem=new Set(pos.map(i=>i.ticker).filter(t=>/^[A-Z][A-Z0-9]{3}\d{1,2}$/.test(t))).size;
+    const divergente=esperado>0&&contagem!==esperado;
+    const faltaTotal=esperado<1;
+    if(divergente||faltaTotal)$('#pos-completa').checked=false;
+    $('#pos-completa').disabled=divergente||faltaTotal;
+    $('#previa-clear').textContent = texto+(divergente?' Atenção: '+contagem+' de '+esperado+' posições selecionadas; retirada de ausentes bloqueada.':'');
     filtrarPrint();
     return {pos,ord,texto};
   }
+  $('#total-posicoes-print').addEventListener('input',previa);
+  $('#pos-completa').disabled=true;
   form.addEventListener('change', previa);
   form.addEventListener('input', previa);
   form.addEventListener('submit', ev => {
@@ -379,6 +443,7 @@
     const escolhidos = itens.map(i => i.valores()).filter(Boolean);
     if (!escolhidos.length) { ev.preventDefault(); andamento.textContent = 'Marque ao menos um item.'; return; }
     const p = previa();
+    if(escolhidos.some(i=>i.tipo==='posicao'&&(!/^[A-Z][A-Z0-9]{3}\d{1,2}$/.test(i.ticker)||Number(i.qtd)<=0||!(Number(String(i.preco).replace(/\./g,'').replace(',','.'))>0)))){ev.preventDefault();andamento.textContent='Confira código, quantidade e preço médio das posições.';return;}
     if (($('#pos-completa').checked && !p.pos.length) || ($('#ord-completa').checked && !p.ord.length)) {
       ev.preventDefault(); andamento.textContent = 'Uma lista completa precisa ter itens selecionados. Confira os prints.'; return;
     }
