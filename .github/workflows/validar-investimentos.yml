@@ -1,0 +1,36 @@
+name: Validar painel de investimentos
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'investimentos/**'
+      - 'tests/painel/**'
+      - '.github/workflows/validar-investimentos.yml'
+  pull_request:
+    paths:
+      - 'investimentos/**'
+      - 'tests/painel/**'
+      - '.github/workflows/validar-investimentos.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sintaxe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar PHP e JavaScript
+        run: |
+          find investimentos tests/painel -name '*.php' -print0 | xargs -0 -n1 php -l
+          node --check investimentos/app.js
+          node --check investimentos/ler.js
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar PHP
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y php-cli php-sqlite3 php-mbstring php-curl
+      - name: Testes com dados fictícios
+        run: sh tests/painel/roda.sh
