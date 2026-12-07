@@ -18,12 +18,13 @@
     "paraguai_cupula",
     "pena_cofre",
     "ueno_pagamentos",
-    "itaipu_diretor_destituido_20"
+    "itaipu_diretor_destituido_20",
+    "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-06-19h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 6/12, o g1 analisa como a crise do Ueno Bank, que desencadeou o processo de impeachment contra Santiago Peña, afeta os planos dos brasileiros no Paraguai; não houve mudança de planos.",
-   "proximo": "Acompanhar o andamento do impeachment e a nova data do depoimento de Peña."
+   "ultimo_fato": "Em 6/12 (domingo) Alliana completou um mês na Presidência com 1,196 milhão de contas do Ueno pagas; em 3/12 enviou ao Congresso o projeto de resolução do banco, e Peña segue preso.",
+   "proximo": "Tramitação do projeto de resolução do Ueno e data do novo depoimento de Peña."
   },
   {
    "id": "transicao-lula",
@@ -257,10 +258,10 @@
     "galipolo_pf_vorcaro_20",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-12-06-07h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false,
-   "ultimo_fato": "A EC da Segurança Pública foi promulgada em 3/12; em 5/12 o MP-SP identificou o PCC em 36 países; sem fato novo de política.",
-   "proximo": "Acompanhar a estrutura do Ministério da Segurança sob Alckmin.",
+   "ultimo_fato": "EC da Segurança Pública promulgada em 3/12 e Ministério da Segurança recriado com Alckmin; sem fato novo verificado em 6-7/12.",
+   "proximo": "Estrutura do ministério e tramitação da MP.",
    "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
   },
   {
@@ -430,10 +431,10 @@
     "eua_tarifas_china_ue_subsidios_25",
     "eua_waltz_porta_voz_06"
    ],
-   "verificada": "2026-12-06-19h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false,
-   "ultimo_fato": "Katie Zacharia foi nomeada porta-voz da Casa Blanca em outubro de 2026, em substituição a Karoline Leavitt, segundo a imprensa internacional; sem fato novo nesta passada.",
-   "proximo": "Acompanhar a posse em 1º/1 e o cargo de Katie Zacharia.",
+   "ultimo_fato": "Waltz anunciado em 4/12 como porta-voz da Casa Branca com posse em 1º/1; sem fato novo verificado em 6-7/12.",
+   "proximo": "Posse em 1º/1.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
   },
   {
@@ -532,10 +533,10 @@
    "materias": [
     "interpol_forca_tarefa_sul_01_12"
    ],
-   "ultimo_fato": "Em 1º/12 a PF firmou com a Interpol, em Hong Kong, a força-tarefa de 12 países com sede em Buenos Aires; sem fato novo em 5-6/12.",
-   "proximo": "Acompanhar operações coordenadas, sem data.",
+   "ultimo_fato": "Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países com sede em Buenos Aires; sem fato novo em 6-7/12.",
+   "proximo": "Operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-06-07h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false
   },
   {
@@ -546,10 +547,10 @@
     "chile_bc_rosanna_costa_02",
     "chile_bc_sucessao_costa_06"
    ],
-   "ultimo_fato": "Rosanna Costa anunciou em 1/12 a saída da presidência do Banco Central do Chile, com efeito a partir de 3 de fevereiro de 2027.",
-   "proximo": "Acompanhar a indicação ao Senado do novo presidente do BC.",
+   "ultimo_fato": "Rosanna Costa anunciou em 1/12 a saída do BC do Chile a partir de 3/2/2027; sem indicação do sucessor verificada em 6-7/12.",
+   "proximo": "Indicação do novo presidente ao Senado.",
    "aberta": true,
-   "verificada": "2026-12-06-19h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false
   },
   {
@@ -573,10 +574,10 @@
    "materias": [
     "mg_propag_teto_plenario_02"
    ],
-   "ultimo_fato": "A ALMG aprovou em primeiro turno o teto de gastos atrelado ao Propag, e a adesão está pronta para o segundo turno, segundo o Itatiaia.",
-   "proximo": "Votação do 2º turno na semana de 8/12.",
+   "ultimo_fato": "O PLC 71/25 (teto de gastos) foi aprovado em primeiro turno em 2/12 por unanimidade na ALMG; sem data confirmada do segundo turno até 7/12.",
+   "proximo": "Votação em segundo turno na ALMG, esperada antes do recesso.",
    "aberta": true,
-   "verificada": "2026-12-06-19h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false
   },
   {
@@ -600,10 +601,10 @@
    "materias": [
     "sp_pastelaria_pcc_contratos_02"
    ],
-   "ultimo_fato": "Operação do Ministério Público mira esquema do PCC em licitações de prefeituras de Osasco e Barueri; uma delegada suspeita de ligação com o PCC foi presa, segundo a CNN Brasil.",
-   "proximo": "Acompanhar denúncia, novas prisões e sindicância.",
+   "ultimo_fato": "Em 2-3/12 o Gaeco/MPSP cumpriu 69 mandados, três prisões preventivas (incluindo o pregoeiro de Barueri) e afastou seis servidores por 180 dias; nova apuração aponta oito pregões de Barueri sob suspeita; sem desdobramento judicial em 6-7/12. (a menção a delegada presa na pauta refere-se à Operação Serpens, de janeiro.)",
+   "proximo": "Acompanhar denúncia, sindicâncias de Barueri e Osasco e novas medidas dentro dos 180 dias.",
    "aberta": true,
-   "verificada": "2026-12-06-19h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": true
   },
   {
@@ -614,11 +615,11 @@
     "leilao_baterias_aneel_02_12",
     "leilao_baterias_06"
    ],
-   "ultimo_fato": "O leilão de baterias contrata 2,17 GW, com R$ 14,9 bilhões em investimentos estimados; o rateio dos custos é contestado na Justiça, segundo o Diário do Comércio.",
-   "proximo": "Acompanhar a homologação e os contratos.",
+   "ultimo_fato": "Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam 2,99 GW e R$ 20,4 bilhões; a Justiça Federal negou em 25/11 suspender os leilões e o rateio de custos segue no Congresso (PL 3.716/2026) e no STF; nada novo verificado em 6-7/12.",
+   "proximo": "Homologação, contratos e PL do rateio na Câmara.",
    "aberta": true,
-   "verificada": "2026-12-06-19h",
-   "fato_novo": true
+   "verificada": "2026-12-07-07h",
+   "fato_novo": false
   },
   {
    "id": "projeto-antifaccoes-contratos",
@@ -627,10 +628,10 @@
    "materias": [
     "lula_paaf_contratos_publicos_02_12"
    ],
-   "ultimo_fato": "Lula assinou o projeto em 2/12; segue sem protocolo ou relator no Congresso.",
-   "proximo": "Acompanhar protocolo e distribuição.",
+   "ultimo_fato": "Lula assinou o projeto em 2/12; sem protocolo ou relator verificado até 7/12.",
+   "proximo": "Protocolo e distribuição no Congresso.",
    "aberta": true,
-   "verificada": "2026-12-06-07h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false
   },
   {
@@ -640,73 +641,73 @@
    "materias": [
     "rj_alerj_saude_municipios_250mi_02"
    ],
-   "ultimo_fato": "A Alerj aprovou em 2/12 o repasse de R$ 250 milhões; o projeto aguarda sanção ou veto.",
-   "proximo": "Acompanhar sanção ou veto.",
+   "ultimo_fato": "A Alerj aprovou em 2/12 o PL 8.535/26 (R$ 250 milhões a 92 municípios, de economia da Casa); aguarda sanção ou veto do governador em exercício, Ricardo Couto; sem registro de sanção até 7/12.",
+   "proximo": "Sanção ou veto e publicação no Diário Oficial.",
    "aberta": true,
-   "verificada": "2026-12-06-07h",
+   "verificada": "2026-12-07-07h",
    "fato_novo": false
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-06-19h",
-   "achado": "Eisenkot anunciou acordo para governo que pode tirar Netanyahu do poder; Netanyahu ameaça derrubá-lo. Sem queda de chefe de Estado nas fontes lidas."
+   "feita": "2026-12-07-07h",
+   "achado": "Eisenkot diz ter formado governo de emergência e vai ao Knesset; sem queda de chefe de Estado nas fontes lidas em 7/12."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-06-19h",
-   "achado": "Paraguai: crise do Ueno Bank e processo de impeachment de Peña, com reflexo para brasileiros. Venezuela: anúncio de indultos para dezembro. Chile: saída de Rosanna Costa do BC (anúncio de 1/12)."
+   "feita": "2026-12-07-07h",
+   "achado": "Argentina: três anos de Milei e a economia; Venezuela: protesto de familiares de presos políticos; Paraguai: Alliana completa um mês e o Ueno."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-06-19h",
-   "achado": "Ataques russos atingiram instalações de energia em seis regiões da Ucrânia no fim de novembro. Sem fato novo de guerra no Oriente Médio nas fontes lidas."
+   "feita": "2026-12-07-07h",
+   "achado": "Gaza: Hamas confirma morte do chefe do braço armado; F-16 perto de Ormuz atingido por engano; Houthis atacam Riad; Europa e EUA fecham formato de negociação para a Ucrânia; Sudão (HRW)."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-06-19h",
-   "achado": "Le Pen em Roma defendeu reforma da UE com França, Itália e Espanha à frente. Sem eleição nova nem protesto de grande porte nas fontes lidas."
+   "feita": "2026-12-07-07h",
+   "achado": "Trump pede corte gigantesco ao Fed; Waltz porta-voz; França: Lecornu e o artigo 49.3 do orçamento."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Copom e Fed decidem juros na quarta (9/12), segundo o InfoMoney.",
-   "feita": "2026-12-06-19h"
+   "achado": "Fed decide na quarta (9/12), com aposta de mercado em alta; exportações brasileiras aos EUA em novembro.",
+   "feita": "2026-12-07-07h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-06-19h",
-   "achado": "Lula, em live: não cortará saúde, educação e benefícios; anunciará ministros nesta semana; posse em 5 de janeiro."
+   "feita": "2026-12-07-07h",
+   "achado": "Lula promete mais ministros nesta semana; bets; live com Janones; ajuste fiscal com PEC de até R$ 80 bi."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-06-19h",
-   "achado": "Pesquisa desta passada não trouxe votação nova nas fontes lidas; sem registro de plenário no fim de semana."
+   "feita": "2026-12-07-07h",
+   "achado": "Agenda da semana: LDO na CMO, PEC da maioridade penal na comissão em 8/12, LOA em 17/12."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-06-19h",
-   "achado": "STF formou maioria para validar a Lei da Dosimetria no domingo (6/12), com voto de Flávio Dino acompanhando o relator, Alexandre de Moraes."
+   "feita": "2026-12-07-07h",
+   "achado": "STF forma 6 a 0 pela validade da Lei da Dosimetria; Gilmar propõe regra que pode levar o caso Master ao plenário; TSE e a diplomação em 10/12."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-06-19h",
-   "achado": "Lula diz que conversará com partidos aliados antes dos anúncios de ministros. Sem pesquisa nova nas fontes lidas."
+   "feita": "2026-12-07-07h",
+   "achado": "Bastidores do Senado e do PL; deputados eleitos com ações na Justiça Eleitoral."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-06-19h",
-   "achado": "Copom e Fed decidem na quarta (9/12); leilão de baterias contrata 2,17 GW, com R$ 14,9 bilhões em investimentos."
+   "feita": "2026-12-07-07h",
+   "achado": "Semana de Focus, Copom e Fed; liquidação do BMP; pobreza no menor nível desde 2012."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-06-19h",
-   "achado": "Matérias de RJ, SP, MG, Nordeste (Pernambuco, Bahia e Piauí), Norte e Centro-Oeste com ao menos dois veículos por sub-região nesta passada."
+   "feita": "2026-12-07-07h",
+   "achado": "RJ: greve dos médicos das UPAs; SP: inquérito sobre decoração de Natal; MG: Cleitinho e superlotação prisional, furto da escultura de Picasso; NE, Norte, Sul e Centro-Oeste com matérias novas em 6-7/12."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-06-19h",
-   "achado": "Pautas P0/P1 verificadas nesta passada; as com fato novo têm matéria nova ou atualizada."
+   "feita": "2026-12-07-07h",
+   "achado": "Verificadas nesta edição; baterias, Minas, RJ, antifacções, segurança, EUA, Interpol e Chile sem fato novo localizado."
   }
  ]
 }
