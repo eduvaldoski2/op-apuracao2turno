@@ -1,0 +1,36 @@
+{
+ "id": "pi_feriado_metro_refis_07",
+ "tipo": "novo",
+ "o": {
+  "reg": "ne",
+  "k": "Piauí · Serviços",
+  "hora": "6/12",
+  "t": "Teresina limita VLTs do metrô até 11 de dezembro e suspende circulação no feriado; Refis do Piauí vai até dia 15",
+  "sub": "Obras na via férrea alteram o Ramal Itararé; programa estadual dá desconto de até 95% em juros e multas; Inmet alerta para baixa umidade em 165 cidades.",
+  "dado": {
+   "n": "até 95%",
+   "l": "desconto em juros e multas no Refis 2026 do Piauí, com adesão até 15 de dezembro"
+  },
+  "resumo": "O metrô de Teresina opera com circulação limitada a partir de segunda-feira (7) até 11 de dezembro, por obras na via, e não terá viagens de VLT na terça (8), feriado de Nossa Senhora da Conceição. Os contribuintes piauienses têm até 15 de dezembro para aderir ao Refis 2026, com desconto de até 95% sobre juros e multas. O Inmet também emitiu alerta de baixa umidade para 165 cidades do estado.",
+  "fundo": "O metrô de Teresina passa a operar com circulação limitada a partir desta segunda-feira (7) e até 11 de dezembro, por causa de obras na via férrea, e não terá viagens de VLT, o veículo leve sobre trilhos, na terça-feira (8), feriado de Nossa Senhora da Conceição. A Companhia Ferroviária afirma que os serviços têm o objetivo de melhorar o atendimento.\n\n## Mudanças no metrô\n\nAs intervenções de remodelação e interligação ferroviária ocorrem entre a Estação Parque Ideal e a passagem de nível da Rua Dr. Pedro Teixeira. Por isso, os VLTs do Ramal Itararé circulam com percurso reduzido. Na segunda (7), os veículos vão até a Estação Alberto Silva; a circulação segue limitada até 11 de dezembro, e a empresa orientou os usuários a ficarem atentos às alterações. Durante as obras, os trens do ramal chegam apenas à Estação Renascença nos dias de percurso reduzido.\n\nO feriado de terça-feira também muda a rotina na capital, e o g1 Piauí publicou o guia do que abre e do que fecha em Teresina no dia de Nossa Senhora da Conceição.\n\n## Refis e clima seco\n\nEm outra frente, o governo do Piauí abriu o Refis 2026, programa de renegociação de dívidas, e os contribuintes têm até 15 de dezembro para aderir. O desconto pode chegar a 95% sobre juros e multas, com condições especiais de parcelamento para pessoas físicas e jurídicas. Entram no programa débitos do Imposto sobre Circulação de Mercadorias e Serviços (ICMS), do Imposto sobre a Propriedade de Veículos Automotores (IPVA), do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) e da taxa de licenciamento do Detran. Débitos inscritos em dívida ativa, inclusive em cobrança judicial, podem ser incluídos, desde que atendam aos critérios da legislação. As condições variam conforme o tributo e a modalidade de pagamento.\n\nO Instituto Nacional de Meteorologia (Inmet) emitiu alerta de baixa umidade do ar para 165 cidades do Piauí, em aviso divulgado no domingo (6).\n\n## O que vem agora\n\nO metrô retoma o desenho normal depois de 11 de dezembro, se as obras forem concluídas, e o prazo do Refis termina em 15 de dezembro.\n\n## O que ainda não está confirmado\n\nA companhia não detalhou o horário de cada viagem durante as obras.\n\nNUMS 11/12|fim das alterações no metrô;15/12|prazo do Refis 2026;165|cidades sob alerta de baixa umidade",
+  "fontes": [
+   [
+    "g1 PI (metrô de Teresina, 6/12)",
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/06/metro-de-teresina-viagens-suspensas.ghtml"
+   ],
+   [
+    "Meio Norte (Refis 2026)",
+    "https://www.meionews.com/piaui/refis-2026-contribuintes-do-piaui-tem-ate-15-de-dezembro-para-renegociar-dividas-583155"
+   ],
+   [
+    "g1 PI (alerta de baixa umidade, 6/12)",
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/06/inmet-alerta-baixa-umidade.ghtml"
+   ],
+   [
+    "g1 PI (feriado em Teresina, 4/12)",
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/04/feriado-nossa-senhora-da-conceicao-abre-fecha-teresina.ghtml"
+   ]
+  ],
+  "ed": "regioes"
+ }
+}

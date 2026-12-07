@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: EC da Segurança Pública promulgada em 3/12 e Ministério da Segurança recriado com Alckmin; sem fato novo verificado em 6-7/12.
+proximo: Estrutura do ministério e tramitação da MP.
+fato_novo: false

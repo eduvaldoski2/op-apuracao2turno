@@ -1,0 +1,39 @@
+{
+ "id": "pol_deputados_eleitos_faccoes_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Segurança pública",
+  "hora": "7/12",
+  "t": "Seis deputados eleitos em 2026 foram alvo de ações na Justiça Eleitoral por suspeita de ligação com facções e milícias",
+  "sub": "Entre 42 candidatos contestados, 23 tiveram candidatura barrada; cinco dos eleitos são do Rio de Janeiro e um de São Paulo.",
+  "dado": {
+   "n": "6 de 42",
+   "l": "candidatos contestados por suspeita de ligação com o crime organizado foram eleitos"
+  },
+  "resumo": "Seis deputados eleitos em outubro, cinco pelo Rio de Janeiro e um por São Paulo, foram alvo de ações por suspeita de ligação com facções e milícias, mas tiveram as candidaturas autorizadas pela Justiça. Ao todo, 42 candidatos foram contestados por suspeita de vínculo com organizações criminosas ou esquemas de corrupção: 23 candidaturas foram barradas, 18 aprovadas e um candidato renunciou antes do julgamento.",
+  "fundo": "Seis deputados eleitos em 2026, cinco pelo Rio de Janeiro e um por São Paulo, foram alvo de ações na Justiça Eleitoral por suspeita de ligação com facções e milícias, mas tiveram as candidaturas autorizadas, segundo levantamento divulgado nesta segunda-feira (7). Ao todo, 42 candidatos foram contestados, e 23 tiveram o registro barrado.\n\n## Os 42 casos\n\nNa última eleição, 42 candidatos tiveram a candidatura contestada por suspeita de ligação com organizações criminosas ou esquemas de corrupção. Os pedidos partiram do Ministério Público Eleitoral (MPE) ou de adversários políticos. Entre os alvos havia suspeitos de vínculo com milícias e com facções como o Comando Vermelho (CV) e o Primeiro Comando da Capital (PCC), além de acusados de desvio de recursos públicos.\n\nDos 42 casos, 23 candidaturas foram barradas, 18 foram aprovadas e um candidato renunciou antes do julgamento. Dos aprovados, seis foram eleitos. Os pedidos de impugnação são acusações e suspeitas apresentadas à Justiça, e a autorização para concorrer indica que os juízes não aceitaram as contestações naquela etapa.\n\n## O que já se sabia antes da eleição\n\nO Ministério Público Eleitoral informou em 6 de novembro que contestou 42 candidaturas em dez estados, com 26 delas no Rio de Janeiro, e sustentou que o artigo 17 da Constituição, que proíbe partidos de usar organizações paramilitares, permite barrar o registro sem condenação definitiva. Reportagem da Agência Pública de 11 de novembro apontou que o Tribunal Superior Eleitoral (TSE) ainda poderia impedir a posse de dez políticos eleitos sob suspeita de elo com o crime organizado, entre eles Ney Santos, do Republicanos, partido de direita, eleito deputado federal por São Paulo, e Márcio Canella, do União Brasil, partido de direita, eleito deputado estadual no Rio, preso preventivamente desde 15 de outubro. Muitos desses casos seguem sob recurso, e as ações atingem suspeitos, não condenados.\n\n## O debate sobre facções\n\nO tema chega ao Congresso na semana seguinte à promulgação da Emenda Constitucional da Segurança Pública, que ampliou a atuação da União contra o crime organizado. O Congresso promulgou o texto na quinta-feira (3), e a emenda endurece medidas contra facções e milícias, de acordo com o Jornal do Commercio de Pernambuco. A discussão sobre quem pode assumir mandato com suspeitas dessa natureza deve ganhar peso a partir de fevereiro, quando os eleitos tomam posse.\n\nO avanço das facções também aparece em outros estudos. A quinta edição do relatório Cartografias da Violência na Amazônia, do Fórum Brasileiro de Segurança Pública, indica que o PCC, organização que surgiu em São Paulo, intercepta embarcações do CV no Rio Solimões, segundo a Metrópoles.\n\n## O que vem agora\n\nOs deputados eleitos tomam posse em fevereiro, e eventuais investigações seguem em tramitação nos órgãos competentes. Ainda não está confirmado se o Ministério Público Eleitoral ou os partidos recorrerão em casos específicos.\n\nNUMS 42|candidatos contestados;23|candidaturas barradas;6|eleitos (5 RJ, 1 SP)",
+  "fontes": [
+   [
+    "g1 (Política)",
+    "https://g1.globo.com/politica/noticia/2026/12/07/deputados-eleitos-crime-organizado.ghtml"
+   ],
+   [
+    "Jornal do Commercio (PE)",
+    "https://jc.uol.com.br/politica/2026/12/03/congresso-promulga-emenda-constitucional-da-seguranca-publica-e-inclui-susp-na-constituicao.html"
+   ],
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/sao-paulo/piratas-da-amazonia-como-pcc-intercepta-embarcacoes-do-cv-no-rio-solimoes"
+   ],
+   [
+    "MPF (MP Eleitoral)",
+    "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/mp-eleitoral-contestou-42-candidaturas-nas-eleicoes-2026-por-ligacao-com-o-crime-organizado"
+   ],
+   [
+    "Agência Pública",
+    "https://apublica.org/2026/11/ligacao-com-crime-organizado-ameaca-posse-de-10-politicos-eleitos/"
+   ]
+  ]
+ }
+}

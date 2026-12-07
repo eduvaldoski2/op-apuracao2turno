@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Waltz anunciado em 4/12 como porta-voz da Casa Branca com posse em 1º/1; sem fato novo verificado em 6-7/12.
+proximo: Posse em 1º/1.
+fato_novo: false

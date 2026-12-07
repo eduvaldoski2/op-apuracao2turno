@@ -1,0 +1,28 @@
+{
+ "id": "go_aclara_terras_raras_autuacao_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Goiás · Meio ambiente",
+  "hora": "7/12",
+  "t": "Goiás autua Aclara por informações falsas ou incompletas no licenciamento do projeto de terras raras em Nova Roma",
+  "sub": "A mineradora canadense recebeu cinco autos de infração, que somam R$ 466.750 em multas, e contesta as autuações.",
+  "dado": {
+   "n": "R$ 466.750",
+   "l": "em multas originais, em cinco autos de infração"
+  },
+  "resumo": "O governo de Goiás autuou a mineradora canadense Aclara Resources por apresentar informações consideradas falsas, incompletas ou enganosas no licenciamento ambiental do Projeto Carina, de terras raras, em Nova Roma. Documentos da Secretaria de Meio Ambiente (Semad) apontam omissões sobre conflitos fundiários e possíveis impactos sobre uma comunidade quilombola. São cinco autos de infração, com multas originais de R$ 466.750. A empresa contesta as autuações.",
+  "fundo": "O governo de Goiás autuou a mineradora canadense Aclara Resources por apresentar informações consideradas falsas, incompletas ou enganosas nos processos de licenciamento ambiental do Projeto Carina, empreendimento de terras raras em desenvolvimento no município de Nova Roma, no nordeste goiano. O investimento estimado é de US$ 780,9 milhões. A empresa contesta as autuações.\n\n## O que apontam os autos\n\nDocumentos da Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável (Semad), obtidos pela CNN Brasil, registram omissões de informações sobre conflitos fundiários, relatos de pressão psicológica sobre moradores durante negociações para a compra de terras e possíveis impactos sobre uma comunidade quilombola.\n\nAo todo, a mineradora recebeu cinco autos de infração, que somam R$ 466.750 em multas originalmente aplicadas. As autuações também envolvem desmatamento sem autorização ambiental. O termo \"originalmente\" indica que os valores podem mudar conforme o andamento dos recursos administrativos.\n\n## A posição da empresa\n\nA Aclara contesta as autuações, segundo a reportagem. As acusações constam dos autos da Semad e ainda podem ser objeto de defesa e de revisão pelo órgão ambiental, e não equivalem a condenação definitiva.\n\n## Por que o caso importa\n\nTerras raras são um grupo de elementos químicos usados em componentes eletrônicos e em tecnologias de energia. O Projeto Carina está em licenciamento ambiental, e os estudos ambientais apresentados pela empresa são a base para a decisão do estado sobre as licenças.\n\nA existência de uma comunidade quilombola na área de influência exige, em geral, que os estudos tratem de forma específica dos impactos sobre esse grupo, e as omissões apontadas pela Semad dizem respeito a esse ponto.\n\n## O que vem agora\n\nA Semad analisa as defesas da mineradora, e o licenciamento do Projeto Carina depende da correção dos estudos apontados como incompletos. Ainda não está claro se as autuações alteram o cronograma do empreendimento ou o valor final das multas.\n\nNUMS 5|autos de infração;R$ 466.750|multas originais;US$ 780,9 mi|investimento estimado do projeto",
+  "fontes": [
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/infra/goias-autua-aclara-por-informacoes-falsas-em-projeto-de-terras-raras/"
+   ],
+   [
+    "Governo de Goiás (autos de infração ambientais)",
+    "https://goias.gov.br/meioambiente/autos-de-infracao-termos-de-embargo-e-termos-de-apreensao-2/"
+   ]
+  ]
+ }
+}

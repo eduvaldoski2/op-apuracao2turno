@@ -1,0 +1,40 @@
+{
+ "id": "bolsonaro_internado_04",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Saúde",
+  "hora": "5/12",
+  "t": "Bolsonaro recebe alta após 16 dias internado e volta à prisão domiciliar sob as regras fixadas por Moraes",
+  "sub": "O ex-presidente foi tratado de obstrução intestinal e pneumonia sem cirurgia; a defesa prepara pedido de redução da pena depois do julgamento da Lei da Dosimetria, que termina em 15 de dezembro.",
+  "dado": {
+   "n": "16 dias",
+   "l": "de internação no Hospital DF Star, de 20/11 a 5/12"
+  },
+  "resumo": "O ex-presidente Jair Bolsonaro recebeu alta do Hospital DF Star, em Brasília, no sábado (5), depois de 16 dias de internação por obstrução intestinal e pneumonia, e voltou à prisão domiciliar com equipe médica e fisioterapia em casa. As regras fixadas por Alexandre de Moraes incluem tornozeleira e restrição a visitas. Ele cumpre 27 anos e 3 meses, pena que pode cair se o STF validar a Lei da Dosimetria, em julgamento até 15 de dezembro.",
+  "fundo": "O ex-presidente Jair Bolsonaro (PL, partido de direita) deixou o Hospital DF Star, em Brasília, no sábado (5), depois de 15 a 16 dias de internação, e voltou à casa onde cumpre prisão domiciliar, sob as condições fixadas pelo Supremo Tribunal Federal (STF). Ele havia entrado em 20 de novembro com fortes dores abdominais e foi tratado de obstrução intestinal e de pneumonia por broncoaspiração, sem cirurgia. Uma equipe médica assistente acompanhará a recuperação em casa, informou o hospital.\n\n## Como foi o tratamento\n\nA contagem varia: a Agência Brasil e o g1 falam em 16 dias, e o Estadão e a CartaCapital, em 15. Segundo o g1, os exames identificaram obstrução parcial no intestino delgado associada a aderências na parede abdominal, consequência das cirurgias feitas desde a facada de 2018. Em 23 de novembro, uma nova bateria detectou pneumonia bilateral, que prolongou a internação. A equipe avaliou operar, mas optou pelo tratamento clínico. Nos últimos dias, o intestino voltou a funcionar, e a alimentação por via oral foi retomada. O cardiologista Brasil Caiado, médico do ex-presidente, disse que a sequência é tratamento clínico e fisioterapia em casa.\n\nA ex-primeira-dama Michelle Bolsonaro (PL), senadora eleita pelo Distrito Federal, antecipou a saída nas redes sociais: \"Volto à tarde para levar meu galego para casa\". O hospital confirmou a alta depois, em boletim.\n\n## As condições da domiciliar\n\nO ministro Alexandre de Moraes, relator do caso no STF, autorizou a prisão domiciliar em março, em caráter humanitário. Naquela decisão, segundo a TMC, ele fixou uso de tornozeleira eletrônica e proibiu celular, redes sociais e divulgação de fotos e vídeos do ex-presidente. Médicos e fisioterapeutas podem visitá-lo sem autorização prévia, advogados entram em dias úteis por até 30 minutos, e os filhos que não moram na casa seguem o regime de visitas do presídio, às quartas e aos sábados. A Polícia Militar do Distrito Federal controla as visitas e envia relatórios semanais ao tribunal. Nas reportagens sobre a alta, não há informação de mudança nessas regras: o hospital diz apenas que ele permanece em casa \"sob as condições determinadas pela Justiça\".\n\n## A pena e a Lei da Dosimetria\n\nBolsonaro cumpre 27 anos e 3 meses de prisão, imposta pelo STF por liderar a tentativa de golpe de Estado. A alta ocorre durante o julgamento, no plenário virtual, da Lei da Dosimetria, que abranda o cálculo de penas por crimes contra a democracia. Cinco ministros já votaram pela validade, e o julgamento termina em 15 de dezembro. Para Bolsonaro, o ponto central é a regra que manda aplicar só a pena mais grave quando tentativa de abolição violenta do Estado Democrático e golpe ocorrem no mesmo contexto, segundo o resumo do STF.\n\nA defesa pretende pedir a redução da pena logo após o fim do julgamento, segundo a coluna de Malu Gaspar, do jornal O Globo, citada pelo Estado de Minas. O Jornal do Comércio registra a previsão, atribuída a juízes e advogados, de que o tempo em regime fechado possa cair de sete anos para cerca de dois anos e três meses. A aplicação da lei às condenações definitivas, porém, está suspensa desde maio por decisão de Moraes e depende de análise de cada execução penal.\n\n## Reação política\n\nO deputado federal Nikolas Ferreira (PL-MG) celebrou a alta e criticou a situação judicial do ex-presidente: \"Que boa notícia… mas inacreditável o que estão fazendo com o Jair\", escreveu, segundo o ND Mais.\n\n## O que vem agora\n\nA recuperação em casa, com fisioterapia, e o fim do julgamento da dosimetria em 15 de dezembro.\n\n## O que ainda não está confirmado\n\nO tamanho da redução que o Supremo vai permitir e se Moraes alterará as condições da domiciliar após a alta.\n\nNUMS 16|dias de internação;27 anos e 3 meses|pena em cumprimento;5 a 0|placar da dosimetria no STF",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"
+   ],
+   [
+    "TMC",
+    "https://tmc.com.br/politica/stf-nega-visitas-bolsonaro-prisao-domiciliar/"
+   ],
+   [
+    "Jornal do Comércio",
+    "https://www.jornaldocomercio.com/politica/2026/12/1272958-stf-tem-cinco-votos-para-validar-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro.html"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/politica/2026/12/7549741-bolsonaro-deve-receber-alta-de-hospital-neste-sabado-diz-michelle.html"
+   ]
+  ],
+  "upd": "Adicionadas as condições da prisão domiciliar fixadas por Moraes e a relação da alta com o julgamento da Lei da Dosimetria."
+ }
+}

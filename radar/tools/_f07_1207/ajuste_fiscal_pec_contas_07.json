@@ -1,0 +1,39 @@
+{
+ "id": "ajuste_fiscal_pec_contas_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Contas públicas",
+  "hora": "7/12",
+  "t": "Governo apresenta PEC do ajuste fiscal de até R$ 80 bilhões no primeiro teste de Trabuco",
+  "sub": "Pacote combina gatilho para limitar despesas, corte de emendas e mais tributação de bancos e agronegócio; meta de 2027 exige melhora de cerca de R$ 70 bilhões.",
+  "dado": {
+   "n": "R$ 70,6 bi",
+   "l": "melhora necessária no resultado primário para cumprir a meta de 2027"
+  },
+  "resumo": "O governo deve apresentar nesta segunda (7) a PEC da segunda etapa do ajuste fiscal, com impacto estimado de R$ 70 bilhões a R$ 80 bilhões em 2027. O texto prevê gatilho que limita o gasto a menos de 2% de crescimento real se a dívida subir, e pode incluir mais tributação de bancos e do agronegócio. O Orçamento de 2027 prevê superávit de R$ 18,6 bilhões, contra meta de 0,5% do PIB. O governo quer aprovar antes de 17 de dezembro.",
+  "fundo": "O governo Luiz Inácio Lula da Silva, do PT, partido de esquerda, deve apresentar nesta segunda-feira (7) a segunda etapa do ajuste das contas públicas, com impacto estimado de R$ 70 bilhões a R$ 80 bilhões em 2027. O texto chega ao Congresso como proposta de emenda à Constituição (PEC) e é o primeiro grande teste do futuro ministro da Fazenda, Luiz Carlos Trabuco, que assume em janeiro.\n\n## O que está no pacote\n\nSegundo O Globo, a nova etapa deve incorporar medidas de arrecadação, como maior tributação de bancos e do agronegócio, ao lado de contenção de gastos: contingenciamento de emendas parlamentares, redução do fundo partidário e revisão de benefícios previdenciários. A Folha de S.Paulo informou que a PEC prevê um gatilho que mantém o crescimento real das despesas do governo abaixo de 2% caso a dívida pública siga em alta, além de proibir novas vinculações orçamentárias até 2030 e criar um conselho de governança fiscal. Trabuco considera o gatilho a medida mais potente, segundo o jornal.\n\nO Brasil 247, com base em reportagem do Valor Econômico, informou que metade da economia iria para o resultado primário e metade para o investimento público. O presidente Lula descartou mudanças nos benefícios sociais, mas admitiu ampliar a fiscalização, segundo o InfoMoney. Na quinta (3), ele já havia barrado a proposta de limitar a 2,5% ao ano o crescimento dos gastos com saúde e educação, o que obrigou a equipe a refazer as contas.\n\n## A conta que o pacote precisa fechar\n\nO governo deve fechar 2026 com déficit primário de cerca de R$ 52 bilhões, segundo a Gazeta Mercantil, e o projeto de Orçamento de 2027 prevê superávit de R$ 18,6 bilhões, sem as exclusões do arcabouço fiscal. Isso exige melhora de cerca de R$ 70,6 bilhões. A meta de 2027 é de superávit de 0,5% do PIB, ou R$ 73,2 bilhões, com tolerância de 0,25 ponto percentual, o que torna R$ 36,6 bilhões o piso para cumprir formalmente a meta, segundo o Brasil 247.\n\nA primeira etapa do ajuste, a Lei Complementar 239, sancionada no fim de novembro, permite limitar o crescimento real das despesas a 2% e restringe compensações tributárias e incentivos fiscais. Juntas, as medidas somariam entre R$ 27,8 bilhões e R$ 33,3 bilhões, o equivalente a 39% a 47% da melhora necessária, segundo a Gazeta Mercantil. A dívida bruta do governo geral chegou a R$ 11,1 trilhões em setembro, ou 82,9% do PIB, pelos dados do Banco Central citados pela publicação.\n\n## Prazo e tramitação\n\nA equipe econômica quer aprovar a PEC antes da votação final do Orçamento de 2027, prevista para 17 de dezembro, segundo a Exame. Emenda constitucional exige três quintos dos votos, em dois turnos, na Câmara e no Senado. O texto deve ser protocolado no Senado pelo senador Jaques Wagner, do PT, e o senador Camilo Santana, também do PT, é apontado como provável relator, segundo o Brasil 247. Trabuco deve sinalizar, no anúncio, que a PEC não esgota as medidas necessárias para estabilizar a dívida, informou o Jornal de Brasília, que reproduz a Folha.\n\n## O que vem agora\n\nNa segunda (7), o governo detalha o texto. O mercado reage ao conteúdo no mesmo dia e acompanha, na quarta (9), a decisão do Copom sobre a Selic, hoje em 13,75% ao ano.\n\n## O que ainda não está confirmado\n\nO texto final da PEC, o tamanho exato do corte em 2027 e a inclusão da taxação de bancos e do agronegócio dependem da apresentação oficial.\n\nNUMS R$ 70-80 bi|impacto estimado do pacote em 2027;R$ 70,6 bi|melhora necessária para a meta de 2027;82,9%|dívida bruta do governo geral em relação ao PIB",
+  "fontes": [
+   [
+    "O Globo (pacote fiscal)",
+    "https://oglobo.globo.com/economia/noticia/2026/12/07/pacote-fiscal-deve-incluir-taxacao-maior-para-bancos-e-para-o-agronegocio.ghtml"
+   ],
+   [
+    "Jornal de Brasília (Folhapress)",
+    "https://jornaldebrasilia.com.br/noticias/economia/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal/"
+   ],
+   [
+    "Gazeta Mercantil (contas de 2027)",
+    "https://gazetamercantil.com/trabuco-desafios-economicos-ministerio-fazenda-2027"
+   ],
+   [
+    "Brasil 247 (PEC no Senado)",
+    "https://www.brasil247.com/brasilia/governo-envia-pec-do-ajuste-fiscal-ao-congresso-e-busca-aprovacao-em-2026/"
+   ],
+   [
+    "Exame (prazo da PEC)",
+    "https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/"
+   ]
+  ]
+ }
+}

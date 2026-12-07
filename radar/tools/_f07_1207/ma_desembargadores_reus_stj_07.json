@@ -1,0 +1,36 @@
+{
+ "id": "ma_desembargadores_reus_stj_07",
+ "tipo": "novo",
+ "o": {
+  "reg": "ne",
+  "k": "Maranhão · Justiça",
+  "hora": "6/12",
+  "t": "STJ torna réus quatro desembargadores do Maranhão em ação sobre suposta venda de decisões que teria lesado o Banco do Nordeste em R$ 54 milhões",
+  "sub": "Denúncia do MPF na Operação 18 Minutos inclui dois juízes e três assessores e aponta 1.522 atos de lavagem de dinheiro; os acusados são presumidos inocentes.",
+  "dado": {
+   "n": "R$ 54 mi",
+   "l": "prejuízo estimado ao Banco do Nordeste, segundo a denúncia do MPF"
+  },
+  "resumo": "A Corte Especial do Superior Tribunal de Justiça (STJ) aceitou a denúncia do Ministério Público Federal e tornou réus quatro desembargadores do Tribunal de Justiça do Maranhão na Operação 18 Minutos. Eles são acusados de integrar esquema de venda de decisões judiciais que teria causado prejuízo estimado em R$ 54 milhões ao Banco do Nordeste. A denúncia inclui dois juízes e três assessores e cita 1.522 atos de lavagem de dinheiro. O recebimento da denúncia não é condenação.",
+  "fundo": "Quatro desembargadores do Tribunal de Justiça do Maranhão (TJMA) são réus no Superior Tribunal de Justiça (STJ), que aceitou denúncia do Ministério Público Federal (MPF) sobre suposta venda de decisões judiciais. Segundo a acusação, o esquema causou prejuízo estimado em R$ 54 milhões ao Banco do Nordeste, instituição financeira federal de fomento à região, e o caso voltou ao noticiário no sábado (5) e no domingo (6).\n\nA Corte Especial do STJ, colegiado que julga ações penais contra desembargadores, recebeu a denúncia no dia 18 de novembro, por unanimidade, no âmbito da Operação 18 Minutos, segundo o MPF. O nome da operação, deflagrada pela Polícia Federal em agosto de 2024, alude a um dos episódios investigados, em que o saque dos valores ocorreu 18 minutos depois da expedição de um alvará judicial. Tornaram-se réus os desembargadores Antonio Pacheco Guerreiro Júnior, Luiz Gonzaga Almeida Filho, Marcelino Everton Chaves e Nelma Sarney, cunhada do ex-presidente José Sarney, além dos juízes Alice de Souza Rocha e Cristiano Simas de Souza e de três assessores do Judiciário maranhense, de acordo com o jornal O Imparcial, publicado na tarde de domingo.\n\n## O que o MPF afirma\n\nO MPF acusa o grupo de corrupção ativa e passiva, lavagem de dinheiro e organização criminosa. Segundo a denúncia, os acusados manipularam a distribuição de processos, negociaram decisões e autorizaram levantamentos irregulares de valores do Banco do Nordeste em dois episódios, um em 2015 e outro em 2023. A acusação atribui a eles 1.522 atos de lavagem de dinheiro e cita mensagens de WhatsApp, quebras de sigilo bancário e laudos periciais, e afirma que os pagamentos indevidos foram feitos por depósitos fracionados e transferências. A denúncia original alcançava 29 pessoas: nove permanecem no STJ por terem foro privilegiado, e outros 20 denunciados sem foro tiveram o processo desmembrado para a primeira instância.\n\n## Defesa, prescrição e afastamento\n\nOs acusados negaram irregularidades, informou O Imparcial. Nelma Sarney e Luiz Gonzaga Almeida Filho obtiveram o reconhecimento da prescrição da acusação de corrupção passiva referente ao processo de 2015, por terem mais de 70 anos, e ambos contestam a validade formal da denúncia e a metodologia do MPF para contar as operações financeiras. O STJ também prorrogou por mais um ano o afastamento cautelar dos magistrados que ainda estavam em exercício e manteve o bloqueio de bens dos investigados, segundo o mesmo jornal.\n\nAo aceitar a denúncia, o STJ reconhece apenas que há indícios suficientes para abrir a ação penal, e o recebimento não é condenação. Os acusados são presumidos inocentes até eventual sentença definitiva e têm direito de apresentar defesa ao longo do processo. Com a denúncia recebida, começa a fase de instrução, na qual a defesa se manifesta, testemunhas são ouvidas e provas são produzidas, antes do julgamento pela Corte Especial; não há data marcada para o julgamento.\n\nNUMS R$ 54 mi|prejuízo estimado ao Banco do Nordeste;1.522|atos de lavagem de dinheiro apontados;4|desembargadores réus no STJ",
+  "fontes": [
+   [
+    "O Imparcial (MA)",
+    "https://oimparcial.com.br/sao-luis/justica/2026/12/quatro-desembargadores-do-maranhao-viram-reus-por-suspeita-de-venda-de-sentencas/"
+   ],
+   [
+    "MPF (Procuradoria-Geral da República)",
+    "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/operacao-18-minutos-stj-recebe-denuncia-do-mpf-contra-nove-acusados-de-corrupcao-no-maranhao-1"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/justica/quatro-desembargadores-e-dois-juizes-do-maranhao-viram-reus-por-suposta-venda-de-decisoes/"
+   ],
+   [
+    "STJ (notícia)",
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Operacao-18-Minutos-STJ-recebe-denuncia-contra-magistrados-do-TJMA-por-venda-de-decisoes.aspx"
+   ]
+  ],
+  "ed": "regioes"
+ }
+}

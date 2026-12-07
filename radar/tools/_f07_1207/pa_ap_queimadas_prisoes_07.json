@@ -1,0 +1,40 @@
+{
+ "id": "pa_ap_queimadas_prisoes_07",
+ "tipo": "novo",
+ "o": {
+  "reg": "norte",
+  "k": "Norte · Queimadas",
+  "hora": "6/12",
+  "t": "Operação em Mosqueiro, em Belém, prende cinco por incêndios criminosos, e Amapá notifica dono de área queimada na AP-70",
+  "sub": "Hospital de Mosqueiro teve 500 atendimentos respiratórios em 30 dias; no Amapá, fogo destruiu cerca de 300 hectares e a proibição do uso de fogo vale até 31/12.",
+  "dado": {
+   "n": "500",
+   "l": "atendimentos respiratórios no hospital de Mosqueiro em 30 dias"
+  },
+  "resumo": "A segunda fase da Operação Mosqueiro Sem Chamas prendeu cinco pessoas no sábado (5) no distrito de Mosqueiro, em Belém, suspeitas de provocar incêndios criminosos. A primeira fase, em 28 de novembro, havia prendido quatro. No Amapá, um incêndio na rodovia AP-70 destruiu cerca de 300 hectares na quarta-feira (2), e a Secretaria de Meio Ambiente e o Ibama notificaram o proprietário da área. A proibição do uso de fogo no estado vale até 31 de dezembro.",
+  "fundo": "A segunda fase da Operação Mosqueiro Sem Chamas prendeu cinco pessoas no sábado (5) no distrito de Mosqueiro, em Belém, suspeitas de envolvimento em incêndios criminosos. A ação reúne a Prefeitura de Belém e o Governo do Pará e deu continuidade ao trabalho iniciado em 28 de novembro, quando quatro pessoas foram presas em flagrante por queimadas na região.\n\n## A fumaça e a saúde\n\nO motivo da operação é o impacto sanitário das queimadas. Nos últimos 30 dias, o hospital de Mosqueiro registrou 500 atendimentos por síndromes respiratórias, e a fumaça agrava os riscos para a população. A iniciativa prevê fiscalização ambiental e orientação aos moradores, além das prisões. Os presos são investigados, e a conclusão sobre a autoria dos incêndios depende da apuração policial e da Justiça.\n\nA prefeitura também atendeu comunidades afetadas por um incêndio controlado no distrito, segundo a Agência Belém. O Liberal e o Diário do Pará registraram as duas fases da operação, a primeira com quatro prisões e a segunda com cinco.\n\n## O caso do Amapá\n\nA cerca de 75 quilômetros de Macapá, na divisa com o município de Itaubal, um incêndio iniciado na quarta-feira (2) às margens da rodovia AP-70 destruiu aproximadamente 300 hectares de vegetação, área equivalente a cerca de 420 campos de futebol oficiais. Um motorista flagrou um homem ateando fogo à mata, e a Polícia investiga o caso. O Corpo de Bombeiros controlou as chamas na quarta e fez o rescaldo na quinta-feira (3).\n\nA Secretaria de Meio Ambiente (Sema) e o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) notificaram o proprietário da área. O governo do Amapá lembrou que a proibição do uso de fogo no estado vale até 31 de dezembro de 2026 e que a prática configura crime ambiental.\n\n## O que vem agora\n\nMosqueiro deve manter a fiscalização, e o período de proibição do fogo no Amapá segue até o fim do mês, com possibilidade de novas autuações.\n\n## O que ainda não está confirmado\n\nNão foi divulgado se os cinco presos em Mosqueiro foram identificados como autores de focos específicos, nem se o proprietário da área da AP-70 será responsabilizado.\n\nNUMS 5|presos na 2ª fase em Mosqueiro (5/12);500|atendimentos respiratórios em 30 dias;300 ha|área queimada na AP-70",
+  "fontes": [
+   [
+    "g1 PA (Operação Mosqueiro Sem Chamas, 6/12)",
+    "https://g1.globo.com/pa/para/noticia/2026/12/06/operacao-mosqueiro-sem-chamas-prende-5-suspeitos-de-incendios-criminosos-em-belem.ghtml"
+   ],
+   [
+    "O Liberal (segunda fase)",
+    "https://www.oliberal.com/belem/segunda-fase-da-operacao-mosqueiro-sem-chamas-encerra-com-5-prisoes-em-flagr-1.1201787"
+   ],
+   [
+    "O Liberal (500 atendimentos)",
+    "https://www.oliberal.com/belem/queimadas-provocam-500-atendimentos-de-sindromes-respiratorias-no-mosqueiro-1.1199514"
+   ],
+   [
+    "Diário do Pará (primeira fase)",
+    "https://diariodopara.com.br/policia/megaoperacao-contra-queimadas-une-prefeitura-e-governo-do-estado-e-prende-quatro-pessoas-em-mosqueiro/"
+   ],
+   [
+    "g1 AP (incêndio na AP-70, 5/12)",
+    "https://g1.globo.com/ap/amapa/noticia/2026/12/05/area-no-ap-onde-suspeito-foi-flagrado-ateando-fogo-teve-o-equivalente-a-420-campos-de-futebol-destruidos-pelas-chamas.ghtml"
+   ]
+  ],
+  "ed": "regioes"
+ }
+}

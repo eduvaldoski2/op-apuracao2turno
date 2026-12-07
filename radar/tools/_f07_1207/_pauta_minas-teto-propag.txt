@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: O PLC 71/25 (teto de gastos) foi aprovado em primeiro turno em 2/12 por unanimidade na ALMG; sem data confirmada do segundo turno até 7/12.
+proximo: Votação em segundo turno na ALMG, esperada antes do recesso.
+fato_novo: false

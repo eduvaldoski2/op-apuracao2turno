@@ -1,0 +1,32 @@
+{
+ "id": "rs_poa_policia_municipal_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Rio Grande do Sul · Segurança",
+  "hora": "7/12",
+  "t": "Porto Alegre cogita criar polícia municipal, mas prefeito Melo cita déficit de R$ 630 milhões no Orçamento de 2027",
+  "sub": "Após a promulgação da emenda da segurança pública, Melo vai a Brasília nesta segunda (7) com 30 prefeitos e pedirá estudos sobre o impacto nas contas das cidades.",
+  "dado": {
+   "n": "R$ 630 mi",
+   "l": "déficit previsto no Orçamento de 2027 de Porto Alegre"
+  },
+  "resumo": "O prefeito de Porto Alegre, Sebastião Melo, do MDB, partido de centro, defende a criação de uma polícia municipal na capital gaúcha depois da promulgação da emenda constitucional da segurança pública, mas aponta a falta de verba como obstáculo. A Câmara aprovou na quarta-feira (2) o Orçamento de 2027 com déficit de R$ 630 milhões, ante R$ 45 milhões em 2025. Presidente da Frente Nacional de Prefeitos, Melo reúne 30 gestores nesta segunda (7), em Brasília.",
+  "fundo": "O prefeito de Porto Alegre, Sebastião Melo, do MDB, partido de centro, defende a criação de uma polícia municipal na capital gaúcha, mas afirma que a falta de dinheiro é o principal entrave. A discussão voltou à pauta depois da promulgação, na semana passada, da Emenda Constitucional do Sistema Único de Segurança Pública (Susp).\n\n## O que muda com a emenda\n\nO Congresso promulgou a emenda na quinta-feira (3), em sessão solene no Plenário do Senado conduzida pelo presidente da Casa, Davi Alcolumbre, do União Brasil, partido de direita. O texto tem origem na Proposta de Emenda à Constituição 18/2025, enviada pelo governo federal, e foi aprovado de forma unânime no Senado no início de novembro, segundo o Jornal do Commercio de Pernambuco. O relator no Senado foi Rogério Carvalho, do PT, partido de esquerda.\n\nA emenda amplia a atuação da União na segurança pública, regulamenta as polícias municipais e endurece medidas contra facções e milícias. Para os municípios, abre a possibilidade de estruturar forças próprias, o que traz custos de pessoal, equipamento e treinamento.\n\n## O limite fiscal da capital\n\nMelo afirma que a prefeitura não tem folga para assumir a despesa. A Câmara Municipal aprovou na quarta-feira (2) o Orçamento de 2027, que prevê déficit de R$ 630 milhões. Em 2025, o déficit foi de R$ 45 milhões, de acordo com o g1 RS. O texto fixa receitas e despesas em R$ 14,26 bilhões, conforme a prefeitura, e o prefeito tem até 15 de dezembro para sancionar a lei.\n\nPorto Alegre já tem uma estrutura própria de segurança. A prefeitura criou em 2025 a Guarda Civil Metropolitana, com reforço de agentes e plano de carreira, e a transformação em polícia dependeria de novo arranjo legal e financeiro.\n\nComo presidente da Frente Nacional de Prefeitos, Melo disse que vai solicitar estudos para avaliar o impacto orçamentário da medida nas cidades brasileiras. Nesta segunda-feira (7), ele se reúne em Brasília com 30 prefeitos, e o grupo discutirá a crise fiscal dos municípios no Senado.\n\n## O que vem agora\n\nA sanção do Orçamento de Porto Alegre, prevista até 15 de dezembro, define o espaço para qualquer novo gasto em 2027. Os estudos pedidos pela Frente Nacional de Prefeitos devem indicar quanto custaria a polícia municipal nas capitais e nas cidades médias.\n\nNUMS R$ 630 mi|déficit previsto em 2027;R$ 45 mi|déficit em 2025;30|prefeitos reunidos em Brasília nesta segunda (7)",
+  "fontes": [
+   [
+    "g1 RS",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/porto-alegre-cogita-ter-policia-municipal-mas-prefeito-cita-falta-de-verba.ghtml"
+   ],
+   [
+    "Jornal do Commercio (PE)",
+    "https://jc.uol.com.br/politica/2026/12/03/congresso-promulga-emenda-constitucional-da-seguranca-publica-e-inclui-susp-na-constituicao.html"
+   ],
+   [
+    "Prefeitura de Porto Alegre",
+    "https://prefeitura.poa.br/gp/noticias/camara-municipal-aprova-orcamento-de-porto-alegre-para-2027"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam 2,99 GW e R$ 20,4 bilhões; a Justiça Federal negou em 25/11 suspender os leilões e o rateio de custos segue no Congresso (PL 3.716/2026) e no STF; nada novo verificado em 6-7/12.
+proximo: Homologação, contratos e PL do rateio na Câmara.
+fato_novo: false

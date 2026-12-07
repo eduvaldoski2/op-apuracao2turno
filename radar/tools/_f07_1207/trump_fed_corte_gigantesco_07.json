@@ -1,0 +1,43 @@
+{
+ "id": "trump_fed_corte_gigantesco_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Fed",
+  "hora": "7/12",
+  "t": "Trump volta a atacar o Fed e pede 'corte gigantesco' às vésperas da decisão de juros de quarta (9)",
+  "sub": "O mercado espera o contrário: alta de 0,25 ponto, para a faixa de 4% a 4,25%, na reunião comandada por Kevin Warsh.",
+  "dado": {
+   "n": "0,25 p.p.",
+   "l": "alta esperada dos juros dos EUA na quarta (9)"
+  },
+  "resumo": "O presidente americano, Donald Trump, pediu no domingo (6), na rede Truth Social, um \"corte gigantesco\" dos juros e culpou o Federal Reserve pela fraqueza do mercado imobiliário. A reunião do banco central americano termina na quarta (9), e os 93 economistas consultados pela Reuters preveem alta de 0,25 ponto, para a faixa de 4% a 4,25%. O Fed é presidido por Kevin Warsh desde 22 de maio. No mesmo dia, o Copom decide a Selic, hoje em 13,75%.",
+  "fundo": "O presidente dos Estados Unidos, Donald Trump, do Partido Republicano, de direita, voltou a pressionar o Federal Reserve (Fed, o banco central americano) no domingo (6), três dias antes da reunião que define os juros do país. Em publicação na rede Truth Social, ele disse que os juros estão \"altos demais\" e que o país precisa de \"um corte gigantesco\", não de um pequeno. O mercado, porém, espera o contrário: uma alta de 0,25 ponto percentual na quarta-feira (9).\n\n## O que Trump disse\n\nNa mensagem, Trump afirmou, segundo o agregador Particle News, que conversou com Warsh e que ele deveria ter se oposto à alta de setembro. Disse também que não há inflação real na economia americana, mas deflação, e responsabilizou o Fed pela fraqueza do mercado imobiliário, que descreveu como \"morto\". Também argumentou que juros menores reduziriam os custos financeiros da dívida pública, em vez de ampliar o gasto com o pagamento de juros, e escreveu que \"o tempo é essencial\". A frase central foi: \"Não precisamos de um corte pequeno, precisamos de um gigante\".\n\nA cobrança vem de um presidente que já havia exigido juros de 1% ou menos depois da primeira alta do Fed desde 2023, segundo títulos de reportagens relacionadas publicados pelo Times Brasil. O ataque desta vez ocorre às vésperas da última reunião do ano do Comitê Federal de Mercado Aberto, marcada para terça (8) e quarta (9), com decisão às 16h de quarta, no horário de Brasília.\n\n## O que o mercado espera\n\nA taxa básica americana está hoje entre 3,75% e 4% ao ano. Os 93 economistas consultados pela agência Reuters preveem alta de 0,25 ponto, para a faixa de 4% a 4,25%, e a ferramenta CME FedWatch, que mede as apostas nos contratos futuros, indicava cerca de 94% de chance desse resultado, segundo o SBT News. A aposta não mudou depois do relatório de emprego de sexta (4), que mostrou o fechamento de 6 mil vagas em novembro, contra expectativa de abertura de 90 mil.\n\nO InfoMoney informou que os operadores também acompanharão a entrevista coletiva do presidente do Fed, Kevin Warsh, em busca de pistas sobre a trajetória dos juros. O índice de preços ao consumidor (CPI) americano de novembro sai na quinta (10), um dia depois da decisão.\n\n## Quem comanda o Fed\n\nWarsh assumiu a presidência do Fed em 22 de maio, no lugar de Jerome Powell, e não entregou os cortes que Trump queria, segundo o SBT News. Em setembro, o comitê comandado por ele elevou os juros para a faixa atual de 3,75% a 4%. A decisão foi unânime, e Trump respondeu na rede Truth Social que os juros deveriam ser de 1% ou menos, segundo despacho da Reuters publicado pelo jornal malaio The Star. Em outubro, manteve a taxa por 10 votos a 2. Se a alta de quarta se confirmar, será o segundo aumento sob a gestão dele.\n\n## O reflexo no Brasil\n\nA decisão americana cai no mesmo dia em que o Comitê de Política Monetária (Copom) do Banco Central brasileiro decide a Selic, hoje em 13,75% ao ano, com manutenção como aposta predominante. O diferencial entre a taxa brasileira e a americana, de cerca de 10 pontos percentuais, é um dos fatores que orientam o fluxo de capital para o país e a cotação do dólar. A moeda americana fechou a sexta (4) a R$ 5,7084, com alta de 3,5% na semana, e o boletim Focus de 30 de novembro projetava R$ 5,60 para o fim de 2026.\n\nUm Fed que suba os juros contrariando o presidente americano tende a ser lido pelo mercado como sinal de autonomia da instituição, e um corte fora do esperado teria o efeito oposto. Nenhum dos dois cenários está no radar dos analistas ouvidos pelas fontes consultadas, que trabalham com a alta de 0,25 ponto.\n\n## O que vem agora\n\nNa quarta (9), o Fed anuncia a decisão e divulga as novas projeções do comitê para juros e inflação. Na quinta (10), saem o CPI de novembro e o pedido semanal de seguro-desemprego americano.\n\n## O que ainda não está confirmado\n\nNão há confirmação de que Trump tomará medida concreta contra o Fed caso a decisão contrarie o pedido dele, nem de quantos dos 12 votantes divergirão da alta esperada.\n\nNUMS 3,75%-4%|faixa atual dos juros nos EUA;0,25 p.p.|alta esperada na quarta (9);13,75%|Selic atual",
+  "fontes": [
+   [
+    "InfoMoney (Trump e o Fed)",
+    "https://www.infomoney.com.br/mundo/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/"
+   ],
+   [
+    "SBT News (Reuters e CME FedWatch)",
+    "https://sbtnews.sbt.com.br/noticia/economia/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed"
+   ],
+   [
+    "Times Brasil (CNBC)",
+    "https://timesbrasil.com.br/mundo/trump-pede-corte-agressivo-nos-juros-antes-da-decisao-do-fed/"
+   ],
+   [
+    "InfoMoney (Dow Jones Futuro)",
+    "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
+   ],
+   [
+    "Particle News (agregador, EUA)",
+    "https://particle.news/story/trump-urges-gigantic-rate-cuts-as-fed-prepares-december-hike"
+   ],
+   [
+    "The Star, Malásia (Reuters, alta de setembro)",
+    "https://www.thestar.com.my/business/business-news/2026/09/17/trump-lashes-out-at-fed-after-warsh-backs-rate-hike"
+   ]
+  ]
+ }
+}

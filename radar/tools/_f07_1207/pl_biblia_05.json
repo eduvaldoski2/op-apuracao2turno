@@ -1,0 +1,41 @@
+{
+ "id": "pl_biblia_05",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Congresso · Religião",
+  "hora": "5/12",
+  "t": "Projeto que proíbe alterações no texto bíblico, aprovado pelo Senado, vai à sanção de Lula, que tem 15 dias úteis para decidir",
+  "sub": "O texto preserva traduções, versões comentadas e infantis; o autor, Pastor Sargento Isidório (Avante-BA), diz que protege as escrituras e teólogos temem interferência do Estado.",
+  "dado": {
+   "n": "15 dias úteis",
+   "l": "prazo de Lula para sancionar ou vetar o projeto, contados do recebimento"
+  },
+  "resumo": "O Senado aprovou na quarta-feira (2) o projeto do deputado Pastor Sargento Isidório (Avante-BA) que proíbe alterações no texto da Bíblia Sagrada, e a proposta vai à sanção do presidente Lula, que tem 15 dias úteis para decidir. O texto garante traduções e versões comentadas, infantis e acadêmicas. A proposta divide católicos e evangélicos, que temem uma interferência do Estado em assuntos religiosos.",
+  "fundo": "O Senado aprovou na quarta-feira (2) o projeto de lei do deputado Pastor Sargento Isidório (Avante-BA) que proíbe modificar, adaptar, editar, suprimir ou acrescentar conteúdo a capítulos e versículos de publicações identificadas como Bíblia Sagrada. Como o relator fez apenas uma emenda de redação, o texto não volta à Câmara e segue para a sanção do presidente Luiz Inácio Lula da Silva (PT, partido de esquerda), que tem 15 dias úteis para sancionar ou vetar, segundo o Congresso em Foco.\n\n## O que o projeto prevê\n\nO PL 4606/2019 foi apresentado por Isidório em agosto de 2019 e aprovado pela Câmara dos Deputados em novembro de 2022, de acordo com a Agência Câmara. O relator na Câmara foi o deputado Eli Borges (PL-TO), que citou o último Censo, segundo o qual 87% da população professa a fé cristã. No Senado, o relator na Comissão de Constituição e Justiça (CCJ) foi o senador Otto Alencar (PSD-BA).\n\nO texto aprovado não impede novas traduções baseadas em manuscritos reconhecidos pelas igrejas cristãs. A emenda de redação do relator garante ainda versões comentadas, infantis, acadêmicas e artísticas e o direito à livre interpretação. A Câmara havia aprovado o regime de urgência em maio de 2022, e a Comissão de Educação do Senado promoveu duas audiências públicas em 2025.\n\n## O debate nas igrejas e no Congresso\n\nO autor defendeu o projeto com exemplos. Segundo a Folha, ele afirmou que, se grupos quisessem retirar da Bíblia o mandamento \"não roubarás\" ou se associações passassem a defender relações sexuais entre humanos e animais, o texto precisaria de proteção. A reação veio de dentro das igrejas: teólogos alertam para o risco de o Estado se tornar o dono da palavra de Deus, e a proposta divide entidades católicas e evangélicas pelo temor de criar uma \"polícia do sagrado\".\n\nEm audiência no Senado em dezembro de 2025, pastores defenderam que a proteção legal garantiria a integridade do texto sagrado, segundo a Agência Senado. Na votação da Câmara, em 2022, o deputado Tiago Mitraud (Novo-MG) questionou quem definiria qual versão da Bíblia é válida, lembrando que o Estado é laico, e a deputada Fernanda Melchionna (PSOL-RS) disse que a proibição atingiria materiais didáticos ilustrados para crianças.\n\n## O que vem agora\n\nO prazo de 15 dias úteis começa a contar do recebimento do texto pelo Planalto. Se o presidente não se manifestar nesse período, a sanção ocorre de forma tácita. Um veto, total ou parcial, voltaria ao Congresso, que pode derrubá-lo em sessão conjunta.\n\n## O que ainda não está confirmado\n\nA data em que o texto chega ao Planalto, a decisão de Lula e eventuais penalidades para quem descumprir a regra.\n\nNUMS 15 dias úteis|prazo de Lula para sancionar ou vetar;2019|ano em que o projeto foi apresentado;87%|dos brasileiros que se declaram cristãos, segundo o Censo citado pelo relator",
+  "fontes": [
+   [
+    "Congresso em Foco",
+    "https://www.congressoemfoco.com.br/noticia/132127/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia-sagrada"
+   ],
+   [
+    "Agência Câmara",
+    "https://www.camara.leg.br/noticias/921859-camara-aprova-projeto-que-proibe-alteracao-ou-edicao-de-textos-da-biblia/"
+   ],
+   [
+    "Folha",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-aprova-pl-da-biblia-em-meio-a-critica-de-igrejas-autor-cita-grupo-gay-e-zoofilia-para-defender-proposta.shtml"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/politica/2026/12/7549764-congresso-aprova-pl-da-biblia-em-meio-a-critica-de-catolicos-e-evangelicos.html"
+   ],
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2025/12/16/debatedores-defendem-projeto-que-proibe-alteracoes-na-biblia"
+   ]
+  ],
+  "upd": "Acrescentados a data da votação no Senado (quarta, 2), o conteúdo do texto e as ressalvas para traduções e versões comentadas, o prazo de 15 dias úteis e o histórico da tramitação desde 2019.",
+  "ampliada": true
+ }
+}

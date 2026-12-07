@@ -1,0 +1,32 @@
+{
+ "id": "rs_tempestade_agro_437_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Rio Grande do Sul · Agro",
+  "hora": "6/12",
+  "t": "Tempestade de 20 de novembro causou R$ 437,5 milhões em prejuízos no campo de Tupanciretã, Jari e Quevedos, no RS",
+  "sub": "Só em Tupanciretã as perdas somam R$ 224 milhões, com 30 mil hectares de grãos atingidos e 450 galpões destruídos, segundo a Emater/RS-Ascar.",
+  "dado": {
+   "n": "R$ 437,5 mi",
+   "l": "prejuízo agropecuário em três municípios gaúchos"
+  },
+  "resumo": "A tempestade com ventos fortes, granizo e chuva intensa que atingiu o interior do Rio Grande do Sul na madrugada de 20 de novembro causou prejuízos de R$ 437,5 milhões à agropecuária de Tupanciretã, Jari e Quevedos, segundo levantamento da Emater/RS-Ascar. Tupanciretã concentra R$ 224 milhões em perdas, com 30 mil hectares de grãos atingidos, 450 galpões destruídos e 440 famílias afetadas. Em Jari, os danos somam R$ 139,8 milhões, e em Quevedos, R$ 72,3 milhões.",
+  "fundo": "A tempestade que atingiu Tupanciretã, Jari e Quevedos, no interior do Rio Grande do Sul, na madrugada de 20 de novembro causou prejuízos de R$ 437,5 milhões à agropecuária dos três municípios. O valor consta do levantamento da Emater/RS-Ascar, o serviço de assistência técnica e extensão rural do estado, e foi divulgado neste fim de semana.\n\n## Onde as perdas se concentram\n\nTupanciretã, município da região central gaúcha, responde pela maior parte do prejuízo, estimado em R$ 224 milhões. O temporal atingiu 30 mil hectares de grãos, destruiu 450 galpões e afetou 440 famílias, de acordo com a Emater. Houve também morte de animais de criação e danos em pastagens. A falta de energia elétrica após a tempestade interrompeu a produção de leite, com perda de 18 mil litros.\n\nEm Jari, as perdas somam R$ 139,8 milhões. O levantamento aponta mais de 18 mil hectares de grãos danificados e 320 hectares de tabaco atingidos, com 350 famílias afetadas. Em Quevedos, os danos chegam a R$ 72,3 milhões e alcançam 32 propriedades. Nos três municípios, as lavouras de soja, milho, trigo e aveia estão entre as mais prejudicadas, segundo o g1 RS.\n\nO governo do Rio Grande do Sul informou, em comunicado sobre a conclusão do levantamento, que a perda estimada no plantio de soja em Tupanciretã chega a cerca de 95%. A informação consta de nota do Executivo estadual sobre a avaliação feita pelos técnicos da Emater nas propriedades da região.\n\n## Um temporal, três cidades\n\nO evento de 20 de novembro foi descrito como uma tempestade com ventos fortes, granizo e chuva intensa. Nos dias seguintes, equipes de extensão rural percorreram as propriedades para medir áreas atingidas, estruturas destruídas e número de famílias afetadas, e o resultado compõe o balanço agora divulgado. Os números dizem respeito apenas aos três municípios avaliados e não incluem outras cidades que também registraram estragos no período.\n\nO levantamento mede prejuízo econômico estimado, e não valor de indenização. A recomposição das perdas depende, em cada caso, de seguro rural, de programas de crédito e de eventuais medidas de apoio dos governos estadual e federal, que costumam ser definidas após a conclusão das avaliações técnicas.\n\n## O que vem agora\n\nCom o balanço fechado, produtores e prefeituras dos três municípios passam a reunir a documentação necessária para pedir apoio. A Emater segue como referência técnica para os laudos, e o replantio em áreas de soja atingidas depende da janela de cultivo e das condições de cada propriedade.\n\nNUMS R$ 437,5 mi|prejuízo total nos três municípios;R$ 224 mi|perdas em Tupanciretã;30 mil ha|de grãos atingidos em Tupanciretã",
+  "fontes": [
+   [
+    "g1 RS (levantamento da Emater/RS-Ascar)",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/tempestade-devastou-cidades-rs-prejuizo-campo-levantamento.ghtml"
+   ],
+   [
+    "CNN Brasil (Agro)",
+    "https://www.cnnbrasil.com.br/agro/tempestade-causa-prejuizo-de-r-437-milhoes-a-agropecuaria-do-rs/"
+   ],
+   [
+    "Governo do Estado do Rio Grande do Sul",
+    "https://estado.rs.gov.br/governo-do-estado-conclui-levantamento-de-perdas-em-tupancireta-jari-e-quevedos"
+   ]
+  ]
+ }
+}

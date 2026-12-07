@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Lula assinou o projeto em 2/12; sem protocolo ou relator verificado até 7/12.
+proximo: Protocolo e distribuição no Congresso.
+fato_novo: false

@@ -1,0 +1,31 @@
+{
+ "id": "gilmar_regimento_master_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "6/12",
+  "t": "Gilmar Mendes propõe regra do STF que pode levar o caso Master da 2ª Turma ao plenário",
+  "sub": "A emenda regimental, enviada a Fachin, transfere ao plenário processos em que dois ou mais ministros de uma Turma sejam impedidos ou suspeitos",
+  "dado": {
+   "n": "2 de 5",
+   "l": "ministros impedidos ou suspeitos em uma Turma bastariam para mandar o caso ao plenário"
+  },
+  "resumo": "O ministro Gilmar Mendes enviou ao presidente do STF, Edson Fachin, proposta de emenda regimental para que inquéritos e ações penais passem ao plenário quando dois ou mais ministros de uma Turma forem impedidos ou suspeitos. A regra não cita o Banco Master, mas pode tirar o caso da Segunda Turma, onde Toffoli já se declarou impedido. Precisa de maioria dos ministros e não tem data de análise.",
+  "fundo": "O ministro Gilmar Mendes, decano do Supremo Tribunal Federal (STF), enviou ao presidente da Corte, Edson Fachin, uma proposta de emenda ao Regimento Interno que pode tirar o caso Master da Segunda Turma e levá-lo ao plenário. A regra daria ao plenário a competência para julgar inquéritos e ações penais de competência originária do tribunal quando dois ou mais ministros de uma mesma Turma se declararem impedidos ou suspeitos, ou forem assim declarados pelo STF. A proposta foi noticiada no sábado (6).\n\n## O que muda na regra\n\nCada Turma do Supremo tem cinco ministros. Se dois deles ficam impedidos ou suspeitos em um processo, restam três aptos a julgar, e Gilmar propõe que, nessa situação, o caso passe obrigatoriamente ao plenário, de 11 ministros. Segundo o Correio do Estado, a justificativa é que um colegiado reduzido limita a deliberação e não garante colegialidade real. O texto cita o exemplo de uma condenação por 2 votos a 1 em uma Turma de três, que não preencheria o requisito de dois votos vencidos para embargos infringentes, recurso previsto para decisões não unânimes, e prejudicaria a defesa.\n\nA proposta não menciona o Banco Master, mas pode afetar o caso, de acordo com o Times Brasil. Para valer, precisa de aprovação por maioria dos ministros e, segundo a mesma reportagem, seria aplicada imediatamente a processos em andamento.\n\n## Por que o caso Master entra na conta\n\nA Segunda Turma é formada por Gilmar, André Mendonça, Kassio Nunes Marques, Luiz Fux e Dias Toffoli. Toffoli já se declarou impedido no caso, e Nunes Marques alegou impedimento para não participar da sessão de 15 de setembro sobre citações ao ministro Alexandre de Moraes, conforme o Correio do Estado. O Estadão informou que a Turma tende a alinhar Fux e Mendonça contra a posição de Gilmar no caso.\n\nMendonça assumiu a relatoria do processo. Em setembro, Fachin transferiu temporariamente a condução dos casos à Presidência do STF, que analisa pedidos urgentes, segundo o Times Brasil. No plenário, o resultado seria incerto: Gilmar costuma votar com Flávio Dino, Cristiano Zanin e Moraes, que também tenderia a se declarar impedido, e as posições de Cármen Lúcia, de Fachin e de um futuro ministro seriam decisivas, de acordo com o Correio do Estado.\n\n## O que vem agora\n\nFachin recebeu a proposta e ainda não informou como vai conduzi-la. O Supremo entra em recesso em 20 de dezembro, e a decisão sobre os ministros citados no material do ex-banqueiro Daniel Vorcaro, dono do Master, já foi empurrada para 2027 pelos prazos dados à Polícia Federal e à Procuradoria-Geral da República.\n\n## O que ainda não está confirmado\n\nNão há data para a análise da emenda regimental nem manifestação pública de Fachin ou de outros ministros sobre ela até a manhã desta segunda-feira (7).",
+  "fontes": [
+   [
+    "Estadão",
+    "https://www.estadao.com.br/politica/gilmar-propoe-regra-que-pode-tirar-julgamento-do-caso-master-da-2-turma-e-levar-para-o-plenario/"
+   ],
+   [
+    "Correio do Estado",
+    "https://correiodoestado.com.br/politica/2026/12/07/gilmar-propoe-regra-que-pode-levar-julgamento-do-caso-master-para-o-plenario.html"
+   ],
+   [
+    "Times Brasil",
+    "https://timesbrasil.com.br/brasil/gilmar-mendes-regimento-stf-caso-master-plenario"
+   ]
+  ]
+ }
+}

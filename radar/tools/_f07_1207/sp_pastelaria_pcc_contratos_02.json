@@ -1,0 +1,33 @@
+{
+ "id": "sp_pastelaria_pcc_contratos_02",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo",
+  "hora": "5/12",
+  "t": "Operação Pastelaria prende pregoeiro de Barueri e mira pregoeira em oito licitações ligadas ao PCC",
+  "sub": "Empresas centrais da investigação receberam cerca de R$ 2,41 bilhões de prefeituras paulistas, e seis servidores estão afastados por 180 dias.",
+  "dado": {
+   "n": "R$ 2,41 bi",
+   "l": "recebidos por 9 empresas investigadas de prefeituras"
+  },
+  "resumo": "A Operação Pastelaria, do Ministério Público de São Paulo, apura suspeita de infiltração do PCC em licitações de Barueri e Osasco. A Justiça decretou três prisões preventivas, entre elas a do pregoeiro de Barueri Valdecir Florêncio da Veiga Júnior, e afastou seis servidores por 180 dias. A Promotoria investiga a atuação da pregoeira Elza de Oliveira Silva em oito pregões. Nove empresas centrais receberam cerca de R$ 2,41 bilhões de prefeituras, segundo o TCE-SP.",
+  "fundo": "A Justiça paulista decretou a prisão preventiva de três pessoas na Operação Pastelaria, entre elas o pregoeiro da Prefeitura de Barueri Valdecir Florêncio da Veiga Júnior, suspeito de receber propina de maio de 2022 a novembro de 2025. A operação do Ministério Público de São Paulo (MPSP) apura suspeita de infiltração do PCC em licitações de Barueri e Osasco, na Grande São Paulo, e os citados são investigados, não condenados.\n\n## Quem foi preso e quem foi afastado\n\nO Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco) do MPSP deflagrou a operação na quarta-feira (2), com apoio da Polícia Militar. Foram cumpridos 69 mandados de busca em 11 cidades de São Paulo, do Paraná e do Espírito Santo. Além de Veiga Júnior, tiveram a prisão preventiva decretada o empresário Eduardo Moreno Lopes, apontado pela Promotoria como operador do esquema de lavagem, e Paulo Henrique Novelli Gatt, conhecido como Paulinho da Madeireira.\n\nA Justiça negou os pedidos de prisão de Vitor Assarito Gatt, Etel Beatriz de Lima Freitas e da pregoeira de Barueri Elza de Oliveira Silva. Seis servidores foram afastados por 180 dias, entre eles Elza, o ex-secretário-adjunto de Segurança e Controle Urbano de Osasco José Mário Neto de Medeiros e o secretário de Esportes de Osasco, Thiago Borges Batista. Treze empresas foram suspensas de licitações e contratos públicos pelo mesmo prazo.\n\n## O que a Promotoria atribui à pregoeira\n\nSegundo a reportagem da BNews, o MPSP investiga a atuação de Elza em ao menos oito pregões de Barueri realizados entre 2021 e 2024, que teriam tido a concorrência restringida e informações repassadas a Lopes. Os pregões trataram de carregadores de celular, locação de veículos, software educacional, instrumentos musicais e artigos esportivos, luvas de limpeza, uniformes escolares e material paradidático. Em 2024, de acordo com a investigação, ela teria dito a Lopes que havia limpado o grupo de fornecedores, com o descredenciamento de mais de 50 empresas. No caso dos carregadores, os promotores citam mensagem que sugere simulação de concorrência.\n\nA Prefeitura de Barueri disse não ter sido notificada formalmente, afirmou que colabora com as autoridades e informou que vai abrir sindicância administrativa. A reportagem não registrou manifestação das defesas.\n\n## O dinheiro e o código do esquema\n\nConforme o Gaeco, as palavras pastel e muçarela eram usadas como código para dinheiro em espécie na propina, com pagamentos pedidos todo mês desde 2022. No fim de 2024, parte passou a ser feita por Pix, de contas de empresas beneficiadas. Dados do Tribunal de Contas do Estado indicam que nove empresas centrais da investigação receberam cerca de R$ 2,41 bilhões de prefeituras como Barueri, Osasco, Cotia, Santana de Parnaíba e Guarulhos, e cerca de R$ 316 milhões só em 2025.\n\nEm Osasco, a Promotoria apura se Medeiros recebeu R$ 25 mil para favorecer empresas no pregão 072/2022, de locação de viaturas da Guarda Civil Municipal. Também investiga um repasse de R$ 1,5 milhão, em 8 de agosto de 2024, da ASX Participações & Tecnologia, fornecedora da Prefeitura de Barueri, à empresa do secretário de Esportes de Osasco e do pai dele. A Prefeitura de Osasco informou que colabora com o MPSP e abriu sindicância.\n\nA Pastelaria é desdobramento das operações Falso Mercúrio e Falsa Las Vegas, que já resultaram em denúncias.\n\n## O que vem agora\n\nCabe ao MPSP demonstrar a ligação entre os pagamentos, os contratos e os crimes apurados, que incluem organização criminosa, corrupção, fraude a licitação e lavagem de dinheiro. As suspensões e os afastamentos valem por 180 dias, prazo em que a Promotoria pode oferecer denúncia ou pedir novas medidas.\n\n## O que ainda não está confirmado\n\nNão há denúncia nesta fase da operação, e as defesas não se manifestaram publicamente.\n\nNUMS 69|mandados de busca;R$ 2,41 bi|recebidos por 9 empresas das prefeituras;180 dias|de afastamento dos 6 servidores",
+  "fontes": [
+   [
+    "O Liberal · Gaeco/MPSP",
+    "https://www.oliberal.com/variedades/rede-de-propinas-do-pcc-para-corromper-prefeituras-de-osasco-e-barueri-e-alvo-de-operacao-1.1200406"
+   ],
+   [
+    "BNews SP · pregoeira de Barueri",
+    "https://www.bnewssaopaulo.com.br/noticias/policia/pcc-mp-servidora-barueri-oito-pregoes-suspeita-telefone-gancho.html"
+   ],
+   [
+    "Correio da Manhã",
+    "https://www.correiodamanha.com.br/nacional/sao-paulo/2026/12/340004-mp-mira-suspeita-de-fraude-do-pcc-em-licitacoes-na-grande-sp.html"
+   ]
+  ],
+  "upd": "A matéria passa a detalhar quem foi preso e afastado e a atuação atribuída à pregoeira de Barueri, além do valor de R$ 2,41 bilhões recebido pelas empresas."
+ }
+}

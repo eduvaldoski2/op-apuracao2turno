@@ -1,0 +1,32 @@
+{
+ "id": "ms_alerta_tempestade_miranda_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso do Sul · Tempo",
+  "hora": "7/12",
+  "t": "Mato Grosso do Sul tem alerta laranja de tempestade para 25 cidades nesta segunda (7) com o Rio Miranda em cheia",
+  "sub": "No povoado de Salobra, em Miranda, o rio acima de 7 metros alagou estradas e obriga moradores a usar barcos.",
+  "dado": {
+   "n": "25",
+   "l": "cidades de MS sob alerta laranja de tempestade"
+  },
+  "resumo": "Mato Grosso do Sul segue sob alerta de tempestade nesta segunda-feira (7), com aviso laranja do Inmet para 25 cidades. Em Campo Grande, a previsão é de pancadas de chuva e trovoadas isoladas, com mínima de 22°C e máxima de 28°C. No Pantanal, a cheia do Rio Miranda, com nível acima de 7 metros, alagou estradas e casas no povoado de Salobra e levou ribeirinhos a trocar carros por barcos.",
+  "fundo": "Mato Grosso do Sul amanhece nesta segunda-feira (7) sob alerta laranja de tempestade do Instituto Nacional de Meteorologia (Inmet), que atinge 25 cidades do estado. Ao mesmo tempo, a cheia do Rio Miranda, no Pantanal, alagou estradas e casas do povoado de Salobra, no município de Miranda.\n\n## Previsão para a semana\n\nEm Campo Grande, o Inmet prevê muitas nuvens, pancadas de chuva e trovoadas isoladas, com temperatura mínima de 22°C, máxima de 28°C e umidade do ar entre 60% e 100%. Em Dourados, as temperaturas ficam entre 22°C e 27°C, e em Corumbá, entre 23°C e 35°C, segundo o Correio do Estado.\n\nO Centro de Monitoramento do Tempo e do Clima de Mato Grosso do Sul (Cemtec) indica períodos de sol intercalados com bastante nebulosidade e condições favoráveis a chuvas abrangentes no estado. O órgão não descarta chuva localmente intensa e tempestades, acompanhadas de raios e rajadas de vento.\n\nO alerta se soma a uma sequência de avisos que o estado recebeu nas últimas semanas. Na sexta-feira (4), o Correio do Estado informou que o Rio Miranda havia entrado em nível de emergência e que a chuva seguiria até segunda-feira.\n\n## A cheia no Pantanal\n\nEm Salobra, o rio acima de 7 metros transformou estradas em leitos de água. Os moradores passaram a usar barcos para chegar às próprias casas, de acordo com o g1 MS. Alguns domicílios próximos aos rios ficam em terrenos altos, mas, quando a água sobe mais, famílias precisam deixar as residências.\n\nNo sábado (5), o guia turístico Nadir Silva navegou por uma estrada encoberta com turistas chineses. Ele explicou que a cheia é um ciclo natural da região.\n\n## O que vem agora\n\nO Inmet e o Cemtec devem atualizar os avisos ao longo do dia, e o nível do Rio Miranda dependerá do volume de chuva nas cabeceiras nos próximos dias.\n\nNUMS 25|cidades sob alerta laranja;28°C|máxima prevista em Campo Grande;7 m|nível do Rio Miranda em Salobra",
+  "fontes": [
+   [
+    "Correio do Estado",
+    "https://correiodoestado.com.br/cidades/2026/12/07/alerta-de-tempestade-e-maxima-de-28c-em-campo-grande-nesta-segunda.html"
+   ],
+   [
+    "g1 MS",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/cheia-no-pantanal-de-ms-transforma-estrada-em-rio-e-obriga-ribeirinhos-a-trocar-carros-por-barcos.ghtml"
+   ],
+   [
+    "Correio do Estado (4/12)",
+    "https://correiodoestado.com.br/cidades/2026/12/04/alerta-de-tempestades-em-ms-rio-miranda-entra-em-nivel-de-emergencia-e-chuva-segue-ate-segunda.html"
+   ]
+  ]
+ }
+}

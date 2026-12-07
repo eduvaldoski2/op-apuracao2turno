@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Rosanna Costa anunciou em 1/12 a saída do BC do Chile a partir de 3/2/2027; sem indicação do sucessor verificada em 6-7/12.
+proximo: Indicação do novo presidente ao Senado.
+fato_novo: false

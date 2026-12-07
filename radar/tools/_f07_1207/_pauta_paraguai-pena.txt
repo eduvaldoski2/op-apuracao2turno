@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Em 6/12 (domingo) Alliana completou um mês na Presidência com 1,196 milhão de contas do Ueno pagas; em 3/12 enviou ao Congresso o projeto de resolução do banco, e Peña segue preso.
+proximo: Tramitação do projeto de resolução do Ueno e data do novo depoimento de Peña.
+fato_novo: true paraguai_alliana_mes_ueno_07

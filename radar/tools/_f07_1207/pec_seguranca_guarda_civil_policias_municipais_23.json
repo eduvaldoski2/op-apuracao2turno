@@ -1,0 +1,45 @@
+{
+ "id": "pec_seguranca_guarda_civil_policias_municipais_23",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Segurança pública",
+  "hora": "5/12",
+  "t": "Governo cria 2.100 cargos efetivos e mil comissionados no novo Ministério da Segurança Pública, 1.000 deles para a PRF",
+  "sub": "A MP 1.405 entrou em vigor com a publicação no Diário Oficial, mas não autoriza concursos; o custo é compensado por 5.783 cargos vagos transformados.",
+  "dado": {
+   "n": "2.100",
+   "l": "cargos efetivos de nível superior criados pela MP, mais 1.000 comissionados"
+  },
+  "resumo": "A medida provisória que criou o Ministério da Segurança Pública cria 2.100 cargos efetivos, entre eles 1.000 de policial rodoviário federal e 400 de policial penal federal, e 1.000 cargos comissionados. A MP 1.405 vale desde a publicação no Diário Oficial da União, mas não autoriza concursos. O custo é compensado pela transformação de 5.783 cargos vagos.",
+  "fundo": "O governo federal criou 2.100 cargos efetivos e mil cargos comissionados executivos (CCE-5) no novo Ministério da Segurança Pública, por meio da medida provisória (MP) 1.405, publicada no Diário Oficial da União e em vigor desde a publicação. Os cargos efetivos, todos de nível superior, são das carreiras de polícia federal, polícia rodoviária federal, polícia penal federal e execução penal. A MP precisa ser aprovada pelo Congresso em até 120 dias para virar lei definitiva.\n\n## Quais cargos foram criados\n\nA maior parte das vagas é da Polícia Rodoviária Federal (PRF): 1.000 de policial rodoviário federal. Há ainda 400 de policial penal federal, 290 de agente de Polícia Federal, 165 de perito criminal federal, 100 de escrivão de Polícia Federal, 100 de especialista federal em assistência à execução penal, 35 de delegado de Polícia Federal e 10 de papiloscopista policial federal, de acordo com o detalhamento da MP divulgado pelo Direção Concursos. Uma das reportagens sobre a MP, a de A Tarde, informou 2.200 cargos efetivos; a soma dos itens do anexo é de 2.100.\n\nA criação das vagas não gera aumento de despesa, segundo o texto. A MP transforma 5.783 cargos efetivos vagos, sendo 400 de agente administrativo da Polícia Federal e 5.383 de médico da carreira da Previdência, da Saúde e do Trabalho, e o custo das novas posições é compensado por esses cargos extintos.\n\n## A nova pasta e a PEC da Segurança\n\nO Ministério da Segurança Pública nasceu do desmembramento do Ministério da Justiça e Segurança Pública. Ficam com a nova pasta a Polícia Federal, a PRF, a Polícia Penal Federal, a Secretaria Nacional de Segurança Pública (Senasp) e a Secretaria Nacional de Políticas Penais (Senappen), segundo o Correio da Manhã. A Abin, agência de inteligência, passa a integrar o Ministério da Justiça. O vice-presidente Geraldo Alckmin (PSB, partido de esquerda) foi escolhido para comandar a pasta.\n\nA MP foi assinada na quinta-feira (3), no mesmo dia em que o Congresso promulgou a Emenda Constitucional 142, originada da PEC 18/2025, a chamada PEC da Segurança, informou O Povo com base em texto da Agência Brasil. A emenda amplia a participação da União na segurança pública, consolida o Sistema Único de Segurança Pública (Susp), prevê a criação de polícias municipais de natureza civil e destina 50% dos recursos do Fundo Nacional de Segurança Pública e do Funpen a estados e municípios.\n\n## O que vem agora\n\nA MP não abre concursos nem autoriza nomeações. O preenchimento das vagas depende da necessidade do serviço, de dotação orçamentária prévia e de autorização do Ministério da Gestão e da Inovação em Serviços Públicos (MGI). A PRF pediu R$ 101 milhões para preparar um concurso em 2027 e projeta ampliar o efetivo de cerca de 13 mil para cerca de 26 mil policiais até 2031, condicionada à PEC da Segurança, segundo a nota técnica 46/2026 da corporação.\n\n## O que ainda não está confirmado\n\nO calendário de concursos, a data de qualquer edital da PRF e a forma como a MP será votada no Congresso. Os cargos comissionados podem ser preenchidos por nomeação, sem concurso.\n\nNUMS 2.100|cargos efetivos criados;1.000|cargos de policial rodoviário federal;5.783|cargos vagos transformados para compensar o custo",
+  "fontes": [
+   [
+    "A Tarde",
+    "https://atarde.com.br/brasil/governo-cria-mais-de-2-mil-cargos-no-ministerio-da-seguranca-publica-1411785"
+   ],
+   [
+    "Direção Concursos",
+    "https://www.direcaoconcursos.com.br/noticias/seguranca-publica-mp-2-mil-cargos-pf-prf-penal"
+   ],
+   [
+    "Ache Concursos",
+    "https://www.acheconcursos.com.br/noticias/concursos-federais-mp-cria-2-1-mil-cargos-na-pf-prf-e-depen-95143"
+   ],
+   [
+    "Correio da Manhã",
+    "https://www.correiodamanha.com.br/politica/2026/12/340681-mp-assinada-por-lula-transfere-pf-e-secretarias-para-ministerio-da-seguranca.html"
+   ],
+   [
+    "O Povo (Agência Brasil)",
+    "https://mais.opovo.com.br/jornal/politica/2026/12/03/congresso-promulga-pec-e-lula-cria-ministerio-da-seguranca-publica.html"
+   ],
+   [
+    "Planalto (MP 1.405)",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
+   ]
+  ],
+  "upd": "Acrescentados o detalhamento dos cargos por carreira, a compensação com 5.783 cargos vagos, a estrutura da nova pasta, a PEC da Segurança e o plano de concursos da PRF.",
+  "ampliada": true
+ }
+}

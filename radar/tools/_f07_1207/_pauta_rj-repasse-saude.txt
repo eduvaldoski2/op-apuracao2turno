@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: A Alerj aprovou em 2/12 o PL 8.535/26 (R$ 250 milhões a 92 municípios, de economia da Casa); aguarda sanção ou veto do governador em exercício, Ricardo Couto; sem registro de sanção até 7/12.
+proximo: Sanção ou veto e publicação no Diário Oficial.
+fato_novo: false

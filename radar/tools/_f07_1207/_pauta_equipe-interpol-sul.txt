@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países com sede em Buenos Aires; sem fato novo em 6-7/12.
+proximo: Operações coordenadas, sem data.
+fato_novo: false

@@ -1,0 +1,35 @@
+{
+ "id": "congresso_agenda_semana_07",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Congresso",
+  "hora": "7/12",
+  "t": "Congresso tem semana de LDO na comissão, PEC da maioridade penal na terça e Orçamento de 2027 marcado para 17 de dezembro",
+  "sub": "A comissão mista vota o relatório final da LDO até quarta (9), e o governo apresenta hoje o pacote fiscal",
+  "dado": {
+   "n": "17 de dezembro",
+   "l": "data prevista para a sessão do Congresso votar o Orçamento de 2027"
+  },
+  "resumo": "A semana de 7 a 11 de dezembro no Congresso tem o relatório final da LDO 2027 na Comissão Mista de Orçamento até quarta (9), os relatórios setoriais do Orçamento até quinta (10) e o parecer da PEC da maioridade penal, de 18 para 16 anos, na comissão especial da Câmara na terça (8). O Orçamento deve ser votado em 17 de dezembro. O governo apresenta hoje o pacote fiscal, e o TSE diploma Lula e Alckmin na quinta (10).",
+  "fundo": "O Congresso Nacional entra na semana de 7 a 11 de dezembro com a votação da Lei de Diretrizes Orçamentárias (LDO) de 2027 na comissão mista, o parecer da PEC que reduz a maioridade penal, a análise dos relatórios do Orçamento e o anúncio do pacote fiscal do governo. É a antepenúltima semana de votações antes do recesso, e o presidente da Câmara, Hugo Motta, do Republicanos, partido de direita, havia anunciado um esforço concentrado até o fim do ano.\n\n## Orçamento: LDO até quarta, LOA em 17 de dezembro\n\nO calendário publicado pela Agência Câmara e pela Agência Senado prevê que a Comissão Mista de Orçamento (CMO), formada por deputados e senadores, vote o relatório final da LDO 2027 (PLN 2/2026) até quarta-feira (9). A LDO precisa ser aprovada antes do Orçamento anual. Os relatórios setoriais da Lei Orçamentária Anual (LOA, PLN 24/2026) serão votados de segunda (7) a quinta-feira (10).\n\nO relatório geral da LOA, sob a relatoria do senador Eduardo Braga, do MDB, partido de centro, está previsto para a CMO em 16 de dezembro, e a sessão conjunta do Congresso deve votar o Orçamento em 17 de dezembro. As fontes oficiais não trazem uma data separada para o plenário votar a LDO, só a meta geral de 17 de dezembro.\n\n## Maioridade penal na terça\n\nA comissão especial da Câmara que analisa a PEC 32/2015, reunida com as PECs 8/2026 e 9/2026, deve votar o parecer na terça-feira (8), depois de pedido de vista na quarta-feira (2). O relator, deputado Mendonça Filho, do PL, partido de direita, propõe reduzir a maioridade penal de 18 para 16 anos para qualquer crime. Os jovens de 16 e 17 anos cumpririam pena em unidades separadas das dos adultos, e uma lei detalharia as regras em até seis meses após a promulgação, segundo a Agência Câmara.\n\nO presidente da comissão, Aluisio Mendes, disse que Motta indicou a possibilidade de levar a PEC ao plenário no mesmo dia da aprovação na comissão. Deputados do PT, do PSOL e do PCdoB questionaram a constitucionalidade do texto. O parecer também propõe reforçar o Fundo Nacional de Segurança Pública e o Funpen em R$ 9,6 bilhões até 2029. Uma PEC precisa de 308 votos entre os 513 deputados, em dois turnos.\n\n## Pacote fiscal, diplomação e outras votações\n\nO governo Lula deve apresentar nesta segunda (7) a segunda etapa do ajuste fiscal, com uma PEC e pelo menos um projeto de lei. Na quinta-feira (10), o Tribunal Superior Eleitoral (TSE) diploma o presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, e o vice Geraldo Alckmin, do PSB, partido de esquerda, de acordo com a agenda semanal do Poder360. O mesmo levantamento lista, entre as votações da semana no Congresso, a regulamentação dos serviços de streaming e a imprescritibilidade do crime de estupro, sem detalhar dias.\n\n## O que ainda não está confirmado\n\nA data de votação da CBS, a Contribuição sobre Bens e Serviços da reforma tributária, não aparece nas fontes oficiais consultadas para esta semana. Também não há dia confirmado para o plenário da Câmara votar a PEC da maioridade penal nem para as votações de streaming e estupro.",
+  "fontes": [
+   [
+    "Agência Câmara",
+    "https://www.camara.leg.br/noticias/1315797-orcamento-de-2027-deve-ser-votado-ate-o-dia-17-de-dezembro"
+   ],
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/11/04/congresso-preve-votar-orcamento-de-2027-ate-17-de-dezembro"
+   ],
+   [
+    "Agência Câmara (maioridade penal)",
+    "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8"
+   ],
+   [
+    "Poder360",
+    "https://www.poder360.com.br/poder-economia/agenda-da-semana-copom-ipca-de-novembro-mercosul-e-pesquisas/"
+   ]
+  ]
+ }
+}

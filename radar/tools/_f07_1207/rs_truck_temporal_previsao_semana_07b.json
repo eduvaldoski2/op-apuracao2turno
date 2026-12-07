@@ -1,0 +1,44 @@
+{
+ "id": "rs_truck_temporal_previsao_semana_07b",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Rio Grande do Sul · Clima",
+  "hora": "6/12",
+  "t": "Temporal em Santa Cruz do Sul destrói mais de 50 tendas, fere ao menos cinco e cancela a Fórmula Truck; RS tem semana de instabilidade, com risco de temporais na sexta (11)",
+  "sub": "A Defesa Civil estadual elevou o balanço para nove feridos, e a previsão aponta nova chuva forte na metade norte do estado.",
+  "dado": {
+   "n": "78 mm",
+   "l": "de chuva em Santa Cruz do Sul no domingo (6), o maior volume entre as cidades monitoradas"
+  },
+  "resumo": "Um temporal com chuva forte, granizo e rajadas de vento atingiu na tarde de domingo (6) o Autódromo de Santa Cruz do Sul, no Rio Grande do Sul, e cancelou a etapa final da Fórmula Truck. Mais de 50 tendas foram destruídas. Cinco pessoas foram levadas ao Hospital Santa Cruz, e a Defesa Civil estadual falou em nove feridos. A previsão indica semana de chuva frequente no estado, com alerta para temporais na metade norte na sexta-feira (11).",
+  "fundo": "Um temporal com chuva forte, granizo e rajadas de vento atingiu o Autódromo Internacional de Santa Cruz do Sul, no Rio Grande do Sul, no domingo (6), destruiu mais de 50 tendas e cancelou a etapa final da Fórmula Truck. Ao menos cinco pessoas foram levadas ao Hospital Santa Cruz, e um boletim da Defesa Civil estadual falou em nove feridos.\n\n## O que aconteceu no autódromo\n\nO vento derrubou estruturas montadas para o evento, e as tendas, segundo o diretor da categoria, Roberto Cirino, levantaram do chão mesmo presas por cabos de aço. Cirino disse que a organização decidiu cancelar o restante da programação e afirmou que a equipe não esperava um fenômeno daquela intensidade. A grande final da temporada ficou sem nova data, e a organização descartou remarcar as atividades para segunda-feira (7).\n\nCerca de 200 pessoas se abrigaram na área da torre de controle durante o temporal, e acampamentos e camarotes também sofreram danos. Os feridos foram atendidos pelo Hospital Santa Cruz, e o estado de saúde deles não foi divulgado. A organização informou que ainda avalia como tratar os ingressos vendidos.\n\n## A chuva que se acumulou no estado\n\nA instabilidade fez chover forte em várias regiões no domingo. Até o início da noite, Santa Cruz do Sul acumulou 78 milímetros, Jaguari 74, Dona Francisca 73 e Santa Maria 72. Pelotas somou 51 milímetros, e Alegrete 52. A MetSul Meteorologia atribuiu o episódio a um centro de baixa pressão vindo do nordeste da Argentina, que encontrou ar quente e úmido.\n\nA Defesa Civil estadual havia projetado, para a área de instabilidade, volumes entre 20 e 80 milímetros e rajadas acima de 70 km/h. Em 2 de dezembro, outro balanço preliminar do órgão registrava temporais com 2.466 pessoas afetadas e danos em 20 municípios.\n\n## Previsão para a semana\n\nSegundo a MetSul, o sistema fica na costa da Região Sul na segunda-feira (7), com chuva concentrada nas metades norte e leste e sol entre nuvens em várias cidades. Terça-feira (8) tem sol, calor e pancadas isoladas. Na quarta-feira (9), a instabilidade ganha força, e chove na maior parte do estado, sobretudo da tarde para a noite.\n\nA quinta-feira (10) alterna sol, nuvens e pancadas passageiras. Na sexta-feira (11), a previsão é de chuva em todas as regiões, com risco elevado de chuva forte e temporais na metade norte. No sábado (12), o tempo começa a firmar na metade sul, mas ainda pode chover no norte. Em Porto Alegre, a previsão para segunda-feira é de máxima de 31°C, com possibilidade de chuva rápida.\n\n## O que vem agora\n\nO alerta para alagamentos e temporais na sexta-feira (11) exige atenção das prefeituras e das defesas civis municipais da metade norte, onde os solos já recebem chuva frequente. A Defesa Civil estadual publica boletins sobre pessoas afetadas e municípios com danos.\n\n## O que ainda não está confirmado\n\nO balanço oficial de feridos em Santa Cruz do Sul diverge: cinco, nos relatos da organização e do hospital, e nove, no boletim da Defesa Civil. Os volumes de chuva previstos para os dias seguintes não foram divulgados.\n\nNUMS 78 mm|chuva em Santa Cruz do Sul em 6/12;50|tendas destruídas;9|feridos, segundo a Defesa Civil estadual",
+  "fontes": [
+   [
+    "TN Sul",
+    "https://tnsul.com/2026/12/06/com-video-etapa-da-formula-truck-e-cancelada-por-forte-temporal/"
+   ],
+   [
+    "A Rede",
+    "https://arede.info/cotidiano/697878/temporal-atinge-etapa-da-formula-truck-no-rs-e-deixa-cinco-feridos"
+   ],
+   [
+    "Agora RS",
+    "https://agorars.com/agora-no-tempo/temporal-santa-cruz-do-sul-autodromo-formula-truck/"
+   ],
+   [
+    "Agora Litoral (previsão da semana)",
+    "https://agoralitoral.com.br/2026/12/06/semana-tera-chuva-frequente-e-por-vezes-intensa-com-transtornos/"
+   ],
+   [
+    "ABC Mais (previsão dia a dia)",
+    "https://www.abcmais.com/brasil/rio-grande-do-sul/rs-tera-semana-de-chuva-e-risco-de-temporais-veja-a-previsao-do-tempo-dia-a-dia-no-estado/"
+   ],
+   [
+    "Jornal do Comércio (previsão de segunda)",
+    "https://www.jornaldocomercio.com/contra/tempo/2026/12/1273016-previsao-do-tempo.html"
+   ]
+  ]
+ }
+}

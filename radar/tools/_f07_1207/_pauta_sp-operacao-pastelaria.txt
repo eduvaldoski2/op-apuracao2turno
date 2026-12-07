@@ -1,0 +1,4 @@
+verificada: 2026-12-07-07h
+ultimo_fato: Em 2-3/12 o Gaeco/MPSP cumpriu 69 mandados, três prisões preventivas (incluindo o pregoeiro de Barueri) e afastou seis servidores por 180 dias; nova apuração aponta oito pregões de Barueri sob suspeita; sem desdobramento judicial em 6-7/12. (a menção a delegada presa na pauta refere-se à Operação Serpens, de janeiro.)
+proximo: Acompanhar denúncia, sindicâncias de Barueri e Osasco e novas medidas dentro dos 180 dias.
+fato_novo: true sp_pastelaria_pcc_contratos_02

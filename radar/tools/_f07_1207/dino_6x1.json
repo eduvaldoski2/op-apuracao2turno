@@ -1,0 +1,40 @@
+{
+ "id": "dino_6x1",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Economia · Trabalho",
+  "hora": "7/12",
+  "t": "A nove dias do fim da escala 6x1, comércio avança em acordos, mas educação, alimentação e saúde seguem sem fechar",
+  "sub": "Limite semanal cai a 42 horas em 16 de dezembro; liminar de Dino vale até o plenário do Supremo julgar, sem data.",
+  "dado": {
+   "n": "14,8 milhões",
+   "l": "trabalhadores na escala 6x1 que serão afetados"
+  },
+  "resumo": "A nove dias do fim da escala 6x1, em 16 de dezembro, o comércio já fechou acordos em parte do Rio Grande do Sul, mas educação, alimentação e saúde ainda negociam. A jornada máxima cai de 44 para 42 horas, e as empresas podem usar dias de até 8h24 sem hora extra pela liminar do ministro Flávio Dino, que o plenário do Supremo ainda não confirmou. O Ministério do Trabalho publicou portaria com regras para jornadas especiais, e a fiscalização dará 90 dias de orientação antes de multar.",
+  "fundo": "A nove dias do fim da escala 6x1, empresas e sindicatos de vários setores ainda não fecharam os acordos que ajustam jornadas e folgas. A mudança vale a partir de quarta-feira (16), quando o limite semanal de trabalho cai de 44 para 42 horas e os trabalhadores passam a ter dois dias de descanso por semana. Reportagem do GZH sobre o Rio Grande do Sul mostra um quadro dividido: o comércio avançou, e áreas como educação, alimentação e saúde seguem em negociação.\n\n## Onde há acordo e onde não há\n\nNo Rio Grande do Sul, segmentos do comércio, como supermercados e outros ramos do varejo, já firmaram acordos na capital, segundo o GZH. Educação, alimentação e saúde ainda discutem como garantir as duas folgas e adaptar as escalas à rotina de cada atividade. Entidades patronais e de trabalhadores, informa o jornal, correm contra o tempo em meio a decretos, portarias e discussões no Supremo Tribunal Federal (STF).\n\nA negociação não suspende a mudança. Segundo o Sincomerciários, sindicato do comércio, as empresas devem se adequar às novas regras já em 16 de dezembro, mesmo sem convenção coletiva, e nenhuma convenção pode oferecer menos do que o piso da Constituição e do decreto. O governo calcula que 14,8 milhões de trabalhadores cumprem hoje a escala 6x1, e que outros 21,7 milhões já folgam dois dias, mas trabalham 44 horas e terão a jornada reduzida.\n\n## O que valem as regras e o que o Supremo decide\n\nA transição está sob liminar do ministro Flávio Dino. Sem acordo ou convenção até 15 de dezembro, as empresas podem distribuir as 42 horas em dias de até 8 horas e 24 minutos, sem hora extra sobre os 24 minutos excedentes, até 15 de dezembro de 2027, segundo a Central do Varejo. Cláusulas coletivas incompatíveis com a nova regra perdem efeito em 16 de dezembro, e há 90 dias, até 16 de março de 2027, para renegociar as contrapartidas.\n\nO plenário do STF ainda não confirmou a decisão. O ministro Luiz Fux pediu destaque em 14 de novembro, o que levou o caso do julgamento virtual para o plenário físico, em data a ser definida pelo presidente da Corte, Edson Fachin. A Câmara dos Deputados pediu que seis pontos não sejam confirmados, entre eles a jornada de 8h24 sem acordo coletivo. Na quarta (2), Dino deu prazo de cinco dias para o presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, e o ministro do Trabalho, Luiz Marinho, explicarem a base legal do decreto e da portaria, e pediu o número de acordos fechados em 30 dias.\n\n## O que o governo diz\n\nO Ministério do Trabalho publicou na quinta (3) portaria com as regras de jornadas especiais para telemarketing, jornalistas, motoristas e outras categorias. Marinho recomendou desde novembro que os setores negociem acordos coletivos até 16 de dezembro. A fiscalização do trabalho dará 90 dias de orientação antes de aplicar multas. A Advocacia-Geral da União, que representa o governo na Justiça, recorreu da liminar.\n\n## O custo para o varejo\n\nUm estudo da Peers Consulting com a Tendências estima que um atacarejo com 10 mil funcionários teria custo adicional de R$ 35 milhões por ano, o equivalente a 0,29% da receita e 7,3% do lucro operacional (Ebit), e precisaria contratar 800 pessoas, segundo a Central do Varejo. O divisor usado para calcular o valor da hora cai de 220 para 210, o que eleva a hora extra e o adicional noturno.\n\n## O que vem agora\n\nAté quarta (16), os sindicatos tentam fechar convenções. A data do julgamento no plenário do Supremo segue sem definição.\n\nNUMS 14,8 milhões|trabalhadores na escala 6x1;42 h|novo limite semanal em 16/12;90 dias|prazo de renegociação",
+  "fontes": [
+   [
+    "GZH (negociações no RS)",
+    "https://gauchazh.clicrbs.com.br/economia/noticia/2026/12/a-menos-de-10-dias-do-fim-da-escala-6x1-varios-setores-ainda-nao-negociaram-ajustes-em-jornadas-no-rs-cmx9j63v001yb017qnzx9j6rh.html"
+   ],
+   [
+    "Central do Varejo (decisão do STF)",
+    "https://centraldovarejo.com.br/stf-mantem-16-de-dezembro-para-o-fim-da-escala-6x1-e-as-regras-de-transicao-agora-dependem-do-plenario/"
+   ],
+   [
+    "Sincomerciários (o que vale em 16/12)",
+    "https://sincomerciarios.org.br/fim-da-escala-6x1-o-que-vale-a-partir-de-16-de-dezembro-e-o-que-ainda-falta-definir/"
+   ],
+   [
+    "Agência Brasil (portaria das jornadas especiais)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais"
+   ],
+   [
+    "Brasil 247 (Dino cobra explicações)",
+    "https://www.brasil247.com/poder/dino-da-cinco-dias-para-governo-detalhar-regras-sobre-fim-da-escala-6x1/"
+   ]
+  ],
+  "upd": "Entram o quadro das negociações a nove dias da mudança, com comércio avançando e outros setores sem acordo, o custo estimado para o varejo e o estado do julgamento no Supremo."
+ }
+}

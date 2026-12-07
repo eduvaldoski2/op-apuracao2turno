@@ -1,0 +1,40 @@
+{
+ "id": "ibge_pobreza_2025_04",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Renda",
+  "hora": "6/12",
+  "t": "Pobreza cai ao menor nível desde 2012, mas 13,1 milhões de trabalhadores ainda são pobres e a desigualdade sobe",
+  "sub": "Taxa de pobreza foi a 24,8% em 2025; extrema pobreza ficou estável em 4,6% e o Gini subiu de 0,504 para 0,511.",
+  "dado": {
+   "n": "13,1 milhões",
+   "l": "trabalhadores em situação de pobreza em 2025, 12,7% dos ocupados"
+  },
+  "resumo": "A pobreza caiu a 24,8% da população em 2025, o menor nível desde 2012, com 52,8 milhões de pessoas, 3,4 milhões a menos que em 2024. Ainda assim, 13,1 milhões de trabalhadores, 12,7% dos ocupados, vivem em pobreza. A extrema pobreza ficou estável em 4,6%, e o índice de Gini subiu a 0,511. Sem as transferências de programas sociais, a pobreza seria de 30,1%.",
+  "fundo": "A pobreza no Brasil caiu em 2025 ao menor nível da série do Instituto Brasileiro de Geografia e Estatística (IBGE), iniciada em 2012, mas 13,1 milhões de pessoas que trabalham ainda vivem abaixo da linha de pobreza. Os dados são da Síntese de Indicadores Sociais 2026, divulgada na sexta-feira (4): 24,8% dos brasileiros, ou 52,8 milhões, eram pobres, ante 26,5% em 2024, o que representa 3,4 milhões de pessoas a menos.\n\n## Quem trabalha e ainda é pobre\n\nOs 13,1 milhões de trabalhadores pobres equivalem a 12,7% dos ocupados de 14 anos ou mais, segundo o IBGE. A proporção era de 14,1% em 2024 e de 24,2% em 2012. A linha de pobreza usada é a renda domiciliar abaixo de R$ 773 por pessoa por mês, e a de extrema pobreza, R$ 279. Entre os ocupados, 936 mil viviam em extrema pobreza, 0,9% do total, contra 4% em 2012.\n\nA condição de trabalho pesa. Entre os empregados sem carteira assinada, 21,9% eram pobres, e entre os trabalhadores por conta própria, 16,7%. Entre os empregados com carteira, a taxa era de 7,9%, o que ainda corresponde a 3,3 milhões de pessoas, segundo o Jornal O Sul. O instituto atribui a queda geral sobretudo à melhora do mercado de trabalho, cujo efeito foi menor sobre a extrema pobreza. A renda do trabalho respondia por 57,2% da renda dos domicílios abaixo da linha de pobreza.\n\n## Programas sociais e extrema pobreza\n\nA extrema pobreza ficou em 4,6% da população, perto de 9,8 milhões de pessoas, contra 4,7% em 2024, variação que o IBGE considera estável do ponto de vista estatístico. Entre esses domicílios, 71,2% da renda vinham de benefícios de programas sociais e 23%, do trabalho. De 2024 para 2025, menos domicílios receberam benefícios e o valor médio não subiu, o que, segundo o instituto, pode explicar a queda pequena. Sem as transferências, a pobreza chegaria a 30,1%, pelas estimativas do órgão.\n\n## Desigualdade e recortes\n\nO índice de Gini, que mede a concentração de renda e vai de 0 a 1, subiu de 0,504 para 0,511, porque a renda cresceu mais nos estratos superiores. O Nordeste concentra 45,2% dos pobres, e a taxa entre crianças de até 14 anos chega a 42,1%, segundo a síntese. Entre jovens de 15 a 29 anos, 19,2% não estudavam nem trabalhavam, proporção que chega a 47,5% entre os 10% mais pobres e a 6,2% entre os 10% mais ricos. O indicador mede só a renda e não avalia moradia, educação ou proteção social, informa o instituto.\n\n## O que vem agora\n\nO governo antecipou o pagamento do Bolsa Família de dezembro para quinta (10). Na semana, o governo apresenta o pacote fiscal, que traz mudanças em gastos que o Congresso e o Executivo discutem para 2027. A colunista Míriam Leitão, em O Globo, apontou no domingo (6) os 3,4 milhões de pessoas fora da pobreza como a maior notícia da semana.\n\nNUMS 24,8%|taxa de pobreza em 2025;13,1 milhões|trabalhadores pobres;0,511|índice de Gini, ante 0,504",
+  "fontes": [
+   [
+    "Jornal O Sul (trabalhadores pobres, IBGE)",
+    "https://www.osul.com.br/ibge-diz-que-a-pobreza-cai-ao-menor-nivel-desde-2012-mas-ainda-atinge-13-milhoes-de-trabalhadores/"
+   ],
+   [
+    "Correio Braziliense (Síntese de Indicadores Sociais)",
+    "https://www.correiobraziliense.com.br/brasil/2026/12/7549547-pobreza-no-brasil-cai-ao-menor-nivel-desde-2012-aponta-ibge.html"
+   ],
+   [
+    "Imirante (IBGE, pobreza e extrema pobreza)",
+    "https://imirante.com/noticias/brasil/2026/12/04/pobreza-brasil-atinge-menor-valor-serie-historica"
+   ],
+   [
+    "O Globo (coluna de Míriam Leitão)",
+    "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/politica-social-numeros-e-gente.ghtml"
+   ],
+   [
+    "Diário do Grande ABC",
+    "https://www.dgabc.com.br/Noticia/4372404/pobreza-atinge-menor-nivel-desde-2012-segundo-ibge"
+   ]
+  ],
+  "upd": "Entram os 13,1 milhões de trabalhadores pobres, a taxa por tipo de vínculo e o papel dos benefícios sociais na extrema pobreza."
+ }
+}
