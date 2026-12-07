@@ -121,9 +121,9 @@ $nums = match ($v) {
 <?php elseif ($v === 'rendimento'): require __DIR__ . '/_rendimento.php'; else: ?>
 <section class="cartao"><div class="titulo"><h2>Ganhos e perdas</h2></div><?= curva_resultado(array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY data DESC LIMIT 750')->fetchAll())) ?></section>
 <?php $ops = pi_sql('SELECT * FROM ops ORDER BY id DESC LIMIT 60')->fetchAll();
-$comoVeio = fn($o) => $o['estornado_em'] ? 'estornado em ' . date('d/m', (int)$o['estornado_em']) . ': ' . $o['estorno_motivo'] : ($o['qualidade'] === 'a_conferir' ? 'lançado pelo preço, a conferir' : ($o['origem'] === 'confirmada' ? 'ordem confirmada por você' : ''));
+$comoVeio = fn($o) => $o['estornado_em'] ? 'estornado em ' . date('d/m', (int)$o['estornado_em']) . ': ' . $o['estorno_motivo'] : ($o['origem'] === 'conciliacao_print' ? 'Conciliação Clear: ajuste de quantidade e custo, sem venda ou compra' : ($o['qualidade'] === 'a_conferir' ? 'lançado pelo preço, a conferir' : ($o['origem'] === 'confirmada' ? 'ordem confirmada por você' : '')));
 $tipos = ['C' => ['Compra', 'compra'], 'V' => ['Venda', 'venda'], 'D' => ['Provento', 'compra'], 'A' => ['Quantidade', 'venda']];
-$frase = fn($o) => match ($o['tipo']) { 'D' => 'Provento de ' . pi_brl((float)$o['preco']), 'A' => 'Quantidade ajustada em ' . ($o['qtd'] > 0 ? '+' : '−') . abs((int)$o['qtd']) . ' ' . $o['ticker'], default => ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . (int)$o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) }; ?>
+$frase = fn($o) => match ($o['tipo']) { 'D' => 'Provento de ' . pi_brl((float)$o['preco']), 'A' => ($o['origem'] === 'conciliacao_print' ? 'Conciliação Clear: diferença de custo ' . var_brl((float)$o['preco']) . '; quantidade ' : 'Quantidade ajustada em ') . ($o['qtd'] > 0 ? '+' : '−') . abs((int)$o['qtd']) . ' ' . $o['ticker'], default => ($o['tipo'] === 'C' ? 'Compra' : 'Venda') . ' de ' . (int)$o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) }; ?>
 <section class="cartao"><div class="titulo"><h2>Lançamentos</h2></div>
 <?php if (!$ops): ?><p class="vazio">Nenhum lançamento ainda.</p><?php else: ?>
 <div class="so-pc rolagem"><table class="tabela"><thead><tr><th>Empresa</th><th>Data</th><th>Operação</th><th>Qtd.</th><th>Preço</th><th>Total</th><th></th></tr></thead><tbody>

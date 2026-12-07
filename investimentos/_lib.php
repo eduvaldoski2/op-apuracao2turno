@@ -51,7 +51,7 @@ function pi_carteira(): array {
   foreach (pi_sql("SELECT * FROM ops_validas WHERE portfolio_id='A' ORDER BY data, COALESCE(ordem_original,id), id") as $o) {
     $t = $o['ticker']; $pos[$t] ??= ['qtd' => 0, 'custo' => 0.0]; $q = (int)$o['qtd']; $v = $q * (float)$o['preco'];
     if ($o['tipo'] === 'D') { $proventos += (float)$o['preco']; continue; }
-    if ($o['tipo'] === 'A') { $pos[$t]['qtd'] += $q; continue; }   // desdobramento ou grupamento: muda a quantidade, não o custo
+    if ($o['tipo'] === 'A') { $pos[$t]['qtd'] += $q; if ($o['origem'] === 'conciliacao_print') $pos[$t]['custo'] += (float)$o['preco']; continue; }   // desdobramento ou grupamento: muda a quantidade, não o custo
     if ($o['tipo'] === 'C') { $pos[$t]['qtd'] += $q; $pos[$t]['custo'] += $v + (float)$o['taxas']; continue; }
     $medio = $pos[$t]['qtd'] > 0 ? $pos[$t]['custo'] / $pos[$t]['qtd'] : 0;
     $realizado += $v - (float)$o['taxas'] - $medio * $q; $pos[$t]['qtd'] -= $q; $pos[$t]['custo'] -= $medio * $q;
@@ -369,10 +369,37 @@ function pi_foto(array $cot): void {
   pi_grava_nav(date('Y-m-d', $hora), pi_centavos($valor) + pi_saldo_centavos());
 }
 
+// Conciliação de posição: ajuste de quantidade e custo, não compra/venda.
+function pi_concilia_posicao(string $t, int $q, float $medio): bool {
+  $antes = pi_carteira()['posicoes'][$t] ?? ['qtd'=>0,'custo'=>0.0];
+  $dif = $q - (int)$antes['qtd']; $custo = round($q*$medio,2); $delta = round($custo-(float)$antes['custo'],2);
+  if (!$dif && abs($delta) < 0.005) return false;
+  pi_sql("INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,mexeu_caixa) VALUES ('A',?,?,?,?,0,'conciliacao_print',0)",[$t,pi_hoje(),$dif,$delta]);
+  $id = (int)pi_db()->lastInsertId();
+  pi_lanca("op:$id",pi_linhas_op(['tipo'=>'A','ticker'=>$t,'qtd'=>$dif,'preco'=>$delta,'taxas'=>0,'origem'=>'conciliacao_print'],false),'conciliacao_print');
+  pi_sql('INSERT OR IGNORE INTO regras (ticker) VALUES (?)',[$t]);
+  pi_audita('dono','posicao_conciliada',['id'=>$id,'ticker'=>$t,'antes'=>$antes,'depois'=>['qtd'=>$q,'custo'=>$custo]]);
+  return true;
+}
+function pi_concilia_ordens(array $lidas, bool $completa): array {
+  $existentes = array_values(array_filter(pi_ordens_abertas(),fn($o)=>($o['portfolio_id'] ?? 'A')==='A'));
+  $novas = 0; $retiradas = 0; $iguais = 0;
+  foreach ($lidas as $o) {
+    $achou = null;
+    foreach ($existentes as $k=>$x) if ($x['tipo']===$o['tipo'] && $x['ticker']===$o['ticker'] && (int)$x['qtd']===$o['qtd'] && abs((float)$x['preco']-$o['preco'])<0.005) { $achou=$k; break; }
+    if ($achou !== null) { unset($existentes[$achou]); $iguais++; }
+    else { pi_nova_ordem($o['tipo'],$o['ticker'],$o['qtd'],$o['preco']); $novas++; }
+  }
+  if ($completa) foreach ($existentes as $x) if (pi_fecha_ordem((int)$x['id'],'cancelada','ausente da lista completa da Clear; execução não confirmada')) $retiradas++;
+  return [$novas,$retiradas,$iguais];
+}
+function pi_campos_clear(): array { return ['patrimonio'=>'Patrimônio','saldo_atual'=>'Saldo em conta','garantia_livre'=>'Garantia livre','garantia_usada'=>'Garantia usada','disponivel_negociar'=>'Disponível para negociar','proventos_receber'=>'Proventos a receber']; }
+
 // itens conferidos na tela depois da leitura de um print: tudo ou nada
-function pi_importar_print(array $itens, bool $mexeCaixa): array {
+function pi_importar_print(array $itens, bool $mexeCaixa, bool $posCompleta = false, bool $ordCompleta = false): array {
   if (!$itens || count($itens) > 200) return [false, 'Nada para registrar.'];
   $db = pi_db(); $db->beginTransaction(); $n = 0; $repetidos = 0; $saldo = null;
+  $posLidas = []; $ordLidas = []; $mudancas = []; $metricas = [];
   try {
     // compras, vendas, posições, ordens e, por último, o saldo: a ordem em que os prints chegam não muda o resultado
     $peso = fn($x) => match (is_array($x) ? ($x['tipo'] ?? '') : '') { 'operacao' => ($x['lado'] ?? '') === 'V' ? 1 : 0, 'posicao' => 2, 'ordem' => 3, default => 4 };
@@ -381,10 +408,11 @@ function pi_importar_print(array $itens, bool $mexeCaixa): array {
       if (!is_array($x)) throw new RuntimeException('item inválido');
       $tipo = (string)($x['tipo'] ?? ''); $lado = ($x['lado'] ?? '') === 'V' ? 'V' : 'C'; $t = pi_ticker($x['ticker'] ?? '');
       $q = (int)($x['qtd'] ?? 0); $p = pi_num((string)($x['preco'] ?? '')); $d = pi_data((string)($x['data'] ?? '')) ?: date('Y-m-d');
-      if ($tipo === 'saldo') { if ($p === null) throw new RuntimeException('saldo inválido'); $saldo = $p; continue; }
-      if (!$t || $q < 1 || $q > 1000000 || !$p) throw new RuntimeException('Confira código, quantidade e preço de ' . ($t ?: 'um dos itens') . '.');
+      if (in_array($tipo,['saldo','info_clear'],true) && $p === null) { $raw = trim(str_replace(['R throw new RuntimeException('saldo inválido'); if ($saldo !== null && abs($saldo - $p) >= 0.005) throw new RuntimeException('Há saldos diferentes. Selecione somente o mais recente.'); $saldo = $p; continue; }
+      if ($tipo === 'info_clear') { $campo = (string)($x['campo'] ?? ''); if (!isset(pi_campos_clear()[$campo]) || $p === null) throw new RuntimeException('Informação da Clear inválida.'); if (isset($metricas[$campo]) && abs($metricas[$campo] - $p) >= 0.005) throw new RuntimeException('Há valores diferentes para a mesma informação. Selecione o mais recente.'); $metricas[$campo] = $p; continue; }
+      if (!$t || $q < 1 || $q > 1000000 || !$p || $p > 1000000) throw new RuntimeException('Confira código, quantidade e preço de ' . ($t ?: 'um dos itens') . '.');
       if ($tipo === 'ordem') {
-        pi_nova_ordem($lado, $t, $q, $p);
+        $ordLidas[] = ['tipo'=>$lado,'ticker'=>$t,'qtd'=>$q,'preco'=>$p]; continue;
       } elseif ($tipo === 'operacao') {
         // o painel já tinha confirmado pelo preço: o print só acerta o preço real, sem duplicar
         $ja = pi_sql("SELECT * FROM ops_validas WHERE qualidade='a_conferir' AND tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<=? ORDER BY id LIMIT 1", [$lado, $t, $q, $p, $p * 0.02])->fetch();
@@ -396,18 +424,260 @@ function pi_importar_print(array $itens, bool $mexeCaixa): array {
           pi_lanca("op:$novo", pi_linhas_op(['tipo' => $lado, 'ticker' => $t, 'qtd' => $q, 'preco' => $p, 'taxas' => 0], true), 'print', $d);
           pi_audita('dono', 'ajuste_pelo_print', ['estornado' => (int)$ja['id'], 'ticker' => $t, 'preco' => $p, 'saldo' => pi_caixa()]); $n++; continue;
         }
+        if (pi_sql("SELECT 1 FROM ops_validas WHERE portfolio_id='A' AND tipo=? AND ticker=? AND qtd=? AND data=? AND ABS(preco-?)<0.005 LIMIT 1", [$lado,$t,$q,$d,$p])->fetchColumn()) { $repetidos++; continue; }
         $err = pi_operacao($lado, $t, $q, $p, 0.0, $d, $mexeCaixa, 'print'); if ($err) throw new RuntimeException($err);
         pi_fecha_ordem_igual($lado, $t, $q, $p);   // a ordem executada sai da lista
       } elseif ($tipo === 'posicao') {
-        $tem = pi_qtd($t); if ($tem === $q) { $repetidos++; continue; }
-        if ($tem > 0) throw new RuntimeException("$t já tem $tem ações registradas e o print mostra $q. Registre a compra ou venda que faltou, ou use “Não executou” na Carteira se alguma ordem foi confirmada por engano.");
-        $err = pi_operacao('C', $t, $q, $p, 0.0, '', false, 'posicao_do_print'); if ($err) throw new RuntimeException($err);
+        if (isset($posLidas[$t]) && ($posLidas[$t][0] !== $q || abs($posLidas[$t][1] - $p) >= 0.005)) throw new RuntimeException("$t aparece com posições diferentes. Selecione só a mais recente.");
+        $posLidas[$t] = [$q,$p]; continue;
       } else throw new RuntimeException('tipo desconhecido');
       $n++;
     }
+    if ($posCompleta && !$posLidas) throw new RuntimeException('Não há posições selecionadas: a lista completa não pode estar vazia.');
+    if ($ordCompleta && !$ordLidas) throw new RuntimeException('Não há ordens abertas selecionadas: a lista completa não pode estar vazia.');
+    foreach ($posLidas as $t => [$q,$p]) { if (pi_concilia_posicao($t,$q,$p)) { $mudancas[] = "$t atualizado"; $n++; } else $repetidos++; }
+    if ($posCompleta) foreach (array_diff(array_keys(pi_carteira()['posicoes']),array_keys($posLidas)) as $t) { if (pi_concilia_posicao($t,0,0.0)) { $mudancas[] = "$t retirado da posição"; $n++; } }
+    [$novas,$retiradas,$iguais] = pi_concilia_ordens($ordLidas,$ordCompleta); $n += $novas + $retiradas; $repetidos += $iguais;
+    if ($novas || $retiradas) $mudancas[] = "$novas ordem(ns) incluída(s), $retiradas retirada(s) da lista";
+    if ($metricas) { $anteriores = json_decode(pi_get('clear_info','{}'),true) ?: []; foreach ($metricas as $k=>$v) $anteriores[$k] = ['valor'=>$v,'quando'=>pi_agora()]; pi_set('clear_info',json_encode($anteriores,JSON_UNESCAPED_UNICODE)); pi_audita('dono','informacoes_clear',$metricas); $n += count($metricas); }
+    if ($saldo !== null && abs(pi_caixa()-$saldo)>=0.005) { pi_audita('dono', 'saldo_do_print', ['antes' => pi_caixa(), 'depois' => round($saldo, 2)]); pi_define_caixa($saldo, 'print'); $n++; }
+    $db->commit(); return [true, $n . ($n === 1 ? ' item registrado.' : ' itens registrados.') . ($repetidos ? " $repetidos já estavam." : '') . ($mudancas ? ' ' . implode('; ',$mudancas) . '.' : '')];
+  } catch (Throwable $e) { if ($db->inTransaction()) $db->rollBack(); if (!$e instanceof RuntimeException || $e instanceof PDOException) { error_log('conciliação: '.$e->getMessage()); return [false,'Falha na conciliação. Nada foi registrado.']; } return [false, $e->getMessage() . ' Nada foi registrado.']; }
+}
+
+function pi_tickers(): array {
+  $t = [];
+  foreach (pi_sql('SELECT ticker FROM regras') as $r) $t[$r['ticker']] = 1;
+  foreach (pi_ordens_abertas() as $r) $t[$r['ticker']] = 1;
+  foreach (array_keys(pi_carteira()['posicoes']) as $k) $t[$k] = 1;
+  $t = array_keys($t); sort($t); return array_slice($t, 0, 40);
+}
+
+// ---------- logos das empresas ----------
+// Baixados uma vez de fontes públicas e guardados só no servidor (dados/logos/). Devolve [arquivo, tipo] ou null.
+function pi_logo(string $t): ?array {
+  static $mem = []; if (array_key_exists($t, $mem)) return $mem[$t];
+  if (!preg_match('/^[A-Z][A-Z0-9]{3}\d{1,2}$/', $t)) return null;
+  $dir = PI_DADOS . '/logos'; if (!is_dir($dir)) @mkdir($dir, 0700, true);
+  foreach (['png' => 'image/png', 'svg' => 'image/svg+xml'] as $ext => $tipo) if (is_file("$dir/$t.$ext")) return $mem[$t] = ["$dir/$t.$ext", $tipo];
+  if (is_file("$dir/$t.nao") && time() - filemtime("$dir/$t.nao") < 3 * 86400) return $mem[$t] = null;
+  $busca = $GLOBALS['PI_LOGO_TESTE'] ?? function (string $url): string {
+    $h = curl_init($url); curl_setopt_array($h, [CURLOPT_RETURNTRANSFER => true, CURLOPT_CONNECTTIMEOUT => 3, CURLOPT_TIMEOUT => 5, CURLOPT_USERAGENT => 'Mozilla/5.0']);
+    $r = curl_exec($h); $ok = curl_getinfo($h, CURLINFO_HTTP_CODE) === 200; curl_close($h); return $ok && is_string($r) && strlen($r) < 300000 ? $r : '';
+  };
+  $png = $busca("https://raw.githubusercontent.com/thefintz/icones-b3/main/icones/$t.png");
+  if (str_starts_with($png, "\x89PNG")) { file_put_contents("$dir/$t.png", $png, LOCK_EX); return $mem[$t] = ["$dir/$t.png", 'image/png']; }
+  $svg = $busca("https://icons.brapi.dev/icons/$t.svg");
+  // SVG pode carregar script: só entra o que for desenho puro
+  if (preg_match('/^\s*(<\?xml[^>]*>\s*)?(<!--.*?-->\s*)*<svg[\s>]/s', $svg) && !preg_match('/<script|<foreignObject|<!ENTITY|javascript:|\son\w+\s*=/i', $svg)) {
+    file_put_contents("$dir/$t.svg", $svg, LOCK_EX); return $mem[$t] = ["$dir/$t.svg", 'image/svg+xml'];
+  }
+  @touch("$dir/$t.nao"); return $mem[$t] = null;
+}
+
+function pi_brl(float $v): string { return ($v < 0 ? '−' : '') . 'R$ ' . number_format(abs($v), 2, ',', '.'); }
+function pi_pct(?float $v): string { return $v === null ? '—' : ($v > 0 ? '+' : ($v < 0 ? '−' : '')) . number_format(abs($v), 2, ',', '.') . '%'; }
+
+// ---------- avisos ----------
+// Compara cotações com as regras. Cada (ação, tipo) avisa no máximo uma vez por dia. Devolve os textos novos.
+function pi_avaliar(array $cot): array {
+  $hoje = date('Y-m-d'); $pos = pi_carteira()['posicoes']; $lim1 = (float)pi_get('mov1', '3'); $lim2 = (float)pi_get('mov2', '5'); $novos = [];
+  $regras = []; foreach (pi_sql('SELECT * FROM regras') as $r) $regras[$r['ticker']] = $r;
+  $avisa = function (string $chave, string $texto) use ($hoje, &$novos) {
+    $s = pi_sql('INSERT OR IGNORE INTO avisos (chave,criado,texto) VALUES (?,?,?)', ["$chave|$hoje", date('c'), $texto]);
+    if ($s->rowCount()) $novos[] = $texto;
+  };
+  foreach ($cot as $t => $q) {
+    if (date('Y-m-d', $q['hora']) !== $hoje || $q['cached']) continue;   // sem negócio hoje (feriado, fim de semana) ou dado velho
+    $p = $q['preco']; $r = $regras[$t] ?? []; $tem = isset($pos[$t]); $agora = pi_brl($p);
+    if ($tem && !empty($r['alvo']) && $p >= $r['alvo']) $avisa("$t|alvo", "$t chegou ao alvo de venda: $agora (alvo " . pi_brl((float)$r['alvo']) . ')');
+    if ($tem && !empty($r['alvo2']) && $p >= $r['alvo2']) $avisa("$t|alvo2", "$t chegou ao segundo alvo: $agora (alvo " . pi_brl((float)$r['alvo2']) . ')');
+    if ($tem && !empty($r['limite']) && $p <= $r['limite']) $avisa("$t|limite", "$t caiu ao limite de revisão: $agora (limite " . pi_brl((float)$r['limite']) . ')');
+    if ($tem && !empty($r['prazo']) && $hoje >= $r['prazo']) $avisa("$t|prazo", "$t: o prazo planejado venceu em " . date('d/m', strtotime($r['prazo'])) . ". Preço agora: $agora. Venda ou refaça o plano.");
+    if (!empty($r['compra']) && $p <= $r['compra']) $avisa("$t|compra", "$t está no seu preço de compra: $agora (até " . pi_brl((float)$r['compra']) . ')');
+    // movimento forte: uma linha por ação, juntando o dia e os dois pregões
+    $m1 = $lim1 > 0 && $q['dia'] !== null && abs($q['dia']) >= $lim1; $m2 = $lim2 > 0 && $q['dois'] !== null && abs($q['dois']) >= $lim2;
+    if ($m1 || $m2) {
+      $f = fn(float $v) => ($v > 0 ? 'sobe ' : 'cai ') . number_format(abs($v), 1, ',', '.') . '%';
+      $partes = []; if ($m1) $partes[] = $f($q['dia']) . ' hoje'; if ($m2) $partes[] = $f($q['dois']) . ' em 2 pregões';
+      $sinal = ($m1 ? ($q['dia'] > 0 ? 'd+' : 'd-') : '') . ($m2 ? ($q['dois'] > 0 ? 'p+' : 'p-') : '');
+      $avisa("$t|mov$sinal", "$t " . implode(' e ', $partes) . ": $agora");
+    }
+  }
+  return $novos;
+}
+// o que pede atenção agora, para o Início. Cada item: tom (bom|ruim|aviso|info), ticker, titulo, texto, aba
+function pi_alertas(array $cot, array $noticias = []): array {
+  $a = []; $add = function (string $tom, ?string $t, string $titulo, string $texto, string $aba = 'carteira', string $ic = 'alvo') use (&$a) { $a[] = ['tom' => $tom, 'ticker' => $t, 'titulo' => $titulo, 'texto' => $texto, 'aba' => $aba, 'ic' => $ic]; };
+  $nm = fn(string $t) => function_exists('pi_nome') ? pi_nome($t) : $t;   // na tela, o nome da empresa vem antes do código
+  $cart = pi_carteira(); $pos = $cart['posicoes']; $hoje = date('Y-m-d', pi_agora()); $mov = (float)pi_get('mov1', '3');
+  $regras = []; foreach (pi_sql('SELECT * FROM regras') as $r) $regras[$r['ticker']] = $r;
+  $ordens = pi_ordens_abertas();
+  // 0) o que só o dono pode resolver: prováveis execuções, lançamentos antigos a conferir, ordens sem validade
+  foreach ($ordens as $o) if ($o['estado'] === 'provavel')
+    $add('aviso', $o['ticker'], 'Confirme: ' . ($o['tipo'] === 'C' ? 'compra' : 'venda') . ' de ' . $nm($o['ticker']) . ' pode ter executado', $o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) . ', preço atingido em ' . date('d/m H:i', (int)$o['provavel_em']), 'ordens', 'relogio');
+  if ($n = count(pi_a_conferir())) $add('aviso', null, $n === 1 ? 'Um lançamento a conferir' : "$n lançamentos a conferir", 'O painel os registrou só pelo preço', 'ordens', 'relogio');
+  if ($n = count(array_filter($ordens, fn($o) => $o['validade_tipo'] === 'desconhecida'))) $add('aviso', null, $n === 1 ? 'Uma ordem sem validade' : "$n ordens sem validade", 'Informe se continuam valendo', 'ordens', 'relogio');
+  // 1) o plano de venda ou de compra foi alcançado
+  foreach ($regras as $t => $r) {
+    $p = $cot[$t]['preco'] ?? null; if (!$p) continue;
+    if (isset($pos[$t])) {
+      if (!empty($r['limite']) && $p <= $r['limite']) $add('ruim', $t, $nm($t) . ' caiu ao limite de saída', 'Agora ' . pi_brl($p) . ', limite ' . pi_brl((float)$r['limite']));
+      elseif (!empty($r['alvo']) && $p >= $r['alvo']) $add('bom', $t, $nm($t) . ' chegou ao alvo de venda', 'Agora ' . pi_brl($p) . ', alvo ' . pi_brl((float)$r['alvo']));
+      if (!empty($r['prazo']) && $hoje >= $r['prazo']) $add('aviso', $t, $nm($t) . ': prazo vencido', 'O plano era vender até ' . date('d/m', strtotime($r['prazo'])));
+    }
+    if (!empty($r['compra']) && $p <= $r['compra']) $add('bom', $t, $nm($t) . ' no seu preço de compra', 'Agora ' . pi_brl($p) . ', você queria até ' . pi_brl((float)$r['compra']));
+  }
+  // 2) dinheiro
+  if (pi_caixa() < 0) $add('ruim', null, 'Saldo negativo no painel', 'Faltam ' . pi_brl(-pi_caixa()) . '. Confira o aporte antes da liquidação', 'saldo', 'saldo');
+  // 3) movimento forte no dia, no que você tem ou quer comprar
+  $meus = array_unique(array_merge(array_keys($pos), array_column($ordens, 'ticker')));
+  foreach ($meus as $t) { $d = $cot[$t]['dia'] ?? null; if ($mov > 0 && $d !== null && abs($d) >= $mov) $add($d > 0 ? 'bom' : 'ruim', $t, $nm($t) . ($d > 0 ? ' sobe ' : ' cai ') . number_format(abs($d), 1, ',', '.') . '% no dia', $t . ' a ' . pi_brl($cot[$t]['preco']), 'empresa', $d > 0 ? 'subiu' : 'caiu'); }
+  // 4) ordens a até 2% de executar, da mais perto para a mais longe
+  $perto = [];
+  foreach ($ordens as $o) {
+    $p = $cot[$o['ticker']]['preco'] ?? null; if (!$p || $o['estado'] === 'provavel') continue;
+    $falta = ($o['tipo'] === 'C' ? $p - $o['preco'] : $o['preco'] - $p) / $p * 100;
+    if ($falta <= 2) $perto[] = [$falta, $o, $p];
+  }
+  usort($perto, fn($x, $y) => $x[0] <=> $y[0]);
+  foreach (array_slice($perto, 0, 3) as [$falta, $o, $p]) {
+    $verbo = $o['tipo'] === 'C' ? 'comprar' : 'vender';
+    $titulo = $falta < 0.05 ? $nm($o['ticker']) . ' está no preço da sua ordem' : 'Falta ' . number_format($falta, 1, ',', '.') . '% para ' . $verbo . ' ' . $nm($o['ticker']);
+    $add('info', $o['ticker'], $titulo, ($o['tipo'] === 'C' ? 'Compra de ' : 'Venda de ') . $o['qtd'] . ' ' . $o['ticker'] . ' a ' . pi_brl((float)$o['preco']) . ', agora ' . pi_brl($p), 'ordens', 'relogio');
+  }
+  // 5) manchete que merece leitura (triagem por palavras do título)
+  $ler = [];
+  foreach ($meus as $t) foreach ($noticias['acoes'][$t] ?? [] as $n) if ($n['tom'] === 'atenção' && $n['quando'] >= pi_agora() - 4 * 86400) { $ler[$t] = $n['titulo']; break; }
+  if (count($ler) === 1) $add('aviso', array_key_first($ler), $nm(array_key_first($ler)) . ': notícia para ler', reset($ler), 'empresa', 'noticia');
+  elseif ($ler) $add('aviso', array_key_first($ler), 'Notícias para ler em ' . count($ler) . ' ações', implode(', ', array_map($nm, array_slice(array_keys($ler), 0, 5))) . (count($ler) > 5 ? ' e outras' : ''), 'oportunidades', 'noticia');
+  $reservado = 0.0; foreach ($ordens as $o) if ($o['tipo'] === 'C') $reservado += $o['qtd'] * $o['preco'];
+  if ($reservado > max(0, pi_caixa())) $add('aviso', null, 'Faltam ' . pi_brl($reservado - max(0, pi_caixa())) . ' para as ordens', 'O saldo não cobre se todas executarem', 'saldo', 'saldo');
+  return $a;
+}
+
+// por padrão, o que sai do servidor (celular e e-mail) não leva dados da carteira; o dono liga os detalhes em Ajustes
+const PI_AVISO_DISCRETO = 'Há um aviso novo. Abra o painel para ver.';
+function pi_com_detalhe(): bool { return pi_get('aviso_detalhe') === '1'; }
+function pi_enviar(string $titulo, string $texto): array {
+  // o texto é gravado antes do sinal, porque o celular o busca no servidor ao recebê-lo
+  pi_sql('INSERT INTO envios (criado,titulo,texto,push,email) VALUES (?,?,?,0,0)', [date('c'), $titulo, $texto]); $id = pi_db()->lastInsertId();
+  $push = pi_push_todos(); $email = pi_email_detalhe() ? pi_email(pi_assunto_avisos($titulo, $texto), pi_contexto_avisos($texto)) : pi_email('Aviso do painel', PI_AVISO_DISCRETO);
+  pi_sql('UPDATE envios SET push=?, email=? WHERE id=?', [$push, (int)$email, $id]);
+  return ['push' => $push, 'email' => $email];
+}
+// carrega a configuração e a biblioteca de contas da Oficina Política (api/); false se o site não estiver configurado
+function pi_op(): bool {
+  static $ok = null; if ($ok !== null) return $ok;
+  $cfg = dirname(__DIR__) . '/api/config.php'; if (!is_file($cfg)) return $ok = false;
+  // config.php define variáveis soltas; aqui elas precisam virar globais para cfg() enxergar
+  (static function ($arq) { require $arq; foreach (get_defined_vars() as $k => $v) if ($k !== 'arq') $GLOBALS[$k] = $v; })($cfg);
+  require_once dirname(__DIR__) . '/api/_conta.php';
+  return $ok = true;
+}
+// O painel é de uma pessoa só: a conta da OP cujo e-mail CONFIRMADO tem este resumo (sha256).
+const PI_DONO = '08570006fb29d7f99a7a417679744ec4a2d053a21ec2b1928b597a44ca960c78';
+function pi_e_dono(?array $u): bool { return $u && ($u['canal'] ?? '') === 'email' && hash_equals(PI_DONO, hash('sha256', strtolower(trim((string)($u['contato'] ?? ''))))); }
+
+function pi_email(string $titulo, string $texto): bool {
+  $para = pi_get('email'); if ($para === '') return false;
+  if (isset($GLOBALS['PI_EMAIL_TESTE'])) return $GLOBALS['PI_EMAIL_TESTE']($para, $titulo, $texto);
+  if (!pi_op()) return false;
+  return pi_manda($para, $titulo, $texto . "\n\nPainel: https://oficinapolitica.com.br/investimentos/\nCotações gratuitas, com atraso. Confira na corretora antes de negociar.");
+}
+// usa a caixa de envio da hospedagem, mas assina como o painel (página pessoal, sem a identidade do site)
+function pi_manda(string $para, string $titulo, string $texto): bool {
+  $c = cfg('CONTA', []); $de = $c['email_de'] ?? 'contato@oficinapolitica.com.br';
+  if (!filter_var($de, FILTER_VALIDATE_EMAIL) || !filter_var($para, FILTER_VALIDATE_EMAIL)) return false;
+  if (!empty($c['teste'])) return true;
+  $limite = 'pi-' . bin2hex(random_bytes(16));
+  $texto = pi_email_multipart($limite, $texto, pi_email_html($titulo, $texto));
+  $h = 'From: ' . mb_encode_mimeheader('Minhas ações', 'UTF-8', 'B') . " <$de>\r\nMIME-Version: 1.0\r\nContent-Type: multipart/alternative; boundary=\"$limite\"\r\nX-Auto-Response-Suppress: All\r\n";
+  $assunto = mb_encode_mimeheader($titulo, 'UTF-8', 'B', "\r\n"); $sm = $c['smtp'] ?? [];
+  if (!empty($sm['host']) && !empty($sm['user']) && !empty($sm['pass'])) return smtp_envia($sm, $de, $para, $assunto, $h, $texto);
+  return @mail($para, $assunto, $texto, $h, '-f' . $de);
+}
+
+// ---------- notificação no celular (Web Push com VAPID, sem corpo) ----------
+function pi_b64(string $b): string { return rtrim(strtr(base64_encode($b), '+/', '-_'), '='); }
+function pi_vapid(): array {
+  $pem = pi_get('vapid_pem'); $pub = pi_get('vapid_pub');
+  if ($pem === '' || $pub === '') {
+    $k = openssl_pkey_new(['curve_name' => 'prime256v1', 'private_key_type' => OPENSSL_KEYTYPE_EC]);
+    if (!$k || !openssl_pkey_export($k, $pem)) { error_log('painel: não foi possível gerar a chave de notificação'); return ['', '']; }
+    $d = openssl_pkey_get_details($k)['ec'];
+    $pub = pi_b64("\x04" . str_pad($d['x'], 32, "\0", STR_PAD_LEFT) . str_pad($d['y'], 32, "\0", STR_PAD_LEFT));
+    pi_set('vapid_pem', $pem); pi_set('vapid_pub', $pub);
+  }
+  return [$pem, $pub];
+}
+// só serviços de push conhecidos (impede que o servidor seja usado para chamar outros endereços)
+function pi_endpoint_ok(string $url): bool {
+  $p = parse_url($url); if (($p['scheme'] ?? '') !== 'https' || isset($p['user']) || isset($p['port']) || strlen($url) > 800) return false;
+  return (bool)preg_match('/(^|\.)(fcm\.googleapis\.com|push\.apple\.com|push\.services\.mozilla\.com|notify\.windows\.com)$/', $p['host'] ?? '');
+}
+function pi_jwt(string $endpoint, string $pem): string {
+  $p = parse_url($endpoint);
+  $msg = pi_b64(json_encode(['typ' => 'JWT', 'alg' => 'ES256'])) . '.' . pi_b64(json_encode(['aud' => $p['scheme'] . '://' . $p['host'], 'exp' => time() + 43200, 'sub' => 'mailto:contato@oficinapolitica.com.br'], JSON_UNESCAPED_SLASHES));
+  openssl_sign($msg, $der, $pem, OPENSSL_ALGO_SHA256);
+  // assinatura DER -> r||s (64 bytes)
+  $i = (ord($der[1]) & 0x80) ? 2 + (ord($der[1]) & 0x7f) : 2; $raw = '';
+  for ($n = 0; $n < 2; $n++) { $len = ord($der[$i + 1]); $v = ltrim(substr($der, $i + 2, $len), "\0"); $raw .= str_pad($v, 32, "\0", STR_PAD_LEFT); $i += 2 + $len; }
+  return $msg . '.' . pi_b64($raw);
+}
+function pi_push_todos(): int {
+  [$pem, $pub] = pi_vapid(); $ok = 0; if ($pub === '') return 0;
+  foreach (pi_sql('SELECT endpoint FROM subs')->fetchAll() as $s) {
+    $url = $s['endpoint']; if (!pi_endpoint_ok($url)) continue;
+    if (isset($GLOBALS['PI_PUSH_TESTE'])) { $cod = $GLOBALS['PI_PUSH_TESTE']($url, pi_jwt($url, $pem), $pub); }
+    else {
+      $h = curl_init($url);
+      curl_setopt_array($h, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => '', CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 15,
+        CURLOPT_HTTPHEADER => ['TTL: 43200', 'Urgency: high', 'Content-Length: 0', 'Authorization: vapid t=' . pi_jwt($url, $pem) . ', k=' . $pub]]);
+      curl_exec($h); $cod = (int)curl_getinfo($h, CURLINFO_HTTP_CODE); curl_close($h);
+    }
+    if ($cod >= 200 && $cod < 300) $ok++;
+    elseif ($cod === 404 || $cod === 410) pi_sql('DELETE FROM subs WHERE endpoint=?', [$url]);
+    else error_log("painel: push respondeu $cod");
+  }
+  return $ok;
+}
+,' '],'',(string)($x['preco'] ?? ''))); if (str_starts_with($raw,'-')) { $abs = pi_num(substr($raw,1)); if ($abs !== null) $p = -$abs; } }
+      if ($tipo === 'saldo') { if ($p === null) throw new RuntimeException('saldo inválido'); if ($saldo !== null && abs($saldo - $p) >= 0.005) throw new RuntimeException('Há saldos diferentes. Selecione somente o mais recente.'); $saldo = $p; continue; }
+      if ($tipo === 'info_clear') { $campo = (string)($x['campo'] ?? ''); if (!isset(pi_campos_clear()[$campo]) || $p === null) throw new RuntimeException('Informação da Clear inválida.'); if (isset($metricas[$campo]) && abs($metricas[$campo] - $p) >= 0.005) throw new RuntimeException('Há valores diferentes para a mesma informação. Selecione o mais recente.'); $metricas[$campo] = $p; continue; }
+      if (!$t || $q < 1 || $q > 1000000 || !$p) throw new RuntimeException('Confira código, quantidade e preço de ' . ($t ?: 'um dos itens') . '.');
+      if ($tipo === 'ordem') {
+        $ordLidas[] = ['tipo'=>$lado,'ticker'=>$t,'qtd'=>$q,'preco'=>$p]; continue;
+      } elseif ($tipo === 'operacao') {
+        // o painel já tinha confirmado pelo preço: o print só acerta o preço real, sem duplicar
+        $ja = pi_sql("SELECT * FROM ops_validas WHERE qualidade='a_conferir' AND tipo=? AND ticker=? AND qtd=? AND ABS(preco-?)<=? ORDER BY id LIMIT 1", [$lado, $t, $q, $p, $p * 0.02])->fetch();
+        if ($ja) {   // ajuste por estorno: sai o lançamento inferido, entra o do print; o saldo acompanha a diferença
+          pi_sql("UPDATE ops SET estornado_em=?, estorno_motivo='ajustado pelo print' WHERE id=?", [pi_agora(), $ja['id']]);
+          pi_sql("INSERT INTO ops (tipo,ticker,data,qtd,preco,taxas,origem,qualidade,mexeu_caixa) VALUES (?,?,?,?,?,0,'print','confirmada',1)", [$lado, $t, $d, $q, $p]);
+          $novo = (int)pi_db()->lastInsertId();
+          pi_estorna_livro("op:{$ja['id']}", 'print');
+          pi_lanca("op:$novo", pi_linhas_op(['tipo' => $lado, 'ticker' => $t, 'qtd' => $q, 'preco' => $p, 'taxas' => 0], true), 'print', $d);
+          pi_audita('dono', 'ajuste_pelo_print', ['estornado' => (int)$ja['id'], 'ticker' => $t, 'preco' => $p, 'saldo' => pi_caixa()]); $n++; continue;
+        }
+        if (pi_sql("SELECT 1 FROM ops_validas WHERE portfolio_id='A' AND tipo=? AND ticker=? AND qtd=? AND data=? AND ABS(preco-?)<0.005 LIMIT 1", [$lado,$t,$q,$d,$p])->fetchColumn()) { $repetidos++; continue; }
+        $err = pi_operacao($lado, $t, $q, $p, 0.0, $d, $mexeCaixa, 'print'); if ($err) throw new RuntimeException($err);
+        pi_fecha_ordem_igual($lado, $t, $q, $p);   // a ordem executada sai da lista
+      } elseif ($tipo === 'posicao') {
+        if (isset($posLidas[$t]) && ($posLidas[$t][0] !== $q || abs($posLidas[$t][1] - $p) >= 0.005)) throw new RuntimeException("$t aparece com posições diferentes. Selecione só a mais recente.");
+        $posLidas[$t] = [$q,$p]; continue;
+      } else throw new RuntimeException('tipo desconhecido');
+      $n++;
+    }
+    if ($posCompleta && !$posLidas) throw new RuntimeException('Não há posições selecionadas: a lista completa não pode estar vazia.');
+    if ($ordCompleta && !$ordLidas) throw new RuntimeException('Não há ordens abertas selecionadas: a lista completa não pode estar vazia.');
+    foreach ($posLidas as $t => [$q,$p]) { if (pi_concilia_posicao($t,$q,$p)) { $mudancas[] = "$t atualizado"; $n++; } else $repetidos++; }
+    if ($posCompleta) foreach (array_diff(array_keys(pi_carteira()['posicoes']),array_keys($posLidas)) as $t) { if (pi_concilia_posicao($t,0,0.0)) { $mudancas[] = "$t retirado da posição"; $n++; } }
+    [$novas,$retiradas,$iguais] = pi_concilia_ordens($ordLidas,$ordCompleta); $n += $novas + $retiradas; $repetidos += $iguais;
+    if ($novas || $retiradas) $mudancas[] = "$novas ordem(ns) incluída(s), $retiradas retirada(s) da lista";
+    if ($metricas) { $anteriores = json_decode(pi_get('clear_info','{}'),true) ?: []; foreach ($metricas as $k=>$v) $anteriores[$k] = ['valor'=>$v,'quando'=>pi_agora()]; pi_set('clear_info',json_encode($anteriores,JSON_UNESCAPED_UNICODE)); pi_audita('dono','informacoes_clear',$metricas); $n += count($metricas); }
     if ($saldo !== null) { pi_audita('dono', 'saldo_do_print', ['antes' => pi_caixa(), 'depois' => round($saldo, 2)]); pi_define_caixa($saldo, 'print'); $n++; }
-    $db->commit(); return [true, $n . ($n === 1 ? ' item registrado.' : ' itens registrados.') . ($repetidos ? " $repetidos já estavam." : '')];
-  } catch (RuntimeException $e) { $db->rollBack(); return [false, $e->getMessage() . ' Nada foi registrado.']; }
+    $db->commit(); return [true, $n . ($n === 1 ? ' item registrado.' : ' itens registrados.') . ($repetidos ? " $repetidos já estavam." : '') . ($mudancas ? ' ' . implode('; ',$mudancas) . '.' : '')];
+  } catch (Throwable $e) { if ($db->inTransaction()) $db->rollBack(); if (!$e instanceof RuntimeException || $e instanceof PDOException) { error_log('conciliação: '.$e->getMessage()); return [false,'Falha na conciliação. Nada foi registrado.']; } return [false, $e->getMessage() . ' Nada foi registrado.']; }
 }
 
 function pi_tickers(): array {

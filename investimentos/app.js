@@ -242,40 +242,43 @@
     return LerPrint.entende(texto, conhecidos, i => linhas[i] ? ladoPelaCor(c, linhas[i].bbox) : null);
   }
 
+  const infoNomes = {patrimonio:'Patrimônio',saldo_atual:'Saldo em conta',garantia_livre:'Garantia livre',garantia_usada:'Garantia usada',disponivel_negociar:'Disponível para negociar',proventos_receber:'Proventos a receber'};
+  const monetario = it => it.tipo === 'saldo' || it.tipo === 'info_clear';
   const chaveOrdem = it => [it.lado, it.ticker, Number(it.qtd), Number(it.preco).toFixed(2)].join('|');
-  // desmarca o que o painel já tem e o que já veio numa imagem anterior (capturas que se sobrepõem)
-  function marcaRepetidos(novos) {
-    const restantes = jaOrdens.slice(), anteriores = new Set(itens.map(i => i.tipo + '|' + chaveOrdem(i)));
-    for (const it of itens) if (it.tipo === 'ordem') { const i = restantes.indexOf(chaveOrdem(it)); if (i >= 0) restantes.splice(i, 1); }
+  // Itens que já existem são necessários para a conciliação de listas completas.
+  function marcaRepetidos(novos, formato) {
+    const anteriores = new Set(itens.filter(i => i.tipo === 'ordem' || i.tipo === 'posicao').map(i => i.tipo + '|' + chaveOrdem(i)));
     for (const it of novos) {
-      let motivo = '';
-      const i = it.tipo === 'ordem' ? restantes.indexOf(chaveOrdem(it)) : -1;
-      if (i >= 0) { restantes.splice(i, 1); motivo = 'já está no painel'; }
-      else if (it.tipo === 'ordem' && feitas.includes(chaveOrdem(it))) motivo = 'o painel já lançou esta como executada: confira na Carteira';
-      else if (it.tipo === 'posicao' && jaPos[it.ticker] === it.qtd) motivo = 'já está no painel';
-      else if (anteriores.has(it.tipo + '|' + chaveOrdem(it))) motivo = 'também aparece em outra imagem';
-      if (motivo) { it.marcar = false; if (!it.nota.includes(motivo)) it.nota.push(motivo); }
+      if (it.tipo === 'operacao' && formato === 'ordens') {
+        it.marcar = false; it.nota.push('Histórico de execução: marque só se deseja registrar e conferiu o preço e a data. A posição do print é suficiente para atualizar a carteira.');
+      } else if (it.tipo === 'posicao' && jaPos[it.ticker]) {
+        const p = jaPos[it.ticker]; it.nota.push('No painel: ' + p.qtd + ' ações · médio R$ ' + brl(p.preco));
+      }
+      if ((it.tipo === 'ordem' || it.tipo === 'posicao') && anteriores.has(it.tipo + '|' + chaveOrdem(it))) {
+        it.marcar = false; it.nota.push('Também aparece em outra imagem; confira se é a mesma ordem/posição.');
+      }
+      if (it.tipo === 'ordem' && jaOrdens.includes(chaveOrdem(it))) it.nota.push('Já cadastrada: manter marcada na lista completa.');
     }
   }
 
   const brl = v => Number(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   function seletor(opcoes, valor) { const s = el('select', {}); for (const [v, t] of opcoes) s.append(el('option', { value: v }, t)); s.value = valor; return s; }
   function cartaoItem(it) {
-    const n = it.tipo === 'saldo' ? 0 : ++contador, caixa = el('input', { type: 'checkbox', checked: it.marcar });
-    const cab = el('label', { className: 'cab' }, caixa, el('span', {}, it.tipo === 'saldo' ? 'Saldo na corretora' : `${n}. ${nomes[it.ticker] && nomes[it.ticker] !== it.ticker ? nomes[it.ticker] + ' (' + it.ticker + ')' : it.ticker}`));
-    const grade = el('div', { className: 'grade' + (it.tipo === 'saldo' ? ' so' : '') }), no = el('div', { className: 'item' + (it.marcar ? '' : ' fora') }, cab, grade);
+    const n = monetario(it) ? 0 : ++contador, caixa = el('input', { type: 'checkbox', checked: it.marcar });
+    const cab = el('label', { className: 'cab' }, caixa, el('span', {}, monetario(it) ? (it.tipo === 'saldo' ? 'Saldo projetado na corretora' : infoNomes[it.campo]) : `${n}. ${nomes[it.ticker] && nomes[it.ticker] !== it.ticker ? nomes[it.ticker] + ' (' + it.ticker + ')' : it.ticker}`));
+    const grade = el('div', { className: 'grade' + (monetario(it) ? ' so' : '') }), no = el('div', { className: 'item' + (it.marcar ? '' : ' fora') }, cab, grade);
     const campo = (nome, controle) => grade.append(el('label', {}, nome, controle));
     const c = {};
-    if (it.tipo !== 'saldo') {
+    if (!monetario(it)) {
       campo('O que é', c.tipo = seletor([['ordem', 'Ordem aberta'], ['operacao', 'Executado'], ['posicao', 'Já tenho']], it.tipo));
       campo('Lado', c.lado = seletor([['C', 'Compra'], ['V', 'Venda']], it.lado || 'C'));
       campo('Ação', c.ticker = el('input', { value: it.ticker, maxLength: 7, autocapitalize: 'characters' }));
       campo('Quantidade', c.qtd = el('input', { value: it.qtd, inputMode: 'numeric' }));
     }
-    campo(it.tipo === 'saldo' ? 'Valor (R$)' : 'Preço (R$)', c.preco = el('input', { value: brl(it.preco), inputMode: 'decimal' }));
+    campo(monetario(it) ? 'Valor (R$)' : 'Preço (R$)', c.preco = el('input', { value: brl(it.preco), inputMode: 'decimal' }));
     if (it.nota.length) no.append(el('p', { className: 'obs' }, it.nota.join('; ')));
     caixa.addEventListener('change', () => no.classList.toggle('fora', !caixa.checked));
-    it.valores = () => !caixa.checked ? null : it.tipo === 'saldo' && !c.tipo ? { tipo: 'saldo', preco: c.preco.value }
+    it.valores = () => !caixa.checked ? null : monetario(it) && !c.tipo ? { tipo: it.tipo, campo: it.campo, preco: c.preco.value }
       : { tipo: c.tipo.value, lado: c.lado.value, ticker: c.ticker.value.trim().toUpperCase(), qtd: c.qtd.value.replace(/\D/g, ''), preco: c.preco.value, data: it.data || '' };
     return no;
   }
@@ -289,7 +292,7 @@
         try {
           const r = await ler(lista[i], i + 1, lista.length);
           if (!r.itens.length) { if (r.aviso) avisos.push(`Imagem ${i + 1}: ${r.aviso}.`); else vazios.push(i + 1); continue; }
-          marcaRepetidos(r.itens);
+          marcaRepetidos(r.itens, r.formato);
           for (const it of r.itens) { itens.push(it); lidos.append(cartaoItem(it)); achados++; }
         } catch (e) { console.error(e); vazios.push(i + 1); }
       }
@@ -298,6 +301,7 @@
         // com o saldo vindo de um print, as compras não devem ser descontadas outra vez
         const temSaldo = itens.some(i => i.tipo === 'saldo'), temNegocio = itens.some(i => i.tipo === 'operacao');
         mexe.checked = temNegocio && !temSaldo; mexe.closest('label').hidden = !temNegocio;
+        previa();
       }
       andamento.textContent = (achados ? `${achados} ${achados === 1 ? 'item lido' : 'itens lidos'}. Confira antes de confirmar.` : '')
         + (avisos.length ? ' ' + avisos.join(' ') : '')
@@ -310,9 +314,33 @@
   for (const t of ['dragenter', 'dragover']) soltar.addEventListener(t, ev => { ev.preventDefault(); soltar.classList.add('sobre'); });
   for (const t of ['dragleave', 'drop']) soltar.addEventListener(t, ev => { ev.preventDefault(); soltar.classList.remove('sobre'); });
   soltar.addEventListener('drop', ev => receber(ev.dataTransfer.files));
+  function previa() {
+    const selecionados = itens.map(i => i.valores()).filter(Boolean);
+    const pos = selecionados.filter(i => i.tipo === 'posicao');
+    const ord = selecionados.filter(i => i.tipo === 'ordem');
+    const chave = i => [i.lado,i.ticker,Number(i.qtd),Number(String(i.preco).replace(/\./g,'').replace(',','.')).toFixed(2)].join('|');
+    const faltamPos = Object.keys(jaPos).filter(t => !pos.some(i => i.ticker === t));
+    const antigas = jaOrdens.slice();
+    let novas = 0; for (const i of ord) { const k = antigas.indexOf(chave(i)); if (k >= 0) antigas.splice(k,1); else novas++; }
+    const retirarPos = $('#pos-completa').checked ? faltamPos : [];
+    const retirarOrd = $('#ord-completa').checked ? antigas : [];
+    const texto = 'Posições selecionadas: ' + pos.length + '. Ordens novas: ' + novas + '.'
+      + (retirarPos.length ? ' Retirar posições: ' + retirarPos.join(', ') + '.' : '')
+      + (retirarOrd.length ? ' Retirar ordens: ' + retirarOrd.map(o=>o.split('|').join(' · ')).join('; ') + '.' : '');
+    $('#previa-clear').textContent = texto;
+    return {pos,ord,texto};
+  }
+  form.addEventListener('change', previa);
+  form.addEventListener('input', previa);
   form.addEventListener('submit', ev => {
     const escolhidos = itens.map(i => i.valores()).filter(Boolean);
     if (!escolhidos.length) { ev.preventDefault(); andamento.textContent = 'Marque ao menos um item.'; return; }
+    const p = previa();
+    if (($('#pos-completa').checked && !p.pos.length) || ($('#ord-completa').checked && !p.ord.length)) {
+      ev.preventDefault(); andamento.textContent = 'Uma lista completa precisa ter itens selecionados. Confira os prints.'; return;
+    }
+    if (($('#pos-completa').checked || $('#ord-completa').checked) && !window.confirm(p.texto + '\n\nConfirma que a lista marcada está completa? Itens ausentes serão retirados somente do painel.')) { ev.preventDefault(); return; }
+    if (escolhidos.some(i=>i.tipo==='saldo')) mexe.checked = false;
     $('#itens').value = JSON.stringify(escolhidos);
   });
 })();

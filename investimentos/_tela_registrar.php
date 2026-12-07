@@ -4,7 +4,7 @@ $prazo = ''; if ((int)$g('n') > 0) { $d = time(); for ($i = 0; $i < min(60, (int
 $conhecidos = array_values(array_unique(array_merge(array_keys($uni), $tickers)));
 $chave = fn($o) => $o['tipo'] . '|' . $o['ticker'] . '|' . (int)$o['qtd'] . '|' . number_format((float)$o['preco'], 2, '.', '');
 $jaOrdens = array_map($chave, $ordens);
-$jaPos = []; foreach ($cart['posicoes'] as $t => $p) $jaPos[$t] = $p['qtd'];
+$jaPos = []; foreach ($cart['posicoes'] as $t => $p) $jaPos[$t] = ['qtd'=>(int)$p['qtd'],'preco'=>$p['custo']/$p['qtd']];
 $feitas = array_map($chave, pi_a_conferir());
 $nomes = []; foreach ($conhecidos as $t) $nomes[$t] = pi_nome($t);
 $abre = icone('seta'); ?>
@@ -15,7 +15,8 @@ $abre = icone('seta'); ?>
   <p class="fraco">Boleta, ordens, posição ou saldo. A leitura acontece no seu aparelho: a imagem não é enviada a lugar nenhum. Ordens lidas do print ficam como valendo até cancelar.</p>
   <label class="soltar" id="soltar"><?= icone('camera') ?><b>Escolher imagens</b><span>ou arraste para cá, ou cole com Ctrl+V</span><input type="file" id="arquivos" accept="image/*" multiple></label>
   <p id="andamento" role="status" aria-live="polite"></p>
-  <?= form('importar_print', 'registrar', 'id="conferir" hidden') ?><h2>Confira antes de registrar</h2><div id="lidos"></div><input type="hidden" name="itens" id="itens"><label class="marcar"><input type="checkbox" name="mexe" value="1" id="mexe">Descontar (ou somar) as compras e vendas no saldo</label><button class="grande cheio">Confirmar e registrar</button></form>
+  <?= form('importar_print', 'registrar', 'id="conferir" hidden') ?><h2>Confira antes de registrar</h2><div id="lidos"></div><fieldset><legend>Conciliação com a Clear</legend><label class="marcar"><input type="checkbox" name="pos_completa" value="1" id="pos-completa">Os prints contêm TODAS as posições atuais: retirar da carteira as que não aparecem.</label><label class="marcar"><input type="checkbox" name="ord_completa" value="1" id="ord-completa">Os prints contêm TODAS as ordens abertas: retirar as que não aparecem.</label><p class="fraco">Marque apenas se todas as páginas da lista foram lidas e conferidas, sem filtros ou cortes. Sem marcar, apenas os itens selecionados são incluídos ou atualizados.</p><p id="previa-clear" role="status" aria-live="polite"></p></fieldset><input type="hidden" name="itens" id="itens"><label class="marcar"><input type="checkbox" name="mexe" value="1" id="mexe">Descontar (ou somar) as compras e vendas no saldo</label><button class="grande cheio">Conferir e sincronizar</button></form>
+<?php $infosClear = json_decode(pi_get('clear_info','{}'),true) ?: []; if ($infosClear): ?><details class="ajuste"><summary>Últimas informações da Clear</summary><dl class="dados"><?php foreach (pi_campos_clear() as $k=>$nome): if (!isset($infosClear[$k])) continue; ?><div><dt><?= e($nome) ?></dt><dd><?= pi_brl((float)$infosClear[$k]['valor']) ?></dd><small><?= e(date('d/m H:i',(int)$infosClear[$k]['quando'])) ?> · importado</small></div><?php endforeach; ?></dl><p class="fraco">Valores informativos; garantia e limite de negociação não são saldo em dinheiro.</p></details><?php endif; ?>
 </section>
 
 <section class="cartao sanfona"><div class="titulo"><h2>Ou preencha à mão</h2></div>

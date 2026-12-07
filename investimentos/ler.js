@@ -80,16 +80,36 @@
     return saida;
   }
 
+  // Não confundir patrimônio, garantias ou limite operacional com dinheiro.
   function saldo(linhas) {
     const valorApos = re => {
       const i = linhas.findIndex(l => re.test(l)); if (i < 0) return null;
-      for (const l of linhas.slice(i, i + 4)) { const m = l.match(DINHEIRO); if (m) return num(m[1]); }
-      return null;
+      const m = linhas[i].match(DINHEIRO);
+      if (m) return num(m[1]);
+      const proxima = linhas[i+1] || '';
+      const v = proxima.match(/^\s*R\s?\$\s?(-?[\d.]+,\d{2})\s*$/i);
+      return v ? num(v[1]) : null;
     };
-    const s = valorApos(/^\s*Saldo\b/i) ?? valorApos(/Saldo (dispon[íi]vel|em conta)/i); if (s === null) return [];
-    const f = valorApos(/Lan[çc]amentos futuros/i) || 0;
-    const nota = f ? ['saldo ' + s.toFixed(2).replace('.', ',') + ' + lançamentos futuros ' + f.toFixed(2).replace('.', ',')] : [];
-    return [{ tipo: 'saldo', ticker: '', lado: '', qtd: 0, preco: Math.round((s + f) * 100) / 100, marcar: true, nota }];
+    const campos = [
+      ['patrimonio',/^Patrim[ôo]nio(?: total)?(?:\s*[:R]|$)/i],
+      ['saldo_atual',/^Saldo (?:atual|em conta)(?:\s*[:R]|$)/i],
+      ['garantia_livre',/^Garantia livre(?:\s*[:R]|$)/i],
+      ['garantia_usada',/^Garantia (?:usada|utilizada)(?:\s*[:R]|$)/i],
+      ['disponivel_negociar',/^Dispon[íi]vel para negociar(?:\s*[:R]|$)/i],
+      ['proventos_receber',/^Proventos a receber(?:\s*[:R]|$)/i],
+    ];
+    const itens = [];
+    for (const [campo,re] of campos) {
+      const v = valorApos(re); if (v !== null) itens.push({tipo:'info_clear',campo,ticker:'',lado:'',qtd:0,preco:v,marcar:true,nota:['Informativo; não altera o saldo']});
+    }
+    const direto = valorApos(/^Saldo (?:projetado|final)(?:\s*[:R]|$)/i);
+    const s = valorApos(/^Saldo(?:\s*[:R]|$)/i) ?? valorApos(/^Saldo (?:atual|em conta)(?:\s*[:R]|$)/i);
+    const f = valorApos(/^Lan[çc]amentos futuros(?:\s*[:R]|$)/i);
+    if (direto !== null || (s !== null && (f !== null || /^Saldo(?:\s*[:R]|$)/im.test(linhas.join('\n')) && !linhas.some(l=>/lan[çc]amentos futuros/i.test(l))))) {
+      const preco = direto ?? Math.round((s+ (f ?? 0))*100)/100;
+      itens.unshift({tipo:'saldo',ticker:'',lado:'',qtd:0,preco,marcar:true,nota:direto !== null ? ['Saldo projetado informado'] : f !== null ? ['Saldo + lançamentos futuros'] : ['Confira se é o saldo projetado']});
+    }
+    return itens;
   }
 
   // boleta ou comprovante de uma única negociação

@@ -26,7 +26,7 @@ function pi_evento(string $prefixo): string { return $prefixo . ':' . bin2hex(ra
 // linhas de um lançamento da tabela ops: C compra, V venda, D provento, A ajuste de quantidade (desdobramento, grupamento, bonificação)
 function pi_linhas_op(array $o, bool $mexeCaixa): array {
   $t = $o['ticker']; $q = (int)$o['qtd']; $taxas = pi_centavos((float)$o['taxas']); $contra = $mexeCaixa ? 'caixa' : 'externo';
-  if ($o['tipo'] === 'A') return [['acoes', $t, $q, 0]];
+  if ($o['tipo'] === 'A') { if (($o['origem'] ?? '') === 'conciliacao_print') { $v = pi_centavos((float)$o['preco']); return [['acoes',$t,$q,$v],['externo',null,0,-$v]]; } return [['acoes', $t, $q, 0]]; }
   if ($o['tipo'] === 'D') { $v = pi_centavos((float)$o['preco']); return [[$contra, null, 0, $v], ['proventos', $t, 0, -$v]]; }
   $bruto = pi_centavos($q * (float)$o['preco']); $compra = $o['tipo'] === 'C';
   $linhas = [['acoes', $t, $compra ? $q : -$q, $compra ? $bruto : -$bruto]];
