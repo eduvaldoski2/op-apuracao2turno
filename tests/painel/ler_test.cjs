@@ -33,4 +33,16 @@ ok(r.itens.find(i=>i.tipo==='saldo').preco, 2453.57,'saldo projetado');
 ok(r.itens.find(i=>i.campo==='garantia_livre').preco,5029.80,'garantia separada');
 ok(entende('Saldo reservado R$ 100,00\nGarantia livre R$ 200,00',[]).itens.some(i=>i.tipo==='saldo'),false,'saldo reservado não vira caixa');
 ok(entende('Saldo em conta R$ 100,00',[]).itens.some(i=>i.tipo==='saldo'),false,'saldo atual sozinho não substitui o projetado');
+// Formatos reais de posição (transcrições da leitura de capturas Clear).
+const cardPETR = '* PETR4 R$ 1.064,50\n44 25 Qtd A R$ 116,65 (12,3%)\nQuantidade 25\nPreço médio R$ 37,91\nPreço atual R$ 42,58\nPosição R$ 1.064,50\nResultado total A R$ 116,65 (12.31%)';
+const detalhePETR = 'Detalhes de PETR4\nPETR4 R$ 42,58\nSaiba mais sobre PETR4 >\nVocê aplicou R$ 947,85\nQuantidade Preço médio Preço atual\n25,0 R$ 37,91 R$ 42,58\nEditar preço médio >';
+const radl = 'RADL3 R$ 498,22\n29 Qtd A R$ 10,72 (2,2%)\nQuantidade 29\nPreço médio R$ 16,81\nPreço atual R$ 17,18\nPosição R$ 498,22';
+ok(so(entende(cardPETR,['PETR4'])),[['posicao','C','PETR4',25,37.91]],'cartão recortado');
+ok(so(entende(cardPETR+'\n'+radl,['PETR4','RADL3'])),[['posicao','C','PETR4',25,37.91],['posicao','C','RADL3',29,16.81]],'dois ativos no mesmo print');
+ok(so(entende(detalhePETR,['PETR4'])),[['posicao','C','PETR4',25,37.91]],'detalhes em colunas');
+ok(so(entende('PETR4\nQuantidade\n25\nPreco medio\nR$ 37,91\nPreco atual\nR$ 42,58\nPosicao\nR$ 1.064,50',['PETR4'])),[['posicao','C','PETR4',25,37.91]],'rótulos e valores em linhas diferentes');
+ok(so(entende('PETR4\n25 Qtd\nPreco medio 37,91',['PETR4'],null,'posicoes')),[['posicao','C','PETR4',25,37.91]],'modo explícito');
+ok(so(entende('PETR4\nQuantidade 25\nPreço médio\nPreço atual R$ 42,58',['PETR4'])),[],'não vira operação executada');
+ok(entende(cardPETR.replace('Quantidade 25','Quantidade 26'),['PETR4']).itens[0].marcar,false,'quantidade divergente exige conferência');
+ok(entende(cardPETR.replace('Posição R$ 1.064,50','Posição R$ 1.100,00'),['PETR4']).itens[0].marcar,false,'total divergente exige conferência');
 console.log(`${n} verificações, nenhuma falha`);

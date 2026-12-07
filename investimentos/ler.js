@@ -65,17 +65,51 @@
     return saida;
   }
 
+  // Carteira Clear: aceita cartão expandido, recorte e tela de detalhes em colunas.
+  const normaliza = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').trim();
+  const MOEDA_POS = '(?:R\\s*\\$?\\s*|\\$\\s*)?([0-9][0-9.]*[,][0-9]{2})';
+  const QTD_POS = '([0-9Oo][0-9Oo.]*(?:,0+)?)';
+  function qtdPos(s) {
+    const v = Number(String(s).replace(/[Oo]/g,'0').replace(/\./g,'').replace(',','.'));
+    return Number.isSafeInteger(v) && v > 0 && v <= 1000000 ? v : null;
+  }
   function posicoes(linhas, conhecidos) {
-    const saida = []; let t = null, qtd = null;
+    const blocos = []; let bloco = null;
     for (const l of linhas) {
-      const c = codigo(l, conhecidos); if (c) { t = c; qtd = null; }
-      const q = l.match(/^\s*Quantidade\s+([\dOo.]+)\s*$/i); if (q) qtd = inteiro(q[1]);
-      const p = l.match(/Pre[çc]o\s+m[ée]dio\s+R\s?\$\s?([\d.]+,\d{2})/i);
-      if (p && t) {
-        if (qtd === null) { const x = l.match(/(\d+)\s*Qtd/i); qtd = x ? inteiro(x[1]) : null; }
-        if (qtd > 0) saida.push({ tipo: 'posicao', ticker: t[0], lado: 'C', qtd, preco: num(p[1]), marcar: true, nota: t[1] ? [] : ['confira o código'] });
-        t = null; qtd = null;
+      const n = normaliza(l);
+      // Reconhece códigos mesmo junto de logotipo ou preço. Menções repetidas ao mesmo ativo não reiniciam o bloco.
+      const c = codigo(n, conhecidos);
+      if (c && (!bloco || c[0] !== bloco.ticker)) {
+        bloco = {ticker:c[0], certo:c[1], linhas:[]}; blocos.push(bloco);
       }
+      if (bloco) bloco.linhas.push(n);
+    }
+    const saida = [];
+    const campo = (txt, nome, valor) => {
+      const m = txt.match(new RegExp('(?:^|\\n)\\s*'+nome+'\\s*:?\\s*(?:\\n\\s*)?'+valor+'(?=\\s|$)','im'));
+      return m ? m[1] : null;
+    };
+    for (const b of blocos) {
+      const txt = b.linhas.join('\n');
+      let q = campo(txt,'Quantidade',QTD_POS);
+      let p = campo(txt,'Preco\\s+medio',MOEDA_POS);
+      // Detalhes: "Quantidade Preço médio Preço atual" seguido de uma linha com 3 valores.
+      const col = txt.match(new RegExp('Quantidade\\s+Preco\\s+medio\\s+Preco\\s+atual\\s*\\n\\s*'+QTD_POS+'\\s+'+MOEDA_POS+'\\s+'+MOEDA_POS,'i'));
+      if (col) { q = col[1]; p = col[2]; }
+      // No cartão há também a quantidade no cabeçalho: "25 Qtd".
+      const cab = txt.match(new RegExp('\\b'+QTD_POS+'\\s*Q(?:t|l)d\\b','i'));
+      if (!q && cab) q = cab[1];
+      const qtd = q === null ? null : qtdPos(q), preco = p === null ? null : num(p);
+      if (!qtd || !preco || preco <= 0 || preco > 1000000) continue;
+      const nota = b.certo ? [] : ['confira o código'];
+      let marcar = b.certo;
+      if (cab && qtdPos(cab[1]) !== qtd) { nota.push('quantidades divergentes no cartão; confira'); marcar = false; }
+      const a = col ? col[3] : campo(txt,'Preco\\s+atual',MOEDA_POS);
+      const total = campo(txt,'Posicao',MOEDA_POS);
+      if (a && total && Math.abs(qtd*num(a)-num(total)) > Math.max(0.02,qtd*0.005+0.01)) {
+        nota.push('quantidade × cotação não confere com a posição; revise'); marcar = false;
+      }
+      saida.push({tipo:'posicao',ticker:b.ticker,lado:'C',qtd,preco,marcar,nota});
     }
     return saida;
   }
@@ -161,13 +195,17 @@
     return { itens, aviso: !itens.length && encerrada ? `essa ordem está ${situacao}: não há o que registrar` : '' };
   }
 
-  function entende(texto, lista, ladoDe) {
+  function entende(texto, lista, ladoDe, modo = 'auto') {
     const conhecidos = new Set(lista || []);
     const linhas = String(texto).split('\n').map(l => l.trim());
     const tudo = linhas.join('\n');
-    if (/Pre[çc]o enviado|Quantidade enviada/i.test(tudo)) { const x = detalhe(linhas, conhecidos); if (x.itens.length || x.aviso) return { formato: 'detalhe da ordem', itens: x.itens, aviso: x.aviso }; }
-    if (/Q[tl]d[.,:]?\s*[\dOo]+\s*de\s*[\dOo]+/i.test(tudo) && SITUACAO.test(tudo)) return { formato: 'ordens', itens: ordens(linhas, conhecidos, ladoDe) };
-    if (/Pre[çc]o\s+m[ée]dio\s+R/i.test(tudo) && /Pre[çc]o atual|Posi[çc][ãa]o|Resultado/i.test(tudo)) return { formato: 'posições', itens: posicoes(linhas, conhecidos) };
+    if (modo !== 'posicoes' && /Pre[çc]o enviado|Quantidade enviada/i.test(tudo)) { const x = detalhe(linhas, conhecidos); if (x.itens.length || x.aviso) return { formato: 'detalhe da ordem', itens: x.itens, aviso: x.aviso }; }
+    if (modo !== 'posicoes' && /Q[tl]d[.,:]?\s*[\dOo]+\s*de\s*[\dOo]+/i.test(tudo) && SITUACAO.test(tudo)) return { formato: 'ordens', itens: ordens(linhas, conhecidos, ladoDe) };
+    const textoPos = normaliza(tudo);
+    if (modo === 'posicoes' || (/Preco\s+medio/i.test(textoPos) && /Preco\s+atual|Posicao|Resultado|Voce aplicou/i.test(textoPos))) {
+      const itens = posicoes(linhas, conhecidos);
+      return {formato:'posições',itens,aviso:itens.length?'':'posição detectada, mas quantidade ou preço médio não foram lidos com segurança'};
+    }
     const b = boleta(linhas, conhecidos); if (b.length) return { formato: 'boleta', itens: b };
     const s = saldo(linhas); if (s.length) return { formato: 'saldo', itens: s };
     return { formato: '', itens: [] };

@@ -235,14 +235,29 @@
     const min = w * h * 0.015; return verde > min && verde > vermelho * 2 ? 'C' : vermelho > min && vermelho > verde * 2 ? 'V' : null;
   }
 
-  async function ler(arquivo, n, total) {
+  async function ler(arquivo, n, total, modo = 'auto') {
     rotulo = total > 1 ? `imagem ${n} de ${total}` : 'a imagem';
     andamento.textContent = `Preparando a leitura de ${rotulo}…`;
     const [w, c] = await Promise.all([motorOcr(), tela(arquivo)]);
     const { data } = await w.recognize(c);
     const linhas = (data.lines || []).filter(l => l.text.trim());
     const texto = linhas.length ? linhas.map(l => l.text.replace(/\n/g, ' ').trim()).join('\n') : data.text;
-    return LerPrint.entende(texto, conhecidos, i => linhas[i] ? ladoPelaCor(c, linhas[i].bbox) : null);
+    let r = LerPrint.entende(texto, conhecidos, i => linhas[i] ? ladoPelaCor(c, linhas[i].bbox) : null, modo);
+    // O texto bruto pode preservar a ordem dos rótulos melhor que as linhas com caixas.
+    if (!r.itens.length && (modo === 'posicoes' || r.formato === 'posições') && data.text && data.text !== texto) {
+      const alternativo = LerPrint.entende(data.text, conhecidos, null, 'posicoes');
+      if (alternativo.itens.length) r = alternativo;
+    }
+    // Segunda tentativa com segmentação automática para cartões/colunas, sem enviar a imagem.
+    if (!r.itens.length && (modo === 'posicoes' || r.formato === 'posições')) {
+      try {
+        await w.setParameters({tessedit_pageseg_mode:'3'});
+        const segunda = await w.recognize(c);
+        const alternativo = LerPrint.entende(segunda.data.text, conhecidos, null, 'posicoes');
+        if (alternativo.itens.length) r = alternativo;
+      } finally { await w.setParameters({tessedit_pageseg_mode:'6'}); }
+    }
+    return r;
   }
 
   const infoNomes = {patrimonio:'Patrimônio',saldo_atual:'Saldo em conta',garantia_livre:'Garantia livre',garantia_usada:'Garantia usada',disponivel_negociar:'Disponível para negociar',proventos_receber:'Proventos a receber'};
@@ -309,17 +324,19 @@
   function receber(arquivos) {
     const lista = [...arquivos].filter(a => a.type.startsWith('image/')); if (!lista.length) return;
     if (!window.Tesseract || !window.LerPrint) { andamento.textContent = 'O leitor não carregou. Atualize a página.'; return; }
+    const modo = $('#tipo-print')?.value || 'auto';
     pendentes++; ocupado(); etapa(1);
     fila = fila.then(async () => {
       let achados = 0; const vazios = [], avisos = []; contador = itens.filter(i => i.tipo !== 'saldo').length;
       for (let i = 0; i < lista.length; i++) {
         try {
-          const r = await ler(lista[i], i + 1, lista.length);
+          const r = await ler(lista[i], i + 1, lista.length, modo);
           if (!r.itens.length) { if (r.aviso) avisos.push(`Imagem ${i + 1}: ${r.aviso}.`); else vazios.push(i + 1); continue; }
           marcaRepetidos(r.itens, r.formato);
           for (const it of r.itens) { itens.push(it); lidos.append(cartaoItem(it)); achados++; }
         } catch (e) { console.error(e); vazios.push(i + 1); }
       }
+      if (vazios.length || avisos.length) { $('#pos-completa').checked = false; $('#ord-completa').checked = false; }
       if (itens.length) {
         form.hidden = false; etapa(2);
         // com o saldo vindo de um print, as compras não devem ser descontadas outra vez
