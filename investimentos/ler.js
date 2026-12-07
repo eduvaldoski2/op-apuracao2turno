@@ -91,21 +91,21 @@
       return v ? num(v[1]) : null;
     };
     const campos = [
-      ['patrimonio',/^Patrim[ôo]nio(?: total)?(?:\s*[:R]|$)/i],
-      ['saldo_atual',/^Saldo (?:atual|em conta)(?:\s*[:R]|$)/i],
-      ['garantia_livre',/^Garantia livre(?:\s*[:R]|$)/i],
-      ['garantia_usada',/^Garantia (?:usada|utilizada)(?:\s*[:R]|$)/i],
-      ['disponivel_negociar',/^Dispon[íi]vel para negociar(?:\s*[:R]|$)/i],
-      ['proventos_receber',/^Proventos a receber(?:\s*[:R]|$)/i],
+      ['patrimonio',/^Patrim[ôo]nio(?: total)?(?:\s*:|\s+R\s?\$|\s*$)/i],
+      ['saldo_atual',/^Saldo (?:atual|em conta)(?:\s*:|\s+R\s?\$|\s*$)/i],
+      ['garantia_livre',/^Garantia livre(?:\s*:|\s+R\s?\$|\s*$)/i],
+      ['garantia_usada',/^Garantia (?:usada|utilizada)(?:\s*:|\s+R\s?\$|\s*$)/i],
+      ['disponivel_negociar',/^Dispon[íi]vel para negociar(?:\s*:|\s+R\s?\$|\s*$)/i],
+      ['proventos_receber',/^Proventos a receber(?:\s*:|\s+R\s?\$|\s*$)/i],
     ];
     const itens = [];
     for (const [campo,re] of campos) {
       const v = valorApos(re); if (v !== null) itens.push({tipo:'info_clear',campo,ticker:'',lado:'',qtd:0,preco:v,marcar:true,nota:['Informativo; não altera o saldo']});
     }
-    const direto = valorApos(/^Saldo (?:projetado|final)(?:\s*[:R]|$)/i);
-    const s = valorApos(/^Saldo(?:\s*[:R]|$)/i) ?? valorApos(/^Saldo (?:atual|em conta)(?:\s*[:R]|$)/i);
-    const f = valorApos(/^Lan[çc]amentos futuros(?:\s*[:R]|$)/i);
-    if (direto !== null || (s !== null && (f !== null || /^Saldo(?:\s*[:R]|$)/im.test(linhas.join('\n')) && !linhas.some(l=>/lan[çc]amentos futuros/i.test(l))))) {
+    const direto = valorApos(/^Saldo (?:projetado|final)(?:\s*:|\s+R\s?\$|\s*$)/i);
+    const s = valorApos(/^Saldo(?:\s*:|\s+R\s?\$|\s*$)/i) ?? valorApos(/^Saldo (?:atual|em conta)(?:\s*:|\s+R\s?\$|\s*$)/i);
+    const f = valorApos(/^Lan[çc]amentos futuros(?:\s*:|\s+R\s?\$|\s*$)/i);
+    if (direto !== null || (s !== null && (f !== null || /^Saldo(?:\s*:|\s+R\s?\$|\s*$)/im.test(linhas.join('\n')) && !linhas.some(l=>/lan[çc]amentos futuros/i.test(l))))) {
       const preco = direto ?? Math.round((s+ (f ?? 0))*100)/100;
       itens.unshift({tipo:'saldo',ticker:'',lado:'',qtd:0,preco,marcar:true,nota:direto !== null ? ['Saldo projetado informado'] : f !== null ? ['Saldo + lançamentos futuros'] : ['Confira se é o saldo projetado']});
     }

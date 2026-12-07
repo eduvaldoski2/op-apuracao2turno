@@ -28,4 +28,9 @@ ok([r.itens, r.aviso], [[], 'essa ordem está cancelada: não há o que registra
 // os formatos que já existiam continuam
 ok(so(entende('Aberta 10h00 C\nABCD3\nQtd. 0 de 5\nPreço R$ 10,00', ['ABCD3'])), [['ordem', 'C', 'ABCD3', 5, 10]], 'lista de ordens');
 ok(so(entende('Saldo\nR$ 1.234,56', [])), [['saldo', '', '', 0, 1234.56]], 'saldo');
+r = entende('Saldo em conta R$ 4.480,16\nLançamentos futuros R$ -2.026,59\nGarantia livre R$ 5.029,80', []);
+ok(r.itens.find(i=>i.tipo==='saldo').preco, 2453.57,'saldo projetado');
+ok(r.itens.find(i=>i.campo==='garantia_livre').preco,5029.80,'garantia separada');
+ok(entende('Saldo reservado R$ 100,00\nGarantia livre R$ 200,00',[]).itens.some(i=>i.tipo==='saldo'),false,'saldo reservado não vira caixa');
+ok(entende('Saldo em conta R$ 100,00',[]).itens.some(i=>i.tipo==='saldo'),false,'saldo atual sozinho não substitui o projetado');
 console.log(`${n} verificações, nenhuma falha`);
