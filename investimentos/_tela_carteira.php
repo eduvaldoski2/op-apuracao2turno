@@ -5,15 +5,15 @@ $autos = pi_a_conferir();
 $provaveis = array_values(array_filter($ordens, fn($o) => $o['estado'] === 'provavel'));
 $semValidade = count(array_filter($ordens, fn($o) => $o['validade_tipo'] === 'desconhecida' && $o['estado'] === 'anotada'));
 $vencidas = pi_ordens_vencidas(); ?>
-<h1 class="titulo-tela">Carteira</h1>
+<h1 class="titulo-tela"><?= $v === 'dashboard' ? 'Dashboard' : ($v === 'ordens' ? 'Ordens' : ($v === 'historico' ? 'Histórico' : ($v === 'rendimento' ? 'Rendimento' : 'Carteira de ações'))) ?></h1>
 <?php // computador: os números da visão numa faixa
 $nums = match ($v) {
   'ordens' => [['Em ordens de compra', pi_brl($reservado), ''], ['Dinheiro disponível', pi_brl($caixa), ''], [$livre < 0 ? 'Falta se todas executarem' : 'Sobra se todas executarem', pi_brl(abs($livre)), $livre < 0 ? 'cai' : ''], ['Ordens em aberto', (string)count($ordens), '']],
-  'rendimento' => [],
+  'rendimento', 'dashboard' => [],
   'historico' => [['Resultado já realizado', var_brl((float)$cart['realizado']), cor((float)$cart['realizado'])], ['Vendido no mês', pi_brl($cart['vendido_mes']), $cart['vendido_mes'] > 20000 ? 'cai' : ''], ['Isenção mensal', 'até R$ 20 mil', ''], ['Lançamentos', (string)(int)pi_sql('SELECT COUNT(*) FROM ops_validas')->fetchColumn(), '']],
   default => [['Em ações', pi_brl($valorAcoes), ''], ['Resultado desde a compra', $custo > 0 ? var_brl($ganho) . ' (' . var_pct($ganho / $custo * 100) . ')' : '—', $custo > 0 ? cor($ganho) : ''], ['Variação no último pregão', $baseHoje > 0 ? var_brl($hojeRs) . ' (' . var_pct($hojeRs / $baseHoje * 100) . ')' : '—', $baseHoje > 0 ? cor($hojeRs) : ''], ['Em dinheiro', pi_brl($caixa), ''], ['Patrimônio', pi_brl($pat), '']],
 }; ?>
-<?php if ($v !== 'rendimento'): ?><section class="heroi so-cel">
+<?php if (!in_array($v,['rendimento','dashboard'],true)): ?><section class="heroi so-cel">
 <?php if ($v === 'ordens'): ?>
   <p class="rotulo">Em ordens de compra</p>
   <p class="valor"><?= valor_grande($reservado) ?></p>
@@ -106,11 +106,18 @@ $nums = match ($v) {
 
 <?php elseif ($v === 'dashboard'): require __DIR__ . '/_dashboard_posicoes.php'; ?>
 <?php elseif ($v === 'ordens'): ?>
+<?php
+$ladoUx = is_string($_GET['lado'] ?? null) ? $_GET['lado'] : 'todos'; if (!in_array($ladoUx,['todos','C','V'],true)) $ladoUx='todos';
+$comprasUx = array_values(array_filter($ordens,fn($o)=>$o['tipo']==='C'));
+$vendasUx = array_values(array_filter($ordens,fn($o)=>$o['tipo']==='V'));
+$ordensUx = $ladoUx==='C' ? $comprasUx : ($ladoUx==='V' ? $vendasUx : $ordens);
+?>
+<div class="ux-ordens-top"><nav class="ux-filtros" aria-label="Filtrar ordens"><?php foreach (['todos'=>['Todas',count($ordens)],'C'=>['Compras',count($comprasUx)],'V'=>['Vendas',count($vendasUx)]] as $k=>[$n,$num]): ?><a href="./?aba=carteira&amp;v=ordens&amp;lado=<?= e($k) ?>"<?= $ladoUx===$k ? ' aria-current="true"' : '' ?>><?= e($n) ?> <small><?= $num ?></small></a><?php endforeach; ?></nav><a class="botao leve" href="./?aba=registrar#print"><?= icone('camera') ?> Sincronizar Clear</a></div>
 <?php if ($semValidade): ?><section class="cartao folga"><h2>Ordens sem validade</h2><p class="fraco"><?= $semValidade === 1 ? 'Uma ordem foi anotada' : "$semValidade ordens foram anotadas" ?> sem validade. Enquanto não for informada, o painel não avisa quando o preço for atingido.</p><?= form('valem_cancelar', 'carteira') . oculto('v', 'ordens') ?><button class="cheio">Todas valem até eu cancelar</button></form></section><?php endif; ?>
 <section class="cartao" id="ordens">
-<?php if (!$ordens): ?><div class="titulo"><h2>Ordens em aberto</h2></div><p class="vazio">Nenhuma ordem em aberto. Anote as que você deixou na corretora para o painel acompanhar.</p><?php else:
+<?php if (!$ordensUx): ?><div class="titulo"><h2>Ordens em aberto</h2></div><p class="vazio"><?= $ordens ? 'Nenhuma ordem neste filtro.' : 'Nenhuma ordem em aberto. Anote as que você deixou na corretora para o painel acompanhar.' ?></p><?php else:
   $dist = fn($o) => falta_ordem($o, $cot[$o['ticker']]['preco'] ?? null) ?? 1e9;
-  $lista = $ordens; usort($lista, fn($a, $b) => $dist($a) <=> $dist($b)); $voltaOrdem = 'carteira'; ?>
+  $lista = $ordensUx; usort($lista, fn($a, $b) => $dist($a) <=> $dist($b)); $voltaOrdem = 'carteira'; ?>
 <h2 class="so-leitor">Ordens em aberto</h2><div class="so-cel"><?php require __DIR__ . '/_ordens.php'; ?></div><div class="so-pc rolagem"><?= pi_tabela_ordens($lista, $cot, 'carteira', false, $regras, $referencia) ?></div><?php endif; ?>
 </section>
 <p class="dupla acoes-pc"><a class="botao" href="./?aba=registrar&amp;ordem=1#nova-ordem">Anotar ordem</a><a class="botao leve" href="./?aba=registrar">Enviar print</a></p>

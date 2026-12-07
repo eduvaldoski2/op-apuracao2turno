@@ -39,7 +39,7 @@ caso('T02: abrir todas as páginas não muda ordens, saldo, histórico nem envia
 foreach ($cab as $l) if (preg_match('/^Set-Cookie: (PAINELB3SID=[^;]+)/i', $l, $m)) $sessao = $m[1];
 ok($sessao !== '', 'sessão criada');
 $antes = $foto();
-$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=dashboard', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas'];
+$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=dashboard', '?aba=carteira&v=dashboard&filtro=sem', '?aba=carteira&v=ordens&lado=V', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas'];
 foreach ($urls as $u) {
   [$cod, $html] = pede("/investimentos/$u", ['cookies' => ['teste_login=dono', $sessao]]);
   igual($cod, 200, "página $u");
@@ -49,6 +49,11 @@ foreach ($urls as $u) {
 ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'dashboard-pos-AAAA3'), 'dashboard mostra a posição AAAA3');
 ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'dashboard-pos-BBBB4'), 'dashboard mostra a posição BBBB4');
 ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'Ordem de venda'), 'dashboard mostra a venda anotada');
+ok(str_contains($paginas[''], 'ux-resumo'), 'atalhos operacionais no início');
+ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'Filtrar posições'), 'filtros do dashboard');
+ok(!str_contains($paginas['?aba=carteira&v=dashboard&filtro=sem'], 'id="dashboard-pos-AAAA3"'), 'filtro sem alvo exclui posição com ordem de venda');
+ok(str_contains($paginas['?aba=carteira&v=ordens&lado=V'], 'Filtrar ordens'), 'filtros de ordens');
+ok(str_contains($paginas['?aba=registrar'], 'data-print-filtro="financeiro"') && str_contains($paginas['?aba=registrar'], 'sincronizar-prints'), 'nova conferência de prints');
 $depois = $foto(); foreach ($antes as $t => $h) igual($depois[$t], $h, "tabela $t igual depois de navegar");
 ok(str_contains($paginas['?aba=carteira&v=ordens'], 'Confirme a execução'), 'mostra o que confirmar');
 ok(str_contains($paginas['?aba=carteira&v=ordens'], 'vale até cancelar'), 'mostra a validade');

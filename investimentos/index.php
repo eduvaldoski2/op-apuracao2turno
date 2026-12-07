@@ -228,16 +228,33 @@ if ($aba === 'empresa' && empty($cart['posicoes'][$emp]) && !array_filter($orden
   $segue = isset($regras[$emp]);
   $seguir = form($segue ? 'del_regra' : 'regra', 'empresa') . oculto('ticker', $emp) . '<button aria-label="' . ($segue ? 'Deixar de acompanhar' : 'Acompanhar') . '" title="' . ($segue ? 'Deixar de acompanhar' : 'Acompanhar') . '"' . ($segue ? ' class="marcada"' : '') . '>' . icone('estrela') . '</button></form>';
 }
-$nav = ['inicio' => 'Início', 'carteira' => 'Carteira', 'registrar' => 'Registrar', 'empresas' => 'Empresas', 'oportunidades' => 'Sinais'];
+$nav = ['inicio' => 'Início', 'carteira' => 'Carteira', 'registrar' => 'Registrar', 'empresas' => 'Empresas', 'oportunidades' => 'Radar'];
 echo $topo; ?>
 <body data-aba="<?= e($aba) ?>">
 <aside class="menu">
-  <a class="marca" href="./">Minhas ações</a>
-  <a class="botao registrar" href="./?aba=registrar"<?= $aba === 'registrar' ? ' aria-current="page"' : '' ?>><?= icone('registrar') ?>Registrar</a>
-  <nav aria-label="Menu"><?php foreach (['inicio' => ['Início', 'inicio', './'], 'carteira' => ['Carteira', 'carteira', './?aba=carteira'], 'empresas' => ['Empresas', 'empresas', './?aba=empresas'], 'oportunidades' => ['Sinais', 'sinais', './?aba=oportunidades']] as $k => [$n, $ic, $url]): ?>
-    <a class="mi<?= $k === $ativa ? ' ativa' : '' ?>" href="<?= $url ?>"<?= $k === $aba ? ' aria-current="page"' : '' ?>><?= icone($ic) ?><span><?= $n ?></span><?php if ($k === 'carteira' && $ordens): ?><em title="ordens em aberto"><?= count($ordens) ?></em><?php endif; ?></a>
-  <?php endforeach; ?></nav>
+  <a class="marca ux-marca" href="./"><img src="icone.svg" width="32" height="32" alt=""><span>Minhas ações<small>Painel de investimentos</small></span></a>
+  <a class="botao registrar" href="./?aba=registrar#print"<?= $aba === 'registrar' ? ' aria-current="page"' : '' ?>><?= icone('camera') ?>Sincronizar Clear</a>
+  <nav aria-label="Menu">
+    <span class="ux-menu-label">Acompanhamento</span>
+    <?php $visCarteira = is_string($_GET['v'] ?? null) ? $_GET['v'] : 'posicoes'; if (!in_array($visCarteira,['dashboard','ordens','historico','rendimento'],true)) $visCarteira='posicoes';
+    $linksUx = [
+      ['Início','inicio','./','inicio',null],
+      ['Posições','carteira','./?aba=carteira','carteira','posicoes'],
+      ['Dashboard','sinais','./?aba=carteira&amp;v=dashboard','carteira','dashboard'],
+      ['Ordens','registrar','./?aba=carteira&amp;v=ordens','carteira','ordens'],
+      ['Rendimento','sinais','./?aba=carteira&amp;v=rendimento','carteira','rendimento'],
+      ['Histórico','relogio','./?aba=carteira&amp;v=historico','carteira','historico'],
+    ];
+    foreach ($linksUx as [$n,$ic,$url,$k,$vUx]): $ativoUx = $aba === $k && ($vUx === null || $visCarteira === $vUx); ?>
+      <a class="mi<?= $ativoUx ? ' ativa' : '' ?>" href="<?= $url ?>"<?= $ativoUx ? ' aria-current="page"' : '' ?>><?= icone($ic) ?><span><?= e($n) ?></span><?php if ($vUx === 'ordens' && $ordens): ?><em title="ordens em aberto"><?= count($ordens) ?></em><?php endif; ?></a>
+    <?php endforeach; ?>
+    <span class="ux-menu-label">Análise</span>
+    <?php foreach (['empresas'=>['Empresas','empresas'],'oportunidades'=>['Oportunidades','sinais']] as $k=>[$n,$ic]): ?>
+      <a class="mi<?= $k === $ativa ? ' ativa' : '' ?>" href="./?aba=<?= $k ?>"<?= $k === $ativa ? ' aria-current="page"' : '' ?>><?= icone($ic) ?><span><?= e($n) ?></span></a>
+    <?php endforeach; ?>
+  </nav>
   <div class="pe">
+    <span class="ux-menu-label">Conta e dados</span><a class="mi<?= $aba === 'registrar' ? ' ativa' : '' ?>" href="./?aba=registrar"><?= icone('registrar') ?><span>Registro manual</span></a>
     <a class="mi<?= $aba === 'proventos' ? ' ativa' : '' ?>" href="./?aba=proventos"><?= icone('carteira') ?><span>Proventos</span></a>
     <a class="mi<?= $aba === 'avisos' ? ' ativa' : '' ?>" href="./?aba=avisos"><?= icone('ajustes') ?><span>Ajustes</span></a>
     <p class="mercado<?= $aberto ? ' aberto' : '' ?>"><i></i><span><?= $aberto ? 'Pregão aberto' : 'Pregão fechado' ?><?= $horaCot ? '<br>Preços de ' . date('d/m', $horaCot) . ' às ' . date('H:i', $horaCot) : '' ?><?= $aberto ? ' (15 min de atraso)' : '' ?></span></p>
@@ -247,7 +264,7 @@ echo $topo; ?>
 <header class="barra">
 <?php if ($aba === 'empresa'): ?><a class="volta" href="./?aba=empresas" aria-label="Voltar para Empresas"><?= icone('volta') ?></a><?php endif; ?>
 <a class="marca<?= $aba === 'inicio' ? '' : ' nao-celular' ?>" href="./">Minhas ações</a>
-<nav class="nav" aria-label="Seções"><?php foreach ($nav as $k => $n): if ($k === 'registrar'): ?><a class="mais" href="./?aba=registrar" aria-label="Registrar"<?= $ativa === $k ? ' aria-current="page"' : '' ?>><i><?= icone('registrar') ?></i></a><?php else: ?><a href="./?aba=<?= $k ?>"<?= $k === $ativa ? ' aria-current="page"' : '' ?>><?= icone($k === 'oportunidades' ? 'sinais' : $k) ?><span><?= $n ?></span></a><?php endif; endforeach; ?></nav>
+<nav class="nav" aria-label="Seções"><?php foreach ($nav as $k => $n): if ($k === 'registrar'): ?><a class="mais" href="./?aba=registrar#print" aria-label="Sincronizar Clear"<?= $ativa === $k ? ' aria-current="page"' : '' ?>><i><?= icone('camera') ?></i><span>Sincronizar</span></a><?php else: ?><a href="./?aba=<?= $k ?>"<?= $k === $ativa ? ' aria-current="page"' : '' ?>><?= icone($k === 'oportunidades' ? 'sinais' : $k) ?><span><?= $n ?></span></a><?php endif; endforeach; ?></nav>
 <div class="atalhos"><?= $seguir ?><a class="busca<?= in_array($aba, ['inicio', 'empresa'], true) ? '' : ' so-pc' ?>" href="./?aba=empresas&amp;procurar=1" aria-label="Procurar empresa"><?= icone('busca') ?><span>Procurar empresa</span></a><a class="novo" href="./?aba=registrar"><?= icone('registrar') ?>Registrar</a><a href="./?aba=avisos" aria-label="Ajustes"><?= icone('ajustes') ?></a></div>
 </header>
 <div class="topo-pc">

@@ -206,7 +206,10 @@
   const area = $('#print'); if (!area) return;
   const nomes = JSON.parse(area.dataset.nomes || '{}'), conhecidos = JSON.parse(area.dataset.conhecidos), jaOrdens = JSON.parse(area.dataset.ordens), jaPos = JSON.parse(area.dataset.posicoes), feitas = JSON.parse(area.dataset.feitas);
   const andamento = $('#andamento'), form = $('#conferir'), lidos = $('#lidos'), mexe = $('#mexe'), soltar = $('#soltar');
-  const itens = []; let motor = null, fila = Promise.resolve(), contador = 0, rotulo = '';
+  const itens = []; let motor = null, fila = Promise.resolve(), contador = 0, rotulo = '', pendentes = 0, filtroPrint = 'todos';
+  const botaoSync = $('#sincronizar-prints'), limpar = $('#limpar-prints');
+  function etapa(n) { area.querySelectorAll('[data-etapa]').forEach(e=>{ if(Number(e.dataset.etapa)===n) e.setAttribute('aria-current','step'); else e.removeAttribute('aria-current'); }); }
+  function ocupado() { botaoSync.disabled = pendentes > 0; limpar.disabled = pendentes > 0; area.setAttribute('aria-busy',pendentes > 0 ? 'true':'false'); }
 
   const motorOcr = () => motor || (motor = Tesseract.createWorker('por', 1, {
     workerPath: new URL('ocr/worker.min.js', location.href).href, corePath: new URL('ocr', location.href).href, langPath: new URL('ocr', location.href).href,
@@ -280,12 +283,33 @@
     caixa.addEventListener('change', () => no.classList.toggle('fora', !caixa.checked));
     it.valores = () => !caixa.checked ? null : monetario(it) && !c.tipo ? { tipo: it.tipo, campo: it.campo, preco: c.preco.value }
       : { tipo: c.tipo.value, lado: c.lado.value, ticker: c.ticker.value.trim().toUpperCase(), qtd: c.qtd.value.replace(/\D/g, ''), preco: c.preco.value, data: it.data || '' };
+    it.no = no; it.caixa = caixa; it.tipoAtual = () => c.tipo ? c.tipo.value : 'financeiro';
     return no;
   }
+
+  function filtrarPrint() {
+    for (const it of itens) it.no.hidden = filtroPrint !== 'todos' && it.tipoAtual() !== filtroPrint;
+    area.querySelectorAll('[data-print-filtro]').forEach(b=> {
+      const tipo = b.dataset.printFiltro;
+      b.setAttribute('aria-pressed', String(tipo === filtroPrint));
+      const n = itens.filter(i=>tipo === 'todos' || i.tipoAtual() === tipo).length;
+      const nome = {todos:'Todos',posicao:'Posições',ordem:'Ordens',operacao:'Execuções',financeiro:'Saldo e dados'}[tipo];
+      b.textContent = nome + ' (' + n + ')';
+    });
+    $('#ux-selecionados').textContent = itens.filter(i=>i.caixa.checked).length + ' de ' + itens.length + ' itens selecionados. Os filtros não alteram a seleção.';
+  }
+  area.querySelectorAll('[data-print-filtro]').forEach(b=>b.addEventListener('click',()=>{filtroPrint=b.dataset.printFiltro;filtrarPrint();}));
+  limpar.addEventListener('click',()=> {
+    if (pendentes || !window.confirm('Limpar os itens lidos sem salvar?')) return;
+    itens.length=0; contador=0; filtroPrint='todos'; lidos.replaceChildren();
+    form.hidden=true; $('#pos-completa').checked=false; $('#ord-completa').checked=false; mexe.checked=false;
+    andamento.textContent='Seleção limpa. Envie novas imagens.'; etapa(1);
+  });
 
   function receber(arquivos) {
     const lista = [...arquivos].filter(a => a.type.startsWith('image/')); if (!lista.length) return;
     if (!window.Tesseract || !window.LerPrint) { andamento.textContent = 'O leitor não carregou. Atualize a página.'; return; }
+    pendentes++; ocupado(); etapa(1);
     fila = fila.then(async () => {
       let achados = 0; const vazios = [], avisos = []; contador = itens.filter(i => i.tipo !== 'saldo').length;
       for (let i = 0; i < lista.length; i++) {
@@ -297,7 +321,7 @@
         } catch (e) { console.error(e); vazios.push(i + 1); }
       }
       if (itens.length) {
-        form.hidden = false;
+        form.hidden = false; etapa(2);
         // com o saldo vindo de um print, as compras não devem ser descontadas outra vez
         const temSaldo = itens.some(i => i.tipo === 'saldo'), temNegocio = itens.some(i => i.tipo === 'operacao');
         mexe.checked = temNegocio && !temSaldo; mexe.closest('label').hidden = !temNegocio;
@@ -306,7 +330,7 @@
       andamento.textContent = (achados ? `${achados} ${achados === 1 ? 'item lido' : 'itens lidos'}. Confira antes de confirmar.` : '')
         + (avisos.length ? ' ' + avisos.join(' ') : '')
         + (vazios.length ? ` Não reconheci nada na imagem ${vazios.join(', ')}: envie a tela inteira, sem cortes, ou preencha à mão.` : '');
-    });
+    }).catch(e=>{console.error(e); andamento.textContent='Falha ao ler as imagens. Tente novamente.';}).finally(()=>{pendentes--; ocupado();});
   }
 
   $('#arquivos').addEventListener('change', ev => { receber(ev.target.files); ev.target.value = ''; });
@@ -328,11 +352,13 @@
       + (retirarPos.length ? ' Retirar posições: ' + retirarPos.join(', ') + '.' : '')
       + (retirarOrd.length ? ' Retirar ordens: ' + retirarOrd.map(o=>o.split('|').join(' · ')).join('; ') + '.' : '');
     $('#previa-clear').textContent = texto;
+    filtrarPrint();
     return {pos,ord,texto};
   }
   form.addEventListener('change', previa);
   form.addEventListener('input', previa);
   form.addEventListener('submit', ev => {
+    if (pendentes) { ev.preventDefault(); return; }
     const escolhidos = itens.map(i => i.valores()).filter(Boolean);
     if (!escolhidos.length) { ev.preventDefault(); andamento.textContent = 'Marque ao menos um item.'; return; }
     const p = previa();
@@ -342,5 +368,6 @@
     if (($('#pos-completa').checked || $('#ord-completa').checked) && !window.confirm(p.texto + '\n\nConfirma que a lista marcada está completa? Itens ausentes serão retirados somente do painel.')) { ev.preventDefault(); return; }
     if (escolhidos.some(i=>i.tipo==='saldo')) mexe.checked = false;
     $('#itens').value = JSON.stringify(escolhidos);
+    etapa(3); botaoSync.disabled=true; botaoSync.textContent='Sincronizando…';
   });
 })();

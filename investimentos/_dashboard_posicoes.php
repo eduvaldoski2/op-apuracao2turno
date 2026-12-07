@@ -27,6 +27,15 @@ usort($itensDash, function ($a, $b) use ($ordDash) {
   };
   return $c ?: strcmp($a['t'], $b['t']);
 });
+$filtrosDash = ['todos'=>'Todas','perda'=>'No prejuízo','perto'=>'Até 3% da venda','atingiu'=>'Preço de venda atingido','sem'=>'Sem alvo'];
+$filtroDash = is_string($_GET['filtro'] ?? null) ? $_GET['filtro'] : 'todos'; if (!isset($filtrosDash[$filtroDash])) $filtroDash='todos';
+$filtradosDash = array_values(array_filter($itensDash,fn($i)=>match($filtroDash){
+  'perda'=>$i['gp'] !== null && $i['gp'] < 0,
+  'perto'=>$i['dist'] !== null && $i['dist'] > 0 && $i['dist'] <= 3,
+  'atingiu'=>$i['dist'] !== null && $i['dist'] <= 0,
+  'sem'=>$i['primeira'] === null,
+  default=>true,
+}));
 ?>
 <section class="dashboard-pos" aria-label="Dashboard de posições">
   <div class="dashboard-top"><h2>Dashboard de posições</h2>
@@ -40,13 +49,17 @@ usort($itensDash, function ($a, $b) use ($ordDash) {
     <div><span>Na primeira venda ou acima</span><b><?= $noAlvo ?></b><small><?= $semVenda ?> sem preço de venda</small></div>
   </div>
   <?php if ($comCotacao < count($itensDash)): ?><p class="fraco">Sem cotação para <?= count($itensDash) - $comCotacao ?> posição(ões). No resumo, o valor dessas posições é estimado pelo custo.</p><?php endif; ?>
-  <nav class="dashboard-ordem" aria-label="Ordenar gráficos"><span class="fraco">Ordenar:</span><?php foreach ($opcoesDash as $k => $nome): ?><a href="./?aba=carteira&amp;v=dashboard&amp;sort=<?= e($k) ?>"<?= $ordDash === $k ? ' aria-current="true"' : '' ?>><?= e($nome) ?></a><?php endforeach; ?></nav>
+  <nav class="ux-filtros" aria-label="Filtrar posições"><?php foreach ($filtrosDash as $k=>$n): ?><a href="./?aba=carteira&amp;v=dashboard&amp;sort=<?= e($ordDash) ?>&amp;filtro=<?= e($k) ?>"<?= $filtroDash === $k ? ' aria-current="true"' : '' ?>><?= e($n) ?></a><?php endforeach; ?></nav>
+  <nav class="dashboard-ordem" aria-label="Ordenar gráficos"><span class="fraco">Ordenar:</span><?php foreach ($opcoesDash as $k => $nome): ?><a href="./?aba=carteira&amp;v=dashboard&amp;sort=<?= e($k) ?>&amp;filtro=<?= e($filtroDash) ?>"<?= $ordDash === $k ? ' aria-current="true"' : '' ?>><?= e($nome) ?></a><?php endforeach; ?></nav>
   </div>
   <?php if (!$itensDash): ?><section class="cartao"><p class="vazio">Nenhuma posição cadastrada. Registre uma compra para visualizar o gráfico.</p></section><?php endif; ?>
+  <p class="ux-contagem"><?= count($filtradosDash) ?> de <?= count($itensDash) ?> posições</p>
+  <?php if (!$filtradosDash && $itensDash): ?><p class="vazio">Nenhuma posição neste filtro. <a href="./?aba=carteira&amp;v=dashboard">Ver todas</a></p><?php endif; ?>
   <div class="dashboard-grade">
-  <?php foreach ($itensDash as $item): extract($item, EXTR_OVERWRITE); ?>
+  <?php foreach ($filtradosDash as $item): extract($item, EXTR_OVERWRITE); ?>
     <article class="cartao" id="dashboard-pos-<?= e($t) ?>">
       <header class="dashboard-cab"><a class="ativo" href="<?= link_empresa($t) ?>"><?= selo_acao($t, '', true) ?><span><b><?= e($t) ?> · <?= e(pi_nome($t)) ?></b><small><?= (int)$p['qtd'] ?> ações<?= $atual !== null && !empty($q['cached']) ? ' · cotação anterior' : '' ?></small></span></a><?= pilula($gp) ?></header>
+      <div class="ux-pos-status"><span class="<?= $atual === null ? 'zero' : ($dist !== null && $dist <= 0 ? 'sobe' : ($gp !== null && $gp < 0 ? 'cai' : 'zero')) ?>"><?= $atual === null ? 'Sem cotação' : ($dist !== null && $dist <= 0 ? 'Preço de venda atingido · confira execução' : ($dist !== null && $dist <= 3 ? 'Próxima da venda' : ($gp !== null && $gp < 0 ? 'Abaixo do preço médio' : 'No médio ou acima'))) ?></span></div>
       <dl class="dados tres">
         <div><dt>Preço atual</dt><dd><?= $atual !== null ? pi_brl($atual) : '—' ?></dd><?php if (!empty($q['hora'])): ?><small><?= e(date('d/m H:i', (int)$q['hora'])) ?></small><?php endif; ?></div>
         <div><dt>Preço médio</dt><dd><?= pi_brl($medio) ?></dd></div>

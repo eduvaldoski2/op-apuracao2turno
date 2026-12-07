@@ -10,9 +10,15 @@ $historia = array_reverse(pi_sql('SELECT data, resultado FROM historico ORDER BY
 $quando = $horaCot && date('Y-m-d', $horaCot) === date('Y-m-d') ? 'hoje' : 'no último pregão';
 $perto = $ordens; $dist = fn($o) => falta_ordem($o, $cot[$o['ticker']]['preco'] ?? null) ?? 1e9; usort($perto, fn($a, $b) => $dist($a) <=> $dist($b));
 $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices_mercado(); ?>
-<p><a class="leve" href="./?aba=proventos">Ver calendário de dividendos e JCP →</a></p>
-<h1 class="titulo-tela so-pc">Início</h1>
-<h1 class="so-leitor so-cel">Início</h1>
+<h1 class="titulo-tela">Visão geral</h1>
+<?php $syncUx = pi_sql("SELECT quando FROM audit_events WHERE acao IN ('posicao_conciliada','saldo_do_print','informacoes_clear') ORDER BY id DESC LIMIT 1")->fetchColumn(); ?>
+<div class="ux-resumo" aria-label="Atalhos operacionais">
+  <a class="ux-atalho" href="./?aba=carteira&amp;v=dashboard"><?= icone('sinais') ?><span><small>Carteira</small><b><?= count($cart['posicoes']) ?> posições</b><small>Ver gráficos e alvos</small></span></a>
+  <a class="ux-atalho" href="./?aba=carteira&amp;v=ordens"><?= icone('carteira') ?><span><small>Ordens</small><b><?= count($ordens) ?> em aberto</b><small>Reservado: <?= pi_brl($reservado) ?></small></span></a>
+  <a class="ux-atalho" href="./?aba=carteira&amp;v=ordens"><?= icone('carteira') ?><span><small>Caixa após ordens</small><b class="<?= cor($livre) ?>"><?= pi_brl($livre) ?></b><small>Estimativa do painel</small></span></a>
+  <a class="ux-atalho ux-sync" href="./?aba=registrar#print"><?= icone('camera') ?><span><small>Clear</small><b>Sincronizar</b><small><?= $syncUx ? 'Último ajuste: ' . e(date('d/m H:i',strtotime($syncUx))) : 'Importar posições, ordens e saldo' ?></small></span></a>
+</div>
+<nav class="ux-links" aria-label="Outras análises"><a href="./?aba=proventos">Dividendos e JCP</a><a href="./?aba=carteira&amp;v=rendimento">Rentabilidade</a><a href="./?aba=oportunidades">Radar de oportunidades</a></nav>
 <?php if ($vazio): ?><section class="cartao folga"><h2>Comece pelo print</h2><p class="vazio">Envie as telas da sua corretora com a posição, as ordens e o saldo. O painel lê, você confere e confirma.</p><a class="botao grande cheio" href="./?aba=registrar"><?= icone('camera') ?>Enviar prints</a></section><?php endif; ?>
 <?php if ($indices): ?>
 <section class="indices so-pc" aria-label="Mercado"><?php foreach ($indices as $x): ?><div><span><?= e($x['nome']) ?></span><b><?= e($x['valor']) ?></b><em class="<?= cor($x['dia']) ?>"><?= var_pct($x['dia']) ?></em><?= pi_linhazinha($x['serie']) ?></div><?php endforeach; ?></section>
@@ -45,7 +51,7 @@ $curva = pi_curva_carteira($cart['posicoes'], $ano, $cot); $indices = pi_indices
   </div>
 
   <?php if ($valores): ?>
-  <section class="cartao suas o3"><div class="titulo"><h2>Suas ações</h2><a href="./?aba=carteira">Ver carteira</a></div>
+  <section class="cartao suas o3"><div class="titulo"><h2>Suas ações</h2><a href="./?aba=carteira&amp;v=dashboard">Ver gráficos</a></div>
   <ul class="lista so-cel"><?php foreach ($valores as $t => $val): $p = $cart['posicoes'][$t]; $q = $cot[$t] ?? null; ?>
     <li><a class="linha-acao" href="<?= link_empresa($t) ?>"><?= linha_ativo($t, e($t) . ', ' . (int)$p['qtd'] . ((int)$p['qtd'] === 1 ? ' ação' : ' ações'), pi_mini($curtas[$t] ?? [], $periodos($t)['hoje'][1]), pi_brl($val), pilula($q['dia'] ?? null)) ?></a></li>
   <?php endforeach; ?></ul>
