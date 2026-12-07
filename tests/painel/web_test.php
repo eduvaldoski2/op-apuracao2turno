@@ -39,13 +39,16 @@ caso('T02: abrir todas as páginas não muda ordens, saldo, histórico nem envia
 foreach ($cab as $l) if (preg_match('/^Set-Cookie: (PAINELB3SID=[^;]+)/i', $l, $m)) $sessao = $m[1];
 ok($sessao !== '', 'sessão criada');
 $antes = $foto();
-$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas'];
+$urls = ['', '?aba=carteira', '?aba=carteira&v=ordens', '?aba=carteira&v=dashboard', '?aba=carteira&v=historico', '?aba=carteira&v=rendimento', '?aba=registrar', '?aba=oportunidades', '?aba=desempenho', '?aba=avisos', '?aba=modelo', '?aba=empresas', '?aba=empresa&t=VALE3', '?aba=fichas'];
 foreach ($urls as $u) {
   [$cod, $html] = pede("/investimentos/$u", ['cookies' => ['teste_login=dono', $sessao]]);
   igual($cod, 200, "página $u");
   ok(!preg_match('/(Warning|Fatal error|Notice|Deprecated)(<\/b>)?:/', $html), "sem erro do PHP em '$u': " . (preg_match('/(?:Warning|Fatal error|Notice|Deprecated).{0,200}/s', $html, $m) ? strip_tags($m[0]) : ''));
   $paginas[$u] = $html;
 }
+ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'dashboard-pos-AAAA3'), 'dashboard mostra a posição AAAA3');
+ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'dashboard-pos-BBBB4'), 'dashboard mostra a posição BBBB4');
+ok(str_contains($paginas['?aba=carteira&v=dashboard'], 'Ordem de venda'), 'dashboard mostra a venda anotada');
 $depois = $foto(); foreach ($antes as $t => $h) igual($depois[$t], $h, "tabela $t igual depois de navegar");
 ok(str_contains($paginas['?aba=carteira&v=ordens'], 'Confirme a execução'), 'mostra o que confirmar');
 ok(str_contains($paginas['?aba=carteira&v=ordens'], 'vale até cancelar'), 'mostra a validade');

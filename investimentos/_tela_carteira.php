@@ -1,6 +1,6 @@
 <?php // Tela Carteira: posições, ordens e histórico. Incluída por index.php (acesso direto negado).
 require __DIR__ . '/_posicoes.php';
-$v = in_array($_GET['v'] ?? '', ['ordens', 'historico', 'rendimento'], true) ? $_GET['v'] : 'posicoes';
+$v = in_array($_GET['v'] ?? '', ['dashboard', 'ordens', 'historico', 'rendimento'], true) ? $_GET['v'] : 'posicoes';
 $autos = pi_a_conferir();
 $provaveis = array_values(array_filter($ordens, fn($o) => $o['estado'] === 'provavel'));
 $semValidade = count(array_filter($ordens, fn($o) => $o['validade_tipo'] === 'desconhecida' && $o['estado'] === 'anotada'));
@@ -29,7 +29,7 @@ $nums = match ($v) {
   <?= mercado() ?>
 <?php endif; ?>
 </section><?php endif; ?>
-<?= segmentos(['posicoes' => ['Posições', './?aba=carteira'], 'ordens' => ['Ordens' . ($ordens ? ' ' . count($ordens) : ''), './?aba=carteira&amp;v=ordens'], 'historico' => ['Histórico', './?aba=carteira&amp;v=historico'], 'rendimento' => ['Rendimento', './?aba=carteira&amp;v=rendimento']], $v, 'Visões da carteira') ?>
+<?= segmentos(['posicoes' => ['Posições', './?aba=carteira'], 'dashboard' => ['Dashboard', './?aba=carteira&amp;v=dashboard'], 'ordens' => ['Ordens' . ($ordens ? ' ' . count($ordens) : ''), './?aba=carteira&amp;v=ordens'], 'historico' => ['Histórico', './?aba=carteira&amp;v=historico'], 'rendimento' => ['Rendimento', './?aba=carteira&amp;v=rendimento']], $v, 'Visões da carteira') ?>
 <?php if ($nums): ?><section class="faixa-numeros so-pc"><?php foreach ($nums as [$n, $x, $c]): ?><div><span><?= e($n) ?></span><b class="<?= $c ?>"><?= e($x) ?></b></div><?php endforeach; ?></section><?php endif; ?>
 
 <?php if ($provaveis && !in_array($v, ['historico', 'rendimento'], true)): ?>
@@ -104,6 +104,7 @@ $nums = match ($v) {
 <?php endif; ?>
 </div>
 
+<?php elseif ($v === 'dashboard'): require __DIR__ . '/_dashboard_posicoes.php'; ?>
 <?php elseif ($v === 'ordens'): ?>
 <?php if ($semValidade): ?><section class="cartao folga"><h2>Ordens sem validade</h2><p class="fraco"><?= $semValidade === 1 ? 'Uma ordem foi anotada' : "$semValidade ordens foram anotadas" ?> sem validade. Enquanto não for informada, o painel não avisa quando o preço for atingido.</p><?= form('valem_cancelar', 'carteira') . oculto('v', 'ordens') ?><button class="cheio">Todas valem até eu cancelar</button></form></section><?php endif; ?>
 <section class="cartao" id="ordens">
