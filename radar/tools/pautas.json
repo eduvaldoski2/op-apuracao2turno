@@ -115,12 +115,13 @@
     "tse_21_acoes",
     "dallagnol_tse_pauta",
     "tse_lula_flavio_mil_acoes_campanha_23",
-    "pb_tse_flavio_brasileiro_07"
+    "pb_tse_flavio_brasileiro_07",
+    "meta_tse_dados_flavio_08"
    ],
-   "verificada": "2026-12-08-07h",
+   "verificada": "2026-12-08-19h",
    "fato_novo": true,
-   "ultimo_fato": "Em 4/12 o TSE aprovou sem ressalvas as contas de Lula e Alckmin e a diplomação está prevista para 10/12 (quinta); em 6/12 manteve mandato na Paraíba (Dinho) e em 7/12 Sebastião Reis suspendeu o mandato de Nelinho. A ação do Novo (aceita em 5/11) não teve decisão nova que eu tenha achado.",
-   "proximo": "Diplomação de Lula e Alckmin em 10/12 e decisão de Cueva sobre arquivar ou instruir a ação do Novo.",
+   "ultimo_fato": "Em 8/12 a Meta informou ao TSE que não conseguiu preservar parte dos dados pedidos na AIJE de Flávio contra Lula e Alckmin; a juíza auxiliar Larissa Almeida Nascimento deu três dias à defesa de Flávio, após intimação de 4/12.",
+   "proximo": "Manifestação da defesa de Flávio e decisão do relator Villas Bôas Cueva; diplomação de Lula e Alckmin prevista para quinta (10).",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -403,12 +404,14 @@
     "mercado_fechamento_08_11h",
     "pacote_fiscal_emendas_03_12",
     "super_quarta_copom_fed_08",
-    "big_techs_imposto_5_pimenta_08"
+    "big_techs_imposto_5_pimenta_08",
+    "dolar_572_08",
+    "pacote_fiscal_lula_pec_04_12"
    ],
-   "verificada": "2026-12-08-11h",
+   "verificada": "2026-12-08-19h",
    "fato_novo": true,
-   "ultimo_fato": "Em 7/12 o dólar caiu 0,30%, a R$ 5,6913, e a Bolsa recuou após o pacote fiscal; Copom e Fed decidem juros na quarta (9), a Super Quarta.",
-   "proximo": "Decisões de Copom e Fed na quarta (9) e tramitação da PEC e do projeto das big techs.",
+   "ultimo_fato": "Dólar fechou a R$ 5,72 na terça (8), em alta de cerca de 0,56%, após frustração com o pacote fiscal; chegou a R$ 5,80 pela manhã.",
+   "proximo": "Votação do projeto do pacote fiscal na Câmara, quarta (9), com relatoria de Cláudio Cajado (PP-BA).",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -653,33 +656,60 @@
    "aberta": true,
    "verificada": "2026-12-08-11h",
    "fato_novo": true
+  },
+  {
+   "id": "brb-federalizacao",
+   "tema": "BRB: projeto do GDF que autoriza federalizar ou privatizar o banco",
+   "prio": "P1",
+   "aberta": true,
+   "materias": [
+    "brb_cldf_projeto_08",
+    "brb_bloqueio_bens_05"
+   ],
+   "verificada": "2026-12-08-19h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 8/12 o GDF enviou à CLDF projeto que autoriza vender as ações no BRB, com preferência pela federalização; a efetivação depende de autorização do Banco Central. A Caixa estuda a federalização.",
+   "proximo": "Votação do projeto na CLDF e definição do caminho (federalização ou privatização)."
+  },
+  {
+   "id": "libano-hezbollah",
+   "tema": "Líbano: Hezbollah, caso dos explosivos e disputa com o governo Aoun",
+   "prio": "P1",
+   "aberta": true,
+   "materias": [
+    "lib_hezbollah_greve_08"
+   ],
+   "verificada": "2026-12-08-19h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 8/12 o Hezbollah convocou greve geral e protestos para quarta (9), contra a decisão do gabinete de 1º/12 de levar o caso da van com explosivos ao Conselho Judicial; Aoun disse que não há volta.",
+   "proximo": "Greve e protestos de quarta (9); decisão do Conselho Judicial, sem data definida."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-08-11h",
-   "achado": "Israel: Eisenkot anunciou governo com 47 deputados (Axios, 6/12); voto de confiança em cerca de uma semana."
+   "feita": "2026-12-08-19h",
+   "achado": "Líbano: Hezbollah convoca greve geral para 9/12 contra o encaminhamento do caso de explosivos à Justiça (Al Jazeera, 8/12). Nenhuma queda ou prisão de chefe de Estado encontrada na busca."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-08-11h",
-   "achado": "Venezuela: indultos prometidos sem decreto nem lista (Al Jazeera 2/12; La Patilla 2/12). Paraguai: BC aprovou a venda de ativos do Ueno (centralbanking; euribor 4/12)."
+   "feita": "2026-12-08-19h",
+   "achado": "Bolívia: expulsão e transferência à PF do brasileiro apelidado de Pablo Escobar de Goiás, após invasão de clínica em Santa Cruz (8/12). Argentina e Paraguai: buscas sem fato novo nesta passada."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-19h",
+   "achado": "Ucrânia/Rússia: avião do governo dos EUA pousa na Rússia pela segunda vez em três dias (g1, 8/12). Líbano: greve do Hezbollah. Brasil e outros 132 países assinam declaração sobre regras de guerra (Folha, 8/12)."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-19h",
+   "achado": "EUA: DOJ acusa executivo ligado à Megaspeed de desviar US$ 2,5 bi em servidores Nvidia para a China (8/12). França: governo avalia aprovar o orçamento sem votação, sem decisão final (Reuters, 2/12). Alemanha: AfD chega ao governo de Saxônia-Anhalt (já no Radar)."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Fed e Copom decidem juros na quarta (9), a Super Quarta (InfoMoney, 8/12). Dólar fechou a R$ 5,6913 em 7/12 (Correio Braziliense).",
-   "feita": "2026-12-08-11h"
+   "achado": "Dólar fecha a R$ 5,72 em 8/12 (alta de cerca de 0,56%), após frustração com o pacote fiscal; chegou a R$ 5,80 pela manhã.",
+   "feita": "2026-12-08-19h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
@@ -688,28 +718,28 @@
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-08-11h",
-   "achado": "PEC e PL do pacote: Valor (7/12) diz que a PEC deve ser votada no Senado nesta semana; g1 aponta projeto das big techs apresentado na Câmara. Fonte não confirmada pelo Radar."
+   "feita": "2026-12-08-19h",
+   "achado": "Câmara: Motta define Cláudio Cajado (PP-BA) relator do projeto do pacote fiscal; plenário na quarta (9)."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-08-11h",
-   "achado": "STF: Gilmar Mendes abriu divergência na ação do PSD sobre 2º turno no Rio; placar 2 a 1 (O Dia e Itatiaia, 7/12). Anvisa: diretor afastado e alvo da PF (A Crítica, 7/12)."
+   "feita": "2026-12-08-19h",
+   "achado": "STF: Moraes autoriza deputado eleito a defender Bolsonaro, mas proíbe visitas (8/12). TSE: Meta diz que não preservou dados na AIJE de Flávio contra Lula (8/12)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-08-11h",
-   "achado": "Pesquisa Mulheres & Bets: 67% apoiam o fim das bets (Agência Brasil, 8/12)."
+   "feita": "2026-12-08-19h",
+   "achado": "PL: Valdemar viaja a Miami na quinta (10) para encontrar Eduardo Bolsonaro; racha com Nikolas (8/12). Deputado Bilynskyj desafia Lula a exame de DNA (7/12)."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-08-11h",
-   "achado": "Dólar, IOF sobre LCI e LCA (5% do IR, segundo Durigan), Fiemg e Super Quarta (7 e 8/12)."
+   "feita": "2026-12-08-19h",
+   "achado": "Economia: dólar a R$ 5,72 e pacote fiscal em votação na Câmara. Nenhuma decisão nova do Banco Central identificada nesta passada."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-08-11h",
-   "achado": "Parcial: RJ (UPAs, Alerj, STF), MG (teto Propag, Fiemg), NE (Poze em PE, estiagem no MA, TCE de AL), Sul (reforma de Moro no PR), SP (caso do botox na Lapa). Ainda abaixo de 3 veículos locais em várias sub-regiões."
+   "feita": "2026-12-08-19h",
+   "achado": "SP: pedágio da Tamoios com garantia inicial de R$ 24,2 mi de dinheiro público (8/12). DF: projeto do BRB na CLDF (8/12). BA: 41,5% da Bahiagás vendidos à Mitsui por R$ 1,33 bi (8/12). CE: Elmano prevê novo secretariado até 20/12."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
