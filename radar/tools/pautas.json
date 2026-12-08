@@ -399,12 +399,16 @@
     "rotativo_cartao_30",
     "dolar_semana_05",
     "dolar_bolsa_semana_06",
-    "trump_fed_corte_gigantesco_07"
+    "trump_fed_corte_gigantesco_07",
+    "mercado_fechamento_08_11h",
+    "pacote_fiscal_emendas_03_12",
+    "super_quarta_copom_fed_08",
+    "big_techs_imposto_5_pimenta_08"
    ],
-   "verificada": "2026-12-08-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 7/12: Trump volta a atacar o Fed e pede 'corte gigantesco' às vésperas da decisão de juros de quarta (9)",
-   "proximo": "Acompanhar as decisões de juros de quarta (9/12) e seus efeitos no câmbio.",
+   "verificada": "2026-12-08-11h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 7/12 o dólar caiu 0,30%, a R$ 5,6913, e a Bolsa recuou após o pacote fiscal; Copom e Fed decidem juros na quarta (9), a Super Quarta.",
+   "proximo": "Decisões de Copom e Fed na quarta (9) e tramitação da PEC e do projeto das big techs.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -496,10 +500,10 @@
     "israel_eisenkot_governo_23",
     "israel_eisenkot_governo_06"
    ],
-   "verificada": "2026-12-08-07h",
+   "verificada": "2026-12-08-11h",
    "fato_novo": true,
-   "ultimo_fato": "Em 7/12 Eisenkot notificou o Knesset de que formou governo; voto de confiança não antes de quarta (9), posse não antes de quinta (10), prazo legal até 14/12; UTJ sem decidir e deputados do bloco hesitam.",
-   "proximo": "Voto de confiança e posse entre 9 e 14/12; decisão da UTJ."
+   "ultimo_fato": "Em 6/12 Eisenkot informou a Herzog que formou governo com a base de 47 deputados do seu bloco; o voto de confiança deve ocorrer em cerca de uma semana e a UTJ ainda não decidiu.",
+   "proximo": "Voto de confiança no Knesset (em cerca de uma semana) e decisão da UTJ."
   },
   {
    "id": "ira-oriente-medio",
@@ -561,10 +565,10 @@
     "venezuela_indultos_delcy_02",
     "venezuela_indultos_delcy_06"
    ],
-   "ultimo_fato": "Em 7/12 Delcy Rodríguez disse a jornal americano que estabilidade econômica vem antes da mudança política; indultos prometidos em 1/12 seguem sem lista, critérios ou decreto, e familiares cobram libertações antes do Natal.",
-   "proximo": "Decreto de indultos e lista de beneficiados ao longo de dezembro; contagem do Foro Penal.",
+   "ultimo_fato": "Até 7/12 não havia decreto, lista nem critérios para os indultos anunciados por Delcy Rodríguez em 1º/12; o governo diz ter libertado 400 presos políticos, número contestado pelo El Espectador.",
+   "proximo": "Decreto e lista de beneficiados ao longo de dezembro; contagem do Foro Penal.",
    "aberta": true,
-   "verificada": "2026-12-08-07h",
+   "verificada": "2026-12-08-11h",
    "fato_novo": true
   },
   {
@@ -572,13 +576,14 @@
    "tema": "Teto de gastos e adesão de Minas ao Propag",
    "prio": "P1",
    "materias": [
-    "mg_propag_teto_plenario_02"
+    "mg_propag_teto_plenario_02",
+    "mg_teto_gastos_propag_08"
    ],
-   "ultimo_fato": "O PLC 71/25 (teto de gastos) foi aprovado em primeiro turno em 2/12 por unanimidade na ALMG; sem data confirmada do segundo turno até 7/12.",
-   "proximo": "Votação em segundo turno na ALMG, esperada antes do recesso.",
+   "ultimo_fato": "Em 2/12 o teto de gastos ligado ao Propag foi aprovado em 1º turno por unanimidade na ALMG; sem data confirmada para o 2º turno até 7/12.",
+   "proximo": "Votação em 2º turno na Assembleia, esperada antes do recesso.",
    "aberta": true,
-   "verificada": "2026-12-08-07h",
-   "fato_novo": false
+   "verificada": "2026-12-08-11h",
+   "fato_novo": true
   },
   {
    "id": "rj-plantao-upas",
@@ -586,12 +591,13 @@
    "prio": "P2",
    "materias": [
     "rj_upas_estaduais_restricao_02",
-    "rj_upa_greve_medicos_07"
+    "rj_upa_greve_medicos_07",
+    "rj_upas_plantao_medicos_08"
    ],
-   "ultimo_fato": "Em 7/12: Médicos das UPAs estaduais do Rio decidem hoje o rumo da greve contra o corte no valor do plantão",
-   "proximo": "Acompanhar planilhas de custo, condições do atendimento e a reunião de 7/12 às 11h.",
+   "ultimo_fato": "Em 30/11 e 1º/12 o Diário do Rio informou que as UPAs estaduais passaram a atender só urgências e terão redução de salário; em 3/12 o sindicato marcou reunião com o governo para a semana seguinte.",
+   "proximo": "Reunião do sindicato com o governo (semana de 7/12) e decisão sobre a greve.",
    "aberta": true,
-   "verificada": "2026-12-07-11h",
+   "verificada": "2026-12-08-11h",
    "fato_novo": true
   },
   {
@@ -639,25 +645,26 @@
    "tema": "Projeto de repasse de R$ 250 milhões à saúde municipal do Rio",
    "prio": "P1",
    "materias": [
-    "rj_alerj_saude_municipios_250mi_02"
+    "rj_alerj_saude_municipios_250mi_02",
+    "rj_alerj_repasse_saude_08"
    ],
-   "ultimo_fato": "A Alerj aprovou em 2/12 o PL 8.535/26 (R$ 250 milhões a 92 municípios, de economia da Casa); aguarda sanção ou veto do governador em exercício, Ricardo Couto; sem registro de sanção até 7/12.",
-   "proximo": "Sanção ou veto e publicação no Diário Oficial.",
+   "ultimo_fato": "A Alerj aprovou em 2/12 o PL 8.535/26, de R$ 250 milhões para 92 municípios; até 7/12 não havia registro de sanção.",
+   "proximo": "Sanção ou veto do governador em exercício e publicação no Diário Oficial.",
    "aberta": true,
-   "verificada": "2026-12-08-07h",
-   "fato_novo": false
+   "verificada": "2026-12-08-11h",
+   "fato_novo": true
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "Israel: Eisenkot anunciou governo com 47 deputados (Axios, 6/12); voto de confiança em cerca de uma semana."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "Venezuela: indultos prometidos sem decreto nem lista (Al Jazeera 2/12; La Patilla 2/12). Paraguai: BC aprovou a venda de ativos do Ueno (centralbanking; euribor 4/12)."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
@@ -671,38 +678,38 @@
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões).",
-   "feita": "2026-12-08-07h"
+   "achado": "Fed e Copom decidem juros na quarta (9), a Super Quarta (InfoMoney, 8/12). Dólar fechou a R$ 5,6913 em 7/12 (Correio Braziliense).",
+   "feita": "2026-12-08-11h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "Pacote fiscal anunciado em 7/12 (Moretti, Durigan e líder do governo); projeto de 5% sobre big techs de Paulo Pimenta (g1, 8/12)."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "PEC e PL do pacote: Valor (7/12) diz que a PEC deve ser votada no Senado nesta semana; g1 aponta projeto das big techs apresentado na Câmara. Fonte não confirmada pelo Radar."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "STF: Gilmar Mendes abriu divergência na ação do PSD sobre 2º turno no Rio; placar 2 a 1 (O Dia e Itatiaia, 7/12). Anvisa: diretor afastado e alvo da PF (A Crítica, 7/12)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "Pesquisa Mulheres & Bets: 67% apoiam o fim das bets (Agência Brasil, 8/12)."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "Dólar, IOF sobre LCI e LCA (5% do IR, segundo Durigan), Fiemg e Super Quarta (7 e 8/12)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-08-07h",
-   "achado": "Pesquisa nas capas coletadas, no artigo.cjs e na web em 7–8/12; achados registrados nas matérias novas e atualizadas desta edição (pacote fiscal, dosimetria no STF, racha no PL, Líbano, Reino Unido, Trump, Israel, regiões)."
+   "feita": "2026-12-08-11h",
+   "achado": "Parcial: RJ (UPAs, Alerj, STF), MG (teto Propag, Fiemg), NE (Poze em PE, estiagem no MA, TCE de AL), Sul (reforma de Moro no PR), SP (caso do botox na Lapa). Ainda abaixo de 3 veículos locais em várias sub-regiões."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
