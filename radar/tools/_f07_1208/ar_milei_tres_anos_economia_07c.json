@@ -1,0 +1,40 @@
+{
+ "id": "ar_milei_tres_anos_economia_07c",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Argentina",
+  "hora": "7/12",
+  "t": "Milei chega a três anos com inflação de 33,1% em 12 meses, superávit fiscal e debate sobre recessão técnica",
+  "sub": "A atividade caiu 1,8% no 3º trimestre e 0,6% no 2º; o ministro Caputo contesta o termo, e o PIB oficial sai em 16 de dezembro.",
+  "dado": {
+   "n": "33,1%",
+   "l": "inflação em 12 meses até outubro, contra 31,5% em 2025"
+  },
+  "resumo": "O presidente argentino Javier Milei completa três anos de governo na quinta-feira (10) com inflação de 33,1% em 12 meses até outubro, acima dos 31,5% de 2025, e atividade em queda de 0,6% no 2º trimestre e 1,8% no 3º, segundo o Indec. O ministro Luis Caputo contesta o termo recessão técnica. Há superávit fiscal e reservas de mais de US$ 48 bilhões, mas o desemprego é de 7,9% e a inadimplência das famílias passa de 12%.",
+  "upd": "Entram a inflação de 33,1% em 12 meses até outubro, a queda da atividade nos dois últimos trimestres e a resposta do ministro Caputo sobre a recessão técnica.",
+  "fundo": "O presidente argentino, Javier Milei, do partido A Liberdade Avança, de direita, completa três anos de governo na quinta-feira (10) com a inflação em 33,1% nos 12 meses até outubro, acima dos 31,5% com que o país fechou 2025, e com o debate aberto sobre uma recessão técnica. A atividade econômica caiu 1,8% no terceiro trimestre e 0,6% no segundo, segundo o Indec, o instituto de estatísticas argentino, números citados pelo jornal chileno Emol.\n\n## A disputa sobre a recessão\n\nDois trimestres seguidos de queda configuram recessão técnica na definição usual. O ministro da Economia, Luis Caputo, chamou a expressão de \"definição arbitrária\" e lembrou que a atividade subiu 1,1% em setembro. O dado oficial do PIB do terceiro trimestre será divulgado em 16 de dezembro. O Orçamento de 2027, aprovado pela Câmara dos Deputados, prevê crescimento de 4% e inflação média de 21,1%; consultorias privadas estimam para 2026 cerca de 1% de expansão e 30,4% de inflação.\n\nA inflação mensal foi de 2,2% em outubro, e 26,3% no acumulado do ano. A inflação de moradia e serviços básicos subiu 693% desde que Milei assumiu, contra 354% do índice geral, segundo o Emol. A cesta básica subiu 39,2% em um ano. Os salários do setor privado formal avançaram 31,2% em 12 meses até setembro, abaixo dos 33,4% de inflação do mês, e os do setor público estão 15,4% abaixo do nível de 2023 em termos reais.\n\n## O que melhorou\n\nA inflação de 2023, que chegou a 211,4% no ano, segue muito abaixo. O governo tem superávit fiscal desde 2024, o primeiro desde 2010, e o saldo comercial passou de cerca de US$ 7 bilhões em 2023 para mais de US$ 24 bilhões de janeiro a outubro de 2026, de acordo com análise publicada pelo site Dolarhoy. As reservas do banco central subiram de cerca de US$ 21 bilhões para mais de US$ 48 bilhões, e o risco-país, indicador dos juros cobrados da dívida do país, superou 1.000 pontos em novembro, segundo o Emol, depois de ter ficado abaixo de 450 em meados do ano, de acordo com balanços locais.\n\n## O que não melhorou\n\nO desemprego chegou a 7,9% no segundo trimestre, o maior nível do atual governo, ante 5,7% no fim de 2023. A informalidade passou de 41,4% para 45%. A inadimplência das famílias, que era de cerca de 3% dos créditos em dezembro de 2023, ultrapassa 12% desde setembro. O número de empresas com ao menos um empregado formal caiu de cerca de 511 mil para 480 mil entre novembro de 2023 e agosto de 2026, a pior queda nos primeiros 33 meses de um governo, segundo a Fundar, centro de estudos citado pelo Dolarhoy. A dívida pública subiu de US$ 370 bilhões para US$ 490 bilhões, embora a parcela devida a credores privados e organismos tenha caído de 85% para 41% do PIB.\n\n## O que vem agora\n\nO PIB do terceiro trimestre sai em 16 de dezembro. A eleição presidencial está prevista para 24 de outubro de 2027, com segundo turno provisório em 21 de novembro.\n\n## O que ainda não está confirmado\n\nOs números do Indec sobre o terceiro trimestre ainda dependem da divulgação oficial, e os dados de pobreza do segundo semestre de 2026 não saíram. As projeções de consultorias divergem das do governo.\n\nNUMS 33,1%|inflação em 12 meses até outubro;7,9%|desemprego no 2º trimestre;12%|inadimplência das famílias",
+  "fontes": [
+   [
+    "Emol (Chile)",
+    "https://www.emol.com/noticias/Economia/2026/11/29/1218439/argentina-economia-recesion-tecnica-milei.html"
+   ],
+   [
+    "Dolarhoy (Argentina)",
+    "https://dolarhoy.com/economia/tres-anos-de-javier-milei-los-numeros-que-muestran-avances-y-retrocesos-202612414100"
+   ],
+   [
+    "El Tribuno (Argentina)",
+    "https://www.eltribuno.com/nacionales/2026-12-7-0-45-0-milei-cumple-tres-anos-con-logros-macro-y-una-economia-real-debilitada"
+   ],
+   [
+    "Hoy Día Córdoba (Argentina)",
+    "https://hoydia.com.ar/economia/la-economia-de-milei-como-evolucionaron-los-principales-indicadores-a-tres-anos-de-su-gestion/"
+   ],
+   [
+    "Diario Neuquino (Argentina)",
+    "https://diarioneuquino.com.ar/la-economia-en-el-tercer-ano-de-javier-milei-en-10-graficos/"
+   ]
+  ]
+ }
+}

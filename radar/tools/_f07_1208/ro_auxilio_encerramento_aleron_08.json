@@ -1,0 +1,25 @@
+{
+ "id": "ro_auxilio_encerramento_aleron_08",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Rondônia · Assembleia",
+  "hora": "7/12",
+  "fonteunica": true,
+  "t": "Ação popular barra pagamento de R$ 90 mil a deputados de Rondônia que não se reelegeram",
+  "sub": "A estimativa é de R$ 720 mil em auxílio de fim de mandato; a Mesa Diretora da Assembleia revogou o benefício, segundo um portal local.",
+  "dado": {
+   "n": "R$ 720 mil",
+   "l": "custo estimado do auxílio para os parlamentares não reeleitos"
+  },
+  "resumo": "Uma ação popular do advogado André Fernando Santana da Silva, de Vilhena, impediu a Assembleia Legislativa de Rondônia de pagar o Auxílio de Encerramento de Mandato Parlamentar aos deputados estaduais que não se reelegeram em outubro de 2026. O autor estima R$ 90 mil por parlamentar, ou R$ 720 mil no total. O portal Rondônia ao Vivo informa que a Mesa Diretora revogou o bônus.",
+  "fundo": "Uma ação popular apresentada por um advogado de Vilhena impediu a Assembleia Legislativa de Rondônia de pagar o chamado Auxílio de Encerramento de Mandato Parlamentar aos deputados estaduais que não conseguiram se reeleger nas eleições de outubro de 2026. O valor que cada parlamentar receberia é de R$ 90 mil, segundo o autor da ação, e serviria como auxílio mudança, de acordo com o Tudo Rondônia.\n\nO autor, André Fernando Santana da Silva, recorreu a um instrumento previsto na Constituição Federal que permite a qualquer cidadão, no exercício de seus direitos políticos, ir à Justiça contra atos que lesem o patrimônio público e a moralidade administrativa. Pela estimativa dele, a despesa para os cofres públicos poderia chegar a R$ 720 mil, o que corresponde a oito parlamentares beneficiados com R$ 90 mil cada.\n\n## O papel do cidadão e do Ministério Público\n\nO Tudo Rondônia observa que a defesa do patrimônio público e a fiscalização da legalidade dos atos administrativos estão entre as atribuições do Ministério Público de Rondônia, e que a iniciativa partiu de um cidadão. A ação popular é o instrumento que permite esse tipo de questionamento sem a participação de órgãos de controle.\n\n## A resposta da Assembleia\n\nO portal Rondônia ao Vivo publicou na segunda-feira (7) que a Mesa Diretora da Assembleia revogou o bônus destinado aos deputados não reeleitos.\n\n## O que vem agora\n\nA ação segue o curso na Justiça, que ainda pode decidir sobre o pedido do autor.\n\n## O que ainda não está confirmado\n\nO ato formal da revogação e a data de sua edição não foram divulgados; também não está claro se a Justiça concedeu liminar ou se a Mesa Diretora agiu por conta própria depois da ação, nem se algum parlamentar já recebeu valores.",
+  "fontes": [
+   [
+    "Tudo Rondônia (ação popular)",
+    "https://www.tudorondonia.com/noticias/advogado-usa-acao-popular-e-barra-auxilio-a-deputados-derrotados-nas-eleicoes-em-rondonia,165706.shtml"
+   ]
+  ]
+ }
+}

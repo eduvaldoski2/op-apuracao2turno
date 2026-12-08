@@ -1,0 +1,32 @@
+{
+ "id": "pr_moro_reforma_administrativa_08",
+ "tipo": "novo",
+ "o": {
+  "reg": "sul",
+  "k": "Regiões · Paraná",
+  "hora": "7/12",
+  "t": "Moro envia à Assembleia do Paraná reforma que reduz as secretarias de 24 para 20, sem corte imediato de comissionados",
+  "sub": "Governo eleito também cria Superintendência de Execução Penal a partir de 2027, anunciada pelo futuro secretário de Segurança, Fabiano Bordignon.",
+  "dado": {
+   "n": "24 para 20",
+   "l": "secretarias estaduais previstas na reforma"
+  },
+  "resumo": "O governador eleito do Paraná, Sergio Moro, do PL, partido de direita, apresentou na segunda-feira (7) à Assembleia Legislativa (Alep) projeto de reforma administrativa que reduz as secretarias de 24 para 20, por fusão ou extinção de pastas. O texto não corta de imediato os cargos comissionados, que poderão ser remanejados sem aumento de despesa. No mesmo dia, o futuro secretário de Segurança, Fabiano Bordignon, anunciou uma Superintendência de Execução Penal para 2027.",
+  "fundo": "O governador eleito do Paraná, Sergio Moro, do PL, partido de direita, apresentou na segunda-feira (7) à Assembleia Legislativa do Paraná (Alep) a proposta de reforma administrativa do novo governo, que assume em 2027. O projeto reduz o número de secretarias estaduais de 24 para 20, por meio da fusão de pastas ou da extinção de estruturas que hoje funcionam separadas.\n\n## Sem corte imediato de comissionados\n\nO texto enviado aos deputados trata da estrutura organizacional das secretarias e não estabelece cortes no quadro de cargos comissionados, indicados sem concurso. Os cortes eram uma das medidas do plano de governo apresentado pela campanha de Moro ao Tribunal Superior Eleitoral. Pelo projeto, as funções existentes poderão ser redistribuídas entre as novas estruturas, desde que não haja aumento de despesa, previsão que consta do artigo 52 do texto.\n\nNesta semana, o governador eleito afirmou que a reorganização vai gerar economia, mas a equipe ainda não tem cálculos precisos sobre a redução dos gastos. O objetivo anunciado é tornar a gestão mais ágil.\n\n## Superintendência para o sistema prisional\n\nTambém na segunda-feira, o futuro secretário de Segurança Pública, Fabiano Bordignon, anunciou, com aval de Moro, a criação da Superintendência de Execução Penal a partir de 2027. O órgão ficará responsável pelo acompanhamento estratégico do sistema prisional e deverá concentrar o planejamento da segurança das unidades, a inteligência, a ampliação de vagas e o trabalho dos detentos. A Polícia Penal será mantida e integrará a nova estrutura.\n\n## O que vem agora\n\nO projeto segue para tramitação na Alep, e analistas citados na imprensa paranaense o tratam como um teste da relação do novo governo com os deputados.\n\n## O que ainda não está confirmado\n\nNão há estimativa oficial de economia nem calendário de votação.\n\nNUMS 24 para 20|secretarias estaduais;0|cortes imediatos de comissionados no texto;2027|início da nova estrutura",
+  "fontes": [
+   [
+    "Gazeta do Povo (reforma administrativa de Moro)",
+    "https://www.gazetadopovo.com.br/parana/moro-entrega-plano-de-reforma-com-menos-pastas-e-mantem-cargos-comissionados/"
+   ],
+   [
+    "Gazeta do Povo (reforma prevê redução de secretarias)",
+    "https://www.gazetadopovo.com.br/parana/reforma-de-moro-preve-reducao-de-secretarias-sem-corte-imediato-de-cargos-comissionados/"
+   ],
+   [
+    "Gazeta do Povo (Superintendência de Execução Penal)",
+    "https://www.gazetadopovo.com.br/parana/governo-moro-cria-superintendencia-para-acompanhar-sistema-prisional/"
+   ]
+  ],
+  "ed": "regioes"
+ }
+}

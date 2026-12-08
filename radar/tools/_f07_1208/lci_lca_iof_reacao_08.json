@@ -1,0 +1,39 @@
+{
+ "id": "lci_lca_iof_reacao_08",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Impostos",
+  "hora": "7/12",
+  "t": "Governo vai cobrar IOF sobre novas LCI e LCA por decreto, e o setor imobiliário critica a medida",
+  "sub": "A cobrança equivale a 5% do Imposto de Renda e não atinge títulos já comprados; medida semelhante caducou no Congresso em 2025.",
+  "dado": {
+   "n": "5%",
+   "l": "carga equivalente de IR que o IOF terá sobre títulos incentivados novos"
+  },
+  "resumo": "O ministro da Fazenda, Dario Durigan, anunciou na segunda-feira (7) que vai preparar um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como LCI e LCA. A carga será equivalente a 5% do Imposto de Renda, sem atingir os papéis já comprados. A medida faz parte do pacote fiscal e dispensa aval do Congresso, mas o setor imobiliário diz que ela pode reduzir empregos e encarecer o financiamento.",
+  "fundo": "O governo federal vai editar um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA), anunciou na segunda-feira (7) o ministro da Fazenda, Dario Durigan. A alíquota exata ainda não foi definida, mas corresponderá a uma carga equivalente a 5% do Imposto de Renda (IR). A medida integra o pacote de ajuste fiscal apresentado no mesmo dia.\n\n## Como funciona a mudança\n\nHoje esses investimentos são isentos de IR para pessoas físicas e têm alíquota zero de IOF após 30 dias de aplicação. Pela proposta, a cobrança incide somente sobre operações feitas depois da entrada em vigor do decreto, e os títulos que já estão nas carteiras dos investidores ficam preservados. O ministro do Planejamento, Bruno Moretti, afirmou que a iniciativa tem caráter regulatório e atinge apenas o fluxo de novas aplicações. As alíquotas valem a partir de 2027, e a medida também alcança títulos como CRI e CRA, os certificados de recebíveis imobiliários e do agronegócio.\n\nDurigan disse que prepara o texto para levá-lo ao presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, dentro do processo de transição de governo. Como decreto, a medida dispensa votação no Congresso. Somadas, as medidas de arrecadação que não exigem mudança na Constituição, entre elas a cobrança sobre títulos, o aumento da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25% e a contribuição sobre grandes plataformas digitais, devem render R$ 22 bilhões em 2027 e R$ 93,1 bilhões entre 2027 e 2030.\n\n## As críticas\n\nEntidades do mercado imobiliário reagiram. Uma delas disse que a medida será ineficaz diante da perda estimada de R$ 2 bilhões em impostos diretos, indiretos e induzidos, e projetou perda de empregos e mais dificuldade para o financiamento. O argumento é que as LCI e LCA funcionam como fonte de recursos para o crédito imobiliário e rural, e que a tributação pode reduzir a procura por esses papéis.\n\nHá também um precedente político. Em outubro de 2025, a maioria da Câmara dos Deputados votou para retirar da pauta a medida provisória conhecida como MP do IOF, que previa aumento de tributos sobre bancos e sobre títulos incentivados, e deixou que ela perdesse a validade, com votos do centrão, grupo de partidos de centro e direita. Agora, parte das medidas volta por decreto e por projeto de lei.\n\n## O que vem agora\n\nO texto do decreto ainda será finalizado e enviado ao presidente, e o projeto de lei com o aumento da CSLL dos bancos vai à Câmara. A reação dos parlamentares e do setor financeiro deve ser acompanhada nos próximos dias, com a decisão do Copom na quarta (9).\n\n## O que ainda não está confirmado\n\nA alíquota exata do IOF e a data de entrada em vigor do decreto não foram divulgadas.\n\nNUMS 5%|do IR, carga equivalente do IOF;R$ 22 bi|arrecadação em 2027 sem mudança na Constituição;R$ 2 bi|perda de tributos citada pelo setor imobiliário",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
+   ],
+   [
+    "Estadão",
+    "https://www.estadao.com.br/economia/durigan-confirma-cobranca-de-iof-para-todos-os-titulos-incentivados-como-lci-e-lca/"
+   ],
+   [
+    "News Rondônia",
+    "https://newsrondonia.com.br/politica/2026/12/07/governo-vai-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca-por-decreto/"
+   ],
+   [
+    "Folha de S.Paulo (Painel)",
+    "https://www1.folha.uol.com.br/colunas/painel/2026/12/medidas-de-novo-ajuste-fiscal-foram-rejeitadas-ha-um-ano-pelo-congresso.shtml"
+   ],
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7550513-governo-propoe-taxar-big-techs-e-elevar-csll-de-bancos-para-25.html"
+   ]
+  ]
+ }
+}

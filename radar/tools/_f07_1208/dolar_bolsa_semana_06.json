@@ -1,0 +1,40 @@
+{
+ "id": "dolar_bolsa_semana_06",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercados",
+  "hora": "7/12",
+  "t": "Dólar fecha a R$ 5,69 em leve queda e Ibovespa recua perto de 1% após pacote fiscal de R$ 100 bilhões",
+  "sub": "A moeda chegou a cair para R$ 5,63 na segunda (7), mas devolveu o ganho; bancos e títulos isentos entram na mira do pacote, e Copom e Fed decidem juros na quarta (9).",
+  "dado": {
+   "n": "R$ 5,69",
+   "l": "fechamento do dólar na segunda (7), queda de 0,30%"
+  },
+  "resumo": "O dólar comercial fechou a segunda-feira (7) a R$ 5,6913, queda de 0,30%, depois de tocar R$ 5,63 no início da tarde. O Ibovespa recuou quase 1% e terminou aos 168.825 pontos, pressionado pela alta de tributos sobre bancos prevista no novo pacote fiscal, estimado em R$ 100,4 bilhões em 2027. O mercado agora espera a decisão do Copom e a do Federal Reserve, ambas na quarta (9).",
+  "upd": "O governo apresentou o pacote fiscal na segunda (7); o dólar fechou em queda de 0,30%, a R$ 5,69, e o Ibovespa recuou perto de 1%, aos 168.825 pontos.",
+  "fundo": "O dólar comercial fechou a segunda-feira (7) cotado a R$ 5,6913, queda de 0,30%, no dia em que o governo apresentou o novo pacote de ajuste fiscal. O Ibovespa, principal índice da Bolsa brasileira, a B3, recuou quase 1% e terminou o pregão aos 168.825 pontos.\n\n## O dia dos mercados\n\nA moeda americana chegou a cair com mais força ao longo da sessão. No início da tarde, a mínima foi de R$ 5,634, com recuo superior a 1%, mas a baixa diminuiu nas duas últimas horas de negócios, à medida que investidores digeriam as medidas. Operadores ouvidos pela imprensa lembraram que havia espaço para uma queda maior depois da valorização de 3,5% na semana anterior, quando o presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, vetou limites para gastos com saúde e educação. A informação, não confirmada naquele momento, de que o economista Felipe Salto integraria a equipe econômica também ajudou a derrubar o dólar nas primeiras horas.\n\nA Bolsa seguiu outro caminho. O índice fechou perto de 1% abaixo do pregão anterior, que havia terminado em 170.284 pontos. A reação foi concentrada nos setores atingidos pelo pacote, e o comentarista Ricardo Trevisan, CEO da Gravus Capital, avaliou que o câmbio não acompanhou a Bolsa, o que indica uma reação mais setorial do que desconfiança generalizada em relação à política fiscal.\n\n## O tamanho do pacote\n\nAs novas medidas somam R$ 100,4 bilhões em 2027, acima da faixa de R$ 70 bilhões a R$ 80 bilhões que o mercado esperava. Com a Lei Complementar 239, sancionada em novembro, o total chega a R$ 161,2 bilhões em 2027 e a R$ 645,9 bilhões até 2030. O governo estima economizar R$ 78,4 bilhões em despesas em 2027 e reduzir o teto anual de crescimento dos gastos de 2,5% para 1,8%. O braço de arrecadação, que depende de projeto de lei e de decreto, deve render R$ 22 bilhões em 2027.\n\nO que mais pesou foi a composição. A alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos sobe de 20% para 25% na proposta enviada à Câmara dos Deputados, e o governo pretende cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como LCI e LCA. Os investidores temem que as instituições repassem os custos aos consumidores, o que pressionaria a inflação e dificultaria a queda dos juros.\n\n## O que vem agora\n\nA atenção se volta para a quarta-feira (9), quando o Comitê de Política Monetária (Copom) do Banco Central anuncia a decisão sobre a taxa Selic e o Federal Reserve, o banco central dos Estados Unidos, define os juros americanos. A expectativa consensual entre 33 instituições consultadas pela Bloomberg é de manutenção da Selic em 13,75% ao ano. Para 2027, o rumo dos juros depende do avanço da agenda fiscal no Congresso.\n\n## O que ainda não está confirmado\n\nA alíquota exata do IOF sobre os títulos incentivados não foi divulgada, e o texto do projeto sobre bancos ainda precisa ser votado pelos deputados.\n\nNUMS R$ 5,6913|dólar no fechamento de segunda (7);168.825|pontos do Ibovespa;R$ 100,4 bi|impacto do pacote em 2027",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"
+   ],
+   [
+    "O Globo (Miriam Leitão)",
+    "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/o-que-o-mercado-achou-do-pacote-fiscal-e-o-que-esperar-dos-proximos-dias.ghtml"
+   ],
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7550613-bolsa-fecha-em-queda-apos-anuncio-de-novo-reajuste-fiscal.html"
+   ],
+   [
+    "Correio do Estado",
+    "https://correiodoestado.com.br/economia/2026/12/07/dolar-fecha-em-baixa-mas-se-afasta-das-minimas-apos-pacote-fiscal.html"
+   ],
+   [
+    "Folha de S.Paulo (Mercado)",
+    "https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml"
+   ]
+  ]
+ }
+}

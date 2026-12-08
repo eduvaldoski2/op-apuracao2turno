@@ -1,0 +1,25 @@
+{
+ "id": "sp_nunes_sucessor_tarcisio_08",
+ "tipo": "novo",
+ "o": {
+  "reg": "sp",
+  "k": "Regiões · São Paulo",
+  "hora": "7/12",
+  "t": "Nunes diz que escolherá com Tarcísio o candidato à sucessão na capital paulista e descarta apoiar o vice, Mello Araújo",
+  "sub": "Prefeito põe duas condições para o nome de 2028: ligação com sua gestão e apoio do governador; vê candidatura de centro com apoio da direita como mais viável.",
+  "dado": {
+   "n": "2028",
+   "l": "ano da eleição municipal que Nunes já começou a mapear"
+  },
+  "resumo": "O prefeito de São Paulo, Ricardo Nunes, do MDB, partido de centro, disse em entrevista que começou a avaliar nomes para sucedê-lo em 2028 e fixou duas condições: o candidato deve ser alguém vinculado à sua gestão e ter o apoio do governador Tarcísio de Freitas, do Republicanos. Nunes afirmou que o escolhido será definido pelos dois em conjunto e indicou que não apoiará o vice, coronel Ricardo Mello Araújo, do PL, com quem vive às turras.",
+  "fundo": "O prefeito de São Paulo, Ricardo Nunes, de 59 anos, do MDB, partido de centro, afirmou em entrevista que já começou a analisar nomes para sucedê-lo na eleição municipal de 2028. A dois anos do fim do mandato, ele estabeleceu duas condições para o candidato: ser alguém vinculado à sua gestão e contar com o apoio do governador de São Paulo, Tarcísio de Freitas, do Republicanos, partido de direita.\n\n\"Vai ser um candidato escolhido por nós dois conjuntamente\", disse Nunes na segunda parte da entrevista, publicada nesta semana. A declaração coloca o governador como participante direto da escolha na capital, base eleitoral central do estado.\n\n## O vice fica de fora\n\nNa mesma conversa, o prefeito indicou que não deve apoiar o vice, coronel Ricardo Mello Araújo, do PL, partido de direita. Nunes e Mello Araújo, segundo a entrevista, vivem às turras. O prefeito descartou a possibilidade de que o vice receba o seu apoio.\n\nNunes também apresentou uma leitura eleitoral. Segundo ele, uma candidatura de centro com apoio da direita é muito mais viável na cidade de São Paulo do que uma candidatura de direita. O raciocínio justifica, na visão do prefeito, a preferência por um nome ligado à administração municipal e não por um candidato de perfil ideológico mais à direita.\n\n## O que ainda não está confirmado\n\nA entrevista não cita nomes de possíveis sucessores. Também não há manifestação de Tarcísio nem de Mello Araújo no trecho consultado. A eleição está a dois anos, e as alianças podem mudar até lá.\n\nNUMS 59|anos de idade do prefeito;2028|ano da eleição municipal;2|condições fixadas para o candidato",
+  "fontes": [
+   [
+    "Estadão (entrevista com o prefeito Ricardo Nunes)",
+    "https://www.estadao.com.br/politica/nunes-diz-que-tarcisio-participara-da-escolha-de-sucessor-na-capital-candidato-escolhido-por-nos/"
+   ]
+  ],
+  "fonteunica": true,
+  "ed": "regioes"
+ }
+}

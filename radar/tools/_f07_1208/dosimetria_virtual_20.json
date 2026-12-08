@@ -1,0 +1,36 @@
+{
+ "id": "dosimetria_virtual_20",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "7/12",
+  "t": "STF forma maioria para validar Lei da Dosimetria; revisão da pena de Bolsonaro depende de Moraes e julgamento vai a 15 de dezembro",
+  "sub": "A lei pode reduzir a pena de 455 condenados; para Bolsonaro, a estimativa é de 27 para 22 anos e semiaberto em 2028.",
+  "dado": {
+   "n": "455",
+   "l": "condenados que podem ter a pena revista com a Lei da Dosimetria"
+  },
+  "resumo": "O STF formou maioria para validar a Lei da Dosimetria, que unifica o cálculo da pena de tentativa de golpe e de abolição violenta do Estado e pode alcançar 455 condenados. Para Bolsonaro, a estimativa é cair de 27 para 22 anos, com semiaberto em 2028, mas a revisão cabe a Moraes e não é automática. O julgamento no plenário virtual vai até 15 de dezembro.",
+  "fundo": "O Supremo Tribunal Federal (STF) formou maioria para validar a Lei da Dosimetria, que muda o cálculo das penas dos condenados pelos ataques de 8 de janeiro e pela tentativa de golpe de Estado e pode alcançar 455 pessoas, entre elas o ex-presidente Jair Bolsonaro, do PL, partido de direita. O julgamento ocorre no plenário virtual e vai até 15 de dezembro.\n\nA Corte analisa quatro ações contra a norma, aprovada pelo Congresso e sancionada pelo Executivo. A lei alterou o Código Penal para unificar a pena dos crimes de tentativa de abolição violenta do Estado Democrático de Direito e de golpe de Estado, quando praticados no mesmo contexto. Em vez de somar as condenações, como ocorria antes, aplica-se apenas a do crime mais grave. O placar chegou a 5 a 0 pela validade em 4 de dezembro, faltando um voto para a maioria, que foi alcançada depois.\n\n## O que muda para Bolsonaro\n\nA revisão das penas não é automática. Segundo o InfoMoney, a redução será avaliada e calculada pelo relator do processo de Bolsonaro, o ministro Alexandre de Moraes, que vai definir se e como o ex-presidente se enquadra nos parâmetros da lei. A estimativa citada pela reportagem é que a pena por tentativa de golpe caia de 27 para 22 anos de prisão, o que permitiria a progressão ao regime semiaberto em 2028. A mesma reportagem informa que a aplicação da lei está suspensa por ordem de Moraes.\n\nO Metrópoles afirma que a regra terá efeito limitado para Bolsonaro, que está em prisão domiciliar depois de receber alta, neste fim de semana, de uma internação de cerca de duas semanas em Brasília. O ganho prático para o ex-presidente, avaliam especialistas ouvidos pelo InfoMoney, não muda o quadro eleitoral: a inelegibilidade só terminaria em 2055, quando ele completaria cem anos.\n\n## Reflexo na oposição\n\nA coluna de Bertha Maakaroun, no Estado de Minas, avalia que a decisão devolve à oposição um símbolo e uma linguagem sem travas, mas que o PL já não tem um só dono, em meio ao racha entre aliados e os filhos do ex-presidente. A coluna estima que Bolsonaro possa chegar ao semiaberto entre o segundo semestre de 2028 e 2029, às vésperas ou durante as eleições municipais de 2028.\n\n## O que vem agora\n\nAs defesas dos condenados terão de pedir a revisão de cada caso ao STF depois do fim do julgamento. O prazo no plenário virtual termina em 15 de dezembro e pode ser interrompido antes disso.\n\n## O que ainda não está confirmado\n\nO tamanho exato da redução para Bolsonaro e as datas de eventual progressão de regime dependem do cálculo de Moraes e são estimativas de especialistas.\n\nNUMS 455|condenados que podem ter a pena revista;27 para 22 anos|pena estimada de Bolsonaro com a lei;15/12|fim do julgamento no plenário virtual",
+  "upd": "Além da maioria já formada, a cobertura detalhou como a lei funciona, que a revisão cabe a Moraes e que a estimativa para Bolsonaro é de pena de 22 anos e semiaberto em 2028.",
+  "fontes": [
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/brasil/lei-da-dosimetria-saiba-quantos-condenados-pelo-8-1-terao-penas-reduzidas"
+   ],
+   [
+    "InfoMoney",
+    "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/colunistas/bertha-maakaroun/2026/12/7550715-dosimetria-ajuda-jair-mas-pl-ja-nao-tem-um-so-dono.html"
+   ],
+   [
+    "ClickPB",
+    "https://www.clickpb.com.br/brasil/stf-forma-maioria-validar.html"
+   ]
+  ]
+ }
+}

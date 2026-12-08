@@ -1,0 +1,48 @@
+{
+ "id": "pacote_fiscal_emendas_03_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Contas públicas",
+  "hora": "7/12",
+  "t": "Governo apresenta pacote fiscal de R$ 100 bilhões com trava de gasto em 1,8%, corte de 30% em emendas e alta de impostos",
+  "sub": "Plano mexe em bancos, big techs, agro e títulos incentivados; PEC deve começar a tramitar pelo Senado nesta semana.",
+  "dado": {
+   "n": "R$ 100,4 bi",
+   "l": "impacto estimado do pacote em 2027, sendo R$ 78,4 bi em despesas e R$ 22 bi em receitas"
+  },
+  "resumo": "O governo Lula apresentou na segunda (7) o segundo pacote do ajuste fiscal, com PEC, projeto de lei e decreto, e impacto estimado de R$ 100,4 bilhões em 2027. O limite de alta real do gasto cai de 2,5% para 1,8% se a dívida continuar subindo, as emendas parlamentares perdem 30% e sobem os impostos de bancos, big techs, grandes produtores rurais e títulos como LCI e LCA. A PEC deve começar pelo Senado, e o recesso começa em menos de duas semanas.",
+  "fundo": "O governo Lula apresentou na segunda-feira (7) a segunda etapa do ajuste fiscal, um pacote com proposta de emenda à Constituição (PEC), projeto de lei e decreto que combina trava mais dura ao crescimento do gasto, corte de 30% nas emendas parlamentares e aumento de impostos sobre bancos, big techs e grandes produtores rurais. A equipe econômica calcula impacto de R$ 100,4 bilhões em 2027.\n\nO anúncio foi feito pelo ministro do Planejamento e Orçamento, Bruno Moretti, pelo ministro da Fazenda, Dario Durigan, e pelo líder do governo na Câmara, Paulo Pimenta, do PT, partido de esquerda. O futuro ministro da Fazenda, Luiz Carlos Trabuco, acompanhou a apresentação. Do total, R$ 78,4 bilhões viriam da contenção de despesas e R$ 22 bilhões da arrecadação. Para o período até 2030, o governo projeta R$ 297,8 bilhões em economia de despesas e R$ 93,1 bilhões em receitas. Somada a primeira etapa, já aprovada pelo Congresso em novembro, a estimativa chega a R$ 161,2 bilhões em 2027 e a R$ 645,9 bilhões até 2030.\n\n## O que o pacote prevê\n\nA principal medida de gasto reduz de 2,5% para 1,8% ao ano o limite de crescimento real das despesas da União, caso a dívida pública continue subindo. Moretti disse que, toda vez que a dívida subir, os gatilhos serão ativados. O texto preserva o reajuste do salário mínimo acima da inflação e os pisos constitucionais de saúde e educação, tema em que Lula já havia barrado, na quinta (3), um limite de 2,5% para esses setores.\n\nO corte de 30% alcança as emendas individuais, de bancada e de comissão e deve render R$ 17,2 bilhões em 2027 e R$ 74,2 bilhões até 2030. As emendas somaram R$ 61 bilhões no Orçamento deste ano. Moretti afirmou que elas não são mais nem menos importantes do que o conjunto das despesas e que o corte é um item do cardápio sugerido ao Congresso. O governo também propõe reduzir os fundos partidários.\n\nDo lado da receita, o projeto de lei eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos, cria uma contribuição de 5% sobre a receita de grandes plataformas digitais e inclui a renda agrícola de pessoas físicas de alta renda no imposto mínimo progressivo. Por decreto, o governo quer cobrar IOF sobre novas aplicações em títulos incentivados, como LCI e LCA, em alíquota equivalente a 5% de Imposto de Renda, a partir de 2027. Durigan disse que o decreto será levado ao presidente durante a transição.\n\n## Reações e tramitação\n\nO mercado reagiu com cautela. O dólar fechou em queda de 0,30%, a R$ 5,6913, e o Ibovespa recuou perto de 1%, aos 168.825 pontos, com a preocupação de que os bancos repassem o custo extra ao consumidor, o que pressionaria a inflação e os juros. O economista Sérgio Vale, da MB Associados, avaliou que o pacote vai no sentido correto, mas está distante de uma reforma estrutural, e analistas questionam se bastará para estabilizar a dívida. A entidade do mercado imobiliário ouvida pela Folha de S.Paulo estima perda de R$ 2 bilhões em impostos com a cobrança sobre títulos de crédito imobiliário.\n\nNo Congresso, o senador Randolfe Rodrigues, líder do governo, defendeu que a aprovação é uma tarefa do Legislativo para os próximos anos. O governo conta com votação da PEC no Senado ainda nesta semana, sob relatoria do senador Camilo Santana, do PT, e com ritmo semelhante ao da primeira etapa, votada nas duas Casas em cerca de uma semana. A coluna Painel lembra que a tributação de bancos e de títulos incentivados foi barrada em outubro de 2025 pela Câmara, com votos do Centrão, quando a medida provisória do IOF perdeu a validade.\n\n## O que vem agora\n\nO Congresso entra em recesso em menos de duas semanas, o que comprime o calendário. A PEC exige três quintos dos votos em dois turnos em cada Casa, e o decreto sobre títulos depende apenas de assinatura presidencial.\n\n## O que ainda não está confirmado\n\nA alíquota exata do IOF sobre os títulos e os valores efetivos de economia dependem do texto final e da aprovação do Congresso.\n\nNUMS 100,4 bi|impacto previsto em 2027;1,8%|novo limite de alta real do gasto;30%|corte nas emendas",
+  "upd": "O pacote deixou de ser hipótese: foi apresentado na segunda (7), com R$ 100,4 bilhões de impacto em 2027, trava de 1,8%, corte de 30% nas emendas e novos tributos.",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
+   ],
+   [
+    "Estadão",
+    "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/"
+   ],
+   [
+    "Veja",
+    "https://veja.abril.com.br/economia/governo-apresenta-pacote-de-ajuste-fiscal-de-r100-bi-com-gatilhos-para-limitar-despesas/"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/politica/2026/12/7550638-pacote-fiscal-inclui-corte-de-30-nas-emendas-parlamentares.html"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml"
+   ],
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7550613-bolsa-fecha-em-queda-apos-anuncio-de-novo-reajuste-fiscal.html"
+   ],
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml"
+   ]
+  ]
+ }
+}

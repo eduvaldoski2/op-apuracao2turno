@@ -1,0 +1,32 @@
+{
+ "id": "df_brb_bloqueio_ampliado_08",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Distrito Federal · Justiça",
+  "hora": "7/12",
+  "t": "TJDFT amplia bloqueio de bens de sete ex-gestores do BRB e alcança seis imóveis de luxo avaliados em R$ 146,5 milhões",
+  "sub": "O ex-presidente Paulo Henrique Costa, preso desde abril, também teve ativos financeiros bloqueados.",
+  "dado": {
+   "n": "R$ 146,5 mi",
+   "l": "valor de seis imóveis de luxo ligados ao ex-presidente do BRB"
+  },
+  "resumo": "O desembargador Angelo Passareli, do Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT), ampliou o bloqueio de imóveis e veículos de sete ex-gestores do Banco de Brasília (BRB), entre eles o ex-presidente Paulo Henrique Costa, preso desde abril na operação Compliance Zero. Costa teve também ativos financeiros bloqueados, e a ordem alcança seis imóveis de luxo avaliados em R$ 146,5 milhões.",
+  "fundo": "O desembargador Angelo Passareli, do Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT), ampliou o bloqueio de imóveis e veículos de sete ex-gestores do Banco de Brasília (BRB), entre eles o ex-presidente Paulo Henrique Costa. Costa está preso desde abril, no âmbito da operação Compliance Zero, e passou a ter também indisponibilidade de ativos financeiros, isto é, dinheiro em contas e aplicações, segundo o g1 Distrito Federal.\n\n## Os imóveis de luxo\n\nA decisão do magistrado alcança ainda seis imóveis de luxo avaliados em R$ 146,5 milhões, ligados ao ex-presidente do BRB. Esses apartamentos já estavam sob ordem de indisponibilidade do Supremo Tribunal Federal (STF) havia oito meses. Segundo o g1, eles foram negociados por Costa com o ex-banqueiro Daniel Vorcaro. O caso é conduzido pela Polícia Federal (PF) e envolve o Banco Master.\n\n## Medidas que se somam\n\nO novo bloqueio se soma a outras ordens sobre o ex-gestor. Na sexta-feira (4), a 3ª Vara da Fazenda Pública do Distrito Federal manteve o bloqueio parcial de bens de Costa e dos ex-diretores Dario Oswaldo Garcia Junior e Marcelo Talarico, e deu 15 dias para o BRB e os 13 réus se manifestarem sobre o pedido do governo do DF para entrar na ação, conforme o Diario de Pernambuco. Em setembro, o Tribunal de Contas do Distrito Federal (TCDF) havia determinado o bloqueio de até R$ 2,7 bilhões em bens de ex-dirigentes do banco, segundo o Brasil de Fato.\n\nO g1 também registrou que o governo do DF tenta reverter o fim de um contrato bilionário do BRB com o Tribunal de Justiça da Bahia, depois de uma negativa do ministro Luiz Fux, do STF.\n\n## O que vem agora\n\nO prazo de 15 dias dado pela 3ª Vara está em curso, e o juiz decidirá em seguida se aceita a entrada do Distrito Federal na ação.\n\n## O que ainda não está confirmado\n\nO valor total já bloqueado em todas as frentes não foi divulgado de forma consolidada. As acusações contra os ex-gestores são da PF e das ações judiciais, e nenhum deles foi condenado.",
+  "fontes": [
+   [
+    "g1 Distrito Federal (bloqueio ampliado)",
+    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/07/justica-amplia-bloqueio-de-bens-de-paulo-henrique-costa-e-outros-seis-ex-gestores-do-brb.ghtml"
+   ],
+   [
+    "Diario de Pernambuco (3ª Vara da Fazenda)",
+    "https://www.diariodepernambuco.com.br/brasil/2026/12/11730816-brb-justica-mantem-bloqueio-de-bens-de-ex-presidente-e-ex-diretores.html"
+   ],
+   [
+    "Brasil de Fato (TCDF)",
+    "https://www.brasildefato.com.br/2026/09/24/tribunal-de-contas-do-df-bloqueia-bens-de-ex-dirigentes-do-brb-envolvidos-no-caso-master/"
+   ]
+  ]
+ }
+}

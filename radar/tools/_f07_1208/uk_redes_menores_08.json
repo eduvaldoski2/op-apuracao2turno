@@ -1,0 +1,43 @@
+{
+ "id": "uk_redes_menores_08",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Reino Unido",
+  "hora": "7/12",
+  "t": "Reino Unido proíbe menores de 16 anos em redes sociais a partir de 26 de maio de 2027",
+  "sub": "A Ofcom fiscalizará cerca de 200 plataformas, com multa de até 18 milhões de libras ou 10% do faturamento, e jovens de 16 e 17 anos terão toque de recolher digital.",
+  "dado": {
+   "n": "26/5/2027",
+   "l": "data de início da proibição para menores de 16 anos"
+  },
+  "resumo": "O governo britânico confirmou na segunda-feira (7) que menores de 16 anos não poderão ter contas em redes sociais a partir de 26 de maio de 2027. A regra atinge plataformas com mais de 1 milhão de usuários e recursos como rolagem infinita, cerca de 200 serviços, entre eles YouTube, TikTok e Instagram. As empresas terão de verificar a idade e conter o uso de VPNs, sob fiscalização da Ofcom, com multas de até 18 milhões de libras ou 10% do faturamento. Mensagens e streaming de áudio ficam isentos.",
+  "fundo": "O governo do Reino Unido confirmou na segunda-feira (7) que menores de 16 anos serão proibidos de ter contas em redes sociais a partir de 26 de maio de 2027. A regra vale para plataformas com mais de 1 milhão de usuários ativos por mês que ofereçam recursos como rolagem infinita ou compartilhamento de conteúdo de terceiros, e o governo estima que cerca de 200 serviços se enquadrem.\n\n## O que muda e para quem\n\nA lista esperada pelo Departamento de Cultura, Mídia e Esporte (DCMS, na sigla em inglês) inclui YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. O governo não fechou a relação: caberá às próprias empresas avaliar se estão sob a regra e se registrar até 29 de abril de 2027 junto à Ofcom, a agência reguladora de comunicações britânica, que divulgará a lista definitiva em 7 de maio, segundo o comunicado oficial reproduzido pela imprensa brasileira.\n\nAplicativos de mensagem, e-mail, chamadas de voz e vídeo, jogos on-line e serviços de streaming de áudio ficam de fora. Em junho, ao anunciar o princípio da proibição, o governo já havia dito que WhatsApp e Signal não eram o alvo da medida. Pais e crianças não serão punidos: a responsabilidade é das empresas, que terão de adotar controles de idade que o texto descreve como \"altamente eficazes\" e conter o uso de VPNs, programas que mascaram a localização do usuário, para burlar a regra.\n\n## Fiscalização e multas\n\nA Ofcom fiscalizará o cumprimento. As empresas que descumprirem poderão ser multadas em até 18 milhões de libras (cerca de R$ 135 milhões, em conversão aproximada) ou 10% do faturamento global, o que for maior, de acordo com o resumo divulgado pela BBC. Em nota de junho, a Ofcom disse estar pronta para trabalhar com o governo à medida que as regras detalhadas fossem definidas, e a presidente-executiva da agência, Melanie Dawes, respondeu a uma carta da ministra de Tecnologia sobre as prioridades da implementação.\n\n## De junho a dezembro\n\nO princípio foi anunciado em 15 de junho pelo primeiro-ministro, Keir Starmer, do Partido Trabalhista, que chamou a medida de \"uma linha na areia\". A secretária de Tecnologia, Liz Kendall, disse na ocasião que sua motivação era dar a toda criança, de qualquer origem, o melhor começo de vida possível. O governo prometeu levar as regras ao Parlamento antes do Natal e pôr as proteções em vigor na primavera de 2027, no hemisfério norte.\n\nEm 14 de julho, o governo acrescentou restrições para jovens de 16 e 17 anos: um toque de recolher digital, por padrão, entre meia-noite e 6h em redes como Instagram e Facebook, e o desligamento automático de recursos como rolagem infinita e reprodução automática, que o adolescente pode reativar. Kendall afirmou que, mesmo ao ganhar mais independência aos 16, os jovens devem continuar protegidos dos recursos on-line mais viciantes. Usuários menores de 18 também teriam de fazer pausas regulares ao usar chatbots de inteligência artificial.\n\n## O que vem agora\n\nOs próximos passos são a apresentação das regras ao Parlamento, o registro das plataformas até 29 de abril e a lista final da Ofcom em 7 de maio, a menos de três semanas da entrada em vigor.\n\n## O que ainda não está confirmado\n\nO governo não definiu quais plataformas ficarão sujeitas à regra nem como a verificação de idade funcionará na prática. O detalhamento do toque de recolher para os adolescentes de 16 e 17 anos também depende de regulamentação posterior.\n\nNUMS 26 de maio de 2027|início da proibição;~200|plataformas estimadas;18 mi de libras ou 10%|multa máxima",
+  "fontes": [
+   [
+    "g1 (Mundo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml"
+   ],
+   [
+    "BBC News Brasil",
+    "https://www.bbc.com/portuguese/articles/c9p83d037m68o"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/mundo/reino-unido-proibe-menores-de-16-anos-de-acessarem-redes-sociais/"
+   ],
+   [
+    "Governo britânico (GOV.UK)",
+    "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back"
+   ],
+   [
+    "Ofcom",
+    "https://www.ofcom.org.uk/online-safety/protecting-children/government-announces-social-media-restrictions-for-under-16s-ofcom-statement"
+   ],
+   [
+    "Khaleej Times (curfew, julho)",
+    "https://www.khaleejtimes.com/world/europe/uk-overnight-social-media-curfew-older-teenagers"
+   ]
+  ]
+ }
+}

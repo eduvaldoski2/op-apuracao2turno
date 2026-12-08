@@ -1,0 +1,40 @@
+{
+ "id": "anvisa_diretor_insumos_pf_04_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Investigação",
+  "hora": "7/12",
+  "t": "Anvisa afasta diretor investigado pela PF por suspeita de favorecer empresas no mercado de insumos de canetas emagrecedoras",
+  "sub": "Presidente da agência, Leandro Safatle, assume a supervisão das áreas do diretor Daniel Meirelles Fernandes Pereira, que nega irregularidades.",
+  "dado": {
+   "n": "5 dias",
+   "l": "entre a revelação da investigação e o afastamento do diretor"
+  },
+  "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) afastou o diretor Daniel Meirelles Fernandes Pereira da área de inspeção e fiscalização sanitária, em decisão da diretoria colegiada de domingo (6), divulgada na segunda (7). Ele é alvo de investigação da Polícia Federal sobre suspeita de favorecimento de empresas no mercado de insumos de canetas emagrecedoras. O presidente da agência, Leandro Safatle, assumiu a supervisão. O diretor nega irregularidades.",
+  "fundo": "A Agência Nacional de Vigilância Sanitária (Anvisa) afastou o diretor Daniel Meirelles Fernandes Pereira da Gerência-Geral de Inspeção e Fiscalização Sanitária, em decisão da diretoria colegiada tomada em reunião extraordinária no domingo (6) e divulgada na segunda-feira (7). Ele é alvo de investigação da Polícia Federal (PF) sobre suspeita de favorecimento de empresas no mercado de insumos de medicamentos agonistas do receptor de GLP-1, conhecidos como canetas emagrecedoras.\n\n## O afastamento\n\nA partir de segunda-feira (7), o diretor-presidente da agência, Leandro Safatle, assumiu a supervisão das áreas subordinadas a Pereira, em um procedimento de avocação, segundo nota da Anvisa. A medida foi anunciada cinco dias depois de a investigação vir a público, em reportagem do g1 publicada na quarta-feira (2), conforme o Metro 1.\n\nAntes do afastamento, o diretor havia pedido férias e ficou fora de reunião da agência, segundo a Band. O inquérito da PF corre em sigilo, e o caso também é apurado internamente pela Anvisa. Pereira nega irregularidades.\n\n## O que a PF apura\n\nA PF investiga se empresas foram favorecidas na análise de pedidos de importação e de manipulação de insumos, enquanto concorrentes teriam enfrentado entraves. Um dos focos é a tirzepatida, princípio ativo do Mounjaro. As suspeitas partem de uma denúncia interna apresentada em abril por um servidor da própria agência e de outra, anônima, enviada à polícia, segundo as reportagens.\n\nA existência de uma investigação não comprova as suspeitas. A PF deve examinar processos administrativos, comunicações e eventuais relações entre agentes públicos e empresas, e os envolvidos podem apresentar explicações.\n\n## O mercado em torno do caso\n\nO afastamento ocorre no mesmo dia em que a Anvisa publicou no Diário Oficial da União o registro de duas novas canetas emagrecedoras, ambas com semaglutida, segundo a Agência Brasil. Um dos produtos, o Ozivy, do laboratório EMS, é o primeiro medicamento fabricado no Brasil aprovado para controle de peso, com insumo farmacêutico produzido na China. A agência não relacionou as duas decisões.\n\n## O que vem agora\n\nOs processos da área de Pereira passam a ser conduzidos sob supervisão de Safatle enquanto durarem a apuração da PF e a investigação interna. O resultado pode levar a arquivamento, a medidas administrativas ou a responsabilização penal, conforme as provas.\n\n## O que ainda não está confirmado\n\nA investigação não resultou em acusação formal, e a PF não informou prazo para concluir o inquérito.\n\nNUMS 5 dias|entre a revelação e o afastamento;2|novas canetas de semaglutida registradas na segunda (7);abril|mês da denúncia interna",
+  "upd": "A Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira e Leandro Safatle assumiu a supervisão das áreas dele.",
+  "fontes": [
+   [
+    "Metro 1",
+    "https://www.metro1.com.br/noticias/brasil/192506,anvisa-afasta-diretor-da-fiscalizacao-sanitaria-apos-denuncias-sobre-canetas-emagrecedoras"
+   ],
+   [
+    "A Crítica",
+    "https://www.acritica.com/politica/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-a-empresas/"
+   ],
+   [
+    "Band",
+    "https://www.band.com.br/politica/investigado-pela-pf-diretor-da-anvisa-pede-ferias-e-fica-fora-de-reuniao"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-duas-novas-canetas-emagrecedoras"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/politica/noticia/2026/12/02/pf-investiga-denuncias-de-que-diretor-da-anvisa-criou-esquema-para-liberar-insumos-de-canetas-emagrecedoras.ghtml"
+   ]
+  ]
+ }
+}

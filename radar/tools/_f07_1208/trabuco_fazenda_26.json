@@ -1,0 +1,44 @@
+{
+ "id": "trabuco_fazenda_26",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Fazenda",
+  "hora": "7/12",
+  "t": "Trabuco defende o pacote fiscal, mas diz que ele não é bala de prata e que novas medidas podem vir",
+  "sub": "Em sua primeira entrevista coletiva no governo, futuro ministro da Fazenda defendeu ajuste contínuo e coordenação com o Banco Central.",
+  "dado": {
+   "n": "R$ 100,4 bi",
+   "l": "impacto estimado do pacote fiscal em 2027, que Trabuco defendeu"
+  },
+  "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu na segunda (7) o novo pacote fiscal, de R$ 100,4 bilhões em 2027, mas disse que ele não é bala de prata e que outras medidas poderão ser tomadas. Defendeu ajustes permanentes e coordenação com o Banco Central para reduzir o custo do crédito. O Copom decide a Selic na quarta (9), e ele assume em janeiro.",
+  "fundo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu na segunda-feira (7) o novo pacote fiscal do governo Lula e disse que as medidas não devem ser recebidas como uma \"bala de prata\". Na primeira entrevista coletiva do governo de que participa, o banqueiro afirmou que o conjunto é importante, mas não esgota a agenda de ajuste das contas públicas e que outras providências poderão vir nos próximos anos.\n\nTrabuco, presidente do conselho de administração do Bradesco, falou ao lado dos ministros Dario Durigan, da Fazenda, e Bruno Moretti, do Planejamento e Orçamento, durante a apresentação da proposta de emenda à Constituição (PEC) do ajuste. Classificou as medidas como potentes e robustas e disse que elas foram construídas coletivamente, com base em avaliações técnicas. Afirmou que acompanhou a elaboração nos dois ministérios como observador e, perguntado sobre a equipe que o acompanhará em janeiro, respondeu que o levantamento de nomes ainda está em andamento.\n\n## Ajuste contínuo e juros\n\nO futuro ministro defendeu ajustes permanentes e disse que novas iniciativas podem ser adotadas sob a orientação do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda. Segundo o Valor Econômico, ele resumiu que as medidas não se esgotam, mas nem por isso se tornam menores. Para Trabuco, a responsabilidade fiscal é também um caminho para reduzir o custo de financiamento da economia, e ele defendeu coordenação entre as decisões da Fazenda e a condução da política monetária pelo Banco Central. A Agência Brasil registra a previsão de dívida pública mais barata como efeito esperado do ajuste.\n\nA fala segue o roteiro que ele havia apresentado em 1º de dezembro, em almoço da Federação Brasileira de Bancos (Febraban), quando listou como compromissos cumprir as metas fiscais, conter o avanço dos gastos e estabilizar a dívida. O economista Felipe Salto, que ajuda na transição e deve ocupar cargo na nova equipe econômica, disse em evento da Secretaria de Política Econômica que a redução sustentável dos juros depende de aprofundar o ajuste fiscal e que não existe medida isolada capaz de resolver o problema.\n\n## O pacote que ele defende\n\nO pacote tem impacto estimado de R$ 100,4 bilhões em 2027, sendo R$ 78,4 bilhões em despesas e R$ 22 bilhões em receitas. Inclui trava de 1,8% ao ano para o crescimento real do gasto caso a dívida suba, corte de 30% nas emendas parlamentares e aumento de impostos sobre bancos, big techs, grandes produtores rurais e títulos incentivados. O Metrópoles avalia que o ajuste é o primeiro teste de fogo de Trabuco antes mesmo do início do quarto mandato de Lula, com a Selic em 13,75% ao ano e a dívida em alta.\n\nO mercado reagiu com cautela no dia do anúncio: o dólar fechou em queda de 0,30%, a R$ 5,6913, e o Ibovespa recuou perto de 1%. Parte dos analistas questiona se o pacote basta para estabilizar a dívida, e a cobrança sobre bancos gera receio de repasse aos consumidores.\n\n## O que vem agora\n\nNa quarta (9), o Comitê de Política Monetária (Copom) do Banco Central decide a taxa Selic. A PEC deve começar a tramitar pelo Senado nesta semana, e Trabuco assume a Fazenda em janeiro, quando o presidente Lula começa o quarto mandato.\n\nNUMS 100,4 bi|impacto do pacote em 2027;13,75%|Selic ao ano;5,6913|dólar no fechamento de segunda (7), em R$",
+  "upd": "Trabuco apareceu pela primeira vez numa coletiva do governo, defendeu o pacote apresentado na segunda (7) e afirmou que ele não é bala de prata.",
+  "fontes": [
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/brasil/noticia/2026/12/07/trabuco-diz-que-pec-no-esgota-agenda-de-ajuste-fiscal-e-que-outras-medidas-podero-ser-tomadas.ghtml"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata"
+   ],
+   [
+    "Veja",
+    "https://veja.abril.com.br/economia/trabuco-diz-que-pacote-fiscal-nao-e-bala-de-prata-para-contas-publicas/"
+   ],
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/brasil/pec-ajuste-fiscal-e-o-1o-teste-de-fogo-para-trabuco-antes-mesmo-do-lula-4"
+   ],
+   [
+    "O Globo",
+    "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/aprofundamento-do-ajuste-fiscal-vai-tirar-jabuti-dos-juros-altos-diz-felipe-salto"
+   ],
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7550613-bolsa-fecha-em-queda-apos-anuncio-de-novo-reajuste-fiscal.html"
+   ]
+  ]
+ }
+}

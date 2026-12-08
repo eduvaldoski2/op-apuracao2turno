@@ -1,0 +1,36 @@
+{
+ "id": "pix_recorde_07",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Pagamentos",
+  "hora": "7/12",
+  "t": "Pix supera 330 milhões de transações em um dia pela primeira vez e movimenta R$ 188,2 bilhões",
+  "sub": "O recorde de sexta (4) passou o anterior, de 319,7 milhões em 6 de novembro; sistema fechou novembro com 188,4 milhões de usuários.",
+  "dado": {
+   "n": "330,5 milhões",
+   "l": "transações do Pix na sexta (4), recorde diário"
+  },
+  "resumo": "O Pix registrou 330,5 milhões de transações na sexta-feira (4), a primeira vez que o sistema de pagamentos instantâneos do Banco Central passa de 330 milhões em 24 horas. O volume financeiro foi de R$ 188,2 bilhões. O recorde anterior era de 319,7 milhões, em 6 de novembro, quando foram movimentados R$ 180,5 bilhões. No fim de novembro, o Pix somava 188,4 milhões de usuários.",
+  "upd": "Além do recorde de transações, o Banco Central informou o volume financeiro do dia, R$ 188,2 bilhões, e a base de 188,4 milhões de usuários no fim de novembro.",
+  "fundo": "O Pix, sistema de transferências instantâneas do Banco Central (BC), bateu novo recorde diário na sexta-feira (4): foram 330,5 milhões de transações para usuários finais em 24 horas, a primeira vez que a marca de 330 milhões é superada. A movimentação financeira do dia atingiu R$ 188,2 bilhões, segundo dados divulgados pelo BC nesta segunda-feira (7).\n\n## Comparação com o recorde anterior\n\nO pico anterior havia sido registrado em 6 de novembro, com 319,7 milhões de transações e R$ 180,5 bilhões movimentados. A diferença é de cerca de 10,8 milhões de operações, alta de aproximadamente 3,4%, e de R$ 7,7 bilhões em volume financeiro, o que representa um aumento de cerca de 4,3%. Os dois recordes foram registrados em sextas-feiras, uma em novembro e outra em dezembro.\n\nEm comunicado, o BC afirmou que o resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública para o funcionamento da economia nacional. O banco não detalhou a composição das operações por tipo de pagamento nem por faixa de valor.\n\n## A base de usuários\n\nO Pix foi criado em novembro de 2020 e chegou ao fim de novembro deste ano com 188,4 milhões de usuários, conforme as estatísticas mensais mais recentes do BC. Desse total, 169,3 milhões eram pessoas físicas e 19,05 milhões, pessoas jurídicas, categoria que inclui empresas e microempreendedores.\n\nO avanço do uso convive com a preocupação com fraudes. Reportagens recentes mostraram que as contestações de Pix depois de golpes voltaram a crescer, e o prazo para pedir devolução em alguns casos subiu de 30 para 80 dias por meio do Mecanismo Especial de Devolução (MED), ferramenta do BC para tentar recuperar valores transferidos em fraudes.\n\n## O que vem agora\n\nO governo antecipou e unificou o pagamento do Bolsa Família para 10 de dezembro, data que pode elevar o movimento dos meios de pagamento. O BC não anunciou nova divulgação específica sobre o tema.\n\n## O que ainda não está confirmado\n\nO dado se refere a um único dia. A série completa do ano, com a média diária de transações, não foi divulgada junto com o recorde, o que impede dizer se a alta de sexta reflete mudança de patamar ou concentração de pagamentos.\n\nNUMS 330,5 milhões|transações em um dia;R$ 188,2 bi|volume financeiro;188,4 milhões|usuários em novembro",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/economia/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia/"
+   ],
+   [
+    "CNN Brasil (Estadão Conteúdo)",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pix-bate-recorde-diario-com-3305-milhoes-de-transacoes/"
+   ],
+   [
+    "Jovem Pan",
+    "https://jovempan.com.br/economia/pix-bate-recorde-com-3305-milhoes-de-transacoes-em-um-unico-dia/"
+   ]
+  ]
+ }
+}

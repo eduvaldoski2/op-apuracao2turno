@@ -1,0 +1,35 @@
+{
+ "id": "libano_hezbollah_protestos_08",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Líbano",
+  "hora": "7/12",
+  "t": "Protestos do Hezbollah chegam ao sétimo dia em Beirute, com mais de 115 agentes feridos, e governo diz que não recua",
+  "sub": "O grupo xiita exige que o caso de 780 kg de explosivos não vá ao Conselho Judicial, e o presidente pediu que as estradas fiquem abertas.",
+  "dado": {
+   "n": "115",
+   "l": "soldados e policiais feridos desde 1º de dezembro, segundo o governo libanês"
+  },
+  "resumo": "Apoiadores do Hezbollah bloquearam vias no centro de Beirute e na rodovia do aeroporto na segunda-feira (7), no sétimo dia de protestos contra o envio ao Conselho Judicial, a mais alta corte de segurança do Líbano, do caso de 780 quilos de explosivos do grupo. O governo do primeiro-ministro Nawaf Salam diz que a decisão é constitucional e não recuará; o ministro da Informação informou mais de 115 soldados e policiais feridos. O líder do Hezbollah, Naim Qassem, anunciou uma campanha política para defender a 'existência' do grupo, que se recusa a se desarmar enquanto Israel ocupar o sul do país.",
+  "fundo": "Apoiadores do Hezbollah, o grupo armado e partido xiita libanês, bloquearam ruas e queimaram pneus no centro de Beirute e na rodovia do aeroporto internacional na segunda-feira (7), no sétimo dia de protestos contra a decisão do governo de levar a um tribunal de segurança o caso de uma carga de explosivos do grupo. O ministro da Informação, Paul Morcos, informou que mais de 115 soldados e policiais ficaram feridos desde o início das manifestações.\n\n## Como o caso chegou ao tribunal\n\nO ponto de partida é uma carga de cerca de 780 quilos de explosivos apreendida em outubro. Um tribunal militar acusou 13 homens, a maioria deles à revelia, de traficar o material, que pertence ao Hezbollah. O grupo reconheceu a propriedade e disse que o armamento se destinava a forças israelenses que ocupam partes do sul do Líbano. Na terça-feira (1º), o gabinete do primeiro-ministro Nawaf Salam enviou o processo ao Conselho Judicial, a mais alta corte do país para crimes contra a segurança do Estado, cujas decisões não admitem recurso. A medida é inédita para atividades militares do Hezbollah, e a corte poderia, em tese, alcançar integrantes de peso da organização. Dois ministros do Hezbollah deixaram a reunião que decidiu o encaminhamento; os do Amal, movimento xiita aliado, permaneceram.\n\nOs protestos começaram na noite do mesmo dia. No sábado (5), no quinto dia, manifestantes lançaram uma granada contra policiais de choque no centro de Beirute, e a agência estatal NNA informou que o Exército respondeu com balas de borracha e gás lacrimogêneo. Na segunda, os manifestantes ocuparam pela primeira vez a Praça dos Mártires, onde o Exército e a polícia montaram um cordão de isolamento.\n\n## O que cada lado diz\n\nEm discurso televisionado no sábado, o secretário-geral do Hezbollah, Naim Qassem, anunciou o início de uma campanha para defender a \"existência\" do grupo por meio de ação política, manifestações e \"todos os meios legítimos\". Ele afirmou que o Hezbollah não pretende atacar o Exército, mas que o governo será responsável por tudo o que acontecer. O grupo exige a libertação dos presos no caso e a reversão do encaminhamento ao Conselho Judicial, e diz que o governo cede a pressões dos Estados Unidos e de Israel.\n\nSalam respondeu em pronunciamento que as decisões são constitucionais e que o governo não vai recuar. Segundo ele, pelo menos 80 agentes tinham sido feridos até sábado, e os manifestantes usaram explosivos, coquetéis molotov e fogos de artifício com pregos. \"Isto é guerra, não exercício do direito de protestar\", disse. O presidente, Joseph Aoun, pediu às forças de segurança que garantam o direito a protestos pacíficos e mantenham as estradas abertas. O presidente do Parlamento, Nabih Berri, líder do Amal, afirmou que a aliança estratégica com o Hezbollah continua, e o Amal não aderiu oficialmente às manifestações.\n\nO vice-primeiro-ministro, Tarek Mitri, disse no Fórum de Doha que a questão é política e não pode ser resolvida por meios militares. Segundo analistas ouvidos pela Al Jazeera, há instabilidade, mas não um quadro de caos generalizado nem uma tendência a guerra civil.\n\n## O pano de fundo do desarmamento\n\nO governo proibiu as atividades militares do Hezbollah em março, depois que o grupo disparou mísseis contra Israel em 2 de março, dois dias após ataques de EUA e Israel ao Irã. Um acordo-marco apoiado pelos americanos, firmado em junho entre Israel e Líbano, também prevê o desarmamento do grupo, que se recusa a entregar as armas enquanto Israel ocupar áreas do sul do país e ameaça reagir a qualquer tentativa de desarmamento à força. O governo diz que não vai usar o Exército para desarmar o Hezbollah.\n\n## O que vem agora\n\nLíbano e Israel devem retomar reuniões militares por vídeo mediadas pelos Estados Unidos, e o Hezbollah promete manter as ruas ocupadas até que o governo reverta as decisões. Os protestos tendem a se intensificar à noite.\n\n## O que ainda não está confirmado\n\nOs números de feridos vêm de autoridades libanesas e não foram verificados de forma independente, e as fontes divergem sobre a data exata da apreensão e a extensão do território libanês ocupado por Israel.\n\nNUMS 7|dias de protestos;115|militares e policiais feridos;780 kg|de explosivos no caso",
+  "fontes": [
+   [
+    "Al Jazeera (protestos, 7/12)",
+    "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+   ],
+   [
+    "Al Jazeera (caso dos explosivos, 6/12)",
+    "https://aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case"
+   ],
+   [
+    "Al Jazeera (discurso de Qassem, 5/12)",
+    "https://aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups"
+   ],
+   [
+    "The National (explicativo, 3/12)",
+    "https://www.thenationalnews.com/news/mena/2026/12/03/why-are-hezbollah-supporters-protesting-in-lebanon-and-what-is-at-stake/"
+   ]
+  ]
+ }
+}

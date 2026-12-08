@@ -1,0 +1,28 @@
+{
+ "id": "rs_licenciamento_liminar_08",
+ "tipo": "novo",
+ "o": {
+  "reg": "sul",
+  "k": "Regiões · Rio Grande do Sul",
+  "hora": "8/12",
+  "t": "TJRS restabelece taxa de licenciamento de veículos no RS, e Assembleia anuncia recurso",
+  "sub": "Liminar atende ao Ministério Público, que apontou falta de estimativa de impacto financeiro; taxa de R$ 114,09 rende cerca de R$ 750 milhões por ano.",
+  "dado": {
+   "n": "R$ 750 mi",
+   "l": "arrecadação anual estimada da taxa"
+  },
+  "resumo": "O Tribunal de Justiça do Rio Grande do Sul (TJRS) suspendeu a lei que extinguiu a taxa de licenciamento de veículos e restabeleceu a cobrança de R$ 114,09, em liminar a pedido do Ministério Público estadual. A Assembleia Legislativa, que promulgou o fim da taxa após derrubar veto do governador Eduardo Leite, do PSD, vai recorrer ainda nesta semana. A arrecadação anual é estimada em R$ 750 milhões. O mérito será julgado depois.",
+  "fundo": "O Tribunal de Justiça do Rio Grande do Sul (TJRS) suspendeu a lei que extinguiu a taxa de licenciamento de veículos no estado e, com isso, restabeleceu a cobrança. A decisão é liminar, de caráter provisório, e o mérito da ação ainda será julgado pelo tribunal.\n\n## Por que a taxa voltou\n\nA Justiça atendeu a um pedido do Ministério Público estadual, que argumentou que os deputados não apresentaram estimativa do impacto financeiro da renúncia de receita. A lei foi promulgada pela Assembleia Legislativa depois que os deputados derrubaram o veto do governador Eduardo Leite, do PSD, partido de centro. Leite havia vetado o texto.\n\nA taxa é anual, obrigatória e autoriza o veículo a circular. Sem o licenciamento em dia, o carro fica irregular e não pode rodar. A cobrança vale até para veículos isentos do IPVA. Segundo o DetranRS, a emissão do documento digital, o CRLV-e, custa R$ 114,09. A arrecadação anual com a taxa é estimada em R$ 750 milhões.\n\n## Recurso da Assembleia\n\nO procurador-geral da Assembleia, Fernando Guimarães Ferreira, afirmou que o Legislativo vai recorrer da liminar e que o texto do recurso está sendo preparado para ser protocolado ainda nesta semana.\n\n## O que ainda não está confirmado\n\nO governador eleito, Luciano Zucco, ainda não se manifestou sobre a volta da cobrança nem sobre a possibilidade de mantê-la. Também não há data para o julgamento do mérito.\n\nNUMS R$ 114,09|valor da taxa (CRLV-e);R$ 750 mi|arrecadação anual estimada",
+  "fontes": [
+   [
+    "GZH (Assembleia recorrerá da liminar)",
+    "https://gauchazh.clicrbs.com.br/colunistas/giane-guerra/noticia/2026/12/assembleia-recorrera-da-liminar-que-retomou-cobranca-da-taxa-de-licenciamento-de-veiculos-no-rs-cmxdqv0yw009w016i3nncm1ji.html"
+   ],
+   [
+    "g1 RS (RS pode voltar a cobrar a taxa)",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/08/taxa-de-licenciamento-de-veiculos.ghtml"
+   ]
+  ],
+  "ed": "regioes"
+ }
+}
