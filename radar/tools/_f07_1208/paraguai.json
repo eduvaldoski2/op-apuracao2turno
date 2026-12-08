@@ -1,0 +1,44 @@
+{
+ "id": "paraguai",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Paraguai · Caso Ueno",
+  "hora": "5/12",
+  "t": "Banco Central do Paraguai estima rombo de US$ 1,9 bilhão no Ueno Bank e abre leilão dos ativos, com segunda rodada marcada para quarta (9)",
+  "sub": "Peña segue em prisão preventiva, com prazo de um ano reportado, e o governo de Pedro Alliana diz que depósitos e fundos de aposentadoria serão devolvidos.",
+  "dado": {
+   "n": "US$ 1,9 bi",
+   "l": "rombo estimado do Ueno Bank, segundo o Banco Central"
+  },
+  "resumo": "O Banco Central do Paraguai aprovou na quinta (3) o balanço de exclusão do Ueno Bank e estimou em cerca de US$ 1,9 bilhão o rombo da instituição, sob intervenção desde 3 de novembro. A autoridade abriu leilão dos ativos transferíveis, de cerca de US$ 1,5 bilhão, e as primeiras ofertas somaram US$ 279 milhões. A segunda rodada está prevista para quarta (9). O ex-presidente Santiago Peña segue preso, e o governo diz que depósitos privados e fundos de aposentadoria serão cobertos.",
+  "fundo": "O Banco Central do Paraguai (BCP) aprovou na quinta-feira (3) o balanço de exclusão do Ueno Bank e estimou em cerca de US$ 1,9 bilhão o rombo do banco, que está sob intervenção desde 3 de novembro. Com a medida, a autoridade monetária abriu um leilão para que outras instituições comprem os ativos transferíveis e assumam os depósitos correspondentes. Uma segunda rodada está prevista para quarta-feira (9).\n\n## O que o Banco Central aprovou\n\nO presidente do BCP, Jorge Schreiner, e o diretor Fernando Rivarola apresentaram os números, segundo o Rio Times. O banco soma cerca de G$ 9,5 trilhões em ativos transferíveis, o equivalente a US$ 1,5 bilhão, valor que não cobre todas as obrigações. O diretor afirmou que há \"cobertura suficiente\" para devolver os depósitos. Pelo balanço, os depósitos privados, de cerca de US$ 915 milhões, e os fundos de aposentadoria, de cerca de US$ 489 milhões, seriam pagos integralmente.\n\nFicam de fora do pagamento integral os títulos emitidos pelo banco: cerca de US$ 331 milhões em bônus internacionais, US$ 47 milhões em bônus locais e US$ 77 milhões em dívida subordinada. Os recursos do setor público, de cerca de US$ 349 milhões, recuperariam apenas cerca de um quarto, o que indica perda de aproximadamente US$ 254 milhões. Em 18 de novembro, Schreiner havia falado em um rombo entre US$ 1 bilhão e US$ 1,5 bilhão, e os jornais paraguaios ABC Color e Última Hora passaram a citar US$ 1,9 bilhão e US$ 1,95 bilhão.\n\n## O leilão e os pagamentos\n\nA primeira rodada do leilão recebeu ofertas de US$ 279 milhões, e a adjudicação e a assinatura dos contratos estavam previstas para sexta-feira (4). As reportagens consultadas não confirmam se isso ocorreu nem nomeiam compradores. Os dados divergem sobre a segunda rodada, que aparece como lançamento ou como adjudicação em 9 de dezembro. A agência Europa Press, citada pelo site Euribor, informou que a lista oficial de interessados não foi divulgada e que fontes do setor apontam bancos de porte médio.\n\nOs correntistas já receberam um adiantamento de G$ 120 milhões, cerca de US$ 19 mil por pessoa, e o BCP planejava liberar mais até G$ 250 milhões a partir de 4 de dezembro. O governo informou que cerca de 1,196 milhão de contas já foram pagas. O Poder Executivo enviou ao Congresso um projeto para emitir títulos de até G$ 300 bilhões em favor do Fundo de Garantia de Depósitos, e o BCP encaminhou ao Senado um projeto de liquidação especial, com prazo de 180 dias, prorrogável por seis meses.\n\n## A situação de Peña\n\nO ex-presidente Santiago Peña, do Partido Colorado, de direita, está em prisão preventiva desde 7 de novembro, ordenada pelo juiz Humberto Otazu um dia depois de o Senado destituí-lo. Reportagem de 6 de dezembro informou que ele deve permanecer um ano preso, até outubro de 2027, depois que a denúncia passou a incluir enriquecimento ilícito. Ele é acusado de abuso de confiança, administração em proveito próprio, peculato, associação criminosa, lavagem de dinheiro e corrupção agravada, e as acusações ainda precisam ser provadas em juízo. Pedro Alliana, do mesmo partido, assumiu a Presidência em 6 de novembro.\n\n## O que vem agora\n\nO resultado da segunda rodada do leilão, a votação dos projetos no Congresso e o novo depoimento de Peña definem os próximos passos. A cobertura dos depósitos de grandes correntistas e das contas do setor público depende do valor obtido com os ativos.\n\n## O que ainda não está confirmado\n\nNão há confirmação do vencedor da primeira rodada nem da data exata da adjudicação da segunda. O rombo final pode mudar quando os ativos forem avaliados pelos compradores.\n\nNUMS US$ 1,9 bi|rombo estimado;US$ 279 mi|ofertas da 1ª rodada;1,196 mi|contas já pagas",
+  "upd": "O Banco Central aprovou o balanço de exclusão do Ueno em 3/12, estimou o rombo em US$ 1,9 bilhão e abriu o leilão dos ativos; a segunda rodada está marcada para 9/12.",
+  "fontes": [
+   [
+    "Rio Times (rombo de US$ 1,9 bi)",
+    "https://www.riotimesonline.com/paraguay-ueno-bank-deficit-1-9-billion/"
+   ],
+   [
+    "Rio Times (leilão dos ativos)",
+    "https://riotimesonline.com/paraguay-ueno-bank-assets-bidding-banks-transfer"
+   ],
+   [
+    "Euribor (leilão e Fundo de Garantia)",
+    "https://euribor.com.es/2026/12/04/el-bcp-subasta-los-activos-de-ueno-bank-y-deja-al-descubierto/"
+   ],
+   [
+    "Central Banking",
+    "https://www.centralbanking.com/node/7978135"
+   ],
+   [
+    "Tribuna do Sertão (prisão de Peña)",
+    "https://tribunadosertao.com.br/geral/2026/12/06/1038492-ex-presidente-paraguaio-santiago-pena-ficara-em-prisao-preventiva-por-um-ano"
+   ],
+   [
+    "Correio Braziliense (AFP)",
+    "https://correiobraziliense.com.br/mundo/2026/11/7535012-denunciado-ex-presidente-do-paraguai-vai-para-a-prisao-preventiva.html"
+   ]
+  ]
+ }
+}

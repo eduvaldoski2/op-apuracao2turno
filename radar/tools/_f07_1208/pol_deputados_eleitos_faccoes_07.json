@@ -1,0 +1,36 @@
+{
+ "id": "pol_deputados_eleitos_faccoes_07",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Segurança pública",
+  "hora": "8/12",
+  "t": "União Brasil e Republicanos lideram os 42 candidatos contestados por suspeita de ligação com o crime organizado; seis foram eleitos deputados",
+  "sub": "Ao todo, 16 partidos tiveram candidatos questionados; Ney Santos e Márcio Canella dependem de recursos do Ministério Público Eleitoral no TSE.",
+  "dado": {
+   "n": "42",
+   "l": "candidatos tiveram o registro questionado por suspeita de ligação com organizações criminosas"
+  },
+  "resumo": "Dos 42 candidatos que tiveram o registro questionado por suspeita de ligação com o crime organizado, seis foram eleitos deputados, cinco pelo Rio e um por São Paulo, e tiveram as candidaturas autorizadas. O União Brasil lidera a lista, com seis casos, seguido pelo Republicanos, com cinco; ao todo são 16 partidos. Casos como os de Ney Santos e Márcio Canella dependem de recursos do Ministério Público Eleitoral no TSE. Os alvos são suspeitos, não condenados.",
+  "fundo": "Seis deputados eleitos em outubro foram alvo de ações na Justiça Eleitoral por suspeita de ligação com facções e milícias, mas tiveram as candidaturas autorizadas, segundo levantamento divulgado nesta semana. Ao todo, 42 candidatos de 16 partidos tiveram o registro questionado por suspeita de vínculo com organizações criminosas, e o União Brasil lidera a lista, com seis casos.\n\n## Os partidos dos 42 candidatos\n\nDe acordo com o g1, o União Brasil, partido de direita, teve seis candidatos contestados, seguido pelo Republicanos, partido de direita, com cinco. Avante, MDB, DC, PSDB, Podemos, PRD e PSD tiveram três cada. PSB, PP e Mobiliza registraram dois casos, e Novo, PDT, PL e PT, um cada. As acusações incluem elos com milícias, com facções como o Primeiro Comando da Capital (PCC) e o Comando Vermelho (CV) e desvios de verbas descritos pela Justiça como \"milícia de gravata\".\n\nOs pedidos partiram principalmente do Ministério Público Eleitoral (MPE), que informou em 6 de novembro ter contestado ao menos 42 candidaturas em dez estados, 26 delas no Rio de Janeiro. Os cargos em disputa eram os de deputado estadual (22 casos) e federal (16), além de senador, suplente e governador. Dos 42, 23 candidaturas foram barradas, 18 aprovadas e um candidato renunciou antes do julgamento, de acordo com o g1; o MPE havia contado, em 6 de novembro, 22 candidaturas barradas ou com renúncia. Entre os aprovados, seis foram eleitos.\n\n## A tese jurídica\n\nO MPE sustenta que o artigo 17 da Constituição, que proíbe partidos de usar organizações paramilitares, permite barrar candidaturas sem condenação criminal definitiva, desde que haja provas robustas de vínculo. O vice-procurador-geral eleitoral, Alexandre Espinosa, afirmou que a vedação não se limita a grupos armados e pode envolver violência política ou econômica. Pedidos de impugnação são acusações, e a autorização para concorrer indica que os juízes não as acolheram naquela etapa.\n\n## Casos que ainda dependem do TSE\n\nReportagem da Agência Pública de 11 de novembro apontou que o Tribunal Superior Eleitoral (TSE) ainda pode impedir a posse de dez eleitos sob suspeita. Entre eles está Ney Santos (Republicanos-SP), eleito deputado federal com 118.566 votos, acusado de lavar dinheiro do PCC por meio de postos de combustível. O registro dele foi aprovado por 3 votos a 2 na instância regional, e o MPE recorreu ao TSE.\n\nOutro caso é o de Márcio Canella (União-RJ), eleito deputado estadual com quase 200 mil votos e preso preventivamente desde 15 de outubro. Ele é investigado na Operação Unha e Carne e acusado de abrir a prefeitura de Belford Roxo, que comandou, a uma milícia. O Tribunal Regional Eleitoral do Rio aprovou o registro por 6 a 1 em 29 de setembro, e o MPE pede ao TSE que reforme a decisão. Segundo a Agência Pública, ele poderia receber o diploma por procuração.\n\n## O que vem agora\n\nOs eleitos tomam posse em fevereiro, e a Justiça Eleitoral tem até 18 de dezembro para diplomar os eleitos. O presidente do TSE adiou a decisão sobre Canella, segundo a TV Sim Brasil, e muitos recursos seguem sem data de julgamento.\n\n## O que ainda não está confirmado\n\nAinda não está confirmado se o MPE ou os partidos recorrerão em outros casos. Os alvos das ações são suspeitos, e não condenados.\n\nNUMS 42|candidatos contestados por suspeita de ligação com o crime organizado;6|deputados eleitos entre os aprovados pela Justiça Eleitoral;6|casos do União Brasil, o partido com mais contestados",
+  "fontes": [
+   [
+    "g1 (partidos dos candidatos)",
+    "https://g1.globo.com/politica/noticia/2026/12/08/suspeita-crime-organizado-partidos.ghtml"
+   ],
+   [
+    "g1 (Política)",
+    "https://g1.globo.com/politica/noticia/2026/12/07/deputados-eleitos-crime-organizado.ghtml"
+   ],
+   [
+    "MPF (MP Eleitoral)",
+    "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/mp-eleitoral-contestou-42-candidaturas-nas-eleicoes-2026-por-ligacao-com-o-crime-organizado"
+   ],
+   [
+    "Agência Pública",
+    "https://apublica.org/2026/11/ligacao-com-crime-organizado-ameaca-posse-de-10-politicos-eleitos/"
+   ]
+  ],
+  "upd": "Levantamento divulgado nesta terça (8) mostra a distribuição dos 42 candidatos contestados por partido: União Brasil, com seis, e Republicanos, com cinco, lideram."
+ }
+}

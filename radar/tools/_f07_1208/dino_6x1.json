@@ -1,0 +1,40 @@
+{
+ "id": "dino_6x1",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Economia · Trabalho",
+  "hora": "6/12",
+  "t": "Dino quer levar quatro ações contra o fim da 6x1 a julgamento conjunto no plenário do STF antes de 16 de dezembro",
+  "sub": "O ministro pediu ao Trabalho o número de acordos fechados em 30 dias; o Supremo tem só duas sessões presenciais até a data, e a jornada cai a 42 horas.",
+  "dado": {
+   "n": "4",
+   "l": "ações no STF contra regras do fim da 6x1, a julgar em conjunto"
+  },
+  "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, sinalizou que pretende levar ao plenário, em julgamento conjunto, quatro ações contra o fim da escala 6x1 antes de 16 de dezembro, quando o limite semanal cai de 44 para 42 horas. Duas são novas, da CNI e da CACB. O STF tem só duas sessões presenciais até a data, e o julgamento pode ocorrer no plenário virtual. Dino pediu ao Trabalho o número de acordos coletivos fechados em 30 dias.",
+  "fundo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), sinalizou que pretende levar ao plenário da Corte, em julgamento conjunto, quatro ações contra o fim da escala 6x1 antes de 16 de dezembro, quando o limite semanal de trabalho cai de 44 para 42 horas. A sinalização consta de decisão de quarta-feira (2), divulgada ao longo da semana.\n\n## O que Dino decidiu\n\nDe acordo com a CNN Brasil, que publicou o detalhamento no sábado (6), duas das quatro ações são novas: uma da Confederação Nacional da Indústria (CNI), apresentada no fim de novembro, que contesta o decreto e a portaria que regulamentaram a mudança, com o argumento de que o tema exigiria lei, e outra da Confederação das Associações Comerciais do Brasil (CACB). Elas serão analisadas junto com dois processos que já tramitavam, segundo o SBT News. Dino adotou o rito do artigo 10 da Lei 9.868/1999, que permite decidir pedidos de liminar de forma mais rápida, e deu prazo comum de cinco dias para o Congresso, a Presidência da República e o Ministério do Trabalho prestarem informações. Também dispensou, por ora, novos pareceres da Advocacia-Geral da União (AGU) e da Procuradoria-Geral da República (PGR).\n\nNa mesma decisão, o ministro pediu ao Ministério do Trabalho que informe quantas convenções, acordos coletivos e termos aditivos foram firmados nos últimos 30 dias, com foco na escala 5x2, usando o Sistema Mediador ou outras fontes oficiais. Quer saber ainda se a pasta prepara novas portarias e quais setores aguardam solução específica. Dino citou como exemplos a escala 12x36, os turnos ininterruptos em siderúrgicas e petroquímicas, as escalas de 14 ou 21 dias no mar e os caminhoneiros em viagens longas.\n\n## O calendário no Supremo\n\nA mudança vem da Emenda Constitucional 141/2026, que reduz o limite semanal de 44 para 42 horas em 16 de dezembro, para 40 horas em 16 de dezembro de 2027 e garante dois dias de descanso semanal remunerado, sem corte de salário. Até a primeira data, o STF tem apenas duas sessões presenciais, e um julgamento presencial exigiria mudar a pauta, o que depende do presidente da Corte, Edson Fachin. A alternativa é o plenário virtual, que o relator pode pautar. O ministro Luiz Fux havia pedido destaque em 14 de novembro, o que levou o caso do ambiente virtual ao plenário físico.\n\nEnquanto isso vale a liminar anterior de Dino, que manteve o cronograma e flexibilizou regras de transição: sem acordo coletivo, as empresas podem distribuir as 42 horas em até cinco dias de 8 horas e 24 minutos, sem hora extra sobre os 24 minutos excedentes. Há 90 dias para renegociar contrapartidas e até 180 dias para adaptar contratos administrativos. A AGU pediu a derrubada da liminar, com o argumento de que ela perdeu objeto depois do decreto e da portaria.\n\n## Onde há acordo\n\nO comércio avançou em algumas capitais. Em 11 de novembro, sindicatos de comerciários de São Paulo e Porto Alegre fecharam acordos que preveem jornada de 42 horas em 16 de dezembro, segundo o Diário do Grande ABC. Em reportagem de segunda-feira (7), o GZH informou que educação, alimentação e saúde ainda negociam no Rio Grande do Sul.\n\n## O que vem agora\n\nA data do julgamento depende de Dino e de Fachin. A resposta do Ministério do Trabalho sobre o número de acordos deve indicar quantos setores chegam a 16 de dezembro sem convenção.\n\n## O que ainda não está confirmado\n\nAs reportagens não informam a resposta do Ministério do Trabalho nem o parecer da PGR, e não há data marcada para o plenário.\n\nNUMS 4|ações a julgar em conjunto;42 h|limite semanal em 16/12;2|sessões presenciais até 16/12",
+  "upd": "Dino sinalizou julgamento conjunto de quatro ações no plenário antes de 16/12, deu cinco dias para Congresso, Presidência e Trabalho e pediu o número de acordos fechados em 30 dias.",
+  "fontes": [
+   [
+    "CNN Brasil (julgamento conjunto)",
+    "https://www.cnnbrasil.com.br/politica/dino-sinaliza-julgamento-conjunto-sobre-escala-5x2-antes-de-transicao/"
+   ],
+   [
+    "SBT News (acordos e quatro ações)",
+    "https://sbtnews.sbt.com.br/noticia/brasil/stf-cobra-governo-sobre-acordos-para-adocao-da-escala-5x2"
+   ],
+   [
+    "Diário do Grande ABC (acordos SP e RS)",
+    "https://www.dgabc.com.br/Noticia/4368241/comerciarios-de-sp-e-rs-fecham-acordo-para-reduzir-a-escala-6x1-para-5x2"
+   ],
+   [
+    "GZH (negociações no RS)",
+    "https://gauchazh.clicrbs.com.br/economia/noticia/2026/12/a-menos-de-10-dias-do-fim-da-escala-6x1-varios-setores-ainda-nao-negociaram-ajustes-em-jornadas-no-rs-cmx9j63v001yb017qnzx9j6rh.html"
+   ],
+   [
+    "Central do Varejo (liminar)",
+    "https://centraldovarejo.com.br/stf-mantem-16-de-dezembro-para-o-fim-da-escala-6x1-e-as-regras-de-transicao-agora-dependem-do-plenario/"
+   ]
+  ]
+ }
+}

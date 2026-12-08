@@ -1,0 +1,44 @@
+{
+ "id": "esforco_concentrado_06",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Congresso",
+  "hora": "8/12",
+  "t": "Comissão vota nesta terça (8) a maioridade penal aos 16 anos para todos os crimes, e o PT tenta adiar a votação no esforço concentrado antes do recesso",
+  "sub": "O presidente da Câmara, Hugo Motta, quer encerrar as votações até 18 de dezembro; o ajuste fiscal e a CBS de 2027 dividem a semana.",
+  "dado": {
+   "n": "308",
+   "l": "votos necessários no plenário da Câmara, em dois turnos, para aprovar a PEC da maioridade penal"
+  },
+  "resumo": "A comissão especial da Câmara vota nesta terça-feira (8), a partir das 10h, o parecer do deputado Mendonça Filho (PL-PE) que reduz a maioridade penal para 16 anos em qualquer crime. A oposição espera enviar o texto ao plenário no mesmo dia, enquanto o PT tenta adiar e propõe ampliar a internação para até dez anos. A semana inclui ainda o ajuste fiscal apresentado na segunda (7) e o prazo de 15 de dezembro para a CBS.",
+  "fundo": "A Câmara dos Deputados tem nesta terça-feira (8) o primeiro teste da semana de esforço concentrado antes do recesso: a comissão especial que analisa a redução da maioridade penal vota, a partir das 10h, o parecer do deputado Mendonça Filho (PL-PE, partido de direita). O texto fixa em 16 anos a idade penal para qualquer crime e, se aprovado, pode seguir ao plenário, onde precisa de 308 dos 513 votos em dois turnos.\n\n## A votação na comissão\n\nO parecer reúne três propostas de emenda à Constituição (PECs 32/2015, 8/2026 e 9/2026) e prevê que adolescentes de 16 e 17 anos sejam punidos com penas proporcionais, em estabelecimentos separados dos de adultos. A votação foi adiada em 2 de dezembro por pedido de vista coletivo, o que a suspendeu por duas sessões do plenário. O presidente da comissão, Aluisio Mendes (Republicanos-MA), disse que o presidente da Câmara, Hugo Motta (Republicanos-PB, partido de direita), se comprometeu a levar a PEC ao plenário logo depois da aprovação na comissão, conforme a TV Sim Brasil.\n\nA oposição conta com o envio ao plenário ainda nesta terça, segundo o g1. O primeiro vice-líder do governo, Alencar Santana (PT-SP), do partido de esquerda de Lula, afirmou que a bancada vai propor o adiamento e a negociação de um projeto que amplie o tempo máximo de internação, hoje de três anos, para até dez anos em crimes hediondos e violentos. A ideia parte de um texto do senador Fabiano Contarato. Se os 16 anos forem mantidos para todos os crimes, o PT pretende votar contra, de acordo com o portal DPontaNews.\n\n## O que está em disputa\n\nO principal ponto de divergência é o alcance da regra. O presidente Lula defendeu na campanha a redução para 16 anos apenas em crimes hediondos, posição que o governo mantém. O líder da oposição, Rogério Marinho (PL-RN), sugeriu 16 anos para crimes comuns e 14 para hediondos, e o senador Camilo Santana (PT) apresentou emenda restrita aos hediondos. O parecer também destina recursos de loterias e de apostas ilegais apreendidas aos fundos de segurança e penitenciário, num total de R$ 9,6 bilhões até 2029.\n\nSe passar pela Câmara, a proposta segue para o Senado, que precisa de 49 dos 81 votos em dois turnos. O presidente do Senado, Davi Alcolumbre (União-AP), sinalizou que pretende pautá-la depois da votação dos deputados.\n\n## A pauta econômica e os prazos\n\nA maioridade penal divide a semana com o ajuste fiscal. O governo apresentou na segunda-feira (7) um pacote que, de acordo com o g1, soma cerca de R$ 100 bilhões em limite de gastos, corte de emendas e aumento de impostos em 2027. A Folha de Pernambuco registrou um limite de 1,8% para gastos. O Centrão, segundo a Folha, articula incluir o Judiciário no ajuste e resiste à tributação de LCI e LCA, títulos de crédito isentos de Imposto de Renda para pessoas físicas.\n\nHá outros prazos. A Comissão de Assuntos Econômicos (CAE) do Senado discute nesta terça a alíquota de referência da CBS de 2027, que o Senado precisa definir até 15 de dezembro; sem decisão, vale a taxa de 11,3% calculada pelo Tribunal de Contas da União. O Senado também pode votar na quarta-feira (9) o projeto do preço fixo do livro. O Legislativo quer antecipar o recesso de 23 para 18 de dezembro.\n\n## O que ainda não está definido\n\nNão há data confirmada para o plenário da Câmara votar o mérito da maioridade penal. Alencar Santana disse esperar que a votação não ocorra neste ano, e o calendário depende de Motta.\n\nNUMS 308|votos necessários no plenário da Câmara, em dois turnos;16 anos|idade penal proposta para qualquer crime;18 de dezembro|data que Motta quer para o início do recesso",
+  "fontes": [
+   [
+    "g1",
+    "https://g1.globo.com/politica/noticia/2026/12/08/camara-dos-deputados-deve-votar-reducao-maioridade-penal-para-todos-os-crimes-nesta-terca.ghtml"
+   ],
+   [
+    "g1 (PT e internação)",
+    "https://g1.globo.com/politica/noticia/2026/12/08/deputados-do-pt-sao-contra-reducao-da-maioridade-penal-e-querem-negociar-alternativa.ghtml"
+   ],
+   [
+    "TV Sim Brasil",
+    "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/08/comissao-vota-pec-reduz-maioridade-penal-16-anos"
+   ],
+   [
+    "O Tempo",
+    "https://www.otempo.com.br/politica/2026/12/2/vista-coletiva-adia-votacao-do-relatorio-de-mendonca-filho-que-reduz-maioridade-penal"
+   ],
+   [
+    "DPontaNews",
+    "https://dpontanews.com.br/brasil/reducao-da-maioridade-penal-pode-ser-votada-nesta-semana-na-camara-entenda-a-proposta/"
+   ],
+   [
+    "Folha de Pernambuco",
+    "https://www.folhape.com.br/economia/governo-apresenta-pacote-fiscal-aumento-de-receitas-corte-de-emendas/528303/"
+   ]
+  ],
+  "upd": "A comissão especial vota o parecer da maioridade penal nesta terça (8), e o PT tenta adiar; o ajuste fiscal foi apresentado na segunda (7)."
+ }
+}

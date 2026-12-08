@@ -1,0 +1,35 @@
+{
+ "id": "nasa_roman_primeiras_imagens_08b",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Ciência",
+  "hora": "7/12",
+  "t": "Nasa divulga as primeiras imagens do Telescópio Espacial Nancy Grace Roman, com mosaico de 300 milhões de estrelas na Via Láctea",
+  "sub": "Sete produtos mostram nebulosas, galáxias e um aglomerado; o telescópio tem campo de visão 100 vezes maior que o do Hubble e começa a operar plenamente em 1º de janeiro.",
+  "dado": {
+   "n": "300 milhões",
+   "l": "estrelas no mosaico do centro da Via Láctea"
+  },
+  "resumo": "A Nasa divulgou na segunda-feira (7) as primeiras imagens do Telescópio Espacial Nancy Grace Roman, lançado em 30 de agosto, durante o encontro da União Geofísica Americana em San Francisco. São sete produtos, entre eles um mosaico do centro da Via Láctea com cerca de 300 milhões de estrelas, as nebulosas de Carina e de Órion e a galáxia Fornax A. O campo de visão é mais de 100 vezes maior que o do Hubble, e as operações científicas plenas devem começar até 1º de janeiro.",
+  "fundo": "A Nasa, a agência espacial dos Estados Unidos, divulgou na segunda-feira (7) as primeiras imagens científicas do Telescópio Espacial Nancy Grace Roman, lançado em 30 de agosto. O material foi apresentado durante o encontro anual da União Geofísica Americana, em San Francisco, e inclui um mosaico do centro da Via Láctea com cerca de 300 milhões de estrelas, numa imagem de mais de 10 bilhões de pixels.\n\n## O que as imagens mostram\n\nA agência liberou sete produtos: seis imagens e um vídeo. Entre elas estão o complexo da Nebulosa de Carina, registrado em nove horas e cobrindo cerca de 19 mil anos-luz quadrados, e o núcleo da Grande Nuvem de Magalhães, galáxia vizinha da Via Láctea a cerca de 163.000 anos-luz da Terra. Para esta última, o telescópio gastou cerca de 28 horas com oito filtros e reuniu 2,5 terabytes de dados, com 10 a 15 milhões de estrelas, segundo a Nasa.\n\nOutro destaque é a galáxia Fornax A, a cerca de 65 milhões de anos-luz, que aparece ao lado da espiral NGC 1317. Segundo a agência, as camadas de estrelas de Fornax A indicam uma fusão com outra galáxia há cerca de 3 bilhões de anos, e o Roman a captou num único quadro em nove horas, tarefa que outros telescópios levariam mais de um mês para cumprir com mais de 100 imagens. Há ainda a Nebulosa de Órion, a cerca de 1.500 anos-luz, costurada a partir de oito campos em 10 horas, e o aglomerado de galáxias Abell 3128, a cerca de 800 milhões de anos-luz, o único dos registros com espectros, que decompõem a luz para medir distância e composição.\n\nO sétimo item é um vídeo da estrela Beta Carinae, a cerca de 113 anos-luz, feito com o coronógrafo do telescópio, instrumento que bloqueia a luz de uma estrela para permitir a observação de planetas ao redor dela. A Nasa diz que o teste mostrou que o equipamento consegue cancelar a luz estelar, o que apoia projetos futuros de busca por planetas, como o Observatório de Mundos Habitáveis.\n\n## Campo de visão e custo\n\nO diferencial do Roman é o campo de visão, mais de 100 vezes maior que o do Telescópio Espacial Hubble, segundo a Al Jazeera e o Euronews. Julie McEnery, cientista sênior do projeto, afirmou que o poder do telescópio está em levantamentos amplos e ambiciosos e disse que as imagens são apenas uma pequena amostra do que ele pode fazer. O administrador da Nasa, Jared Isaacman, chamou as imagens de \"nada menos que mágicas\".\n\nO observatório custou US$ 4,3 bilhões, informou o Euronews, e opera no ponto de Lagrange 2, a cerca de 1,6 milhão de quilômetros da Terra, onde a posição em relação ao Sol e à Terra é estável. A Al Jazeera registra combustível para pelo menos 22 anos, acima da meta de dez anos de operação. Hoje a missão tem sede no Centro Goddard de Voo Espacial da Nasa, em Greenbelt, no estado americano de Maryland, e conta com parceiros como o Laboratório de Propulsão a Jato (JPL), o Caltech/IPAC e o Instituto do Telescópio Espacial.\n\n## O que vem agora\n\nO Roman ainda está em comissionamento, fase de testes e ajustes, e deve iniciar as operações científicas plenas até 1º de janeiro de 2027, segundo a Nasa. Os levantamentos devem mapear a estrutura do universo, investigar matéria escura e energia escura e buscar cerca de 100.000 novos exoplanetas, estimativa citada pela Al Jazeera. O telescópio transmite cerca de 1,4 terabyte de dados por dia a estações em Novo México, Austrália e Japão, e os dados serão públicos depois de processados.\n\nNUMS 7|imagens divulgadas pela Nasa;100x|campo de visão em relação ao Hubble;US$ 4,3 bi|custo do observatório",
+  "fontes": [
+   [
+    "Nasa (comunicado oficial)",
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+   ],
+   [
+    "Euronews",
+    "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe"
+   ],
+   [
+    "Nasa (convite à imprensa)",
+    "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+   ]
+  ]
+ }
+}

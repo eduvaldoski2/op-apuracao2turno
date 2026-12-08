@@ -1,0 +1,28 @@
+{
+ "id": "sul_ciclone_novo_temporal_08b",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Sul · Clima",
+  "hora": "7/12",
+  "t": "Segundo ciclone pode se formar entre Argentina e Uruguai na quarta (9) e elevar risco de temporais no RS, em SC e no PR",
+  "sub": "Previsão indica chuva intensa, granizo e rajadas de até 90 km/h; terça (8) segue de calor, com máximas de 33ºC em Porto Alegre.",
+  "dado": {
+   "n": "90 km/h",
+   "l": "rajadas possíveis em pontos isolados do Sul"
+  },
+  "resumo": "Um novo ciclone extratropical pode se formar entre a Argentina e o Uruguai na quarta-feira (9) e aumentar o risco de temporais no Rio Grande do Sul, em Santa Catarina e no Paraná, com chuva intensa, granizo e rajadas de até 90 km/h em pontos isolados, segundo a Climatempo. Antes disso, a terça-feira (8) deve ter calor e abafamento, com máximas em torno de 33ºC em Porto Alegre.",
+  "fundo": "Um novo ciclone extratropical pode se formar entre a Argentina e o Uruguai na quarta-feira (9) e aumentar o risco de temporais no Rio Grande do Sul, em Santa Catarina e no Paraná. A previsão da Climatempo indica chuva intensa, possibilidade de granizo e rajadas de vento que podem chegar a 90 km/h em pontos isolados da Região Sul.\n\n## Calor antes da instabilidade\n\nAntes da mudança, a terça-feira (8) deve ser de calor e abafamento no Rio Grande do Sul. De acordo com o g1 RS, a segunda-feira (7) amanheceu com risco de chuva de granizo e de rajadas acima de 70 km/h, mas terminou com calor em todo o território gaúcho, e em diversas regiões a temperatura superou 30ºC. A tendência para terça é de aumento de 1ºC a 2ºC em todos os municípios, e Porto Alegre deve ter máximas na casa dos 33ºC. Mesmo com o calor, o g1 RS informa que não se descarta chuva isolada.\n\nAs nuvens de chuva se afastam do estado em direção ao oceano Atlântico, resultado de um primeiro ciclone que, segundo a Climatempo, deixa a costa gaúcha. A previsão é que uma nova área de baixa pressão se organize no interior do continente e favoreça vários dias de instabilidade no Sul.\n\n## O que muda na quarta-feira\n\nPara a quarta-feira (9), a combinação de sistemas em diferentes níveis da atmosfera pode intensificar as tempestades, segundo o NSC Total, que reproduz a previsão da Climatempo. Ciclone extratropical é um sistema de baixa pressão que se forma fora da região tropical e costuma trazer vento forte, chuva e queda de temperatura. A formação de um ciclone entre Argentina e Uruguai tende a afetar primeiro o Rio Grande do Sul e, depois, os estados vizinhos.\n\nO cenário preocupa por causa do histórico recente de temporais na região e pelo risco de rajadas que derrubam árvores e linhas de energia, embora a previsão aponte vento forte apenas em pontos isolados. As defesas civis estaduais costumam emitir alertas por mensagem de celular quando a previsão se confirma.\n\n## O que vem agora\n\nOs institutos de meteorologia devem atualizar a previsão ao longo de terça. A Defesa Civil de cada estado pode emitir alertas se houver confirmação do risco de temporais.\n\n## O que ainda não está confirmado\n\nA formação do ciclone é possibilidade, não certeza, e o local exato dos temporais depende da evolução do sistema nos próximos dias. Não há previsão oficial de ocorrências.\n\nNUMS 90 km/h|rajadas possíveis;33ºC|máxima prevista em Porto Alegre na terça;9/12|dia de maior risco",
+  "fontes": [
+   [
+    "NSC Total",
+    "https://www.nsctotal.com.br/tempo/segundo-ciclone-pode-se-formar-em-paises-colados-ao-brasil-e-provocar-temporais-com-ventos-de-90-km-h-em-tres-estados"
+   ],
+   [
+    "g1 Rio Grande do Sul",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+   ]
+  ]
+ }
+}

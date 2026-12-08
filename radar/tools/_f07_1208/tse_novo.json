@@ -1,0 +1,44 @@
+{
+ "id": "tse_novo",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "TSE · Ações eleitorais",
+  "hora": "7/12",
+  "t": "Com contas aprovadas e diplomação marcada para quinta (10), ação do Novo contra a chapa Lula-Alckmin segue em investigação no TSE entre 28 processos",
+  "sub": "O Tribunal aprovou sem ressalvas as contas da campanha petista e manteve em 6/12 o mandato de um deputado estadual da Paraíba; Nelinho teve o mandato suspenso por infidelidade.",
+  "dado": {
+   "n": "28",
+   "l": "ações de investigação judicial eleitoral ainda em julgamento, segundo consulta do tribunal"
+  },
+  "resumo": "A ação do Partido Novo que tenta cassar a chapa de Lula e Geraldo Alckmin segue em investigação no TSE, aceita em 5 de novembro pelo corregedor Ricardo Villas Bôas Cueva, em meio a 28 ações de investigação judicial eleitoral em julgamento. O tribunal aprovou sem ressalvas as contas da campanha em 4 de dezembro, e a diplomação está prevista para quinta (10). Nos últimos dias, a Corte também manteve um deputado estadual da Paraíba e suspendeu o mandato do deputado federal Nelinho.",
+  "fundo": "A ação do Partido Novo que pede a cassação da chapa do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, e do vice Geraldo Alckmin, do PSB, também de esquerda, segue em investigação no Tribunal Superior Eleitoral (TSE) a dois dias da diplomação prevista para quinta-feira (10). O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, aceitou a ação em 5 de novembro, e não há notícia de decisão de mérito desde então.\n\n## O que o Novo pede\n\nA ação aponta abuso de poder político e econômico e questiona 35 atos normativos editados entre 1º de janeiro e 16 de outubro de 2026, como o reajuste do Bolsa Família e a ampliação do subsídio aos combustíveis, que teriam finalidade eleitoral. Pede a cassação dos registros ou diplomas e a inelegibilidade de Lula e Alckmin por oito anos. Segundo o InfoMoney, a investigação inclui Lula pela edição dos atos e Alckmin como beneficiário e por participar de eventos de anúncio de parte das medidas. A defesa teve cinco dias para responder, e depois disso Cueva decide se arquiva o caso ou segue para provas e testemunhas, conforme a CartaCapital.\n\nO conjunto de processos é maior. Consulta ao banco de dados do tribunal, citada pelo InfoMoney, contou 28 ações de investigação judicial eleitoral em julgamento: 15 tendo a campanha de Lula como alvo e 14 tendo o senador Flávio Bolsonaro (PL-RJ), candidato derrotado, como alvo. A soma é 29, e a reportagem não explica a diferença para 28.\n\n## O que o TSE decidiu nos últimos dias\n\nEm 4 de dezembro, o plenário virtual aprovou sem ressalvas as contas da campanha de Lula e Alckmin e validou a totalização dos votos, com relatoria do ministro Dias Toffoli, segundo O Liberal. A área técnica sugeria devolver cerca de R$ 1 milhão ao Tesouro, e Toffoli afastou as irregularidades apontadas. A aprovação das contas é requisito para a diplomação, cerimônia em que a Justiça Eleitoral entrega o diploma aos eleitos. A diplomação de Lula e Alckmin está prevista para a quinta (10), segundo o site O Cafezinho, e a posse, para 5 de janeiro de 2027.\n\nO tribunal também decidiu casos de mandatos. Em 6 de dezembro, formou maioria de 4 a 0 contra recurso do vereador pessoense Dinho Dowsley e manteve Flávio Brasileiro na Assembleia Legislativa da Paraíba, informou o Paraíba Online. O ministro Sebastião Reis Júnior suspendeu provisoriamente o mandato do deputado federal Nelinho, do Podemos, por infidelidade partidária, uma semana depois de ele assumir a vaga do falecido deputado Eunício Oliveira, do MDB, segundo o Diário do Nordeste. Nelinho disse estar filiado ao MDB e que vai recorrer.\n\n## O que vem agora\n\nA diplomação de quinta (10) encerra a etapa em que novas ações de investigação podiam ser apresentadas, e as 28 em andamento seguem sob relatoria do corregedor. A decisão sobre arquivar ou prosseguir com a ação do Novo é o próximo marco.\n\n## O que ainda não está confirmado\n\nO TSE não confirmou oficialmente, nas reportagens consultadas, a data e o horário da cerimônia, e a defesa de Lula e Alckmin ainda não teve a resposta ao Novo divulgada de forma detalhada.\n\nNUMS 28|ações de investigação em julgamento;35|atos questionados pelo Novo;10/12|diplomação prevista",
+  "upd": "As contas de Lula e Alckmin foram aprovadas em 4/12 e a diplomação está prevista para 10/12; a ação do Novo segue em investigação, e o TSE decidiu casos de mandatos na Paraíba e no Ceará.",
+  "fontes": [
+   [
+    "InfoMoney (ação do Novo)",
+    "https://www.infomoney.com.br/politica/tse-aceita-acao-contra-chapa-lula-alckmin-por-abuso-de-poder-economico/"
+   ],
+   [
+    "CartaCapital (ação do Novo)",
+    "https://www.cartacapital.com.br/politica/tse-admite-acao-do-novo-contra-lula-e-alckmin-por-suposto-abuso-de-poder-politico/"
+   ],
+   [
+    "O Liberal (contas aprovadas)",
+    "https://www.oliberal.com/politica/tse-tem-maioria-para-aprovar-prestacao-de-contas-de-lula-e-alckmin-sem-ressalvas-1.1201410"
+   ],
+   [
+    "O Cafezinho (diplomação na quinta)",
+    "https://www.ocafezinho.com/2026-12-08/tse-diploma-lula-e-alckmin-na-quinta-quase-quatro-anos-apos-a-noite-de-terror"
+   ],
+   [
+    "Paraíba Online (recurso de Dinho)",
+    "https://paraibaonline.com.br/politica/2026/12/07/recurso-do-vereador-pessoense-dinho-nao-consegue-avancar-no-tse/"
+   ],
+   [
+    "Diário do Nordeste (Nelinho)",
+    "https://diariodonordeste.verdesmares.com.br/pontopoder/tse-suspende-mandato-de-nelinho-como-deputado-federal-por-infidelidade-partidaria-entenda-decisao-1.3810203"
+   ]
+  ]
+ }
+}

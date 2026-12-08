@@ -1,0 +1,39 @@
+{
+ "id": "ministro_justica_camara_pf_master_08b",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Caso Master",
+  "hora": "8/12",
+  "t": "Ministro da Justiça vai à Câmara nesta terça (8) explicar mudanças na PF e a revisão de relatórios do caso Master",
+  "sub": "A audiência foi cancelada em 24 de novembro; o ministro agora é obrigado a comparecer, e o STF deu 10 dias à PF para complementar os relatórios sobre ministros da corte.",
+  "dado": {
+   "n": "10 dias",
+   "l": "prazo dado pelo STF à PF para complementar relatórios sobre citações de ministros"
+  },
+  "resumo": "O ministro da Justiça, Wellington César Lima e Silva, comparece nesta terça-feira (8), às 14h, à comissão de segurança pública da Câmara. Os deputados querem explicações sobre a saída de dois delegados de chefias da Polícia Federal e sobre a revisão de relatórios do caso Master que citavam ministros do STF. O depoimento marcado para 24 de novembro foi cancelado, e o ministro agora é obrigado a comparecer.",
+  "fundo": "O ministro da Justiça e Segurança Pública, Wellington César Lima e Silva, deve comparecer nesta terça-feira (8) à Câmara dos Deputados para explicar mudanças na Polícia Federal (PF) e a revisão de relatórios ligados às investigações do Banco Master. A convocação é da Comissão de Segurança Pública e Combate ao Crime Organizado, e a audiência está marcada para as 14h.\n\n## Por que o ministro foi convocado\n\nO pedido partiu do deputado Delegado Paulo Bilynskyj (PL-SP, partido de direita). Ele quer saber por que os delegados Daniel Mostardeiro Cola e Wedson Cajé Lopes deixaram cargos de chefia na Coordenadoria-Geral de Repressão à Corrupção e Crimes Financeiros da PF, e se o ministério participou da decisão. Os dois tiveram papel na elaboração de relatórios sobre as apurações do caso Master, de acordo com o Times Brasil.\n\nA ida ao plenário da comissão já estava prevista para 24 de novembro. Naquele dia, o ministro havia aceitado comparecer depois que os deputados transformaram a convocação em convite, mas o ministério informou na véspera que ele iria à 25ª Conferência Nacional da Advocacia Brasileira, em Salvador, e o depoimento foi cancelado, segundo o Correio Braziliense. Bilynskyj apresentou então novo requerimento de convocação, que torna o comparecimento obrigatório. A Câmara só pode convocar ministros de Estado, e não o diretor-geral da PF nem os delegados, conforme o SBT News.\n\n## O que a PF já explicou\n\nEm 18 de novembro, no Senado, o ministro e o diretor-geral da PF, Andrei Rodrigues, negaram interferência política nas investigações. Andrei atribuiu a troca dos delegados a uma \"quebra de confiança\" e a uma reestruturação administrativa prevista no Decreto nº 13.131/2026. A PF diz que as mudanças são \"atos de gestão interna\" e que não alteram as equipes dos inquéritos das operações Compliance Zero e Sem Desconto. Cajé Lopes continua à frente da Compliance Zero, e Mostardeiro Cola pediu transferência para Porto Alegre (RS), informou o Diario de Pernambuco.\n\n## A revisão dos relatórios\n\nO segundo eixo da audiência são os relatórios da PF produzidos a partir do material apreendido com Daniel Vorcaro, dono do Banco Master. Os documentos iniciais citavam três ministros do Supremo Tribunal Federal (STF) e, segundo a própria PF, extrapolavam o formato descritivo pedido pela Presidência da corte, o que levou à revisão administrativa. Os deputados querem saber os critérios dessa revisão, se informações foram retiradas ou alteradas e se o ministério interferiu.\n\nO caso também está no Supremo. O presidente do STF, Edson Fachin, deu 10 dias à PF para complementar os relatórios sobre citações de ministros, a pedido da Procuradoria-Geral da República, que apontou falta de contexto sobre as conversas e sobre a relevância das menções. A decisão trata de André Mendonça, Alexandre de Moraes, Dias Toffoli e Nunes Marques, conforme o Correio da Manhã. Em nota de 24 de novembro, a PF afirmou que não comenta relatórios sob sigilo judicial e que agiu em \"estrito cumprimento\" das determinações de Fachin.\n\n## O que vem agora\n\nNa audiência, o ministro deve responder às perguntas sobre a participação do ministério nas mudanças. O prazo de 10 dias dado por Fachin à PF corre em paralelo.\n\n## O que ainda não está confirmado\n\nNão há informação sobre o que o ministro dirá aos deputados, e a motivação das saídas dos delegados continua em disputa entre a versão da PF, de reestruturação e quebra de confiança, e a dos parlamentares que cobram explicações.\n\nNUMS 14h|horário da audiência na comissão;10 dias|prazo de Fachin à PF para complementar os relatórios;2|delegados afastados das chefias",
+  "fontes": [
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/politica/2026/12/7550452-ministro-da-justica-ira-a-camara-nesta-terca-para-explicar-mudancas-na-pf-e-revisao-de-relatorios-sobre-o-banco-master.html"
+   ],
+   [
+    "Diario de Pernambuco",
+    "https://www.diariodepernambuco.com.br/brasil/2026/12/11730966-ministro-da-justica-ira-a-camara-para-explicar-mudancas-na-pf-e-relatorios-do-master.html"
+   ],
+   [
+    "Times Brasil",
+    "https://timesbrasil.com.br/brasil/caso-master-ministro-da-justica-vai-a-camara-explicar-mudancas-na-pf-e-revisao-de-relatorios/"
+   ],
+   [
+    "SBT News",
+    "https://sbtnews.sbt.com.br/noticia/politica/comissao-da-camara-aprova-convocacao-do-ministro-da-justica"
+   ],
+   [
+    "Correio da Manhã",
+    "https://www.correiodamanha.com.br/politica/2026/12/340562-fachin-da-10-dias-para-pf-complementar-relatorios-sobre-ministros-do-stf.html"
+   ]
+  ]
+ }
+}
