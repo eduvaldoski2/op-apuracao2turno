@@ -33,6 +33,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "felipe_salto_equipe_trabuco_09",
         "lula_ministerios_votos_centrao_09",
         "pt_caravanas_posse_09",
         "lula_ministros_semana_07",
@@ -97,10 +98,10 @@
         "bastidor_lula_presidenciaveis_06",
         "bastidor_pp_mdic_aguinaldo_06"
       ],
-      "verificada": "2026-12-09-11h",
+      "verificada": "2026-12-09-19h",
       "fato_novo": true,
-      "ultimo_fato": "Em 8-9/12: O presidente eleito Lula, do PT, partido de esquerda, distribui os ministérios do quarto mandato a conta-gotas e usa as vagas como moeda para aprovar a segunda etapa do pacote de ajuste fiscal, segundo a imprensa.",
-      "proximo": "Acompanhar os anúncios de ministros desta semana e as conversas com partidos aliados."
+      "ultimo_fato": "Em 7-9/12: O economista Felipe Salto, economista-chefe da Warren, vai integrar a equipe de transição de Luiz Carlos Trabuco, indicado para a Fazenda, segundo a Reuters (7/12).",
+      "proximo": "Anúncio dos nomes da equipe econômica; ajuste fiscal no Congresso e ministérios do centrão."
     },
     {
       "id": "tse-acoes",
@@ -134,6 +135,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "flavio_senado",
         "bastidor_pl_flavio_lealdade_07",
         "flavio_passaporte_maioria_30",
         "flavio_carlos_gabinete_30",
@@ -141,7 +143,6 @@
         "flavio_emendas_dino_28",
         "pgr_flavio_calunia_18",
         "dark_horse_18",
-        "flavio_senado",
         "flavio",
         "fuga",
         "flavio_pesquisa",
@@ -150,10 +151,10 @@
         "pl_flavio_motta_consulta_121_deputados_17_11",
         "rockbridge_flavio_pf_18"
       ],
-      "verificada": "2026-12-09-11h",
+      "verificada": "2026-12-09-19h",
       "fato_novo": true,
-      "ultimo_fato": "Em 8-9/12: O presidente nacional do PL, Valdemar Costa Neto, disse na terça-feira (8) que tentará convencer o senador Flávio Bolsonaro (PL-RJ) a voltar dos Estados Unidos para liderar a oposição ao governo Lula.",
-      "proximo": "Encontro Valdemar-Eduardo (e talvez Flávio) em Miami após 10/12; decisão de Moraes e resposta da Mesa sobre voto remoto."
+      "ultimo_fato": "Em 9/12: O Senado informou ao STF que não encontrou registro de licença ou comunicação da viagem de Flávio Bolsonaro aos EUA; as 14 emendas dele ao Orçamento de 2027, de R$ 79,38 milhões, estão suspensas.",
+      "proximo": "Decisão do ministro Flávio Dino sobre o mandato à distância; encontro Valdemar-Eduardo em Miami após 10/12."
     },
     {
       "id": "congresso-novo",
@@ -161,6 +162,9 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "congresso_agenda_semana_07",
+        "senado_imprescritiveis_estupro_09",
+        "centrao_financiamento_empresarial_09",
         "pec_limite_gastos_senado_11",
         "maioridade_plenario_adiado_09",
         "orcamento_2027_emendas_30",
@@ -219,13 +223,12 @@
         "sus_piso_saude_ajuste_23",
         "gilmar_sumula_pautas_bomba_28",
         "pl_biblia_05",
-        "alcolumbre_cactvs_microcredito_06b",
-        "congresso_agenda_semana_07"
+        "alcolumbre_cactvs_microcredito_06b"
       ],
-      "verificada": "2026-12-09-11h",
+      "verificada": "2026-12-09-19h",
       "fato_novo": true,
-      "ultimo_fato": "Em 8-9/12: Líderes partidários e o governo chegaram a um acordo para cortar R$ 10,8 bilhões em emendas parlamentares em 2027, e não os R$ 17,2 bilhões propostos na segunda (7).",
-      "proximo": "Acompanhar a segunda etapa do ajuste fiscal na segunda (7) e o recesso a partir de 23/12."
+      "ultimo_fato": "Em 9/12: A comissão mista aprovou o texto-base da LDO de 2027, que protege as emendas de cortes extras; o acordo com o governo fixa corte de R$ 10,8 bilhões nas emendas de 2027.",
+      "proximo": "Votação da LDO no plenário do Congresso antes do recesso (a partir de 23/12)."
     },
     {
       "id": "seguranca-publica",
@@ -233,6 +236,8 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "dosimetria_virtual_20",
+        "vorcaro_pai_domiciliar_negada_09",
         "itamaraty_pm_esplanada_08",
         "drumond_bicheiro_barra_08",
         "pec_seguranca_guarda_civil_policias_municipais_23",
@@ -268,10 +273,10 @@
         "galipolo_pf_vorcaro_20",
         "moraes_suspeito_interferencia_24"
       ],
-      "verificada": "2026-12-09-07h",
+      "verificada": "2026-12-09-19h",
       "fato_novo": true,
-      "ultimo_fato": "Em 8-9/12: Um ex-policial militar de 57 anos foi preso em flagrante na terça-feira (8) após ameaçar explodir uma caminhonete e atear fogo em si mesmo diante do Itamaraty, na Esplanada dos Ministérios, em Brasília.",
-      "proximo": "Estrutura do ministério e tramitação da MP.",
+      "ultimo_fato": "Em 9/12: A PF entregou ao STF relatórios sobre menções de ministros no celular de Vorcaro; a Folha informa que o material antes rejeitado aponta indícios atribuídos a Moraes, Toffoli e Kassio, e delegados não veem indícios contra Mendonça.",
+      "proximo": "Análise dos relatórios pelo relator e pelo plenário do STF, sem data.",
       "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
     },
     {
@@ -300,6 +305,9 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "fed_juros_alta_425_09",
+        "cbs_aliquota_senado_10_5",
+        "data_centers_535_09",
         "super_quarta_copom_fed_08",
         "inss_calendario_2027_08",
         "divida_rural_renegociacao_juros_11",
@@ -419,10 +427,10 @@
         "dolar_572_08",
         "pacote_fiscal_lula_pec_04_12"
       ],
-      "verificada": "2026-12-09-11h",
+      "verificada": "2026-12-09-19h",
       "fato_novo": true,
-      "ultimo_fato": "Em 8-9/12: O Copom anuncia nesta quarta-feira (9), depois das 18h, a decisão sobre a Selic, hoje em 13,75% ao ano, e o mercado espera manutenção.",
-      "proximo": "Votação do projeto do pacote fiscal na Câmara, quarta (9), com relatoria de Cláudio Cajado (PP-BA).",
+      "ultimo_fato": "Em 9/12: O Fed elevou a taxa dos EUA para 4% a 4,25% ao ano, a segunda alta do ano; o Copom decide a Selic de 13,75% nesta quarta, a partir das 18h30.",
+      "proximo": "Decisão do Copom nesta noite e votação do pacote fiscal na Câmara.",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
@@ -705,8 +713,8 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-09-11h",
-      "achado": "Eisenkot: voto de confiança no Knesset na quinta (10); Netanyahu segue interino. Nenhuma outra queda, renúncia ou prisão de chefe de Estado nas buscas desta passada."
+      "feita": "2026-12-09-19h",
+      "achado": "Eisenkot: voto no Knesset na quinta (10). Saxônia-Anhalt: AfD tenta eleger Siegmund chefe de governo (Reuters, 7/12). Nenhuma queda ou prisão de chefe de Estado nas buscas desta passada."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
@@ -720,48 +728,48 @@
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-09-07h",
-      "achado": "EUA: Senado rejeita barrar acordo nuclear saudita; Trump e shutdown; Alemanha: AfD no governo da Saxônia-Anhalt; Reino Unido fixa 26/5/2027 para proibição de redes a menores."
+      "feita": "2026-12-09-19h",
+      "achado": "Fed elevou os juros para 4%-4,25% (unânime, 9/12); projeção de pelo menos mais duas altas em 2027."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Superquarta: Copom e Fed decidem na quarta (9).",
-      "feita": "2026-12-09-07h"
+      "achado": "Fed sobe juros; Copom decide a Selic nesta noite. Demais bancos centrais sem fato novo nas buscas.",
+      "feita": "2026-12-09-19h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-09-11h",
-      "achado": "Lula: condiciona ministérios do Centrão à segunda etapa do ajuste fiscal; Trabuco indicado para a Fazenda; Márcio Elias Rosa favorito para a Defesa (não oficializado)."
+      "feita": "2026-12-09-19h",
+      "achado": "Felipe Salto vai integrar a equipe de transição de Trabuco (Fazenda); Boulos anuncia GT das torcidas organizadas para a próxima semana."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-09-11h",
-      "achado": "Congresso: comissão especial aprovou PEC da maioridade (22x7), plenário sem data; PEC do limite de gastos no Senado (relatoria Camilo Santana); Senado autorizou empréstimo do Piauí com o BID."
+      "feita": "2026-12-09-19h",
+      "achado": "LDO 2027 aprovada na comissão com proteção a emendas; acordo fixa corte de R$ 10,8 bi; CCJ do Senado aprova imprescritibilidade de estupro e feminicídio (terminativa)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-09-11h",
-      "achado": "STF: Lei da Dosimetria com 5 votos no julgamento virtual até 15/12. TSE: diplomação de Lula e Alckmin marcada para quinta (10), às 17h; contas de campanha aprovadas."
+      "feita": "2026-12-09-19h",
+      "achado": "PF entrega ao STF relatórios sobre Moraes, Toffoli e Kassio e outro sobre Mendonça; Fachin nega domiciliar ao pai de Vorcaro; STF mantém consulta prévia a indígenas por unanimidade."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-09-11h",
-      "achado": "PSOL: ala de Boulos e Érika Hilton sai para o PT (bancada do PSOL cai de 14 para 10). Valdemar viaja aos EUA na quinta para encontrar Eduardo Bolsonaro."
+      "feita": "2026-12-09-19h",
+      "achado": "Centrão quer volta do financiamento empresarial como compensação ao corte de emendas; Valdemar viaja a Miami na quinta."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-09-11h",
-      "achado": "Copom mantém Selic em 13,75% esperado para quarta (9), 18h30; Fed no mesmo dia. INSS divulgou calendário de 2027. Nova lei amplia renegociação de dívidas rurais."
+      "feita": "2026-12-09-19h",
+      "achado": "CBS fixada em 10,5% na CAE (acima do TCU: 11,3%); Fed sobe juros; VW oferece bônus de até 50 mil euros; 535 data centers mapeados."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-09-07h",
-      "achado": "RJ: UPAs e morte de bicheiro; MG: Propag; Sul: PR e RS; NE: AL, CE, PI; Norte: PA e TO; CO: BRB e Goiás. SP sem fato novo na janela."
+      "feita": "2026-12-09-19h",
+      "achado": "RJ: Vinícius Drumond executado na Barra e polícia identifica três suspeitos; vice-prefeito de Italva reage a assalto. MG: queda de torre mata seis. Norte: Santarém tem primeira morte por fumaça; Amapá tem prisão da PF. NE, SP e Sul: nada novo verificado nesta passada."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-09-07h",
-      "achado": "Verificadas as 22 pautas abertas; fato novo em 14."
+      "feita": "2026-12-09-19h",
+      "achado": "Verificadas 5 pautas P0/P1 nesta passada (transição Lula, Congresso, Flávio, segurança pública, economia); demais sem nova pesquisa."
     }
   ]
 }
