@@ -1,0 +1,36 @@
+{
+ "id": "rj_upas_plantao_greve_09",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio de Janeiro · Saúde",
+  "hora": "8/12",
+  "t": "Médicos de UPAs estaduais do Rio seguem só com urgências e emergências por corte no valor do plantão",
+  "sub": "A Justiça do Trabalho fixou multa de R$ 50 mil contra retaliações, e uma nova rodada com a Fundação Saúde e cinco empresas tenta destravar o impasse.",
+  "dado": {
+   "n": "R$ 1.100 para R$ 900",
+   "l": "valor médio do plantão de 12 horas, segundo o sindicato"
+  },
+  "resumo": "Médicos das UPAs estaduais do Rio de Janeiro atendem apenas urgências e emergências desde 30 de novembro, em protesto contra a queda de cerca de 18% no valor do plantão de 12 horas, de R$ 1.100 para R$ 900. O corte decorre de licitação que contratou cinco empresas. O Sinmed-RJ e a Fundação Saúde negociam, sob mediação do TRT, sem acordo até agora.",
+  "fundo": "Médicos das Unidades de Pronto Atendimento (UPAs) estaduais do Rio de Janeiro mantêm, desde segunda-feira (30 de novembro), uma paralisação em que atendem apenas urgências e emergências, em protesto contra a redução do valor do plantão de 12 horas. O Sindicato dos Médicos do Rio de Janeiro (Sinmed-RJ) e a Fundação Saúde, que administra as unidades, tinham nova reunião marcada para segunda (7), sem desfecho divulgado até a manhã de quarta (9).\n\nA categoria afirma que o plantão passou, em média, de R$ 1.100 para R$ 900, queda de cerca de 18%, e que em algumas escalas o valor pode chegar a R$ 720. O sindicato fala em redução entre 18% e 28% e em cerca de 30 médicos por unidade nas 17 UPAs paralisadas, segundo reportagem da Agência O Globo.\n\n## De onde vem a redução\n\nA mudança decorre da substituição de contratações emergenciais por empresas escolhidas em licitação, por menor preço global. Cinco empresas venceram a disputa, concluída em 2026, e começaram a gerir as equipes em 30 de novembro. A Fundação Saúde, ligada à Secretaria de Estado de Saúde, afirma cumprir determinação do Tribunal de Contas do Estado (TCE-RJ) e aplicar os valores da licitação realizada em 6 de abril.\n\nO presidente do Sinmed-RJ, Alexandre Telles, diz que a Secretaria de Saúde e a Fundação haviam se comprometido, em reunião com o Conselho Regional de Medicina, a não cortar a remuneração, e que a presidência da Fundação depois declarou não poder manter o acordo por razões jurídicas. Os médicos votaram a restrição do atendimento em 24 de novembro e avisaram as empresas e os órgãos com 72 horas de antecedência.\n\n## Justiça do Trabalho e retaliações\n\nEm audiência em 30 de novembro, o Tribunal Regional do Trabalho (TRT) determinou reuniões entre sindicato, Fundação e empresas para buscar uma proposta. A primeira, na terça (1º), terminou sem acordo. O TRT também fixou multa de R$ 50 mil para quem retirar das escalas médicos que se opuserem ao corte, após denúncia do sindicato de que grevistas estavam sendo afastados.\n\nO sindicato leva ainda à mesa a troca do vínculo de pessoa jurídica pelo regime da CLT, a Consolidação das Leis do Trabalho. Telles afirma que o modelo atual não garante licença-maternidade, férias nem FGTS. Profissionais ouvidos pelo Diário do Rio relatam falta de insumos, equipamentos defeituosos e equipes desfalcadas; esses relatos não foram verificados de forma independente.\n\n## Posição do governo e da Assembleia\n\nA Fundação Saúde diz que as UPAs funcionam normalmente, com classificação de risco, e que casos leves devem procurar as Clínicas da Família. Cartazes nas unidades orientam pacientes a recorrer a UPAs municipais, como as de Rocha Miranda, Madureira e Del Castilho, e ao Posto de Assistência Médica de Irajá.\n\nEm 11 de novembro, a deputada estadual Renata Souza, do PSOL, partido de esquerda, enviou ofício à Secretaria de Saúde pedindo a tabela de pagamentos e a revisão do corte, e encaminhou o caso ao Ministério Público do Rio. Em 2024, a Assembleia Legislativa do Rio (Alerj) revogou a permissão para que organizações sociais gerissem as UPAs, e a Fundação passou a administrá-las, inicialmente com contratos sem licitação.\n\n## O que vem agora\n\nNova rodada com a Fundação e as cinco empresas definirá se o sindicato mantém a restrição. As empresas se comprometeram a apresentar planilhas de custos para mostrar quanto seria necessário para recompor o valor.\n\n## O que ainda não está confirmado\n\nO resultado da reunião de segunda (7) não foi divulgado. Os números de unidades paralisadas variam entre as fontes.",
+  "fontes": [
+   [
+    "Diário do Rio (greve mantida, 7/12)",
+    "https://diariodorio.com/saude/2026/12/07/alegando-equipes-desfalcadas-falta-de-insumos-e-cortes-salariais-profissionais-da-saude-estadual-mantem-greve.html"
+   ],
+   [
+    "Diário do Rio (restrição de atendimento, 30/11)",
+    "https://diariodorio.com/saude/2026/11/30/apos-reducao-no-valor-dos-plantoes-medicos-atendem-apenas-urgencias-e-emergencias-nas-upas-do-rj.html"
+   ],
+   [
+    "Agência O Globo (via Tribuna do Sertão)",
+    "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/07/1038862-paralisacao-de-medicos-no-rio-categoria-se-reune-com-empresas-para-definir-os-rumos-da-mobilizacao"
+   ],
+   [
+    "Diário do Rio (deputada Renata Souza, 11/11)",
+    "https://diariodorio.com/saude/2026/11/11/deputada-cobra-governo-do-estado-por-possivel-corte-nos-plantoes-medicos-das-upas.html"
+   ]
+  ]
+ }
+}
