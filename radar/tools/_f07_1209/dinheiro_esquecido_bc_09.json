@@ -1,0 +1,31 @@
+{
+ "id": "dinheiro_esquecido_bc_09",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Finanças pessoais",
+  "hora": "8/12",
+  "t": "BC diz que R$ 6,3 bilhões em dinheiro esquecido podem ser resgatados; 23,63 milhões de pessoas têm direito",
+  "sub": "Outros R$ 1,68 bilhão pertencem a 2,6 milhões de empresas; a consulta é feita pelo CPF ou CNPJ no Sistema de Valores a Receber.",
+  "dado": {
+   "n": "R$ 6,3 bi",
+   "l": "ainda disponíveis para resgate no Sistema de Valores a Receber"
+  },
+  "resumo": "O Banco Central informou na terça-feira (8) que ainda há R$ 6,3 bilhões em valores esquecidos que podem ser resgatados. Desse total, R$ 4,62 bilhões pertencem a 23,63 milhões de pessoas físicas e R$ 1,68 bilhão a 2,6 milhões de empresas. A consulta é feita no Sistema de Valores a Receber (SVR).",
+  "fundo": "O Banco Central informou, em dados atualizados na terça-feira (8), que ainda há R$ 6,3 bilhões esquecidos em bancos, consórcios e outras instituições financeiras disponíveis para resgate em todo o país. Desse total, R$ 4,62 bilhões pertencem a 23,63 milhões de pessoas físicas, e R$ 1,68 bilhão está ligado a 2,6 milhões de empresas que ainda não retiraram os recursos.\n\n## Como consultar\n\nA consulta é feita no Sistema de Valores a Receber (SVR), do próprio Banco Central, pelo site oficial, informando o CPF ou o CNPJ. O sistema mostra valores de contas encerradas, tarifas cobradas indevidamente e outros créditos que ficaram com as instituições. Moradores de todos os estados podem fazer o mesmo procedimento, como detalhou o g1 do Amapá ao orientar o público local.\n\nO saldo muda a cada atualização do sistema. Em julho, o Olhar Digital registrou que o Banco Central falava em R$ 6,24 bilhões a devolver, e outra reportagem, replicada pelo Trademap, citava R$ 5,6 bilhões e os mesmos 23,6 milhões de pessoas com direito. O número divulgado agora, de R$ 6,3 bilhões, é o mais alto dessa sequência.\n\n## Quem tem direito\n\nTêm direito os titulares dos valores, sejam pessoas físicas ou empresas. A média por pessoa física é pequena: R$ 4,62 bilhões divididos entre 23,63 milhões de pessoas dão cerca de R$ 195 por CPF. Para as empresas, a divisão de R$ 1,68 bilhão por 2,6 milhões de CNPJs resulta em cerca de R$ 646 por empresa. Os cálculos são aproximados e consideram a média, e não o valor de cada caso.\n\n## O que vem agora\n\nO Banco Central atualiza os números periodicamente. A consulta deve ser feita apenas pelo site oficial do órgão, e quem tem valores a receber pode seguir o roteiro indicado no próprio sistema para pedir o resgate.\n\nNUMS R$ 6,3 bi|disponíveis para resgate;23,63 milhões|de pessoas físicas com direito;2,6 milhões|de empresas com valores a receber",
+  "fontes": [
+   [
+    "g1 Amapá (Dinheiro esquecido: veja como consultar e resgatar no Amapá)",
+    "https://g1.globo.com/ap/amapa/noticia/2026/12/08/dinheiro-esquecido-veja-como-consultar-valores-disponiveis-para-saque-no-amapa.ghtml"
+   ],
+   [
+    "Trademap (Dinheiro esquecido: BC diz que R$ 5,6 bilhões podem ser resgatados)",
+    "https://trademap.com.br/noticias/news-8275521"
+   ],
+   [
+    "Olhar Digital (Dinheiro esquecido: R$ 6,24 bilhões podem ser resgatados)",
+    "https://olhardigital.com.br/2026/07/14/pro/banco-central-informa-que-ainda-ha-r-624-bilhoes-para-devolver-aos-cidadaos/"
+   ]
+  ]
+ }
+}

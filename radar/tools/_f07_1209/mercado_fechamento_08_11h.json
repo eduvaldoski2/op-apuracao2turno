@@ -1,0 +1,44 @@
+{
+ "id": "mercado_fechamento_08_11h",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercado",
+  "hora": "8/12",
+  "t": "Dólar sobe 0,57% e fecha a R$ 5,72, e Ibovespa cai 0,68% ao menor nível desde 25 de novembro, com ceticismo sobre pacote fiscal",
+  "sub": "A moeda americana chegou a R$ 5,80 na máxima do dia; investidores também aguardam as decisões de juros de Brasil e EUA na quarta (9).",
+  "dado": {
+   "n": "R$ 5,7239",
+   "l": "dólar no fechamento de terça (8), alta de 0,57%"
+  },
+  "resumo": "O dólar fechou em alta de 0,57%, a R$ 5,7239, na terça-feira (8), depois de tocar R$ 5,7982 na máxima. O Ibovespa recuou 0,68%, aos 167.726 pontos, o menor nível desde 25 de novembro. Os investidores reagiram com ceticismo à segunda etapa do pacote fiscal e esperam as decisões do Copom e do Fed.",
+  "fundo": "O dólar fechou em alta de 0,57% na terça-feira (8), cotado a R$ 5,7239, e o Ibovespa, principal índice da Bolsa brasileira, recuou 0,68%, aos 167.726 pontos, o menor patamar desde 25 de novembro. Os investidores reagiram à segunda etapa do pacote fiscal do governo, apresentada na segunda-feira (7), e à expectativa pelas decisões de juros de quarta (9).\n\n## O que moveu o mercado\n\nPela manhã, a moeda americana chegou a R$ 5,7982, avanço próximo de 1,9%, e depois reduziu os ganhos ao longo da tarde. A reversão parcial deixou o dólar a R$ 5,72, contra a queda de 0,30% e o fechamento de R$ 5,6913 registrados na segunda. Na Bolsa, a queda de terça se soma ao recuo do dia do anúncio.\n\nO pacote combina gatilhos acionados quando a dívida pública cresce com mudanças permanentes em receitas e despesas. O governo estima impacto positivo de R$ 100,4 bilhões em 2027, dos quais R$ 78,4 bilhões em contenção e limites ao crescimento de gastos, incluindo cortes em emendas parlamentares, e R$ 22 bilhões em aumento de receitas. O mercado, porém, demonstra dúvida sobre a capacidade de aprovação das medidas no Congresso e sobre a contenção do avanço da dívida.\n\nUm gestor ouvido pelo InfoMoney resumiu a avaliação de parte do mercado ao dizer que o pacote veio maior em valor e mais fraco em qualidade, já que deixou de fora os pisos de saúde e educação, a Previdência, o Benefício de Prestação Continuada (BPC) e a regra do salário mínimo.\n\n## Juros e petróleo\n\nA cautela também refletiu a véspera da chamada Super Quarta, quando o Comitê de Política Monetária (Copom) do Banco Central e o Federal Reserve (Fed), banco central dos Estados Unidos, anunciam suas decisões. A expectativa é de manutenção da Selic, a taxa básica de juros, em 13,75% ao ano.\n\nNo mercado de petróleo, os contratos fecharam em alta. O WTI para janeiro subiu 0,86%, a US$ 82,29 o barril, e o Brent para fevereiro avançou 0,96%, a US$ 90,75, sustentados pelas tensões no Oriente Médio e pela recuperação das importações chinesas, que passaram de 12 milhões de barris por dia em novembro, segundo analista da StoneX. A perspectiva de recomposição de estoques globais limitou a alta.\n\n## O que vem agora\n\nNa quarta (9), o Copom divulga a decisão depois das 18h e o Fed anuncia a sua no mesmo dia. O ministro indicado da Fazenda, Luiz Carlos Trabuco, disse na segunda que as medidas \"não se esgotam\" e que novas propostas de ajuste devem vir em março.\n\nNUMS 5,7239|dólar, alta de 0,57%;167.726|pontos do Ibovespa, queda de 0,68%;R$ 100,4 bi|impacto estimado do pacote em 2027",
+  "fontes": [
+   [
+    "g1 (Dólar sobe a R$ 5,72 com frustração sobre pacote fiscal e expectativa pela Superquarta)",
+    "https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml"
+   ],
+   [
+    "Agência Brasil (Dólar sobe a R$ 5,72 com reação ao pacote fiscal)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal"
+   ],
+   [
+    "Rádio Itatiaia (Dólar sobe a R$ 5,72 e Ibovespa recua)",
+    "https://www.itatiaia.com.br/economia/dolar-sobe-a-r-572-e-ibovespa-recua-com-frustracao-fiscal-e-expectativa-por-juros/"
+   ],
+   [
+    "Rádio Itatiaia (Novo ministro da Fazenda, Trabuco indica novas medidas para março)",
+    "https://www.itatiaia.com.br/politica/ministro-trabuco-novas-medidas-ajuste-fiscal-marco/"
+   ],
+   [
+    "InfoMoney (Copom vai fazer preço? O que fazer com renda fixa, Bolsa e dólar)",
+    "https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/"
+   ],
+   [
+    "Correio do Estado (Petróleo fecha em alta com tensões no Oriente Médio)",
+    "https://correiodoestado.com.br/economia/2026/12/09/petroleo-fecha-em-alta-com-tensoes-no-oriente-medio-e-recuperacao-das-importacoes-chinesas.html"
+   ]
+  ],
+  "upd": "O mercado, que fechara em queda do dólar na segunda (7), passou a alta de 0,57% na terça (8), com Ibovespa em queda de 0,68% e ceticismo sobre a aprovação do pacote."
+ }
+}

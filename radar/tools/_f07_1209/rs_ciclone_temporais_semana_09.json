@@ -1,0 +1,40 @@
+{
+ "id": "rs_ciclone_temporais_semana_09",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Sul · Rio Grande do Sul",
+  "hora": "9/12",
+  "t": "Frente fria e ciclone extratropical trazem alerta de temporais, granizo e até 100 mm de chuva ao Rio Grande do Sul de quarta (9) a sexta-feira (11)",
+  "sub": "A Defesa Civil de Porto Alegre emitiu alerta para as 8h desta quarta, e a previsão indica novo ciclone na segunda-feira (14).",
+  "dado": {
+   "n": "100 mm",
+   "l": "chuva prevista em pontos do RS até sexta (11)"
+  },
+  "resumo": "O Rio Grande do Sul entra nesta quarta-feira (9) em uma sequência de instabilidade ligada a uma frente fria e à formação de um ciclone extratropical entre a Argentina e o Uruguai. O Instituto Nacional de Meteorologia (Inmet) emitiu alertas de tempestade para todo o estado, com rajadas de até 90 km/h, granizo e acumulados de até 100 milímetros. A Defesa Civil de Porto Alegre alertou para chuva intensa entre as 8h de quarta e as 8h de quinta (10).",
+  "fundo": "O Rio Grande do Sul passa a enfrentar, a partir desta quarta-feira (9), uma sequência de temporais associada à chegada de uma frente fria e à formação de um ciclone extratropical entre a Argentina e o Uruguai. O Instituto Nacional de Meteorologia (Inmet) emitiu alertas de tempestade para todo o estado, com risco de granizo, rajadas de vento de até 90 km/h e chuva que pode chegar a 100 milímetros até sexta-feira (11).\n\n## Onde o risco é maior\n\nAs regiões Norte, Noroeste e Missões devem registrar as rajadas mais fortes nesta quarta, segundo a previsão divulgada pelo g1 RS. Os maiores volumes de chuva são esperados na Fronteira Oeste, no Noroeste, nas Missões e no Centro, de acordo com GZH, que cita Santa Rosa, Santo Ângelo, Santa Maria, Alegrete e São Borja entre as cidades que pedem atenção. Na Região Central, as pancadas devem começar à tarde e podem persistir até o início de quinta-feira (10). O meteorologista Daniel Caetano, da Universidade Federal de Santa Maria (UFSM), explicou que a chuva se espalha por todo o estado, mas com intensidade desigual.\n\nNa quinta, a instabilidade permanece na metade Norte do gaúcho. Na sexta, novas áreas de chuva atingem o Centro e o Norte, e o Noroeste pode acumular mais de 90 milímetros, conforme o g1 RS. Em Santa Cruz do Sul, a previsão indica máxima de 33,2°C na quinta.\n\n## Alerta na capital\n\nA Defesa Civil de Porto Alegre emitiu na tarde de terça-feira (8) um alerta para chuva intensa e ventos fortes na capital. O aviso vale das 8h desta quarta às 8h de quinta e se relaciona à formação do ciclone. A previsão aponta cerca de 50 milímetros de chuva no período, com rajadas acima de 60 km/h, descargas elétricas e queda de granizo, e o período de maior atenção vai da noite de quarta à madrugada de quinta. O órgão também indicou risco moderado de deslizamento em encostas e de queda de árvores, e orientou moradores de áreas de declive a observar sinais de movimentação do terreno.\n\n## Novos ciclones\n\nA instabilidade não se limita ao Rio Grande do Sul. O Metrópoles informou que o sistema de baixa pressão avança entre o Rio Grande do Sul e Santa Catarina e depois em direção ao Paraná, com risco de granizo e rajadas de até 90 km/h nos três estados do Sul. A NSC Total, de Santa Catarina, projeta dois ciclones extratropicais perto da região entre quinta (10) e segunda-feira (14): o primeiro deve se consolidar sobre o Uruguai na quinta, e o segundo é previsto para a segunda (14). Os sistemas podem produzir acumulados acima de 200 milímetros em algumas áreas, segundo a publicação.\n\nO estado já lida com os efeitos de temporais recentes. Um temporal em Santa Cruz do Sul destruiu mais de 50 tendas e cancelou a etapa da Fórmula Truck, e a tempestade de 20 de novembro causou R$ 437,5 milhões em prejuízos no campo em Tupanciretã, Jari e Quevedos, conforme edições anteriores do Radar.\n\n## O que vem agora\n\nO alerta da Defesa Civil de Porto Alegre vale até as 8h de quinta, e os avisos do Inmet devem ser atualizados conforme o ciclone se forma.\n\n## O que ainda não está confirmado\n\nA previsão de um segundo ciclone para segunda-feira (14) depende da evolução dos sistemas nos próximos dias.\n\nNUMS 100 mm|chuva prevista no RS até sexta (11);90 km/h|rajadas previstas;200 mm|acumulado possível no Sul até segunda (14)",
+  "fontes": [
+   [
+    "g1 RS (previsão de instabilidade)",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/rs-previsao-instabilidade.ghtml"
+   ],
+   [
+    "GZH (onde os temporais serão mais fortes)",
+    "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/ciclone-chuva-de-100mm-e-granizo-onde-os-temporais-serao-mais-fortes-no-rs-nesta-quarta-cmxf133q800kj016i2zhk64wh.html"
+   ],
+   [
+    "GZH (alerta da Defesa Civil de Porto Alegre)",
+    "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/porto-alegre-tem-alerta-para-chuva-intensa-com-queda-de-granizo-a-partir-desta-quarta-feira-cmxfbjo9300pa0165zr7o86xx.html"
+   ],
+   [
+    "Metrópoles (novo ciclone no Sul)",
+    "https://www.metropoles.com/brasil/clima-em-formacao-novo-ciclone-pode-provocar-temporais-no-sul-nesta-4a"
+   ],
+   [
+    "NSC Total (dois ciclones)",
+    "https://www.nsctotal.com.br/tempo/dois-ciclones-devem-se-formar-perto-do-brasil-e-causar-chuvas-severas-de-ate-200-mm-nos-proximos-cinco-dias"
+   ]
+  ]
+ }
+}

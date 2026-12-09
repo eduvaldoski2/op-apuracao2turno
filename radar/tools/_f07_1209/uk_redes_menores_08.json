@@ -1,0 +1,36 @@
+{
+ "id": "uk_redes_menores_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Reino Unido · Tecnologia",
+  "hora": "8/12",
+  "t": "Reino Unido fixa 26 de maio de 2027 para a proibição de redes sociais a menores de 16 anos",
+  "sub": "Plataformas como Instagram, TikTok e YouTube terão de verificar a idade e encerrar contas de adolescentes; o governo diz que as empresas falharam em agir.",
+  "dado": {
+   "n": "26/5/2027",
+   "l": "data de entrada em vigor da proibição de contas para menores de 16 anos"
+  },
+  "resumo": "O governo do Reino Unido confirmou que menores de 16 anos ficam proibidos de ter contas em redes sociais a partir de 26 de maio de 2027. Instagram, TikTok, YouTube, Snapchat, X e outras plataformas terão de verificar a idade dos usuários e encerrar ou suspender contas de adolescentes mais novos. A regra será editada por legislação secundária, sem nova lei, e o governo ainda estuda restrições noturnas e limites à transmissão ao vivo.",
+  "fundo": "O governo do Reino Unido confirmou que a proibição de contas em redes sociais para menores de 16 anos entra em vigor em 26 de maio de 2027, segundo a agência de notícias AFP, reproduzida pelo portal canadense CTV News em 7 de dezembro. As empresas de tecnologia terão de verificar a idade dos usuários e encerrar ou suspender as contas de adolescentes mais novos até o fim de maio.\n\n## O que muda e para quem\n\nA regra eleva para 16 anos a idade mínima para ter conta em serviços como YouTube, X, Facebook, Instagram, Snapchat, TikTok e Pinterest. O Reddit e a plataforma de transmissão ao vivo Twitch também serão abrangidos, segundo o jornal O Liberal. Aplicativos de mensagens como WhatsApp e Signal não estão no alvo, de acordo com o comunicado do Departamento de Ciência, Inovação e Tecnologia, publicado em 15 de junho, quando o governo anunciou a medida. O texto prevê ainda que menores de 16 anos fiquem impedidos de transmitir ao vivo e de receber mensagens de desconhecidos, e que as mesmas restrições venham ligadas por padrão para jovens de 16 e 17 anos.\n\n## Como será aplicada\n\nO governo vai usar uma legislação secundária, com base na Lei do Bem-Estar e das Escolas das Crianças, o que dispensa uma nova lei aprovada pelo Parlamento. O comunicado de junho previa levar o texto ao Parlamento antes do Natal. A verificação de idade seguirá o que o governo chama de \"garantia de idade altamente eficaz\", e a agência reguladora Ofcom fará um estudo rápido sobre o que isso significa na prática. O comunicado oficial não detalha as penalidades.\n\nO primeiro-ministro Keir Starmer, do Partido Trabalhista, de centro-esquerda, chamou a medida de \"linha na areia\" e disse que as gigantes de tecnologia \"tiveram sua chance e falharam\". A ministra de Tecnologia, Liz Kendall, disse que as empresas \"falharam em agir\" e que o governo está \"tirando poder\" delas.\n\n## O caminho até aqui\n\nA proibição geral já foi alvo de disputa no Parlamento. A Câmara dos Lordes aprovou em janeiro uma emenda para proibir redes sociais a menores de 16 anos, e a Câmara dos Comuns rejeitou em março uma proibição nesses moldes e preferiu dar ao governo poderes mais flexíveis, segundo reportagens das agências e do jornal The National. O governo anunciou então a medida em junho, com a promessa de examinar restrições noturnas e pausas na rolagem infinita para menores de 18 anos, além de impor idade mínima de 18 anos para chatbots de inteligência artificial de companhia romântica. Segundo a AFP, mais de 20 países já avançaram para bloquear ou restringir o acesso de crianças a redes sociais.\n\n## O que vem agora\n\nO texto da regulamentação deve ser submetido ao Parlamento, e as plataformas precisam se preparar para checar a idade de todos os usuários até 26 de maio.\n\n## O que ainda não está confirmado\n\nNão há divulgação das multas para quem descumprir a regra nem a lista final de plataformas, que o governo disse estar definindo com base no modelo da Austrália.",
+  "fontes": [
+   [
+    "GOV.UK (Social media to be banned for under-16s)",
+    "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back"
+   ],
+   [
+    "AFP via CTV News (UK social media ban for under 16s set for May 2027)",
+    "https://www.ctvnews.ca/lifestyle/article/uk-social-media-ban-for-under-16s-set-for-may-2027/"
+   ],
+   [
+    "Ofcom (Government announces social media restrictions for under-16s)",
+    "https://www.ofcom.org.uk/online-safety/protecting-children/government-announces-social-media-restrictions-for-under-16s-ofcom-statement"
+   ],
+   [
+    "O Liberal (Reino Unido anuncia proibição)",
+    "https://www.oliberal.com/mundo/reino-unido-anuncia-proibicao-de-redes-sociais-para-menores-de-16-anos-a-partir-de-maio-1.1202312"
+   ]
+  ],
+  "upd": "O governo confirmou a data de entrada em vigor, 26 de maio de 2027, e detalhou que a regra será editada por legislação secundária."
+ }
+}

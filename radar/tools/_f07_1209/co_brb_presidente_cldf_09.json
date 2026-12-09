@@ -1,0 +1,32 @@
+{
+ "id": "co_brb_presidente_cldf_09",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Distrito Federal · Banco BRB",
+  "hora": "9/12",
+  "t": "Presidente do BRB vai à Câmara Legislativa explicar projeto que permite federalizar ou privatizar o banco",
+  "sub": "Governo do DF enviou dois textos, um projeto de lei e uma emenda à Lei Orgânica, que permitem venda direta, sem licitação.",
+  "dado": {
+   "n": "2",
+   "l": "propostas enviadas pelo governo do DF à Câmara Legislativa"
+  },
+  "resumo": "O presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, reúne-se nesta quarta-feira (9) com deputados distritais para explicar o projeto que autoriza o governo do DF a federalizar ou privatizar o banco. A governadora Celina Leão, do PP, partido de direita, enviou na terça (8) um projeto de lei e uma emenda à Lei Orgânica. A prioridade é a federalização, em negociação com a Caixa.",
+  "fundo": "O presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, reúne-se na manhã desta quarta-feira (9) com deputados distritais, na Câmara Legislativa do Distrito Federal (CLDF), para explicar o projeto que autoriza o governo local a federalizar ou privatizar o banco. A governadora Celina Leão, do PP, partido de direita, enviou o pacote à Casa na terça-feira (8), em regime de urgência.\n\n## O que os textos preveem\n\nSão duas propostas: um projeto de lei ordinária e uma proposta de emenda à Lei Orgânica do DF. Juntas, autorizam o Executivo a transferir o comando do banco a um terceiro, inclusive com venda direta, sem licitação, segundo o Correio Braziliense. A emenda também redefine o papel do BRB como agente financeiro do Tesouro do Distrito Federal.\n\nA prioridade do governo é a federalização, que é a transferência do controle para a União ou outra entidade estatal. Segundo a Agência Brasil, a possibilidade está em discussão com a Caixa Econômica Federal, que analisa a situação financeira e patrimonial do BRB, e ainda não há acordo fechado. Se a negociação com o setor público não avançar, o governo poderá buscar compradores na iniciativa privada. O projeto prevê que, se o banco passar a outra estatal, continua como instituição financeira oficial; se for vendido a um banco privado, o governo escolherá outra instituição como agente financeiro do Tesouro.\n\n## Por que o governo recorre à venda\n\nO Correio Braziliense afirma que o governo age pressionado pelo rombo provocado pela compra de ativos de alto risco do Banco Master na gestão de Paulo Henrique Costa, ex-presidente do BRB, e sem margem para cobrir o prejuízo com recursos diretos do Tesouro distrital. Na segunda-feira (7), a Justiça do DF ampliou o bloqueio de bens de sete ex-gestores do banco. A Justiça do DF também deu 15 dias para o BRB detalhar a negociação frustrada com o Banco Master, segundo o g1 DF.\n\n## O que vem agora\n\nO texto do projeto exige avaliação econômico-financeira por entidade independente e motivação para a venda direta. O Correio Braziliense informa que o presidente da CLDF, Wellington Luiz, analisa convocar sessão extraordinária na quinta-feira (10) para tratar do tema. A efetivação de qualquer operação depende de autorização do Banco Central.\n\n## O que ainda não está confirmado\n\nNão há acordo com a Caixa nem data confirmada de votação. O texto não informa o valor do prejuízo do banco.\n\nNUMS 2|propostas enviadas à CLDF;15|dias de prazo da Justiça ao BRB sobre o Master;10/12|possível sessão extraordinária",
+  "fontes": [
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7551122-gdf-abre-caminho-para-salvar-o-brb-com-federalizacao-ou-privatizacao.html"
+   ],
+   [
+    "g1 DF",
+    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb"
+   ]
+  ]
+ }
+}

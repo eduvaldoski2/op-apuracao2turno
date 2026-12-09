@@ -1,0 +1,44 @@
+{
+ "id": "meta_tse_dados_flavio_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Justiça Eleitoral · TSE",
+  "hora": "8/12",
+  "t": "Meta diz ao TSE que não conseguiu preservar dados de contas em ação de Flávio contra Lula, a um dia da diplomação do presidente eleito",
+  "sub": "A defesa de Flávio tem três dias para se manifestar; o tribunal tem 28 ações de investigação em curso e diplomação prevista para quinta (10).",
+  "dado": {
+   "n": "28",
+   "l": "ações de investigação judicial eleitoral em andamento no TSE"
+  },
+  "resumo": "A Meta informou ao TSE, na terça-feira (8), que não conseguiu preservar parte dos dados de contas pedidos na ação de investigação de Flávio Bolsonaro contra Lula e Alckmin, porque contas ou publicações foram excluídas ou tiveram identificadores invalidados. A defesa do senador tem três dias para se manifestar. A diplomação de Lula e Alckmin está prevista para quinta (10), e o tribunal mantém 28 ações de investigação em curso.",
+  "upd": "Foi acrescentado o contexto da diplomação, prevista para quinta (10), e do conjunto de ações de investigação em curso no TSE.",
+  "fundo": "A Meta, controladora do Instagram e do Facebook, informou ao Tribunal Superior Eleitoral (TSE), na terça-feira (8), que não conseguiu entregar parte dos dados pedidos pela Justiça Eleitoral na ação movida pelo senador Flávio Bolsonaro (PL-RJ), do PL, partido de direita, contra o presidente eleito Luiz Inácio Lula da Silva, do PT, partido de esquerda, e o vice-presidente eleito Geraldo Alckmin, do PSB, partido de esquerda. A resposta chega a um dia da diplomação dos dois, prevista para quinta-feira (10).\n\n## O que a Meta respondeu\n\nA ação é uma Ação de Investigação Judicial Eleitoral (AIJE) que apura suposto uso indevido de meios de comunicação durante a campanha de 2026. Flávio acusa Lula e Alckmin de usar postagens colaborativas, que permitem até seis coautores, para difundir conteúdos que considera inverídicos, e pediu a preservação das publicações feitas entre 16 de agosto e 26 de outubro.\n\nSegundo a Meta, a entrega ficou impossível porque as contas ou publicações foram excluídas definitivamente ou porque os identificadores deixaram de ser válidos. A empresa não detalhou quais perfis perderam os dados. De acordo com o Terra, a ação mira perfis de dezenas de redes sociais, entre eles as contas oficiais de Duda Salabert (PSOL-MG), Pedro Uczai (PT-SC), Gleisi Hoffmann (PT-PR) e Maria do Rosário (PT-RS).\n\nNo início, Flávio pediu também a suspensão de perfis e a proibição da ferramenta de postagens colaborativas, mas, depois do segundo turno, desistiu desses pedidos e manteve apenas a preservação do conteúdo. A juíza auxiliar da Corregedoria-Geral da Justiça Eleitoral, Larissa Almeida Nascimento, deu três dias para os advogados de Flávio se manifestarem sobre os dados fornecidos. A intimação foi feita na sexta-feira (4), e o relator é o ministro Ricardo Villas Bôas Cueva, sorteado em 8 de outubro.\n\n## O quadro no tribunal\n\nA ação de Flávio é uma entre dezenas. O InfoMoney, citando consulta ao banco de dados do TSE, contou 28 AIJEs em julgamento, 15 com a campanha de Lula como alvo e 14 com Flávio. Entre as ações contra a chapa Lula-Alckmin está a do Partido Novo, aceita pelo corregedor em 5 de novembro, que aponta abuso de poder político e econômico e pede cassação e inelegibilidade por oito anos.\n\nEm 4 de dezembro, o plenário virtual aprovou sem ressalvas as contas da campanha de Lula e Alckmin, com relatoria do ministro Dias Toffoli, segundo O Liberal. A aprovação das contas é requisito para a diplomação, cerimônia em que a Justiça Eleitoral entrega o diploma aos eleitos. Ministros do TSE ouvidos pelo SBT News, sem identificação, avaliam que as ações contra a chapa devem ser arquivadas, por falta de precedentes e de elementos suficientes. A posse está marcada para 5 de janeiro de 2027.\n\n## O que vem agora\n\nO próximo passo é a manifestação da defesa de Flávio sobre os dados entregues pela Meta. A diplomação de quinta (10) encerra a fase em que novas ações de investigação podiam ser apresentadas.\n\n## O que ainda não está confirmado\n\nAinda não há decisão do relator sobre as contas que a Meta não conseguiu preservar, e o TSE não confirmou, nas reportagens consultadas, o horário da cerimônia de diplomação.\n\nNUMS 28|AIJEs em andamento;3 dias|prazo para a defesa de Flávio;10/12|diplomação prevista",
+  "fontes": [
+   [
+    "Terra",
+    "https://www.terra.com.br/noticias/brasil/politica/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-de-contas-em-acao-de-flavio-contra-lula,1adfad561d3745cc17ec6d27b9951db8f3j4egpt.html"
+   ],
+   [
+    "Jornal de Brasília",
+    "https://jornaldebrasilia.com.br/noticias/politica-e-poder/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-de-contas-em-acao-de-flavio-contra-lula/"
+   ],
+   [
+    "Amazonas Atual",
+    "https://amazonasatual.com.br/meta-diz-ao-tse-que-nao-conseguiu-preservar-dados-de-contas-em-acao-contra-lula/"
+   ],
+   [
+    "InfoMoney (ação do Novo)",
+    "https://www.infomoney.com.br/politica/tse-aceita-acao-contra-chapa-lula-alckmin-por-abuso-de-poder-economico/"
+   ],
+   [
+    "O Liberal (contas aprovadas)",
+    "https://www.oliberal.com/politica/tse-tem-maioria-para-aprovar-prestacao-de-contas-de-lula-e-alckmin-sem-ressalvas-1.1201410"
+   ],
+   [
+    "SBT News",
+    "https://sbtnews.sbt.com.br/noticia/brasil/ministros-do-tse-nao-creem-em-punicao-de-chapa-lula-alckmin"
+   ]
+  ]
+ }
+}

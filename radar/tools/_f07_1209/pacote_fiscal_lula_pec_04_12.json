@@ -1,0 +1,48 @@
+{
+ "id": "pacote_fiscal_lula_pec_04_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Economia · Pacote fiscal",
+  "hora": "9/12",
+  "t": "Câmara vota nesta quarta o projeto do pacote fiscal com Cide de 5% sobre big techs, depois de aprovar a urgência por 318 a 153",
+  "sub": "Texto relatado por Cláudio Cajado eleva a CSLL dos bancos de 20% para 25% e muda o imposto de produtores rurais de alta renda; Senado analisa a PEC no mesmo dia.",
+  "dado": {
+   "n": "318 a 153",
+   "l": "votos pela urgência do PL 6.155/2026 na Câmara, na terça (8)"
+  },
+  "resumo": "A Câmara deve votar nesta quarta (9) o projeto de lei 6.155/2026, parte do novo pacote fiscal do governo Lula. O texto cria uma Cide de 5% sobre o faturamento de big techs, eleva a CSLL dos bancos de 20% para 25% e muda a tributação de rendimentos rurais. A urgência foi aprovada na terça (8) por 318 votos a 153, e o relator é Cláudio Cajado (PP-BA). A PEC do pacote segue em paralelo no Senado, com meta de concluir a votação até sexta (11).",
+  "upd": "A urgência do projeto foi aprovada na terça (8) por 318 a 153, e a votação do mérito está prevista para esta quarta (9); a PEC será votada no Senado no mesmo dia.",
+  "fundo": "A Câmara dos Deputados deve votar nesta quarta-feira (9) o Projeto de Lei 6.155/2026, que reúne as medidas de aumento de arrecadação do novo pacote fiscal do governo Lula. A urgência foi aprovada na terça (8) por 318 votos a 153, com quatro abstenções, o que permite levar o texto direto ao plenário, sem passar pelas comissões. O relator é o deputado Cláudio Cajado (PP-BA), partido de direita, que também relatou o arcabouço fiscal em 2023.\n\nO pedido de urgência foi apresentado pelo líder do governo na Câmara, Paulo Pimenta (PT-RS), do partido de esquerda do presidente Luiz Inácio Lula da Silva. O presidente da Casa, Hugo Motta (Republicanos-PB), partido de direita, disse que a pauta dará \"total prioridade\" ao pacote. A Folha de S.Paulo registrou que a proposta enfrentou menos resistência do PT do que a PEC, a proposta de emenda à Constituição que integra o mesmo conjunto de medidas.\n\n## O que o projeto muda\n\nO projeto cria uma Contribuição de Intervenção no Domínio Econômico (Cide) de 5% sobre o faturamento de grandes empresas de tecnologia. A cobrança alcança companhias com receita bruta global de ao menos 750 milhões de euros e faturamento mínimo de R$ 100 milhões no mercado brasileiro, conforme descreveu o jornal A Tarde. O texto também eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e permite que as instituições convertam em créditos tributários perdas com inadimplência ainda não deduzidas, segundo o Correio do Povo.\n\nA terceira frente atinge o setor rural. O projeto inclui na base do imposto mínimo de renda, aplicado a contribuintes de alta renda, a parcela dos rendimentos da atividade rural hoje considerada isenta, para quem recebe mais de R$ 600 mil por ano. Os números de arrecadação variam conforme a fonte: a Itatiaia cita R$ 22 bilhões em 2027 com o projeto, enquanto o g1 informa uma estimativa de R$ 18 bilhões em 2027 para as três medidas.\n\n## Resistência do agro e reação do mercado\n\nA bancada ruralista é o foco de resistência. Pimenta afirmou na terça que \"o empresário do agro tem que pagar Imposto de Renda, assim como o empresário do comércio, como o empresário da indústria\", e disse que o setor terá dificuldade para defender publicamente a manutenção de benefícios tributários. Produtores do Paraná também manifestaram preocupação com o pacote, segundo a Gazeta do Povo.\n\nNo mercado, o dólar fechou a terça a R$ 5,7245, alta de 0,53%, depois de passar de R$ 5,80 durante o pregão. O Ibovespa recuou cerca de 0,7%, a 167,7 mil pontos, o menor nível desde 25 de novembro, segundo a Agência Brasil. O Valor Econômico atribuiu a reação à avaliação de que a PEC não atinge gastos obrigatórios, como os pisos da saúde e da educação, e ao receio de que o texto seja desidratado no Congresso.\n\n## O que vem agora\n\nO pacote tem impacto estimado em R$ 100,4 bilhões no resultado primário de 2027, dos quais R$ 22 bilhões viriam do projeto de lei e R$ 78,4 bilhões da PEC. O Senado deve analisar a PEC também nesta quarta, e cada texto segue depois para a outra Casa. O deputado Mauro Benevides Filho (União-CE), que deve relatar a PEC na Câmara, disse que o objetivo é concluir a votação do pacote até sexta (11). O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou que as medidas \"não se esgotam\" e indicou novas propostas em março.\n\n## O que ainda não está confirmado\n\nO conteúdo final do parecer de Cajado e eventuais mudanças em relação ao texto do governo dependem do que for apresentado ao plenário. O resultado da votação e o placar também só serão conhecidos ao fim da sessão.\n\nNUMS 318 a 153|votos pela urgência;5%|Cide sobre big techs;25%|CSLL dos bancos (hoje 20%)",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml"
+   ],
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/politica/2026/12/7551299-camara-vota-projeto-de-lei-para-elevar-arrecadacao.html"
+   ],
+   [
+    "Correio do Povo",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153-1.1771508"
+   ],
+   [
+    "A Tarde",
+    "https://atarde.com.br/politica/lider-do-governo-critica-resistencia-do-agro-ao-pacote-de-ajuste-fiscal-de-lula-1412089"
+   ],
+   [
+    "Agência Brasil (mercado)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal"
+   ],
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/politica/noticia/2026/12/08/relator-da-pec-do-novo-ajuste-fiscal-diz-que-ha-acordo-para-votacao-nesta-semana.ghtml"
+   ]
+  ]
+ }
+}

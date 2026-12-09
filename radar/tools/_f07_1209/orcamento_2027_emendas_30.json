@@ -1,0 +1,52 @@
+{
+ "id": "orcamento_2027_emendas_30",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Orçamento",
+  "hora": "8/12",
+  "t": "Líderes e governo fecham acordo para cortar R$ 10,8 bilhões em emendas em 2027, e não R$ 17,2 bilhões, e Senado vota a PEC do ajuste",
+  "sub": "A trava de 1,8% ao ano para as despesas deve ser explicitada também para o Judiciário; oposição diz que o corte se concentra no Congresso.",
+  "dado": {
+   "n": "R$ 10,8 bi",
+   "l": "corte em emendas em 2027 pelo acordo, ante R$ 17,2 bi propostos pelo governo"
+  },
+  "resumo": "Líderes partidários e o governo chegaram a um acordo para cortar R$ 10,8 bilhões em emendas parlamentares em 2027, e não os R$ 17,2 bilhões propostos na segunda (7). O entendimento prevê explicitar na PEC do ajuste que a trava de 1,8% ao ano para despesas vale também para o Judiciário. O Senado deve votar a PEC nesta quarta (9), e a Câmara, o projeto de lei do pacote.",
+  "upd": "Um acordo entre líderes e governo reduziu o corte previsto nas emendas de R$ 17,2 bilhões para R$ 10,8 bilhões, e o Judiciário deve ser incluído na regra de limite de despesas.",
+  "fundo": "Líderes partidários do Congresso e o governo Lula chegaram, na terça-feira (8), a um acordo para cortar R$ 10,8 bilhões em emendas parlamentares em 2027, dentro da segunda etapa do pacote de ajuste fiscal. O governo havia proposto na segunda (7) reduzir em 30% as emendas individuais, de bancada e de comissão, o que representaria economia de R$ 17,2 bilhões, segundo o Valor Econômico. Emendas parlamentares são recursos do Orçamento que deputados e senadores indicam para obras e serviços em seus estados.\n\nO entendimento também avança para deixar explícito, no texto da proposta de emenda à Constituição (PEC) do ajuste, que a trava de crescimento real das despesas de 1,8% ao ano vale para o Judiciário e não apenas para o Executivo. A previsão do Valor é que o Senado vote a PEC nesta quarta (9) e a Câmara, o projeto de lei de aumento de arrecadação. Depois da aprovação em cada Casa, o texto segue para a outra.\n\n## De onde vem o corte\n\nO deputado Mauro Benevides Filho (União-CE), que deve relatar a PEC na Câmara, disse que dos R$ 14 bilhões de redução de despesas previstos para o Congresso cerca de R$ 11 bilhões virão das emendas de bancada, segundo o Estado de Minas. A Veja já havia apontado que a tendência era um corte menor que os 30% e concentrado nas emendas de bancada, que somam R$ 16,3 bilhões. O projeto de Orçamento de 2027 prevê R$ 57,5 bilhões em emendas, e mesmo com o corte proposto originalmente o Congresso manteria cerca de R$ 40 bilhões.\n\nO líder do governo na Câmara, Paulo Pimenta (PT-RS), afirmou na terça que reduzir o corte pode funcionar se o Congresso oferecer outras formas de conter despesas. Levantamento do g1 mostra que o governo pagou R$ 40,2 bilhões em emendas de janeiro a novembro de 2026, alta de 14,2% sobre o mesmo período de 2025.\n\n## O Judiciário e os fundos partidários\n\nA inclusão do Judiciário é pauta do Centrão desde o início da semana. O líder da oposição no Senado, Rogério Marinho (PL-RN), partido de direita, acusou o governo de concentrar a contenção de gastos no Congresso e de poupar outros Poderes. \"Eu acho que os três poderes da República devem dar a sua contribuição\", disse em entrevista na terça.\n\nA PEC também prevê cortar em 30% os recursos dos fundos eleitoral e partidário se a dívida pública crescer em relação ao PIB. Levantamento do Estadão estima que a medida poderia retirar cerca de R$ 450 milhões do fundo eleitoral de PL e PT. Segundo o Valor, o governo incluiu ainda na PEC a prorrogação do IPI até 31 de janeiro de 2027 e o conteúdo da medida provisória do Imposto Seletivo.\n\n## O que vem agora\n\nBenevides disse que o objetivo é concluir a votação do pacote até sexta (11), com esforço concentrado até o recesso. O Orçamento de 2027 segue na comissão mista, com votação prevista até 17 de dezembro.\n\n## O que ainda não está confirmado\n\nO valor de R$ 10,8 bilhões vem de relato do Valor sobre o acordo entre líderes, e o texto final da PEC e do Orçamento pode alterar a conta. A forma exata de incluir o Judiciário na trava de despesas ainda não foi divulgada.\n\nNUMS R$ 10,8 bi|corte acordado em emendas;R$ 17,2 bi|corte proposto pelo governo;R$ 57,5 bi|emendas no projeto de Orçamento de 2027",
+  "fontes": [
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/politica/noticia/2026/12/08/parlamentares-querem-reduzir-corte-de-emendas-de-30percent-pra-20percent-em-novo-pacote-de-ajuste-fiscal.ghtml"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/politica/2026/12/7551174-ajuste-fiscal-de-lula-quer-cortar-11-bi-em-emendas-parlamentares.html"
+   ],
+   [
+    "g1 (acordo)",
+    "https://g1.globo.com/politica/noticia/2026/12/08/lider-do-governo-sinaliza-acordo-para-reduzir-o-tamanho-do-corte-das-emendas-parlamentares.ghtml"
+   ],
+   [
+    "g1 (emendas 2026)",
+    "https://g1.globo.com/politica/noticia/2026/12/09/emendas-parlamentares-2026-ajuste-fiscal.ghtml"
+   ],
+   [
+    "Veja",
+    "https://veja.abril.com.br/politica/onde-lula-pode-conseguir-um-acordo-com-o-congresso-sobre-as-emendas/"
+   ],
+   [
+    "Itatiaia",
+    "https://www.itatiaia.com.br/politica/oposicao-acusa-governo-de-concentrar-cortes-no-congresso-e-poupar-outros-poderes-no-ajuste-fiscal/"
+   ],
+   [
+    "Estadão",
+    "https://www.estadao.com.br/politica/pec-do-ajuste-pode-tirar-r-450-mi-do-fundo-eleitoral-de-pl-e-pt-se-divida-crescer-veja-partidos/"
+   ],
+   [
+    "Valor Econômico (IPI)",
+    "https://valor.globo.com/politica/noticia/2026/12/08/governo-inclui-prorrogao-do-ipi-na-pec-do-ajuste-fiscal.ghtml"
+   ]
+  ]
+ }
+}

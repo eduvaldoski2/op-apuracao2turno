@@ -1,0 +1,40 @@
+{
+ "id": "super_quarta_copom_fed_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Juros",
+  "hora": "9/12",
+  "t": "Copom decide a Selic nesta quarta (9) com aposta de manutenção em 13,75%; Fed também anuncia juros na Super Quarta",
+  "sub": "O mercado prevê Selic estável até o fim de 2026 e corte só em agosto de 2027, com o pacote fiscal e a indicação de Trabuco à Fazenda no pano de fundo.",
+  "dado": {
+   "n": "13,75%",
+   "l": "Selic atual e projeção do mercado para a decisão do Copom"
+  },
+  "resumo": "O Copom anuncia nesta quarta-feira (9), depois das 18h, a decisão sobre a Selic, hoje em 13,75% ao ano, e o mercado espera manutenção. O Fed, banco central dos EUA, decide no mesmo dia, com expectativa de alta de juros, segundo a Folha. O mercado prevê corte da Selic só em agosto de 2027.",
+  "fundo": "O Comitê de Política Monetária (Copom) do Banco Central divulga nesta quarta-feira (9), depois das 18h, a última decisão do ano sobre a taxa básica de juros, a Selic, hoje em 13,75% ao ano. O mercado financeiro espera nova manutenção. No mesmo dia, o Federal Reserve (Fed), banco central dos Estados Unidos, anuncia a sua decisão, na chamada Super Quarta.\n\n## O que o mercado espera no Brasil\n\nSe a projeção se confirmar, a taxa terminará o atual mandato do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, no mesmo patamar em que começou: 13,75% ao ano, segundo o g1. Em termos reais, descontada a inflação, é a taxa mais elevada do planeta, de acordo com a mesma reportagem. Diante das incertezas fiscais, o mercado prevê corte de juros somente em agosto de 2027.\n\nO Jornal do Comércio informa que o mercado projeta a manutenção da Selic nesta quarta, mas diverge sobre a possibilidade de retomada da redução da taxa em 2027. A Folha de S.Paulo registra que a expectativa é de que a Selic feche o ano em 13,75%, sem alterações em relação à última reunião, sob efeito da nomeação de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para chefiar o Ministério da Fazenda. A escolha de Lula agradou integrantes do mercado.\n\n## Fiscal e comunicado\n\nO pano de fundo é o pacote fiscal apresentado na segunda-feira (7), com economia estimada em cerca de R$ 100 bilhões em 2027 e recebido com ceticismo pelos investidores. Na terça (8), o dólar subiu 0,57%, a R$ 5,7239, e o Ibovespa caiu 0,68%, aos 167.726 pontos. Para o gestor Rafael Meyer, da SWM Multi Family Office, ouvido pelo InfoMoney, a decisão em si não deve mexer nos preços, porque o que importa é o texto do comunicado. Outro especialista, Eduardo Marocke, da Faz Capital, prevê um comunicado em tom de espera, com poucas mudanças.\n\n## Nos Estados Unidos\n\nDo lado americano, a Folha aponta expectativa de aumento de juros pelo Fed, em contraste com a manutenção esperada no Brasil. As duas decisões são as últimas do ano para cada banco central.\n\n## O que vem agora\n\nOs resultados saem ao longo da quarta (9). O mercado olhará o tom do comunicado do Copom e as sinalizações sobre o ritmo de juros em 2027.\n\nNUMS 13,75%|Selic ao ano;agosto de 2027|mês previsto pelo mercado para o primeiro corte;R$ 100 bi|economia estimada do pacote fiscal em 2027",
+  "fontes": [
+   [
+    "g1 (BC deve manter juros em 13,75% ao ano nesta quarta)",
+    "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml"
+   ],
+   [
+    "Folha de S.Paulo (Fed e Copom definem rumo da política monetária nesta Superquarta)",
+    "https://www1.folha.uol.com.br/mercado/2026/12/fed-e-copom-definem-rumo-da-politica-monetaria-nos-eua-e-no-brasil-nesta-superquarta.shtml"
+   ],
+   [
+    "Jornal do Comércio (Brasil deve fechar 2026 com juros de 13,75%)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1273270-brasil-deve-fechar-2026-com-juros-de-1375-e-reducao-de-apenas-125-ponto-no-ano.html"
+   ],
+   [
+    "InfoMoney (Copom vai fazer preço? O que fazer com renda fixa, Bolsa e dólar)",
+    "https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/"
+   ],
+   [
+    "g1 (Dólar sobe a R$ 5,72 com frustração sobre pacote fiscal)",
+    "https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml"
+   ]
+  ],
+  "upd": "A decisão do Copom sai nesta quarta (9) depois das 18h; o mercado espera manutenção em 13,75%, com corte só em agosto de 2027, e o Fed deve subir juros, segundo a Folha."
+ }
+}

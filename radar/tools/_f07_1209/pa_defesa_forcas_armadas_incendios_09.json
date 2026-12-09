@@ -1,0 +1,32 @@
+{
+ "id": "pa_defesa_forcas_armadas_incendios_09",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Norte · Incêndios",
+  "hora": "8/12",
+  "t": "Defesa reforça com 120 militares o combate a incêndios no Pará, e aviões já lançaram 996 mil litros de água sobre Santarém",
+  "sub": "Comitiva do governo federal chegou a Santarém, e a Polícia Federal enviou mais de 50 agentes; repasses federais já garantiram 2.038 brigadistas no Pará, Amazonas e Amapá.",
+  "dado": {
+   "n": "996 mil",
+   "l": "litros de água lançados sobre a região de Santarém"
+  },
+  "resumo": "O Ministério da Defesa anunciou na terça-feira (8) o reforço de 120 militares da Marinha, do Exército e da Força Aérea para combater incêndios no Pará. As Forças Armadas já lançaram 996 mil litros de água sobre a região de Santarém, a mais afetada, e 2,348 milhões de litros somando Pará e Amazonas. Repasses federais permitiram contratar 2.038 brigadistas temporários no Pará, no Amazonas e no Amapá.",
+  "fundo": "O Ministério da Defesa e das Forças Armadas anunciou na terça-feira (8) um reforço de 120 militares da Marinha, do Exército e da Força Aérea Brasileira (FAB) para apoiar o combate aos incêndios no Pará. Segundo balanço do governo federal, as Forças Armadas já lançaram 996 mil litros de água sobre a região de Santarém, a mais afetada pelas chamas. Somando as ações no Pará e no Amazonas, o volume chega a 2,348 milhões de litros.\n\n## O que a operação reúne\n\nTrabalham na operação duas aeronaves KC-390 Millennium da FAB e um helicóptero do Exército, de acordo com a Agência Brasil. A Polícia Federal enviou mais de 50 agentes especializados. Na terça, uma comitiva do governo federal, com representantes dos ministérios do Meio Ambiente e Mudança do Clima e da Integração e do Desenvolvimento Regional, além da FAB, desembarcou em Santarém para anunciar medidas.\n\nO reforço se soma à força-tarefa de bombeiros militares que o governo do Pará montou com o governo federal. A Agência Pará informou que mais de 100 bombeiros de nove estados e do Distrito Federal integram a operação, com base em Santarém. No primeiro momento são 103 militares, 23 viaturas e duas aeronaves, com previsão de chegar a 153 bombeiros até o fim de dezembro. A articulação foi possível após o decreto de situação de emergência ambiental e climática em todo o estado, por 120 dias, assinado pela governadora do Pará, Hana Ghassan, em 12 de novembro.\n\n## Recursos para brigadistas\n\nOs repasses de assistência humanitária aprovados pelo Ministério da Integração e do Desenvolvimento Regional, por meio da Defesa Civil Nacional, já viabilizaram a contratação de 2.038 brigadistas temporários e a compra de 2.335 kits de equipamentos de proteção individual para o Pará, o Amazonas e o Amapá, segundo o Diário do Amapá. Os estados fazem a contratação local das equipes por períodos de 30 dias, depois do reconhecimento federal de situação de emergência e da aprovação dos planos de trabalho no Sistema Integrado de Informações sobre Desastres (S2iD).\n\n## O quadro em Santarém\n\nO Pará registrou na sexta-feira (4) 504 frentes de incêndio ativas, queda de 88,5% em relação ao pico de 24 de novembro, segundo dados divulgados pelo governo estadual em edição anterior do Radar. Em Santarém, a fumaça deixou mais de 430 intoxicados, e as aulas seguem suspensas até 11 de dezembro.\n\n## O que vem agora\n\nO efetivo de bombeiros deve chegar a 153 até o fim de dezembro, e a operação aérea continua sobre Santarém.\n\n## O que ainda não está confirmado\n\nO governo não informou por quanto tempo os 120 militares ficarão no Pará.\n\nNUMS 120|militares reforçam a operação;996 mil|litros lançados sobre Santarém;2.038|brigadistas temporários contratados",
+  "fontes": [
+   [
+    "Agência Brasil (Defesa aumenta efetivo)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para"
+   ],
+   [
+    "Agência Pará (bombeiros de nove estados)",
+    "https://www.agenciapara.com.br/noticia/80999/governo-do-para-amplia-forca-tarefa-e-mobiliza-mais-de-100-bombeiros-de-nove-estados-para-a-regiao-oeste"
+   ],
+   [
+    "Diário do Amapá (2.038 brigadistas)",
+    "https://www.diariodoamapa.com.br/cadernos/cidades/recursos-do-governo-federal-ja-garantiram-a-contratacao-de-2-038-brigadistas-no-para-amazonas-e-amapa/"
+   ]
+  ]
+ }
+}
