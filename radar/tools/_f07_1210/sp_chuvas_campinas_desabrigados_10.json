@@ -1,0 +1,32 @@
+{
+ "id": "sp_chuvas_campinas_desabrigados_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Chuvas",
+  "hora": "9/12",
+  "t": "Chuvas deixam 402 desabrigados na região de Campinas e oito rios transbordam em São Paulo",
+  "sub": "Governo Tarcísio mantém gabinete de crise e envia ajuda humanitária; em Capivari, 1,2 mil casas foram afetadas pela cheia.",
+  "dado": {
+   "n": "1.290",
+   "l": "desalojados na região de Campinas"
+  },
+  "resumo": "As chuvas que atingem o estado de São Paulo desde o fim de semana deixaram 402 desabrigados e 1.290 desalojados na região de Campinas até quarta-feira (9), segundo a Defesa Civil. Oito rios ou córregos transbordaram e cinco estavam perto de extravasar. Em Capivari, 1,2 mil casas foram afetadas. O governador Tarcísio de Freitas (Republicanos) acompanhou a resposta de um gabinete de crise no Palácio dos Bandeirantes e enviou ajuda humanitária. Na capital houve seis pontos de alagamento. Não havia registro de mortes no dia.",
+  "fundo": "As chuvas que atingem o estado de São Paulo desde o fim de semana deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas até a quarta-feira (9), segundo a Defesa Civil estadual. O governador Tarcísio de Freitas, do Republicanos, partido de direita, acompanhou a resposta de um gabinete de crise montado no Palácio dos Bandeirantes, sede do governo, na capital.\n\nDesabrigado é quem perdeu a casa e depende de abrigo público; desalojado é quem precisou sair e ficou com parentes ou em outro local. Não havia registro de mortes no dia até a noite de quarta, de acordo com a Agência Brasil.\n\n## Rios fora do leito\n\nPelo balanço da Defesa Civil, oito rios ou córregos transbordaram e outros cinco estavam em situação de emergência, prestes a extravasar. A Agência Brasil listou transbordamentos em Cajuru, Mogi das Cruzes, Mariápolis, Itatiba, Piracicaba, Atibaia, Jaguariúna e Ribeirão Pires, e situação de emergência em Santa Bárbara d'Oeste, Paulínia e Pariquera-Açu.\n\nO caso mais grave está no eixo do rio Capivari. Na cidade de Capivari, 1,2 mil residências foram afetadas e cerca de 3.700 pessoas foram atingidas pela cheia. Em Monte Mor, vizinha, 750 pessoas deixaram suas casas e quatro ficaram desabrigadas, acolhidas em hotel cedido pela prefeitura, informou o governo estadual.\n\nNa capital, a chuva fez cair 678 raios ao longo de quarta-feira. O Centro de Gerenciamento de Emergências da Prefeitura de São Paulo registrou seis pontos de alagamento, e imagens mostraram carros ilhados e arrastados no Capão Redondo e em Guaianases, bairros das zonas sul e leste.\n\n## Resposta do governo\n\nA Defesa Civil enviou 51 alertas de temporal por SMS e pelo sistema Cell Broadcast, que dispara mensagens para todos os celulares de uma área, ao longo do dia. O Gabinete Especial da Operação El Niño 2026/2027, criado para a temporada de chuvas, segue mobilizado.\n\nTarcísio telefonou para prefeitos das cidades mais atingidas, entre elas as da região de Campinas e a capital, para combinar ações, segundo a Agência SP, órgão de comunicação do governo. A Defesa Civil informou que enviou mais caminhões com material de ajuda humanitária aos municípios e que mantém monitoramento 24 horas.\n\n## O que vem agora\n\nO governo estadual previa chuva até esta quinta-feira (10), com tempo instável na capital. A Defesa Civil mantém o alerta para transbordamento nos rios que estavam em situação de emergência.\n\nNUMS 402|desabrigados na região de Campinas;1.290|desalojados na região de Campinas;51|alertas de temporal na quarta (9)",
+  "fontes": [
+   [
+    "Agência SP (balanço da Defesa Civil)",
+    "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-envia-51-alertas-de-temporal-nesta-quarta-feira-9-e-mantem-gabinete-especial-da-operacao-el-nino-mobilizado/"
+   ],
+   [
+    "Agência SP (gabinete de crise)",
+    "https://www.agenciasp.sp.gov.br/defesa-civil/gabinete-de-crise-do-governo-de-sp-mobiliza-ajuda-as-cidades-afetadas-pelas-chuvas/"
+   ],
+   [
+    "Agência Brasil (enchentes no estado)",
+    "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje"
+   ]
+  ]
+ }
+}

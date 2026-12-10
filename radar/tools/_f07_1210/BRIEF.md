@@ -1,7 +1,7 @@
 # Brief dos redatores: Radar Oficina Política, edição das 07h de quinta-feira, 10/12/2026
 
 Repo: /home/claude/op-apuracao2turno (já clonado; NÃO faça git, NÃO edite radar/_edicao.php, NÃO rode publicar.cjs; quem monta e publica é o editor).
-Hoje é quinta-feira, 10/12/2026, ~06h25 em Brasília. A edição sai às 07h; você tem ~20 minutos. Escreva UMA matéria por vez e grave o arquivo logo que ela estiver pronta (o editor monta o que já estiver na pasta). Prefira 5 boas a 8 apressadas, mas não entregue menos de 5.
+Hoje é quinta-feira, 10/12/2026, ~06h36 em Brasília. A passada 2 da edição das 07h fecha às 07h20; PRAZO DURO: às 07:10 pare e devolva. Escreva UMA matéria por vez e grave o arquivo logo que ela estiver pronta (o editor monta o que já estiver na pasta). Prefira 5 boas a 8 apressadas, mas não entregue menos de 5.
 
 ## Ferramentas
 - `node radar/tools/artigo.cjs <palavras>` (trechos de reportagens já baixadas; `--url <link>`) - rápido, use primeiro.

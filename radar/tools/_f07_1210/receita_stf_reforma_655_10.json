@@ -1,0 +1,39 @@
+{
+ "id": "receita_stf_reforma_655_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Reforma tributária",
+  "hora": "9/12",
+  "t": "Receita diz ao STF que adiar reforma tributária por um ano tiraria R$ 65,5 bilhões da arrecadação",
+  "sub": "Adiamento de 90 dias custaria R$ 24,1 bilhões, segundo nota técnica enviada ao relator Dias Toffoli, que analisa pedido de confederações empresariais.",
+  "dado": {
+   "n": "R$ 65,5 bi",
+   "l": "perda de arrecadação em 2027 com adiamento de um ano"
+  },
+  "resumo": "A Receita Federal enviou ao ministro Dias Toffoli, do STF, nota técnica segundo a qual adiar por 12 meses a entrada em vigor da reforma tributária reduziria a arrecadação federal em R$ 65,5 bilhões em 2027. Um adiamento de 90 dias custaria R$ 24,1 bilhões. Toffoli relata ações de confederações do comércio, da agricultura e do transporte que pedem mais prazo para o início da CBS, previsto para 1º de janeiro de 2027. O órgão argumenta que empresas já adaptaram sistemas ao novo modelo.",
+  "fundo": "A Receita Federal informou ao Supremo Tribunal Federal (STF) que adiar por um ano a entrada em vigor da reforma tributária custaria R$ 65,5 bilhões em arrecadação federal ao longo de 2027. A nota técnica, divulgada na quarta-feira (9) em Brasília, foi enviada ao ministro Dias Toffoli, relator das ações em que confederações do comércio, da agricultura e do transporte pedem para estender o prazo de início, marcado para 1º de janeiro de 2027.\n\nO documento também calcula o efeito de um adiamento mais curto. Uma prorrogação de 90 dias levaria a uma frustração de receita de R$ 24,1 bilhões, cenário em que o PIS e a Cofins continuariam sendo cobrados até que a nova contribuição se tornasse exigível, informou o Canal Rural, com dados do Estadão Conteúdo.\n\n## O que está em jogo\n\nA reforma tributária aprovada pelo Congresso substitui tributos sobre o consumo por um sistema de imposto sobre valor agregado dividido em duas partes. A Contribuição sobre Bens e Serviços (CBS), de competência federal, toma o lugar do PIS e da Cofins, contribuições que hoje incidem sobre o faturamento das empresas. Ao lado dela entra o Imposto Seletivo, cobrado sobre produtos considerados prejudiciais à saúde ou ao meio ambiente.\n\nAs projeções da Receita comparam dois caminhos para 2027. No primeiro, continuam valendo o PIS, a Cofins, o Imposto sobre Produtos Industrializados (IPI) e o Imposto sobre Operações Financeiras (IOF) incidente sobre seguros. No segundo, a CBS e o Imposto Seletivo começam a ser cobrados na data prevista, de acordo com o portal WSCOM. A nota não detalha, nos trechos divulgados, a divisão dos R$ 65,5 bilhões por tributo.\n\nAlém da perda de receita, o órgão argumentou que o adiamento traria custos às empresas que já investiram para adaptar seus sistemas ao novo modelo. Na nota, a Receita escreveu que essas companhias \"deverão desfazer, em curtíssimo espaço de tempo, todas essas adaptações promovidas\". O governo também teria de manter os sistemas antigo e novo funcionando ao mesmo tempo.\n\n## O pedido das confederações\n\nAs confederações que acionaram o STF sustentam que a demora na publicação de definições técnicas por órgãos do governo, a falta de prazo para simulações operacionais e a edição contínua de novas regras ameaçam a operação e o faturamento das empresas. No início de dezembro, Toffoli deu cinco dias para que o governo e o Congresso se manifestassem sobre o pedido de adiamento, informou o jornal O Liberal. A nota da Receita faz parte dessa rodada de manifestações.\n\nA disputa sobre o calendário começou antes de chegar ao tribunal. Em novembro, 74 entidades do setor produtivo divulgaram carta aberta pedindo o adiamento da nova fase da reforma. Na ocasião, o secretário especial da Receita Federal, Robinson Barreirinhas, estimou o prejuízo em pelo menos R$ 60 bilhões, sendo R$ 50 bilhões ligados à redução da diferença entre o que deveria ser arrecadado e o que de fato entra nos cofres e R$ 10 bilhões em cashback, a devolução de tributos a famílias de baixa renda.\n\n## A alíquota em discussão no Senado\n\nNo mesmo dia em que a nota se tornou pública, a Comissão de Assuntos Econômicos (CAE) do Senado aprovou parecer do senador Eduardo Braga, do MDB, partido de centro, que reduz a alíquota de referência da CBS de 11,3% para 10,5%. O texto permite recalibrar a alíquota de 2027 levando em conta a queda esperada de sonegação, inadimplência e planejamento tributário, e autoriza renegociar os períodos usados como base de arrecadação.\n\n## O que vem agora\n\nToffoli não tem data para decidir sobre os pedidos de adiamento, e o tema segue em análise no STF. Faltam três semanas para a data prevista de início da CBS, 1º de janeiro de 2027.\n\nNUMS R$ 65,5 bi|perda estimada com adiamento de 12 meses;R$ 24,1 bi|perda estimada com adiamento de 90 dias;1º/1/2027|início previsto da CBS",
+  "fontes": [
+   [
+    "Canal Rural (Estadão Conteúdo)",
+    "https://www.canalrural.com.br/economia/receita-calcula-perda-de-r-655-bilhoes-com-adiamento-da-reforma-tributaria/"
+   ],
+   [
+    "WSCOM",
+    "https://wscom.com.br/economia/2026/12/09/adiar-reforma-tributaria-por-1-ano-causaria-perda-de-r-655-bilhoes-diz-receita-federal-ao-stf/"
+   ],
+   [
+    "Jornal do Comércio",
+    "https://jornaldocomercio.com/economia/2026/12/1273452-receita-diz-ao-stf-que-adiamento-da-reforma-tem-impacto-de-rs-655-bi-na-arrecadacao.html"
+   ],
+   [
+    "O Liberal",
+    "https://www.oliberal.com/economia/toffoli-da-5-dias-a-governo-e-congresso-se-manifestarem-sobre-pedido-de-adiamento-da-tributaria-1.1200975"
+   ],
+   [
+    "brapi (Receita, novembro)",
+    "https://brapi.dev/news/receita-estima-perda-de-r-60-bi-se-reforma-tributaria-for-adiada-74eb7b19"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "ms_icms_19_aprovado_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso do Sul · ICMS",
+  "hora": "9/12",
+  "t": "Assembleia de Mato Grosso do Sul aprova alta do ICMS de 17% para 19%",
+  "sub": "Texto do governador Eduardo Riedel vai à sanção e pode valer a partir de março de 2027; cesta básica, remédios e combustíveis ficam de fora.",
+  "dado": {
+   "n": "19%",
+   "l": "nova alíquota geral do ICMS em MS"
+  },
+  "resumo": "A Assembleia Legislativa de Mato Grosso do Sul aprovou na quarta-feira (9), por 16 votos a 4, o aumento da alíquota geral do ICMS de 17% para 19%. O projeto do governador Eduardo Riedel (PP) segue para sanção e, se sancionado, passa a valer em 90 dias, com previsão para março de 2027. A alta atinge roupas, eletrodomésticos e eletrônicos; cesta básica, medicamentos, combustíveis e cosméticos ficam de fora. O governo diz que precisa compensar perdas com o gás natural.",
+  "fundo": "A Assembleia Legislativa de Mato Grosso do Sul (Alems) aprovou na quarta-feira (9), em votação final, o projeto que eleva a alíquota geral do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) de 17% para 19%. O placar foi de 16 votos a 4. O texto segue para sanção do governador Eduardo Riedel, do PP, partido de direita, autor da proposta.\n\nO ICMS é o principal imposto estadual e incide sobre a venda de mercadorias e alguns serviços. Se sancionada, a nova alíquota passa a valer 90 dias depois, com previsão para março de 2027, segundo o g1 Mato Grosso do Sul.\n\n## O que muda para o consumidor\n\nA alta atinge produtos como roupas, eletrodomésticos e eletrônicos. Itens da cesta básica, medicamentos, combustíveis e cosméticos ficam fora do aumento. O repasse aos preços dependerá de cada empresa.\n\nO projeto também reduz de 100% para 75% as multas para a maior parte das infrações tributárias, mantendo punições mais duras para fraude, sonegação e reincidência, e permite que empresas usem créditos do ICMS recolhido antecipadamente em compras de outros estados, de acordo com A Crítica de Campo Grande. O governo prevê ainda ampliar os repasses aos municípios, que hoje recebem 25% do imposto.\n\n## Justificativa e oposição\n\nO Executivo argumenta que o aumento compensa a perda de arrecadação ligada ao gás natural importado da Bolívia, preserva a capacidade de investimento do estado e permite elevar as transferências às prefeituras. Em novembro, Riedel chegou a defender alíquota de 19,5%, segundo o Correio do Estado.\n\nNa primeira votação, em 3 de dezembro, o projeto passou por 19 a 4. Votaram contra os deputados Pedro Kemp, Gleice Jane e Zeca do PT, do PT, partido de esquerda, e João Henrique Catan, do Novo, que criticou a falta de detalhamento sobre os setores atingidos, informou o Midiamax. O deputado Paulo Duarte, do PSDB, defendeu a alta citando perdas com a Lei Kandir, que desonera exportações, e com a previdência dos servidores.\n\nA Federação das Indústrias de Mato Grosso do Sul (Fiems) propôs alíquota de 18% e pediu revisão de incentivos fiscais e corte de gastos, alertando para efeitos sobre custos e consumo.\n\n## O que vem agora\n\nRiedel tem prazo constitucional para sancionar o texto. Depois da sanção, contam-se 90 dias para a cobrança começar.\n\nNUMS 19%|nova alíquota geral do ICMS em MS;16 a 4|placar da votação final;90 dias|prazo para entrar em vigor",
+  "fontes": [
+   [
+    "g1 MS (aprovação final)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/deputados-aprovam-aumento-do-icms-para-19percent-em-mato-grosso-do-sul-veja-o-que-muda.ghtml"
+   ],
+   [
+    "A Crítica de Campo Grande (conteúdo do projeto)",
+    "https://acritica.net/politica/aumento-icms-ms-17-19-assembleia-legislativa/"
+   ],
+   [
+    "Midiamax (primeira votação)",
+    "https://midiamax.com.br/politica/2026/aumento-icms-19-aprovado-alems-19-votos-favoraveis/"
+   ],
+   [
+    "Correio do Estado (proposta de 19,5%)",
+    "https://correiodoestado.com.br/2026/11/10/riedel-quer-levar-icms-de-17-para-195.html"
+   ]
+  ]
+ }
+}

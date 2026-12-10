@@ -1,0 +1,35 @@
+{
+ "id": "senado_streaming_condecine_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Streaming",
+  "hora": "9/12",
+  "t": "Senado aprova regulação do streaming com Condecine de até 3% e cota de obras nacionais; texto vai à sanção",
+  "sub": "Plataformas de compartilhamento de vídeo pagarão até 0,8%; senadores derrubaram a janela de nove semanas entre cinema e streaming aprovada pela Câmara.",
+  "dado": {
+   "n": "até 3%",
+   "l": "Condecine sobre o faturamento bruto no Brasil de streaming e TV pela internet"
+  },
+  "resumo": "O Senado aprovou na quarta-feira (9) o projeto de lei 2.331/2022, que regula os serviços de streaming no país e segue para sanção do presidente Lula. O texto cria uma modalidade da Condecine com alíquota progressiva de zero a 3% sobre o faturamento bruto no Brasil de plataformas como Netflix, HBO e Prime, e de até 0,8% para YouTube e TikTok. Também fixa cota mínima de 10% de obras brasileiras nos catálogos. O relator, Eduardo Gomes, do PL, retirou a janela de nove semanas para filmes chegarem ao streaming.",
+  "fundo": "O Senado aprovou na quarta-feira (9) o projeto de lei 2.331/2022, que regulamenta a oferta de serviços de streaming no mercado brasileiro e cria uma contribuição de até 3% sobre o faturamento das plataformas no país. O texto, que também impõe cota mínima de obras nacionais nos catálogos, segue para sanção do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda.\n\nO projeto foi apresentado em 2022 pelo senador Nelsinho Trad, do PSD, partido de centro, alterado pela Câmara dos Deputados em 2025 e relatado na etapa final pelo senador Eduardo Gomes, do PL, partido de direita. O relator recuperou dispositivos aprovados pelo Senado em 2024 e rejeitou a maior parte das mudanças feitas pelos deputados, informou o Brasil 247. Gomes disse que a regulação legal desses serviços é relevante e necessária.\n\n## Quem paga e quanto\n\nO principal ponto é uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine), tributo que financia o setor audiovisual. Para serviços de vídeo sob demanda, como Netflix, HBO e Prime, e para TV pela internet, a alíquota é progressiva, de zero a 3% sobre o faturamento bruto no Brasil, incluída a publicidade, segundo o portal Meon. Plataformas de compartilhamento de vídeo, como YouTube e TikTok, pagarão até 0,8%. Empresas com faturamento abaixo de R$ 4,8 milhões, teto do Simples Nacional, ficam isentas.\n\nAs regras valem para empresas que atendem usuários no Brasil mesmo com sede no exterior. Ficam de fora conteúdos jornalísticos, eventos esportivos ao vivo, jogos eletrônicos, conteúdos religiosos, videoaulas educacionais e vídeos amadores não remunerados, registrou a CartaCapital.\n\nAs plataformas poderão abater até 60% do valor devido se investirem em licenciamento de obras brasileiras independentes ou em capacitação profissional, mas não poderão usar o desconto para financiar produções próprias. Se mais da metade do catálogo for nacional, a contribuição cai pela metade. A arrecadação vai para o Fundo Setorial do Audiovisual, com ao menos 30% destinados a produtoras independentes do Norte, Nordeste e Centro-Oeste.\n\n## Cota de catálogo e mudanças em relação à Câmara\n\nO texto exige que ao menos 10% do catálogo seja de obras brasileiras, metade delas de produtoras independentes. A cota começa em 2% um ano após a lei entrar em vigor e sobe 1,6 ponto percentual por ano. Ficam dispensadas plataformas com menos de 200 mil usuários no Brasil ou com mais de 700 títulos nacionais. Os aplicativos também deverão dar destaque a filmes e séries brasileiros na página inicial, nas buscas e nas recomendações.\n\nNa versão final, o Senado retirou a regra aprovada pela Câmara que exigia nove semanas entre a estreia de um filme no cinema e sua chegada ao streaming, e devolveu o teto da contribuição de 4% para 3%. Gomes afirmou que a janela de exibição deve ser tratada em proposta separada. O senador Humberto Costa, do PT, defendeu a cobrança, mas criticou a redução do teto e o fim da janela para o cinema, segundo o Meon.\n\n## O que vem agora\n\nO presidente Lula tem 15 dias úteis para sancionar ou vetar o texto, no todo ou em parte. Se a lei for sancionada, as empresas terão 180 dias para se credenciar na Agência Nacional do Cinema (Ancine), órgão federal que regula o setor.\n\n## O que ainda não está confirmado\n\nNão foi divulgado o placar da votação nem uma estimativa oficial de arrecadação com a nova Condecine.\n\nNUMS até 3%|Condecine para streaming;0,8%|teto para YouTube e TikTok;10%|cota mínima de obras brasileiras",
+  "fontes": [
+   [
+    "Meon (o que muda)",
+    "https://meon.com.br/noticias/brasil/senado-aprova-regulacao-streaming-condecine-3-por-cento-sancao"
+   ],
+   [
+    "CartaCapital (aprovação e alcance)",
+    "https://www.cartacapital.com.br/politica/senado-aprova-projeto-que-regula-as-plataformas-de-streaming/"
+   ],
+   [
+    "Brasil 247 (relator e tramitação)",
+    "https://www.brasil247.com/cultura/senado-aprova-regulacao-do-streaming-com-cota-nacional-e-taxa-de-ate-3/"
+   ],
+   [
+    "Amazonas Atual (Condecine)",
+    "https://amazonasatual.com.br/senado-aprova-pl-do-streaming-com-condecine-de-ate-3-para-servicos-como-netflix-hbo-e-prime/"
+   ]
+  ]
+ }
+}

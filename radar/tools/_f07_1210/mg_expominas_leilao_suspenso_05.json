@@ -1,0 +1,41 @@
+{
+ "id": "mg_expominas_leilao_suspenso_05",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas · Expominas",
+  "hora": "9/12",
+  "t": "Ministério Público dá dez dias para Codemge explicar venda do Expominas",
+  "sub": "Promotoria cobra documentos sobre edital, laudo e uso do imóvel no acordo da dívida com a União; leilão de R$ 260 milhões segue suspenso após cobrança do Tribunal de Contas.",
+  "dado": {
+   "n": "R$ 260 mi",
+   "l": "lance mínimo do leilão suspenso"
+  },
+  "resumo": "O Ministério Público de Minas Gerais instaurou procedimento e deu dez dias para a Codemge, estatal mineira, explicar o leilão do Expominas, em Belo Horizonte, com lance mínimo de R$ 260 milhões. A Promotoria pede documentos sobre o edital, o laudo de avaliação e o possível uso do imóvel no Propag, acordo para abater a dívida com a União. A apuração atende a representação de parlamentares do PT. O leilão, previsto para 14 de dezembro, está suspenso desde o dia 4, após o Tribunal de Contas notificar a estatal.",
+  "fundo": "O Ministério Público de Minas Gerais (MPMG) instaurou procedimento e deu dez dias à Companhia de Desenvolvimento de Minas Gerais (Codemge), estatal do governo mineiro, para explicar o leilão de venda do Expominas, centro de convenções da Região Oeste de Belo Horizonte. A decisão foi divulgada na quarta-feira (9). O certame, com lance mínimo de R$ 260 milhões, está suspenso desde a sexta-feira (4).\n\nSegundo O Tempo, o MPMG cobra documentos sobre o edital, a avaliação do imóvel e o possível uso do prédio no Programa de Pleno Pagamento de Dívidas dos Estados (Propag), o acordo federal que permite aos estados abater a dívida com a União entregando ativos. A reportagem não informa quando o prazo começou a contar.\n\n## Representação e impugnação\n\nO procedimento atende a uma representação protocolada em 3 de dezembro na Promotoria de Defesa do Patrimônio Público de Belo Horizonte por quatro políticos do PT, partido de esquerda: as deputadas estaduais eleitas Adriana Cristina Fabiano de Souza e Beatriz Cerqueira, a deputada federal eleita Ana Elisa e o deputado federal Rogério Correia. Eles pediram a suspensão da sessão pública e que a apuração alcance o governador Mateus Simões, do PSD, partido de centro, de acordo com o Diário do Comércio.\n\nO ponto central é o destino do dinheiro. Uma lei estadual de 2026 incluiu o Expominas entre os imóveis que podem ser usados para amortizar a dívida de Minas com a União pelo Propag, e a representação sustenta que a receita da venda deve ir integralmente para esse fim. O edital, porém, previa reinvestimento do valor no objeto social da Codemge.\n\nAntes disso, a estatal havia recebido dois questionamentos formais. Em 1º de dezembro, a construtora Construcap pediu 60 dias a mais de prazo para apresentar propostas. No dia 2, o advogado Vítor Rodrigues Pimentel impugnou o edital alegando falhas no laudo que fixou o preço mínimo, entre elas o uso de áreas atribuídas ao pavimento errado, um acréscimo sobre o terreno sem justificativa técnica suficiente e uma referência equivocada à Cidade Administrativa, que a Codemge chamou de erro material.\n\n## Suspensão pelo Tribunal de Contas\n\nO Tribunal de Contas do Estado (TCE-MG) recebeu denúncia sobre o processo em 2 de dezembro e notificou a Codemge a apresentar documentos e esclarecimentos, com relatoria do conselheiro Alencar da Silveira Jr., informou a Itatiaia. Dois dias depois, a estatal suspendeu a licitação \"até que sejam concluídas todas as análises\" e manteve que o processo segue a Lei das Estatais (13.303/2016).\n\nO pregão estava marcado para 14 de dezembro, com critério de maior lance. O edital publicado em 17 de novembro previa pagamento de 20% na assinatura, R$ 52 milhões, e dos 80% restantes na transferência da posse, em março de 2028, quando termina a concessão atual do espaço à iniciativa privada. O comprador teria de manter o imóvel como centro de eventos por ao menos 30 anos. A presidente da Codemge, Luísa Barreto, afirmou que a venda é financeiramente melhor que manter o modelo de concessão.\n\n## O que vem agora\n\nA Codemge tem dez dias para responder ao MPMG, e o TCE-MG ainda analisa os documentos enviados, sem prazo definido. Não há data para retomada do leilão.\n\nNUMS R$ 260 mi|lance mínimo do Expominas;10 dias|prazo do MPMG à Codemge;62,7 mil m²|área construída",
+  "upd": "O MPMG instaurou procedimento e deu dez dias para a Codemge explicar o leilão; a matéria agora detalha a representação do PT, a impugnação do laudo e as condições do edital.",
+  "fontes": [
+   [
+    "O Tempo (prazo do MPMG)",
+    "https://www.otempo.com.br/politica/2026/12/9/mp-instaura-processo-e-da-dez-dias-para-codemge-explicar-leilao-de-venda-do-expominas"
+   ],
+   [
+    "Diário do Comércio (representação e impugnação)",
+    "https://diariodocomercio.com.br/legislacao/venda-expominas-alvo-impugnacao-mpmg/"
+   ],
+   [
+    "Itatiaia (suspensão após TCE-MG)",
+    "https://www.itatiaia.com.br/politica/codemge-suspende-licitacao-de-leilao-do-expominas-apos-intimacao-do-tce/"
+   ],
+   [
+    "Itatiaia (pedidos de adiamento)",
+    "https://www.itatiaia.com.br/politica/codemge-recebe-pedidos-para-adiar-e-impugnar-leilao-do-expominas/"
+   ],
+   [
+    "O Tempo (suspensão)",
+    "https://www.otempo.com.br/politica/2026/12/4/governo-suspende-licitacao-do-expominas-apos-denuncias-de-irregularidades"
+   ]
+  ]
+ }
+}

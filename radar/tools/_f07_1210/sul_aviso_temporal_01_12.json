@@ -1,0 +1,41 @@
+{
+ "id": "sul_aviso_temporal_01_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Nordeste · Clima",
+  "hora": "9/12",
+  "t": "Inmet emite alerta de grande perigo por onda de calor em cinco estados até segunda",
+  "sub": "Bahia, Minas Gerais, Goiás, Piauí e Tocantins podem ter máximas mais de 5°C acima da média; Piauí já passou de 41°C. Sul segue com alerta de vendaval.",
+  "dado": {
+   "n": "41,2°C",
+   "l": "máxima registrada em Castelo do Piauí na terça (8)"
+  },
+  "resumo": "O Inmet emitiu na quarta-feira (9) alerta vermelho, de grande perigo, para onda de calor em áreas da Bahia, de Minas Gerais, de Goiás, do Piauí e do Tocantins, válido até as 23h59 de segunda-feira (14). As máximas podem superar a média em mais de 5°C por ao menos cinco dias seguidos. O Piauí registrou 41,2°C em Castelo do Piauí na terça (8), e Teresina deve chegar a 41°C. No Sul, Rio Grande do Sul e Santa Catarina seguem sob alerta de vendaval nesta quinta (10).",
+  "fundo": "O Instituto Nacional de Meteorologia (Inmet), órgão federal que emite os avisos oficiais de tempo, publicou na quarta-feira (9) um alerta vermelho, de grande perigo, para onda de calor em áreas de cinco estados: Bahia, Minas Gerais, Goiás, Piauí e Tocantins. O aviso começou a valer às 10h55 de quarta e vai até as 23h59 de segunda-feira (14). Em algumas localidades, as máximas podem superar a média climatológica em mais de 5°C por pelo menos cinco dias seguidos.\n\n## Onde o alerta vale\n\nNa Bahia, o aviso cobre o Centro-Sul, o Centro-Norte, o Extremo Oeste e o Vale São-Franciscano, segundo a CNN Brasil. Os municípios mais afetados ficam no centro e no oeste do estado, entre eles polos agrícolas como Formosa do Rio Preto, Luís Eduardo Magalhães, São Desidério, Correntina e Cocos, além de Irecê, Bom Jesus da Lapa e Xique-Xique, informou a Agência Brasil. Em Goiás, o alerta abrange o leste e o norte do estado; no Tocantins, a região oriental; e no Piauí, o sudoeste.\n\nEm Minas Gerais, 20 municípios do extremo norte e do noroeste estão na área de grande perigo, de acordo com o jornal Hoje em Dia. A lista inclui Januária, Manga, Montalvânia, Jaíba, Espinosa, Chapada Gaúcha, Itacarambi e Monte Azul. Os municípios sob o aviso somam cerca de 3 milhões de habitantes, segundo estimativas do Instituto Brasileiro de Geografia e Estatística (IBGE) para 2026 citadas pelo Canal Rural.\n\n## As temperaturas\n\nO Piauí já registrou mais de 40°C em seis estações meteorológicas na terça-feira (8), informou o Canal Rural. A maior marca foi a de Castelo do Piauí, com 41,2°C, seguida por Oeiras (41,1°C), Teresina (40,8°C), Campo Maior (40,7°C), Picos (40,5°C) e São João do Piauí (40,3°C). A previsão do Inmet para Teresina indica máxima de 41°C nos próximos dias, a mais alta entre as capitais do Nordeste; São Luís deve chegar a 35°C e Salvador e Maceió, a 34°C.\n\nO Inmet afirmou que as temperaturas elevadas exigem atenção pelos efeitos sobre a saúde, as atividades agropecuárias e as condições ambientais, sobretudo no oeste baiano, uma das principais regiões produtoras de grãos do país. Em caso de emergência, a orientação é acionar a Defesa Civil pelo telefone 199.\n\n## Chuva e vento no restante do país\n\nO calor no interior contrasta com o tempo instável no Sul e no Sudeste. Para esta quinta-feira (10), o Inmet mantém alerta de vendaval para o Rio Grande do Sul e Santa Catarina, com ventos de 60 a 100 quilômetros por hora e risco de queda de árvores e danos a telhados e plantações. Há ainda avisos de tempestade em São Paulo, Rio de Janeiro, Minas Gerais, Paraná, Mato Grosso do Sul e Goiás, e de chuva forte no Amazonas, com até 50 milímetros no dia.\n\nNo começo de dezembro, a formação de dois ciclones extratropicais na costa do Sul e a passagem de frentes frias haviam deixado o Paraná e o oeste catarinense sob alerta laranja de tempestade, com chuva de até 100 milímetros em um dia e rajadas de até 100 km/h. No domingo (6), o aviso laranja chegou a 1.256 municípios de seis estados.\n\n## O que vem agora\n\nO alerta de onda de calor vale até segunda-feira (14) e pode ser atualizado pelo Inmet ao longo dos próximos dias. As defesas civis estaduais acompanham os efeitos nas áreas sob aviso.\n\nNUMS 5|estados sob alerta vermelho de onda de calor;41,2°C|máxima registrada no Piauí na terça (8);14/12|fim da validade do alerta",
+  "upd": "O foco passou das tempestades no Sul para a onda de calor: o Inmet emitiu na quarta (9) alerta vermelho de grande perigo em cinco estados do Nordeste, Sudeste, Centro-Oeste e Norte, válido até segunda (14). O Sul segue com alerta de vendaval.",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor"
+   ],
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-em-areas-de-cinco-estados/"
+   ],
+   [
+    "Canal Rural",
+    "https://www.canalrural.com.br/diversos/inmet-emite-alerta-vermelho-para-onda-de-calor-em-cinco-estados/"
+   ],
+   [
+    "Hoje em Dia",
+    "https://hojeemdia.com.br/geral/minas-tem-20-municipios-sob-alerta-de-grande-perigo-para-onda-de-calor-veja-lista-1.1144042"
+   ],
+   [
+    "Jovem Pan (alerta de 6/12)",
+    "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-06-12-2026/"
+   ]
+  ]
+ }
+}
