@@ -72732,3 +72732,77 @@ S.ucrania_paz_kremlin_09 = {ed:'mundo', k:'Mundo', hora:'10/12', upd:'Na coletiv
 
 ORDER.mundo = (ORDER.mundo||[]).includes('ucrania_paz_kremlin_09') ? ORDER.mundo : (ORDER.mundo||[]).concat(['ucrania_paz_kremlin_09']);
 ORDER.regioes = ['bitume_roraima_270_11'].concat((ORDER.regioes||[]).filter(i=>i!=='bitume_roraima_270_11'));
+
+/* ===== EDIÇÃO 11h de 10/12/2026 (passada 3: destaques aprofundados) ===== */
+S.pacote_fiscal_lula_pec_04_12 = {ed:'economia', k:'Economia', hora:'10/12', upd:'Texto-base aprovado por 361 a 122 inclui CIDE-Digital sobre big techs, CSLL dos bancos de 20% para 25% e tributação de LCI e LCA; agro saiu do relatório e destaque tirou os vapes do texto.',
+ t:'Câmara aprova pacote fiscal de Lula com taxação de big techs e alta de imposto sobre bancos',
+ sub:'Texto-base passou por 361 votos a 122; agro ficou de fora do relatório e projeto segue para o Senado',
+ resumo:'A Câmara aprovou na noite de quarta (9) o texto-base do projeto que integra o pacote fiscal do governo, com 361 votos a favor, 122 contra e duas abstenções. O texto cria uma contribuição de 5% sobre o faturamento das grandes plataformas digitais e eleva a CSLL dos bancos de 20% para 25%. O relator retirou do texto a taxação do agronegócio. O projeto segue para o Senado.',
+ fundo:[
+ ['p','A Câmara dos Deputados aprovou na noite de quarta-feira (9) o texto-base do projeto de lei que integra o pacote fiscal do governo Lula. A votação terminou com 361 votos favoráveis, 122 contrários e duas abstenções. O texto-base define a estrutura da proposta; os destaques, que mudam pontos específicos, foram votados na sequência da mesma sessão. O projeto segue agora para o Senado, onde precisa ser votado antes de virar lei.'],
+ ['p','Segundo o relator, o deputado Cláudio Cajado (PP-BA), as medidas de arrecadação do texto somam cerca de R$ 31,2 bilhões estimados para 2027. Entre elas está uma contribuição de 5% sobre o faturamento de grupos com receita global a partir de 750 milhões de euros e receita no Brasil a partir de R$ 100 milhões. É esse recorte que atinge as big techs, as plataformas digitais de grande porte, e não as empresas menores do setor.'],
+ ['h','O que muda para os bancos'],
+ ['p','A contribuição sobre o lucro dos bancos, a CSLL, sobe de 20% para 25%. O texto também prevê que os rendimentos de LCI e LCA passem a ser tributados em 5% de imposto de renda a partir de 1º de janeiro de 2027, segundo o Diário do Grande ABC. Por ser a parte que atinge diretamente o mercado financeiro, esse trecho tende a ser um dos pontos mais observados no Senado.'],
+ ['p','A alíquota aplicada ao Sistema S passa de 3,5% para 7%, conforme as reportagens consultadas. A previsão de início do Imposto Seletivo, que incide sobre produtos considerados nocivos, é 2 de fevereiro de 2027.'],
+ ['h','O que saiu do texto'],
+ ['p','O relator retirou do texto a taxação do agronegócio, uma das discussões mais sensíveis da negociação. Com isso, o setor agropecuário ficou de fora das novas cobranças previstas no projeto, segundo as reportagens.'],
+ ['p','Em plenário, um destaque apresentado pelo PSB retirou do texto a legalização dos vapes, tema que havia sido incluído por parte dos deputados. Com a decisão, o projeto trata de tributação, e não de regulação de produtos.'],
+ ['h','O placar e o que ele mostra'],
+ ['p','O resultado de 361 a 122 indica ampla maioria no plenário para a parte tributária do pacote. A distribuição do peso entre setores, porém, foi o ponto mais disputado: a retirada do agro e a manutenção da alta sobre bancos e big techs foram as decisões que mais chamaram atenção nas reportagens consultadas.'],
+ ['p','Do lado dos contrários, os 122 votos registram resistência a parte das medidas, mas as fontes consultadas não detalham, em cada caso, o motivo de cada voto. Por isso, a leitura do placar se limita ao número.'],
+ ['h','O que vem agora'],
+ ['p','O próximo passo é a análise no Senado. Até a publicação, as fontes consultadas não informavam data para a votação na Casa. Enquanto isso, os trechos aprovados seguem sem efeito prático, já que o texto ainda depende de nova votação para virar lei.'],
+ ['nums',[['361','votos a favor do texto-base na Câmara'],['R$ 31,2 bi','arrecadação estimada para 2027, segundo o relator'],['25%','nova alíquota da CSLL dos bancos, ante 20% atuais']]]
+ ],
+ fontes:[['Agência Brasil','https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo'],['Veja','https://veja.abril.com.br/economia/camara-aprova-texto-base-de-projeto-do-pacote-fiscal-que-taxa-big-techs/'],['Brasil Perfil','https://www.dgabc.com.br/Noticia/4373457/camara-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca'],['Diário do Grande ABC','https://www.dgabc.com.br/Noticia/4373457/camara-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca']]
+};
+
+S.neto_coelho_duas_caras_11 = {ed:'regioes', reg:'ne', k:'Bahia', hora:'10/12',
+ t:'Deputado estadual eleito Neto Coelho é preso em operação contra receptação e lavagem na Bahia',
+ sub:'Polícia Civil cumpre quase 100 mandados em oito estados e bloqueia até R$ 33,2 milhões; pai, vereador em Paulo Afonso, também foi preso',
+ resumo:'A Polícia Civil da Bahia prendeu nesta quinta-feira (10) o deputado estadual eleito Neto Coelho (PDT), na Operação Duas Caras. O pai dele, Jailson Silva Oliveira (PP), vereador em exercício em Paulo Afonso, também foi preso. A polícia aponta os dois como líderes de um grupo que vendia peças de veículos roubados em oito estados; a Justiça bloqueou até R$ 33,2 milhões.',
+ fundo:[
+ ['p','A Polícia Civil da Bahia prendeu na manhã desta quinta-feira (10) o deputado estadual eleito Neto Coelho, do PDT, durante a Operação Duas Caras. Preso junto com ele, o pai, Jailson Silva Oliveira, do PP, é vereador em exercício em Paulo Afonso, no interior baiano. A polícia aponta os dois como líderes de uma organização criminosa que atua em oito estados.'],
+ ['p','A operação cumpriu quase 100 mandados judiciais. Segundo a polícia, o grupo se dedicava à receptação de peças automotivas provenientes de veículos roubados, à lavagem de capitais e ao tráfico interestadual de drogas. A Justiça determinou o bloqueio de até R$ 33,2 milhões e o sequestro de duas aeronaves. Uma reportagem do Correio informa que dez pessoas foram presas na operação.'],
+ ['h','O caminho das peças'],
+ ['p','Segundo o g1 Bahia, o esquema consistia na venda, no Nordeste, de peças de veículos roubados em São Paulo. A cadeia começa no roubo, passa pela desmontagem e revenda das peças e chega ao mercado nordestino. A Operação Duas Caras desarticula essa cadeia com buscas em oito estados e chega à liderança apontada pela polícia, que inclui os dois presos da mesma família.'],
+ ['p','De acordo com o BNews, a investigação aponta uma ligação do grupo com o PCC, facção paulista, e uma rota de cocaína entre São Paulo e o Nordeste. A mesma reportagem descreve uma estrutura organizada em cinco núcleos, com funções divididas entre os integrantes. Essas informações vêm da reportagem citada e ainda não foram detalhadas em nota oficial da polícia nas fontes consultadas.'],
+ ['h','O que diz o partido e a defesa'],
+ ['p','Neto Coelho foi eleito deputado estadual em outubro, pelo PDT. Segundo o portal bahia.ba, o partido afirmou estar surpreso com a prisão e disse que prefere aguardar o andamento do caso antes de se manifestar com mais detalhes. A prisão de um parlamentar eleito antes da posse tende a ter repercussão política no estado.'],
+ ['p','As reportagens consultadas não trazem uma manifestação completa da defesa do deputado sobre as acusações. Até a publicação, não havia posicionamento detalhado de Neto Coelho nem de seu pai.'],
+ ['p','Os crimes citados na operação têm definições próprias. A receptação é a aquisição, a guarda ou a venda de bem que se sabe ser produto de crime, como peças retiradas de carros roubados. A lavagem de capitais é a ocultação da origem de dinheiro obtido ilegalmente, para que ele pareça lícito. O tráfico interestadual envolve o transporte de drogas entre estados. Nas reportagens consultadas, a polícia relaciona os três crimes a um mesmo grupo, com divisão de tarefas entre os integrantes.'],
+ ['p','A combinação de receptação com lavagem e tráfico é o que diferencia a operação de uma apreensão isolada de peças. Segundo as reportagens, a investigação buscou mapear o dinheiro que circulava pela organização, o que explica o bloqueio de bens de até R$ 33,2 milhões.'],
+ ['h','A família e os presos'],
+ ['p','O pai, Jailson Silva Oliveira, exerce o cargo de vereador em Paulo Afonso pelo PP. Segundo a polícia, ele aparece como co-líder do grupo ao lado do filho. A ação alcançou ainda dez pessoas presas no total, de acordo com o Correio.'],
+ ['p','A quantidade de mandados e de estados envolvidos indica que a investigação ultrapassou o âmbito local. Por isso, a operação tende a ser acompanhada também fora da Bahia.'],
+ ['h','O que ainda não se sabe'],
+ ['p','Não estão claros nas fontes consultadas os prazos de eventuais denúncias formais nem o andamento dos processos contra os presos. Também não se sabe se o mandato de deputado eleito será afetado pelas medidas.'],
+ ['p','O que vem agora é a conclusão dos depoimentos e a análise do material apreendido pela Polícia Civil, incluindo as duas aeronaves sequestradas pela Justiça.'],
+ ['nums',[['quase 100','mandados judiciais cumpridos em oito estados'],['R$ 33,2 mi','valor máximo bloqueado pela Justiça'],['2','aeronaves sequestradas na operação']]]
+ ],
+ fontes:[['g1 Bahia','https://g1.globo.com/ba/bahia/noticia/2026/12/10/grupo-suspeito-de-vender-pecas-de-veiculos-roubados-de-sp-para-o-nordeste-e-alvo-de-operacao-em-8-estados.ghtml'],['Correio','https://www.correio24horas.com.br/bahia/deputado-estadual-eleito-e-preso-em-operacao-contra-esquema-de-pecas-de-carros-roubados-na-bahia-1226'],['BNews','https://bnews.com.br/noticias/politica/policia-aponta-ligacao-de-deputado-eleito-neto-coelho-e-pai-com-pcc-e-rota-de-cocaina.html'],['bahia.ba','https://bahia.ba/politica/apos-prisao-de-neto-coelho-pdt-pede-cautela-e-aguarda-investigacao/']]
+};
+
+S.bolsa_familia_unificado_10_dez_04 = {ed:'economia', k:'Economia', hora:'10/12', upd:'Caixa tem instabilidade no app no dia do pagamento unificado do Bolsa Família; reportagens falam em até 2.391 reclamações no pico da manhã.',
+ t:'App da Caixa tem instabilidade no dia do Bolsa Família unificado',
+ sub:'Pico de reclamações na manhã desta quinta, com maioria relatando problema de acesso; governo liberou o pagamento a todos os beneficiários',
+ resumo:'O aplicativo da Caixa apresentou instabilidade nesta quinta-feira (10), dia em que o governo liberou o pagamento do Bolsa Família para todos os beneficiários. Por volta das 9h30, o Downdetector registrava cerca de 1.195 reclamações, e o pico chegou a 2.391, com a maioria citando dificuldade de acesso. A Caixa não tinha explicado a causa até a publicação.',
+ fundo:[
+ ['p','O aplicativo da Caixa Econômica Federal apresentou instabilidade nesta quinta-feira (10), dia em que o governo federal liberou o pagamento do Bolsa Família para todos os beneficiários, no modelo unificado. Segundo o Metrópoles, os primeiros sinais de falha surgiram por volta das 5h07, com o pico registrado às 7h07. Nesse horário, o Downdetector, que monitora serviços digitais, marcava 1.825 reclamações de usuários.'],
+ ['p','Em outro momento da manhã, o Downdetector chegou a cerca de 1.195 reclamações por volta das 9h30, conforme o g1. Depois, a Folha registrou um pico de 2.391 reclamações, e a maior parte citava dificuldade de acesso. Os números variam entre as fontes porque cada uma mediu a série em um horário diferente.'],
+ ['h','O que foi afetado'],
+ ['p','Segundo as reportagens, os problemas atingiram sobretudo o login, a consulta de saldo, a emissão de boleto e as transferências por Pix. Não se trata, portanto, de falha no pagamento em si, mas no acesso ao aplicativo que as pessoas usam para acompanhar e movimentar o dinheiro.'],
+ ['p','O Diário do Grande ABC relatou que as falhas foram registradas justamente no dia em que o benefício foi liberado a todos os contemplados. A distinção importa para quem depende do dinheiro na data prevista, mas a Caixa ainda não confirmou se o crédito foi afetado.'],
+ ['h','O que a Caixa disse'],
+ ['p','O g1 procurou a Caixa para obter mais informações sobre o problema, mas não obteve retorno até a publicação da reportagem. Até agora, a instituição não explicou se a falha foi técnica ou causada por sobrecarga de acessos.'],
+ ['p','Como a instituição não se pronunciou, não há estimativa oficial do número de usuários afetados nem prazo para a normalização do serviço.'],
+ ['h','Por que o dia 10 concentra a demanda'],
+ ['p','O pagamento unificado do Bolsa Família e o vale-recarga do Gás do Povo caíram no mesmo dia. Segundo a Agência Brasil, a Caixa liberou o vale-recarga para cerca de 4,6 milhões de famílias nessa data. A combinação dos dois benefícios concentra a procura pelo canal digital e pelos pontos de atendimento do banco.'],
+ ['p','Quando o aplicativo falha em um dia assim, o problema atinge milhões de famílias ao mesmo tempo, e o atendimento presencial costuma receber mais pressão.'],
+ ['h','O que ainda não está confirmado'],
+ ['p','Não se sabe ainda a causa técnica da falha nem se ela afetou o crédito ou apenas a consulta. A Caixa não se pronunciou sobre o número de usuários atingidos nem sobre o tempo de duração da instabilidade.'],
+ ['p','O que vem agora é a resposta oficial da Caixa sobre a instabilidade e a confirmação de que o aplicativo voltou ao funcionamento normal, o que não estava confirmado até a publicação.'],
+ ['nums',[['1.825','reclamações no Downdetector às 7h07, segundo o Metrópoles'],['2.391','pico de reclamações registrado, segundo a Folha'],['4,6 mi','famílias com vale-recarga do Gás do Povo liberado no mesmo dia']]]
+ ],
+ fontes:[['Metrópoles','https://www.metropoles.com/brasil/em-dia-que-pagamento-do-bolsa-familia-app-da-caixa-apresenta-instabilidade'],['g1','https://g1.globo.com/economia/noticia/2026/12/10/caixa-bolsa-instabilidade.ghtml'],['Folha','https://www1.folha.uol.com.br/mercado/2026/12/caixa-enfrenta-instabilidade-no-app-em-dia-de-bolsa-familia-unificado-e-gas-do-povo.shtml'],['Diário do Grande ABC','https://www.dgabc.com.br/Noticia/4373491/aplicativo-da-caixa-tem-instabilidade-em-dia-de-pagamento-do-bolsa-familia'],['Agência Brasil','https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias']]
+};
