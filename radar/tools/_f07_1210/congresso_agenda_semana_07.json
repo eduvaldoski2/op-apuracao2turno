@@ -1,0 +1,36 @@
+{
+ "id": "congresso_agenda_semana_07",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Orçamento",
+  "hora": "9/12",
+  "t": "Comissão do Congresso conclui votação da LDO de 2027 com meta de superávit de R$ 73,2 bilhões",
+  "sub": "Destaques foram rejeitados e o texto segue para sessão conjunta do Congresso, prevista até o dia 17; acordo com líderes reduz corte de emendas para R$ 10,8 bilhões.",
+  "dado": {
+   "n": "R$ 73,22 bilhões",
+   "l": "meta de superávit primário de 2027, igual a 0,5% do PIB"
+  },
+  "resumo": "A Comissão Mista de Orçamento aprovou na quarta-feira (9) a Lei de Diretrizes Orçamentárias de 2027, relatada pelo senador Eduardo Gomes, do PL. O texto fixa meta de superávit primário de 0,5% do PIB, cerca de R$ 73,22 bilhões, com tolerância entre R$ 36,61 bilhões e R$ 109,82 bilhões. Os destaques foram rejeitados e a proposta vai ao plenário do Congresso, com votação prevista até o dia 17. No mesmo dia, governo e líderes acertaram corte de R$ 10,8 bilhões nas emendas.",
+  "fundo": "A Comissão Mista de Orçamento (CMO), formada por deputados e senadores, aprovou na quarta-feira (9) o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que fixa meta de superávit primário de 0,5% do Produto Interno Bruto (PIB), cerca de R$ 73,22 bilhões. O texto-base passou em votação simbólica e os destaques, pedidos para alterar trechos, foram rejeitados à tarde. A proposta segue para o plenário do Congresso.\n\nO relator é o senador Eduardo Gomes, do PL, partido de direita. A LDO é a lei que define as regras e metas para a elaboração e a execução do Orçamento do ano seguinte, e precisa ser votada em sessão conjunta da Câmara e do Senado.\n\n## A meta e a margem de tolerância\n\nO superávit primário é a sobra de receitas sobre despesas, sem contar os juros da dívida. Pelo texto, a meta de 2027 tem banda de tolerância de 0,25 ponto do PIB para cada lado: o resultado será considerado cumprido entre R$ 36,61 bilhões e R$ 109,82 bilhões, segundo reportagem da Agência Estado reproduzida pelo A Crítica. As metas indicativas sobem para 1% do PIB em 2028, 1,25% em 2029 e 1,5% em 2030.\n\nAntes das exclusões previstas em lei, que somam R$ 65,66 bilhões, o superávit projetado para 2027 é de R$ 7,99 bilhões, ou 0,05% do PIB. O texto usa premissas do governo de crescimento de 2,46% e inflação de 3,6% no ano que vem, acima do crescimento e abaixo da inflação esperados pelo mercado no boletim Focus do Banco Central de segunda-feira (7), de 0,71% e 5,32%.\n\nA LDO incorpora a Lei Complementar 239/2026, que permite bloquear e contingenciar verbas mesmo dentro da banda de tolerância. O texto prevê economia de até R$ 16 bilhões em 2027 com revisão de gastos da Previdência, do Benefício de Prestação Continuada (BPC) e do Proagro, programa de seguro da agricultura familiar.\n\n## Emendas parlamentares\n\nEmendas individuais e de bancadas estaduais continuam sujeitas a bloqueios. Eduardo Gomes chegou a propor a proibição de limite para o pagamento das emendas, mas recuou depois de protestos do PT, partido de esquerda, e manteve a obrigação de o Executivo justificar impedimentos à liberação dos recursos, informou o InfoMoney. Despesas de agências reguladoras, da Embrapa e da defesa agropecuária ficaram protegidas de contingenciamento.\n\nO parecer também permite que parlamentares indiquem beneficiários de emendas individuais mesmo depois de deixarem o mandato, até 31 de janeiro de 2027. A regra pode beneficiar, por exemplo, o senador Cleitinho Azevedo, do Republicanos, eleito governador de Minas Gerais.\n\nA votação ocorreu no mesmo dia em que líderes partidários e o governo fecharam um corte de R$ 10,8 bilhões nas emendas em 2027, abaixo dos R$ 17,2 bilhões propostos na segunda-feira (7). O acordo faz parte das negociações do ajuste fiscal, em que o governo vincula a ocupação de ministérios por partidos do centrão à segunda etapa do pacote.\n\n## O que vem agora\n\nO texto será votado em sessão conjunta do Congresso, com expectativa de análise até a quinta-feira (17), antes do recesso parlamentar, que começa em 23 de dezembro.\n\nNUMS R$ 73,22 bi|meta de superávit primário em 2027 (0,5% do PIB);R$ 36,61 bi a R$ 109,82 bi|banda de tolerância;R$ 10,8 bi|corte acertado nas emendas",
+  "fontes": [
+   [
+    "A Crítica (Agência Estado)",
+    "https://acritica.net/economia/cmo-conclui-votacao-ldo-2027-meta-superavit-0-5-pib/"
+   ],
+   [
+    "InfoMoney",
+    "https://www.infomoney.com.br/politica/comissao-mista-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027/"
+   ],
+   [
+    "O Globo",
+    "https://oglobo.globo.com/economia/noticia/2026/12/09/comissao-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027-que-protege-emendas-de-cortes-extras.ghtml"
+   ],
+   [
+    "Congresso Nacional (LDO 2027)",
+    "https://www.congressonacional.leg.br/web/orcamento/acompanhe/diretrizes-orcamentarias/-/ldo/2027/etapas/analise-relatorio"
+   ]
+  ],
+  "upd": "A comissão concluiu a votação da LDO com rejeição dos destaques; a matéria agora traz a meta de R$ 73,22 bilhões, a banda de tolerância, as regras para emendas e o prazo de votação no plenário do Congresso."
+ }
+}

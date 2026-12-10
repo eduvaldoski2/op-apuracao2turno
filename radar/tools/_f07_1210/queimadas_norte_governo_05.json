@@ -1,0 +1,49 @@
+{
+ "id": "queimadas_norte_governo_05",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Norte · Incêndios",
+  "hora": "9/12",
+  "t": "Indígenas protestam em Belém contra queimadas um dia após morte por fumaça e primeira chuva em 138 dias em Santarém",
+  "sub": "Governo do Pará diz que os focos no oeste do estado caíram de 1.189 para 474 em cinco dias; força-tarefa de bombeiros de dez estados segue em campo.",
+  "dado": {
+   "n": "-60%",
+   "l": "queda dos focos no oeste do Pará entre 3 e 8 de dezembro"
+  },
+  "resumo": "Indígenas e comunidades tradicionais do Baixo Tapajós protestaram na quarta-feira (9) em frente ao Palácio do Governo, em Belém, cobrando ações contra as queimadas e assistência em saúde. Na terça (8), Santarém registrou uma morte por exposição à fumaça e a primeira chuva em 138 dias. O governo afirma que os focos no oeste do Pará caíram de 1.189 para 474 entre 3 e 8 de dezembro. Bombeiros de dez estados atuam em força-tarefa federal, e o Amapá vive recorde histórico de focos.",
+  "fundo": "Indígenas e comunidades tradicionais do Baixo Tapajós protestaram na quarta-feira (9) em frente ao Palácio do Governo, em Belém, para cobrar ações contra as queimadas e melhorias na saúde no oeste do Pará. O ato ocorreu um dia depois de Santarém registrar uma morte por exposição à fumaça e da primeira chuva na cidade em 138 dias, que caiu na noite de terça-feira (8).\n\n## O protesto e a morte em Santarém\n\nOs manifestantes interditaram a avenida Doutor Freitas e pediram reunião com a governadora Hana Ghassan, segundo o g1 Pará. No fim da tarde, uma comissão foi recebida por representantes do governo, e a via foi liberada. A Secretaria de Meio Ambiente e Sustentabilidade (Semas) informou que apresentou ao grupo as ações em andamento e que o estado mantém a Operação Fênix, com mais de 500 agentes públicos.\n\nSantarém, a principal cidade do oeste paraense, já havia somado 434 casos de intoxicação por fumaça em 2026 até o início de dezembro, de acordo com o Brasil de Fato.\n\n## Chuva e queda dos focos\n\nA chuva da noite de terça foi mais forte na região de Alter do Chão, destino turístico do município, e atingiu alguns bairros da área urbana com menor intensidade e por poucos minutos, informou o portal SelesNafes.com, com base em dados da estação meteorológica da Fazenda Experimental da Universidade Federal do Oeste do Pará (Ufopa). Moradores comemoraram nas redes sociais após meses de estiagem, calor e fumaça.\n\nO governo do Pará afirma que os focos de incêndio no oeste do estado caíram mais de 60% em cinco dias. Pelo boletim diário do Corpo de Bombeiros Militar do Pará (CBMPA), os registros passaram de 1.189 para 474 entre os dias 3 e 8 de dezembro, 715 a menos, segundo a Agência Pará. Trairão e Faro zeraram as ocorrências no período, e Jacareacanga e Novo Progresso seguiram sem notificações.\n\n## A força-tarefa e o contexto regional\n\nBombeiros militares de dez estados atuam desde a semana passada em uma força-tarefa coordenada pelo Ministério da Justiça e Segurança Pública, com base em Santarém. O Tocantins enviou oito militares na terça-feira (8), e o Maranhão anunciou 22. No Amapá, o ano já passa de 3.400 focos de calor, recorde histórico, e os 16 municípios decretaram situação de emergência, informou o g1 Amapá.\n\nA Amazônia teve neste ano o pior novembro de queimadas em 22 anos. A cientista climática Luciana Gatti, do Instituto Nacional de Pesquisas Espaciais (Inpe), disse à BBC News Brasil que, quando o desmatamento cai, grileiros passam a usar o fogo para abrir áreas, o que se soma à vegetação mais seca sob o Super El Niño. O desmatamento caiu 71% entre 2022 e 2026.\n\nNo Supremo Tribunal Federal (STF), Amazonas e Pará disputam a origem da fumaça que atinge Manaus. O relator, ministro Flávio Dino, mandou a União reforçar o combate no Pará e no Maranhão e deu 15 dias a dez estados para informar como responsabilizam os autores dos incêndios.\n\n## O que vem agora\n\nO governo do Pará deve dar resposta às reivindicações apresentadas pela comissão indígena. O prazo de 15 dias fixado por Dino vence na segunda quinzena de dezembro.\n\n## O que ainda não está confirmado\n\nNão há previsão oficial de que a chuva da terça-feira marque o início regular do período chuvoso no oeste do Pará.\n\nNUMS 474|focos no oeste do Pará em 8/12, ante 1.189 em 3/12;138 dias|sem chuva em Santarém até terça (8);434|casos de intoxicação por fumaça em Santarém em 2026",
+  "fontes": [
+   [
+    "g1 Pará (protesto em Belém)",
+    "https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-e-comunidades-tradicionais-protestam-em-frente-ao-palacio-do-governo-em-belem.ghtml"
+   ],
+   [
+    "Agência Pará",
+    "https://www.agenciapara.com.br/noticia/81026/para-reduz-em-mais-de-60-os-focos-de-queimadas-no-oeste-do-estado-em-cinco-dias"
+   ],
+   [
+    "SelesNafes.com",
+    "https://selesnafes.com/2026/12/apos-138-dias-de-seca-moradores-comemoram-chegada-da-chuva-em-santarem/"
+   ],
+   [
+    "Brasil de Fato",
+    "https://www.brasildefato.com.br/2026/12/06/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026/"
+   ],
+   [
+    "BBC News Brasil",
+    "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "g1 Amapá",
+    "https://g1.globo.com/ap/amapa/noticia/2026/12/07/bombeiros-relatam-rotina-intensa-durante-crise-de-incendios-no-ap-dormindo-em-media-4-horas.ghtml"
+   ],
+   [
+    "g1 Amazonas (disputa no STF)",
+    "https://g1.globo.com/am/amazonas/noticia/2026/12/05/amazonas-contesta-acusacoes-de-omissao-ao-combate-a-fumaca-no-stf-e-volta-a-apontar-incendios-no-para.ghtml"
+   ]
+  ],
+  "upd": "Indígenas protestaram em Belém na quarta (9); Santarém teve na terça (8) uma morte por fumaça e a primeira chuva em 138 dias; o governo informou queda de mais de 60% nos focos do oeste entre 3 e 8/12."
+ }
+}
