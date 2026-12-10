@@ -1,0 +1,41 @@
+{
+ "id": "co_brb_presidente_cldf_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Distrito Federal · Banco BRB",
+  "hora": "9/12",
+  "t": "Câmara do DF aprova em 1º turno, por 17 a 7, projeto que autoriza federalizar ou privatizar o BRB",
+  "sub": "Presidente do banco disse aos distritais que a federalização é a melhor saída e prometeu desfecho até 30 de dezembro; Caixa ainda não fechou a operação.",
+  "dado": {
+   "n": "17 a 7",
+   "l": "placar do 1º turno do projeto do BRB na Câmara Legislativa"
+  },
+  "resumo": "A Câmara Legislativa do DF aprovou em primeiro turno, por 17 votos a 7, na noite de quarta-feira (9), o projeto da governadora Celina Leão (PP) que autoriza vender o controle do BRB, de preferência à Caixa e, se isso falhar, a compradores privados. Mais cedo, o presidente do banco, Nelson Antônio de Souza, disse a deputados que a federalização é a melhor saída e prometeu desfecho até 30 de dezembro. Faltam o segundo turno e a votação de 26 emendas.",
+  "fundo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou em primeiro turno, por 17 votos a 7, na noite de quarta-feira (9), o projeto que autoriza o governo do DF a se desfazer do controle do Banco de Brasília (BRB), preferencialmente por federalização e, se ela não ocorrer, por privatização. A votação ocorreu por volta das 22h30, na última sessão ordinária do ano, horas depois de o presidente do banco, Nelson Antônio de Souza, defender a proposta aos deputados distritais.\n\n## O que o presidente do BRB disse aos distritais\n\nSouza se reuniu pela manhã, a portas fechadas, com 17 deputados e com o secretário de Economia do DF, Valdivino Oliveira, segundo o jornal O Hoje. De acordo com o relato de parlamentares reproduzido pelo portal Terra, ele afirmou que a federalização é a melhor saída e que, sem socorro, o banco acabaria em pouco tempo. O presidente do BRB também prometeu um desfecho para a negociação até 30 de dezembro.\n\nA federalização depende da Caixa Econômica Federal. O presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, autorizou a Caixa a estudar a compra do BRB, mas a operação não está fechada. A Caixa avalia formas de atuação que vão do aporte de capital e da compra de participação à estruturação de dívidas, segundo o Terra. Qualquer transferência só ocorre depois de uma avaliação econômico-financeira independente e de autorização do Banco Central.\n\n## O que diz o projeto\n\nO Projeto de Lei 2.551/2026 foi enviado pela governadora Celina Leão, do PP, partido de direita, na terça-feira (8). Ele autoriza a venda das ações do DF no banco, e o governo detém 53,71% do capital, além de 12,33% nas mãos do Instituto de Previdência dos Servidores do DF (Iprev-DF). O texto permite que a operação ocorra sem dinheiro novo para o DF, com o comprador assumindo o prejuízo acumulado ou compromissos de capitalização. Na quarta, Celina disse que o projeto é necessário para que o DF resolva a crise do banco com rapidez, de acordo com o Correio Braziliense.\n\nOs distritais também aprovaram em primeiro turno uma Proposta de Emenda à Lei Orgânica (Pelo), espécie de constituição do DF, que mantém o BRB como banco oficial do Tesouro local em caso de federalização e libera o governo para escolher outra instituição se houver privatização, segundo o Metrópoles. Foram apresentadas 26 emendas, 15 delas pela bancada do PSOL e do PSB e 7 pelo PT, entre elas propostas de manutenção dos empregos e do plano de saúde dos bancários.\n\n## Oposição e crise\n\nA oposição criticou o texto. O deputado distrital Chico Vigilante, do PT, chamou o projeto de \"ilusório\" e defendeu a incorporação pela Caixa com garantia de empregos, enquanto Fábio Félix, do PSOL, partido de esquerda, cobrou balanços e pareceres técnicos que não acompanham a proposta, segundo o Correio Braziliense. O presidente da seccional do DF da Ordem dos Advogados do Brasil (OAB-DF), Paulo Maurício Braz Siqueira, disse ver risco de extinção do banco com a privatização.\n\nO BRB enfrenta crise há mais de um ano, agravada pela compra de carteiras de crédito do Banco Master. A Polícia Federal estima as fraudes em R$ 17 bilhões, e o balanço de 2025 do banco ainda não foi publicado.\n\n## O que vem agora\n\nFaltam o segundo turno do projeto, com a votação das emendas, e o da Pelo, que deve ocorrer em até 10 dias, possivelmente em sessão extraordinária ainda em 2026.\n\nNUMS 17 a 7|placar do 1º turno na CLDF;53,71%|participação do GDF no BRB;R$ 17 bi|fraudes estimadas pela PF no caso Master",
+  "fontes": [
+   [
+    "Metrópoles (placar 17 a 7)",
+    "https://www.metropoles.com/colunas/grande-angular/cldf-aprova-venda-brb"
+   ],
+   [
+    "Terra (aprovação e Caixa)",
+    "https://www.terra.com.br/economia/camara-do-df-aprova-1-turno-de-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb,d508605c35768650f2102c61ba385d64cp0lr80t.html"
+   ],
+   [
+    "O Hoje (reunião com deputados)",
+    "https://ohoje.com/2026/12/09/presidente-do-brb-se-reune-com-18-deputados-para-discutir-futuro-do-banco/"
+   ],
+   [
+    "Correio Braziliense (oposição)",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7551538-oposicao-na-cldf-critica-projeto-que-permite-a-venda-brb.html"
+   ],
+   [
+    "Correio Braziliense (Celina Leão)",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7551648-a-melhor-saida-e-a-federalizacao-diz-celina-leao-sobre-brb.html"
+   ]
+  ],
+  "upd": "A CLDF aprovou o projeto em primeiro turno por 17 a 7 na noite de quarta; o presidente do BRB disse aos distritais que a federalização é a melhor saída e prometeu desfecho até 30/12."
+ }
+}

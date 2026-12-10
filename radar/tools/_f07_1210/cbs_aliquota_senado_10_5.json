@@ -1,0 +1,44 @@
+{
+ "id": "cbs_aliquota_senado_10_5",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Reforma tributária",
+  "hora": "9/12",
+  "t": "Senado aprova CBS de 10,5% em acordo com a Fazenda que mantém a arrecadação prevista; texto vai à promulgação",
+  "sub": "Alíquota fica 0,8 ponto abaixo da calculada pelo TCU porque o relator previu sonegação menor; resolução não passa pela Câmara",
+  "dado": {
+   "n": "10,5%",
+   "l": "alíquota de referência da CBS aprovada para 2027"
+  },
+  "resumo": "O plenário do Senado aprovou na quarta-feira (9), em votação simbólica, a alíquota de referência de 10,5% para a CBS, o tributo federal sobre consumo que substitui PIS, Cofins e parte do IPI em 2027. O número, 0,8 ponto abaixo dos 11,3% do TCU, foi negociado pelo relator Eduardo Braga com o Ministério da Fazenda e não altera a meta de arrecadação, o que preserva a neutralidade da reforma. A alíquota média efetiva sobre a cesta das famílias fica em 7,1%. O texto vai à promulgação e não passa pela Câmara.",
+  "fundo": "O plenário do Senado aprovou na quarta-feira (9), em votação simbólica, a resolução que fixa em 10,5% a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) para 2027. A CBS é o novo tributo federal sobre o consumo criado pela reforma tributária. O texto foi aprovado horas depois de passar pela Comissão de Assuntos Econômicos (CAE) e segue para promulgação.\n\nA alíquota ficou 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) no fim de outubro. O relator, senador Eduardo Braga, do MDB-AM, partido de centro, construiu a proposta em entendimento com o Ministério da Fazenda, e a redução foi feita sem alterar a meta de arrecadação da União com o tributo.\n\n## Como o percentual caiu\n\nPara chegar aos 10,5%, Braga mudou dois parâmetros usados pelo TCU. Reduziu para 12,5% a estimativa do hiato de conformidade, o volume que a União deixa de arrecadar por sonegação e inadimplência, e passou a usar apenas o ano-base de 2024 na apuração das receitas. Na prática, o relator previu que a sonegação será menor que a estimada antes, o que permite cobrar uma alíquota menor e manter a mesma receita total.\n\nEssa equação preserva a chamada neutralidade da reforma, princípio pelo qual a troca de tributos não deve aumentar nem reduzir a carga total paga pela sociedade. Uma queda na previsão de receita obrigaria remanejamentos no Orçamento de 2027, que também tem Braga como relator. A Fazenda afirmou, durante a tramitação, que a mudança na CBS não altera o Projeto de Lei Orçamentária Anual.\n\nA alíquota de referência não é a que o consumidor paga em todos os casos. Com os tratamentos diferenciados previstos em lei, como reduções para alimentos, saúde e educação, os 10,5% resultam em alíquota média efetiva de 7,1% sobre uma cesta padrão de consumo das famílias.\n\nTributaristas que criticavam os 11,3% do TCU consideraram os 10,5% razoáveis e mais próximos do objetivo de manter a carga atual, segundo o Valor Econômico. Parte deles, porém, manifestou preocupação com a revisão do hiato de conformidade: se a sonegação não cair como o relator prevê, a arrecadação pode ficar abaixo da meta.\n\n## O que a CBS substitui\n\nA CBS substitui o PIS, a Contribuição para o Financiamento da Seguridade Social (Cofins) e parte do Imposto sobre Produtos Industrializados (IPI) a partir de 1º de janeiro de 2027. O IPI permanece apenas para itens produzidos fora da Zona Franca de Manaus que concorram com os fabricados lá. Nos estados e municípios, o ICMS e o ISS serão substituídos gradualmente pelo Imposto sobre Bens e Serviços (IBS).\n\nEm novembro, o ministro da Fazenda, Dario Durigan, havia defendido no Senado a alíquota de 11,3% calculada pelo TCU. O acordo fechado com Braga permitiu um número menor sem perda de arrecadação prevista.\n\n## A disputa no Supremo\n\nO debate tem um segundo front no Supremo Tribunal Federal (STF). Confederações da agricultura, do comércio e do transporte pedem mais tempo de transição, em ações relatadas pelo ministro Dias Toffoli. A Receita Federal enviou ao ministro uma nota técnica segundo a qual adiar a reforma por um ano causaria perda de R$ 65,5 bilhões na arrecadação federal ao longo de 2027.\n\n## O que vem agora\n\nPor ser projeto de resolução, o texto não passa pela Câmara dos Deputados e entra em vigor com a publicação, depois da promulgação pelo presidente do Senado, Davi Alcolumbre, do União Brasil do Amapá, partido de direita. A decisão de Toffoli sobre o pedido de prorrogação da transição ainda não tem data.\n\nNUMS 10,5%|alíquota de referência da CBS em 2027;11,3%|percentual calculado pelo TCU;7,1%|alíquota média efetiva na cesta de consumo",
+  "fontes": [
+   [
+    "Valor Econômico (aprovação no plenário)",
+    "https://valor.globo.com/politica/noticia/2026/12/09/plenrio-do-senado-aprova-em-votao-simblica-alquota-de-105-pontos-percentuais-da-cbs.ghtml"
+   ],
+   [
+    "g1 (plenário)",
+    "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml"
+   ],
+   [
+    "InfoMoney (parâmetros do relator)",
+    "https://www.infomoney.com.br/politica/senado-aprova-aliquota-de-referencia-de-105-para-a-cbs-em-2027/"
+   ],
+   [
+    "Agência Brasil (CAE e acordo com a Fazenda)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027"
+   ],
+   [
+    "Valor Econômico (tributaristas)",
+    "https://valor.globo.com/legislacao/noticia/2026/12/09/alquota-da-cbs-de-105-pontos-percentuais-aprovada-pela-cae-considerada-razovel-por-tributaristas.ghtml"
+   ],
+   [
+    "Correio do Povo (nota da Receita ao STF)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/economia/receita-diz-ao-stf-que-adiar-reforma-tributaria-causaria-perda-de-r-655-bilhoes-1.1771766"
+   ]
+  ],
+  "upd": "O plenário do Senado aprovou a alíquota de 10,5% na noite de quarta (9), e o texto segue para promulgação; a matéria detalha a alíquota efetiva de 7,1% e os parâmetros alterados."
+ }
+}

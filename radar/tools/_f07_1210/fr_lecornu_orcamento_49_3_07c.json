@@ -1,0 +1,32 @@
+{
+ "id": "fr_lecornu_orcamento_49_3_07c",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · França",
+  "hora": "9/12",
+  "t": "Lecornu aprova orçamento da Seguridade Social da França sem votação, e moções de censura vão a voto na sexta",
+  "sub": "A esquerda tem 193 votos, longe dos 288 necessários; o destino do governo depende do RN, de extrema direita, que exige mais concessões nas aposentadorias.",
+  "dado": {
+   "n": "288",
+   "l": "votos necessários para derrubar o governo na Assembleia"
+  },
+  "resumo": "O primeiro-ministro francês, Sébastien Lecornu, usou na terça-feira (8) o artigo 49.3 para aprovar sem votação a primeira parte do orçamento da Seguridade Social de 2027. A esquerda apresentou duas moções de censura, que vão a voto na sexta-feira (11). São necessários 288 votos; a esquerda tem 193, e o RN, de extrema direita, condiciona a decisão a concessões nas aposentadorias. Se sobreviver, o governo deve recorrer a cerca de seis novos 49.3 até o Natal.",
+  "fundo": "O primeiro-ministro da França, Sébastien Lecornu, usou na terça-feira (8) o artigo 49.3 da Constituição, que permite aprovar um texto sem votação, para fazer passar a primeira parte do orçamento da Seguridade Social de 2027 na Assembleia Nacional. A esquerda apresentou duas moções de censura, que serão votadas na sexta-feira (11). O governo só cai se uma delas reunir a maioria absoluta dos deputados, e o Reagrupamento Nacional (RN), de extrema direita, ainda não disse como votará.\n\nLecornu justificou o recurso dizendo que \"um compromisso parece difícil de encontrar para chegar a uma votação\", segundo o canal parlamentar LCP. O texto voltou à Assembleia em nova leitura depois que uma comissão mista das duas casas fracassou, em 26 de novembro, em chegar a um acordo, informou a agência Xinhua. Os gastos da Seguridade Social representam mais de 40% da despesa pública francesa, e o país está sob pressão para reduzir o déficit.\n\n## As duas moções e a conta de votos\n\nA primeira moção foi apresentada por Mathilde Panot, da França Insubmissa (LFI), partido de esquerda, com ecologistas e comunistas, e tem 118 signatários. A segunda é do Partido Socialista, de Boris Vallaud, com 60 assinaturas, segundo o site NosParlementaires. Diferentemente do ano passado, os socialistas não fecharam acordo com o governo: depois de reunião no Palácio de Matignon na segunda-feira (7), seus dirigentes disseram que \"a conta não fecha\".\n\nO limiar para derrubar o governo é de 288 votos, a maioria absoluta das 574 cadeiras ocupadas. A esquerda soma 193 deputados, 95 a menos que o necessário. Com o RN e seu aliado UDR, que têm 136 cadeiras, a soma chegaria a 329, se todos votassem o mesmo texto. Em janeiro de 2026, a maior coalizão de censura parou em 269 votos. Das 23 moções desde 2024, só uma passou, a que derrubou o governo de Michel Barnier em dezembro de 2024.\n\n## O que pesa na decisão do RN\n\nO presidente do RN, Jordan Bardella, disse na televisão na segunda que o partido não fará \"a escolha da desordem\". O deputado Sébastien Chenu afirmou que o RN \"assumirá suas responsabilidades\", e Marine Le Pen condiciona a decisão a novas concessões, segundo a emissora franceinfo, citada pelo NosParlementaires. A principal exigência é restabelecer o abatimento fiscal de 10% sobre aposentadorias, que o governo quer limitar a 1.000 euros, ante 4.439 euros hoje.\n\nPara atrair votos, o governo anunciou na segunda 100 mil bolsistas a mais e 60 mil novas vagas no ensino superior, além da correção de todas as aposentadorias pela inflação. A Direita Republicana, bancada de centro-direita, informou que não votará a censura. Em setembro, Lecornu havia prometido não usar o 49.3; em janeiro, aprovou o orçamento de 2026 com três acionamentos.\n\n## O que vem agora\n\nSe o governo sobreviver na sexta, Lecornu deve precisar de cerca de seis novos acionamentos do 49.3 para concluir os orçamentos antes do Natal, cada um sujeito a novas moções, segundo o LCP. A adoção definitiva dos dois textos é prevista para sábado, 19 de dezembro.\n\nNUMS 288|votos necessários para derrubar o governo;193|deputados de esquerda;136|cadeiras do RN e da UDR",
+  "upd": "Lecornu acionou o 49.3 na terça (8) e a esquerda apresentou duas moções de censura, que serão votadas na sexta (11).",
+  "fontes": [
+   [
+    "LCP (primeiro 49.3 do orçamento 2027)",
+    "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite"
+   ],
+   [
+    "NosParlementaires (contagem de votos da censura)",
+    "https://nosparlementaires.fr/actualites/49-3-budget-2027-juvin-censures-janvier-bilan"
+   ],
+   [
+    "Xinhua (premiê usa poder constitucional)",
+    "https://english.news.cn/20261209/492c710b82064406871a37a7a64f621e/c.html"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "paraguai_ueno_leilao_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Paraguai",
+  "hora": "10/12",
+  "t": "Banco Central do Paraguai abre ofertas da segunda rodada de venda do Ueno Bank, que pode movimentar US$ 400 milhões",
+  "sub": "Poupadores marcharam ao Congresso exigindo 100% dos depósitos; Senado aprovou destinar bens apreendidos às vítimas, e o ex-presidente Santiago Peña segue preso.",
+  "dado": {
+   "n": "US$ 1,9 bi",
+   "l": "rombo estimado do Ueno Bank"
+  },
+  "resumo": "O Banco Central do Paraguai abre nesta quinta-feira (10) as ofertas da segunda rodada de venda de ativos do Ueno Bank, banco em resolução com rombo de cerca de US$ 1,9 bilhão. Somadas à primeira rodada, de US$ 213 milhões, as transferências podem chegar a US$ 400 milhões, e a adjudicação termina até o dia 15. Poupadores marcharam ao Congresso na quarta (9). O ex-presidente Santiago Peña, destituído em novembro, está em prisão preventiva; o presidente Pedro Alliana pediu perdão ao país.",
+  "fundo": "O Banco Central do Paraguai (BCP) abre nesta quinta-feira (10) os envelopes da segunda rodada de venda dos ativos do Ueno Bank, o banco em resolução cujo rombo chega a cerca de US$ 1,9 bilhão. A etapa pode movimentar cerca de US$ 400 milhões, segundo estimativa do próprio BCP, e a adjudicação deve ser concluída até terça-feira (15). Na véspera, poupadores marcharam até o Congresso, em Assunção, para exigir a devolução integral dos depósitos.\n\nA primeira rodada terminou na segunda-feira (7), quando dez bancos e financeiras receberam ativos e depósitos do Ueno no valor de 1,34 trilhão de guaranis, cerca de US$ 213 milhões, segundo o ABC Color. O BCP não divulgou quais entidades ficaram com a carteira. As instituições têm três dias para contatar os poupadores e informar como poderão acessar o dinheiro, disse o presidente Pedro Alliana, segundo a agência EFE.\n\n## O que está em jogo na segunda rodada\n\nA segunda licitação oferece cerca de US$ 200 milhões em ativos do chamado balanço de exclusão, segundo o Última Hora. O superintendente interino de Bancos, Héctor Torres, disse que as transferências somadas podem chegar a US$ 400 milhões e elevar a cobertura a até 5 bilhões de guaranis por depositante, cerca de US$ 794 mil. O conselheiro do BCP Fernando Rivarola afirmou que cada poupador deve receber até 250 milhões de guaranis a mais, além dos 120 milhões já adiantados pelo Fundo de Garantia de Depósitos, o FGD.\n\nO calendário oscilou. Comunicados anteriores davam a adjudicação para quarta-feira (9), e o cronograma mais recente fixa a abertura das ofertas nesta quinta, segundo o Rio Times. O BCP admitiu que o processo \"exigiu mais tempo do que o inicialmente previsto\". O Ueno concentrava 28,4% dos depositantes do sistema financeiro paraguaio, cerca de 2,8 milhões de pessoas, segundo dados do FGD.\n\n## Protesto e projetos no Congresso\n\nA advogada dos poupadores Carla Bacigalupo convocou a marcha de quarta à Praça de Armas, em frente ao Congresso. Ela afirmou que os clientes receberam um adiantamento de 40 salários mínimos, e não os 75 prometidos, e que o valor extra anunciado na semana anterior ainda não foi pago. Alliana disse em novembro que quase 95% dos afetados já haviam sido pagos.\n\nNo Legislativo, o Senado aprovou por unanimidade em 1º de dezembro um projeto que destina o produto do leilão dos bens apreendidos do grupo Ueno e do Grupo Vázquez às vítimas, com prioridade para trabalhadores e poupadores não cobertos pelo fundo; o texto seguiu para a Câmara dos Deputados. Em 2 de dezembro, Alliana enviou outro projeto que cria uma \"etapa especial\" de liquidação extrajudicial, para pagar credores em até 180 dias antes de uma eventual falência. Se os bens não bastarem, o Ministério da Economia poderá propor emissão de títulos do Tesouro.\n\n## Peña preso e Alliana no poder\n\nO caso derrubou um presidente. Santiago Peña, do Partido Colorado, de direita, foi destituído por juízo político, o processo de impeachment paraguaio, e Alliana, então vice-presidente, assumiu em 6 de novembro. Peña está em prisão preventiva na Prisão Militar de Viñas Cue desde 16 de novembro, acusado pela Promotoria de lesão de confiança, associação criminosa, lavagem de dinheiro, suborno passivo agravado e, desde 2 de dezembro, enriquecimento ilícito, o que estendeu o prazo máximo da preventiva até novembro de 2027, segundo o ABC Color.\n\nNa terça-feira (8), durante a festa religiosa de Caacupé, Alliana pediu perdão aos paraguaios. Ele reconheceu ter integrado o governo de Peña, mas negou participação nas decisões sobre o banco, segundo o jornal La Nación, de Assunção.\n\n## O que vem agora\n\nO resultado da abertura das ofertas deve sair ao longo desta quinta, e os contratos da segunda rodada devem ser assinados até o dia 15. A Câmara ainda precisa votar o projeto sobre os bens apreendidos.\n\nNUMS US$ 1,9 bi|rombo do Ueno Bank;US$ 213 mi|ativos adjudicados na 1ª rodada;US$ 400 mi|estimativa do BCP para as transferências totais",
+  "upd": "A segunda rodada abre as ofertas nesta quinta (10), com estimativa de até US$ 400 milhões em transferências; poupadores protestaram no Congresso na quarta (9) e Alliana pediu perdão na terça (8).",
+  "fontes": [
+   [
+    "Última Hora (transferências e 2ª licitação)",
+    "https://www.ultimahora.com/bcp-inicia-transferencias-de-ahorristas-de-ueno-a-otros-bancos"
+   ],
+   [
+    "ABC Color (primeira adjudicação)",
+    "https://www.abc.com.py/negocios/2026/12/08/ueno-empieza-a-cambiar-de-dueno-diez-entidades-se-reparten-us-213-millones/"
+   ],
+   [
+    "ABC Color (prisão preventiva de Peña)",
+    "https://www.abc.com.py/nacionales/2026/12/06/caso-ueno-santiago-pena-estara-con-prision-preventiva-hasta-noviembre-de-2027/"
+   ],
+   [
+    "ABC Color (Senado e bens apreendidos)",
+    "https://www.abc.com.py/politica/2026/12/01/senado-establece-que-remate-de-bienes-del-grupo-ueno-vazquez-pena-ira-a-las-victimas/"
+   ],
+   [
+    "Infobae/EFE (primeiro lote)",
+    "https://www.infobae.com/america/agencias/2026/12/08/el-banco-central-paraguayo-adjudica-un-primer-lote-de-activos-de-ueno-bank-para-atender-a-ahorristas/"
+   ],
+   [
+    "Rio Times (marcha dos poupadores)",
+    "https://www.riotimesonline.com/paraguay-ueno-bank-savers-march-second-round/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "torre_energia_mg_seis_mortos_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas Gerais · Acidente de trabalho",
+  "hora": "10/12",
+  "t": "Polícia investiga queda de torre que matou seis trabalhadores no Norte de Minas",
+  "sub": "Vítimas vieram de outros estados, como Piauí e Rio Grande do Norte; Cemig diz que a estrutura não é dela, e consórcio construtor presta apoio às famílias.",
+  "dado": {
+   "n": "6",
+   "l": "trabalhadores mortos na queda da torre em Bocaiuva"
+  },
+  "resumo": "Seis trabalhadores morreram e dois ficaram feridos na quarta-feira (9) com a queda de uma torre de transmissão de cerca de 50 metros em construção na zona rural de Bocaiuva, no Norte de Minas. As vítimas estavam entre 30 e 35 metros de altura. Entre os mortos há dois piauienses e um potiguar. A Polícia Civil investiga a causa; a principal hipótese é uma rotação no eixo da estrutura. A Cemig informou que a torre não é dela, e o Consórcio Elastri Engeform, responsável pela obra, disse apoiar as famílias.",
+  "fundo": "Seis trabalhadores morreram e dois ficaram feridos na quarta-feira (9) com a queda de uma torre de transmissão de energia elétrica em construção, na zona rural de Bocaiuva, na divisa com Engenheiro Navarro, no Norte de Minas Gerais. A estrutura, de cerca de 50 metros de altura, desabou por volta das 12h sobre a rodovia MGC-135, em um trecho de plantação de eucaliptos. A Polícia Civil de Minas Gerais (PCMG) fez a perícia no local e investiga as causas.\n\n## Quem eram as vítimas\n\nAs vítimas trabalhavam na montagem da torre e estavam entre 30 e 35 metros de altura quando a estrutura cedeu, de acordo com o Corpo de Bombeiros Militar de Minas Gerais (CBMMG). Ao longo da noite de quarta, veículos de outros estados começaram a identificar os mortos, o que mostra o peso da mão de obra migrante nas obras de transmissão. O portal Meio Norte informou que dois deles eram piauienses: José da Costa Rodrigues, de 28 anos, natural de Esperantina, e Elimar de Lima Carvalho, de 32 anos, natural de Morro do Chapéu do Piauí.\n\nO g1 Rio Grande do Norte identificou outra vítima, o potiguar Cícero Leandro Nascimento Ferreira, que estava na obra havia cerca de um mês. As duas pessoas que sobreviveram foram atendidas em estado de choque no ambulatório da empresa que executava o serviço. Os nomes das demais vítimas não haviam sido divulgados oficialmente até a madrugada desta quinta-feira (10).\n\n## Resgate e responsabilidade pela obra\n\nO chamado inicial aos bombeiros indicava até oito pessoas presas sob a estrutura metálica. O CBMMG enviou duas viaturas e a aeronave Arcanjo, e o Serviço de Atendimento Móvel de Urgência (Samu) também foi acionado. Os bombeiros confirmaram os seis óbitos ainda no local e aguardaram a chegada da perícia da Polícia Civil para retirar os corpos, segundo o jornal Estado de Minas.\n\nNas primeiras horas houve dúvida sobre quem respondia pela estrutura. A Companhia Energética de Minas Gerais (Cemig), empresa de energia controlada pelo governo do estado, informou que a torre não pertence à companhia. O Consórcio Construtor Elastri Engeform, responsável pela obra, lamentou o acidente e disse que se mobilizou para apoiar as famílias das vítimas.\n\n## O que se sabe sobre a causa\n\nA principal hipótese levantada no atendimento é uma rotação no eixo da estrutura durante o trabalho de montagem, de acordo com o g1. A informação ainda depende do laudo pericial. Vídeos que circularam nas redes sociais na quarta mostram a torre inteiramente tombada, com as peças metálicas espalhadas pelo solo.\n\n## O que vem agora\n\nA Polícia Civil deve ouvir os sobreviventes e representantes do consórcio e aguardar o laudo da perícia para apontar a causa da queda. A liberação dos corpos para os estados de origem das vítimas depende do Instituto Médico Legal.\n\n## O que ainda não está confirmado\n\nA causa técnica da queda, a lista oficial completa das vítimas e a qual empreendimento de transmissão a torre pertence ainda não foram divulgados pelas autoridades.\n\nNUMS 6|trabalhadores mortos;50 m|altura aproximada da torre;30 a 35 m|altura em que as vítimas trabalhavam",
+  "fontes": [
+   [
+    "g1 MG (acidente)",
+    "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/queda-de-torre-de-energia-deixa-mortos-e-feridos-em-engenheiro-navarro-mg.ghtml"
+   ],
+   [
+    "Estado de Minas (resgate e Cemig)",
+    "https://www.em.com.br/gerais/2026/12/7551718-queda-de-torre-de-energia-mata-seis-pessoas-no-norte-de-minas.html"
+   ],
+   [
+    "g1 RN (vítima potiguar)",
+    "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/potiguar-esta-entre-os-seis-trabalhadores-mortos-apos-queda-de-torre-de-energia-em-mg.ghtml"
+   ],
+   [
+    "Meio Norte (vítimas piauienses)",
+    "https://www.meionews.com/piaui/saiba-quem-eram-os-piauienses-mortos-em-acidente-com-torre-de-energia-em-mg-583456"
+   ]
+  ],
+  "upd": "Vítimas começaram a ser identificadas (dois piauienses e um potiguar); Cemig disse que a torre não é dela, o consórcio Elastri Engeform se pronunciou e a hipótese inicial é rotação no eixo da estrutura."
+ }
+}

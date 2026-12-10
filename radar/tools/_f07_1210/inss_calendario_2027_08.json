@@ -1,0 +1,40 @@
+{
+ "id": "inss_calendario_2027_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Salário mínimo e benefícios",
+  "hora": "9/12",
+  "t": "Mínimo de 2027 pode chegar a R$ 1.744 com revisão do PIB; abono do PIS/Pasep começa em 15 de fevereiro",
+  "sub": "Valor final depende do INPC de novembro, que sai na sexta (11); abono deve chegar a 25,4 milhões de trabalhadores",
+  "dado": {
+   "n": "R$ 1.744",
+   "l": "salário mínimo projetado para 2027, ante R$ 1.621 hoje"
+  },
+  "resumo": "O salário mínimo de 2027 pode chegar a R$ 1.744, alta de R$ 123, depois que o IBGE revisou o crescimento do PIB de 2025 para 2,5%, o teto de ganho real da regra fiscal. A conta usa a previsão de 4,93% para o INPC; o número oficial depende do índice de novembro, divulgado na sexta (11), e de decreto. O Ministério do Trabalho divulgou na quarta (9) o calendário do abono do PIS/Pasep de 2027, que começa em 15 de fevereiro e deve pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores.",
+  "fundo": "O salário mínimo de 2027 pode chegar a R$ 1.744, R$ 123 a mais que os R$ 1.621 em vigor, uma alta de cerca de 7,6%. O cálculo considera a revisão do Produto Interno Bruto (PIB) de 2025 divulgada pelo Instituto Brasileiro de Geografia e Estatística (IBGE) em 2 de dezembro e a inflação prevista no Orçamento. O valor oficial depende do INPC de novembro, que o IBGE divulga na sexta-feira (11), e de decreto presidencial.\n\n## Como se chega a R$ 1.744\n\nA regra em vigor soma duas parcelas. A primeira é a reposição da inflação medida pelo INPC, o Índice Nacional de Preços ao Consumidor, que acompanha o custo de vida de famílias com renda de até cinco salários mínimos, no acumulado de 12 meses até novembro. A proposta orçamentária usa uma previsão de 4,93%; até outubro, o índice acumulava 4,49%. A segunda parcela é o ganho real, igual ao crescimento do PIB de dois anos antes, limitado a 2,5% pelo arcabouço fiscal, conforme a Lei 15.077, de 2024.\n\nO IBGE revisou o crescimento da economia em 2025 de 2,3% para 2,5%, o que leva o ganho real ao teto permitido. Com essa mudança, a conta sobe dos R$ 1.741 previstos na proposta de Orçamento enviada em agosto para R$ 1.744, já que a lei manda arredondar os centavos para o real inteiro seguinte. Se o INPC de novembro vier diferente de 4,93%, o valor final muda.\n\nO mínimo serve de piso para aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS) e para o Benefício de Prestação Continuada (BPC), pago a idosos e pessoas com deficiência de baixa renda. Por isso, cada real a mais no piso eleva a despesa da Previdência no Orçamento de 2027. O novo valor passa a valer em 1º de janeiro.\n\n## Calendário do abono do PIS/Pasep\n\nO Ministério do Trabalho e Emprego divulgou na quarta-feira (9) o calendário de pagamento do abono salarial do PIS/Pasep de 2027. Os primeiros a receber são os trabalhadores nascidos em janeiro, a partir de 15 de fevereiro. A estimativa é de 25,4 milhões de beneficiados e liberação de R$ 33,3 bilhões.\n\nOs pagamentos seguem o mês de nascimento: fevereiro em 15 de março, março e abril em 15 de abril, maio e junho em 17 de maio, julho e agosto em 15 de junho, setembro e outubro em 15 de julho, e novembro e dezembro em 16 de agosto. Tem direito quem trabalhou com carteira assinada ou como servidor público por pelo menos 30 dias, seguidos ou não, em 2025, está inscrito no PIS/Pasep há pelo menos cinco anos e recebeu remuneração média mensal de até R$ 2.874.\n\nO limite de renda deixou de ser de dois salários mínimos depois da Emenda Constitucional 135, de 2024, e passou a ser corrigido pelo INPC a partir de R$ 2.640. O valor do abono é proporcional aos meses trabalhados e chega a um salário mínimo para quem trabalhou o ano inteiro.\n\n## O que vem agora\n\nO INPC de novembro sai na sexta-feira (11) e permite fechar o valor do mínimo. O INSS começa a pagar os benefícios de 2027 em 25 de janeiro, e a consulta ao abono do PIS/Pasep abre em 5 de fevereiro.\n\nNUMS R$ 1.744|mínimo projetado para 2027;R$ 1.621|mínimo em vigor;25,4 milhões|trabalhadores com abono em 2027",
+  "fontes": [
+   [
+    "IstoÉ Dinheiro (cálculo de R$ 1.744)",
+    "https://istoedinheiro.com.br/salario-minimo-2027-1744-aumento-123-reais"
+   ],
+   [
+    "IstoÉ Dinheiro (revisão do PIB)",
+    "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744"
+   ],
+   [
+    "Extra (calendário do abono)",
+    "https://extra.globo.com/economia/noticia/2026/12/pispasep-2027-governo-divulga-calendario-de-pagamento-do-abono-salarial-confira-as-datas.ghtml"
+   ],
+   [
+    "Rankia (datas e regras do abono)",
+    "https://rankia.com.br/calendario-pis-pasep-abono-salarial-2027/"
+   ],
+   [
+    "Campo Grande News (calendário do INSS)",
+    "https://www.campograndenews.com.br/economia/inss-comeca-a-pagar-beneficios-de-2027-em-25-de-janeiro-veja-calendario"
+   ]
+  ],
+  "upd": "A projeção do mínimo de 2027 subiu de R$ 1.741 para R$ 1.744 com a revisão do PIB de 2025; a matéria agora traz o calendário completo do abono do PIS/Pasep divulgado na quarta (9)."
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "copom_selic_manutencao_09_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Juros",
+  "hora": "9/12",
+  "t": "Copom mantém a Selic em 13,75% pela segunda vez seguida e Brasil fecha 2026 com juros de dois dígitos",
+  "sub": "Decisão foi unânime; comunicado cita guerra no Oriente Médio, juros altos no exterior e expectativas de inflação elevadas e não sinaliza quando os cortes voltam",
+  "dado": {
+   "n": "13,75%",
+   "l": "Selic ao ano, mantida na última reunião de 2026"
+  },
+  "resumo": "O Copom, comitê do Banco Central que define os juros, manteve na quarta-feira (9) a Selic em 13,75% ao ano, pela segunda reunião seguida, em decisão unânime. O comunicado descreveu o cenário como desafiador, com juros já contracionistas, incertezas maiores, expectativas de inflação elevadas e atividade em desaceleração, e não indicou quando os cortes serão retomados. O país encerra 2026 com juros acima de 10% pelo quinto ano consecutivo e com a terceira maior taxa real do mundo, de 7,91%. Entidades da indústria criticaram a decisão.",
+  "fundo": "O Comitê de Política Monetária (Copom) do Banco Central manteve na quarta-feira (9) a taxa básica de juros, a Selic, em 13,75% ao ano. Foi a última reunião de 2026 e a segunda seguida sem mudança. A decisão foi unânime entre os sete integrantes atuais do colegiado e era esperada pelo mercado financeiro.\n\nO comunicado não indicou quando os cortes podem ser retomados. O texto afirma que \"o contexto atual, caracterizado por taxa Selic substancialmente contracionista, aumento significativo das incertezas em torno do cenário base, expectativas de inflação mais elevadas, e desaceleração da atividade econômica doméstica mais acentuada\" forma um cenário desafiador, que exige \"serenidade e cautela\". O comitê disse que seguirá acompanhando a evolução do cenário para manter a restrição adequada e levar a inflação à meta.\n\n## O que pesou na decisão\n\nO ambiente externo é o primeiro ponto citado no comunicado. O Banco Central descreveu esse cenário como adverso, por causa do prolongamento dos conflitos armados no Oriente Médio, que pressionam o preço do petróleo e dos derivados, e da política monetária mais restritiva nas economias avançadas. No mesmo dia, horas antes, o Federal Reserve, o banco central dos Estados Unidos, elevou os juros americanos em 0,25 ponto percentual, para a faixa de 4% a 4,25% ao ano, a segunda alta de 2026. Juros mais altos nos Estados Unidos tendem a atrair capital para aquele país e a pressionar o câmbio em emergentes como o Brasil.\n\nA Agência Brasil, empresa pública de comunicação, resumiu os fatores que mantiveram o Banco Central com o pé no freio: as tensões em torno do câmbio, a guerra no Oriente Médio e o fenômeno climático El Niño, que pode afetar safras e preços de alimentos. O dólar, que estava perto de R$ 5,20 na premissa usada pelo Banco Central em outubro, passou a rondar R$ 5,70 nas últimas semanas.\n\nNo plano doméstico, a economia perdeu força. O PIB, Produto Interno Bruto, recuou 0,4% no terceiro trimestre em relação ao segundo, a primeira queda trimestral desde 2021. As expectativas de inflação, porém, seguem acima do alvo. No Boletim Focus, pesquisa semanal do Banco Central com instituições financeiras, a projeção para o IPCA, o índice oficial de inflação, de 2027 chegou a 5,32%, acima do teto de 4,5% da meta, enquanto a estimativa de crescimento do PIB para o próximo ano caiu para 0,71%. A preocupação com as contas públicas e com o ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, também aparece entre os riscos citados por analistas.\n\n## Dois dígitos pelo quinto ano seguido\n\nA Selic ficou em 15% ao ano, o maior nível em quase 20 anos, de junho de 2025 a março de 2026. O ciclo de cortes começou em março e teve cinco reduções seguidas até setembro, que somaram 1,25 ponto percentual. Em 4 de novembro, o Copom interrompeu os cortes, e a taxa está em 13,75% desde então.\n\nCom a decisão de quarta, o país encerra 2026 com juros acima de 10% ao ano pelo quinto ano consecutivo. Segundo levantamento do Jornal do Comércio, de Porto Alegre, é o 20º ano com juros de dois dígitos desde 2000. Pelo monitoramento das consultorias MoneYou e Lev Intelligence, o Brasil passa a ter a terceira maior taxa real de juros do mundo, de 7,91%, atrás apenas de Turquia e Rússia. A taxa real desconta a inflação projetada para os 12 meses seguintes.\n\n## Reação do setor produtivo\n\nEntidades da indústria criticaram a manutenção. A Federação das Indústrias do Estado do Rio de Janeiro (Firjan) afirmou que a indústria acumula perda de 4,5% desde maio e que o crédito às empresas segue caro. A entidade calcula que o juro real brasileiro está entre 8% e 9,5% ao ano, acima dos cerca de 5% que o Banco Central considera neutros, nível que nem estimula nem freia a economia. A Federação das Indústrias de Minas Gerais (Fiemg) defendeu maior coordenação entre as políticas fiscal e monetária.\n\nAnalistas ouvidos pela revista Veja apontaram a inflação acima da meta, os juros americanos e as incertezas fiscais como os principais obstáculos para novos cortes. Para João Luis Debom, sócio do Instituto Família & Capital, a manutenção reflete a necessidade de preservar a credibilidade da política monetária diante das pressões internas e externas.\n\n## O que vem agora\n\nA ata da reunião, com o detalhamento das razões do comitê, deve ser divulgada na próxima semana, e a próxima decisão sobre a Selic fica para 2027. A mediana do Focus aponta a taxa em 13% ao fim do próximo ano, o que indica cortes graduais caso a inflação e o câmbio deem espaço.\n\nNUMS 13,75%|Selic ao ano;7,91%|juro real, 3º maior do mundo;5,32%|IPCA projetado para 2027 no Focus",
+  "fontes": [
+   [
+    "Agência Brasil (decisão e comunicado)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+   ],
+   [
+    "Valor Econômico (comunicado)",
+    "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml"
+   ],
+   [
+    "Veja (votação e analistas)",
+    "https://veja.abril.com.br/economia/copom-mantem-selic-em-1375-e-analistas-apontam-obstaculos-para-novos-cortes/"
+   ],
+   [
+    "Jornal do Comércio (dois dígitos)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1273498-copom-mantem-selic-em-1375-e-brasil-encerrara-20-ano-com-juros-de-dois-digitos-desde-2000.html"
+   ],
+   [
+    "CartaCapital (juro real)",
+    "https://www.cartacapital.com.br/economia/banco-central-mantem-selic-em-1375-deixando-o-brasil-com-a-3a-maior-taxa-real-de-juros-no-mundo/"
+   ],
+   [
+    "Valor Econômico (decisão do Fed)",
+    "https://valor.globo.com/financas/noticia/2026/12/09/fed-eleva-juros-pela-segunda-vez-neste-ano-e-leva-taxa-para-4percent-a-425percent-ao-ano.ghtml"
+   ],
+   [
+    "InfoMoney (reação da indústria)",
+    "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/"
+   ]
+  ],
+  "upd": "O Copom confirmou na quarta (9) a manutenção da Selic em 13,75%, por unanimidade; a matéria passa a trazer o comunicado, o juro real e a reação da indústria."
+ }
+}

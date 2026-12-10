@@ -1,0 +1,40 @@
+{
+ "id": "pe_alepe_salario_governadora_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Pernambuco · Assembleia Legislativa",
+  "hora": "9/12",
+  "t": "Assembleia de Pernambuco aprova aumento de 59% no salário da governadora Raquel Lyra",
+  "sub": "Salário passa a R$ 35 mil em 2027, e vice e secretários vão a R$ 29 mil; deputados também aprovaram cobrança de IPVA para elétricos acima de R$ 150 mil.",
+  "dado": {
+   "n": "59%",
+   "l": "reajuste no salário da governadora de Pernambuco"
+  },
+  "resumo": "A Assembleia Legislativa de Pernambuco aprovou na quarta-feira (9) reajuste de 59% no salário da governadora Raquel Lyra (PSD), de R$ 22 mil para R$ 35 mil a partir de 2027; vice e secretários passam de R$ 18 mil para R$ 29 mil. A governadora recebe como procuradora do Estado, acima de R$ 60 mil, e não é afetada diretamente. Os deputados também aprovaram o pacote do governo, que acaba com a isenção de IPVA para elétricos de mais de R$ 150 mil. A oposição criticou a rapidez da tramitação.",
+  "fundo": "A Assembleia Legislativa de Pernambuco (Alepe) aprovou na quarta-feira (9) um reajuste de 59% no salário da governadora Raquel Lyra, do PSD, partido de centro, que passa de R$ 22 mil para R$ 35 mil a partir de 1º de janeiro de 2027. Na mesma sessão, no Recife, os deputados estaduais aprovaram o pacote de projetos enviado pela governadora, que inclui o fim gradual da isenção de IPVA para carros elétricos de luxo.\n\n## Os novos salários\n\nO Projeto de Lei 4.396/2026, de autoria da Comissão de Finanças da Alepe, presidida pelo deputado Antonio Coelho, do União Brasil, partido de direita, também eleva os vencimentos da vice-governadora Priscila Krause, do PSD, e dos secretários estaduais de R$ 18 mil para R$ 29 mil, segundo o g1 Pernambuco. Para a vice e os secretários, a alta é de cerca de 61%. Os novos valores valem para o segundo mandato de Raquel Lyra, reeleita em outubro.\n\nNa prática, o aumento não muda o contracheque da governadora. Ela optou por manter os vencimentos como procuradora do Estado, calculados em mais de R$ 60 mil, de acordo com o g1. O reajuste, porém, se estende a toda a cúpula do Executivo estadual.\n\n## Críticas à tramitação\n\nO projeto avançou em ritmo rápido. Ele foi apresentado e aprovado por unanimidade na Comissão de Constituição, Legislação e Justiça (CCLJ) no início de dezembro, segundo o Diario de Pernambuco. Na ocasião, o deputado federal reeleito Pedro Campos, do PSB, partido de esquerda, chamou a tramitação de absurda e disse que a proposta foi articulada \"a toque de caixa\". O deputado federal eleito Jones Manoel, do PSOL, também de esquerda, cobrou transparência sobre o índice e estimou despesa adicional de cerca de R$ 4 milhões por ano com a vice e 29 secretários.\n\n## IPVA de elétricos e outros projetos\n\nO pacote do governo aprovado em plenário teve a participação de 37 deputados, e seis votaram contra o projeto do IPVA, o mais polêmico da lista, segundo a Folha de Pernambuco; eram necessários 25 votos favoráveis. O texto acaba com a isenção para carros puramente elétricos de valor acima de R$ 150 mil, com alíquota de 1% em uma primeira fase e de 2% a partir de 2028, e preserva os veículos usados por motoristas de aplicativo e taxistas. Os híbridos ficam de fora da mudança.\n\nTambém na quarta, Raquel Lyra negou ter recuado da promessa de campanha de isentar de IPVA as motos de até 180 cilindradas. Ela disse que, pelo entendimento da legislação eleitoral e da Procuradoria-Geral do Estado, a isenção não pode ser dada em ano eleitoral e que o projeto será enviado à Alepe em 2027, informou o Diario de Pernambuco.\n\n## O que vem agora\n\nOs textos aprovados seguem para promulgação ou sanção. A proposta de isenção para motos depende do envio do projeto pelo governo no próximo ano.\n\nNUMS 59%|reajuste do salário da governadora;R$ 35 mil|novo salário da governadora a partir de 2027;R$ 150 mil|valor a partir do qual elétricos pagarão IPVA",
+  "fontes": [
+   [
+    "g1 PE (reajuste aprovado)",
+    "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/deputados-aprovam-aumento-de-59percent-no-salario-da-governadora-vice-e-secretarios-tambem-tem-remuneracao-reajustada.ghtml"
+   ],
+   [
+    "Folha de Pernambuco (pacote e IPVA)",
+    "https://www.folhape.com.br/colunistas/blogdafolha/alepe-aprova-pacote-de-projetos-enviado-pela-governadora-raquel-lyra/61358/"
+   ],
+   [
+    "Diario de Pernambuco (críticas)",
+    "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730530-deputados-pernambucanos-criticam-aprovacao-de-reajuste-salarial-de-raquel-lyra.html"
+   ],
+   [
+    "Diario de Pernambuco (IPVA de elétricos)",
+    "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11730504-alepe-aprova-reajuste-para-governadora-e-cobranca-de-ipva-para-carros-eletricos.html"
+   ],
+   [
+    "Diario de Pernambuco (motos)",
+    "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731122-raquel-lyra-nega-recuo-sobre-isencao-do-ipva-para-motos-e-confirma-projeto-para-2027.html"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "rio_bonito_prefeito_morto_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio de Janeiro · Violência política",
+  "hora": "10/12",
+  "t": "Polícia usa imagens para identificar dois homens que mataram o prefeito de Rio Bonito",
+  "sub": "Vídeo mostra atirador descendo de carro preto e perseguindo Marcos Abrahão; nenhuma prisão foi anunciada, e o vice cobrou esclarecimento do crime.",
+  "dado": {
+   "n": "2",
+   "l": "homens que aparecem nas imagens do ataque ao prefeito"
+  },
+  "resumo": "A Polícia Civil tenta identificar, com imagens de câmeras, os dois homens envolvidos na morte do prefeito de Rio Bonito, Marcos Abrahão (União Brasil), de 64 anos, executado na manhã de quarta-feira (9) enquanto caminhava com um vereador. O vídeo mostra o atirador descendo de um carro preto e disparando mais de uma vez. Nenhuma prisão havia sido anunciada até a noite de quarta. Abrahão enfrentava um processo de cassação aberto em novembro. A Delegacia de Homicídios de Niterói e São Gonçalo investiga.",
+  "fundo": "A Polícia Civil do Rio de Janeiro trabalha com imagens de câmeras de segurança para identificar os dois homens envolvidos na execução do prefeito de Rio Bonito, Marcos Abrahão, do União Brasil, partido de direita, morto a tiros na manhã de quarta-feira (9) no bairro Bela Vista, na Região Metropolitana do Rio. Ele tinha 64 anos. Nenhuma prisão pelo crime havia sido anunciada até a noite de quarta.\n\n## O que mostram as imagens\n\nAs gravações, divulgadas pelo g1 e descritas pela Super Rádio Tupi, mostram Abrahão caminhando ao lado de um vereador quando um homem desce de um carro preto, corre em direção ao prefeito e atira. Abrahão tenta fugir, é atingido, cai perto da ciclovia e volta a ser baleado. Um segundo homem chega a se aproximar da cena, mas recua, e os dois fogem no mesmo veículo. O vereador que acompanhava o prefeito não se feriu. O ataque ocorreu em frente a um colégio estadual da cidade.\n\nA investigação está com a Delegacia de Homicídios de Niterói, São Gonçalo e Itaboraí (DHNSG), em conjunto com a 119ª Delegacia de Polícia, de Rio Bonito. O vereador que testemunhou o crime e o filho do prefeito prestaram depoimento na delegacia ainda na quarta, segundo a Tupi. O jornal O Dia informou que Marcos Abrahão Filho chegou a ser detido depois de pegar o celular do pai no local do crime; a polícia não divulgou acusação contra ele.\n\n## Trajetória e cassação em curso\n\nAbrahão começou a carreira na Câmara Municipal de Rio Bonito, foi deputado estadual e chegou à prefeitura. Em 2018, foi preso na Operação Furna da Onça, investigação sobre pagamentos a deputados da Assembleia Legislativa do Rio (Alerj), e ainda respondia a uma ação por suspeita de desvio de recursos públicos na Casa, segundo o jornal Extra. Em novembro, a Câmara Municipal aprovou a abertura de um processo de cassação contra ele por possíveis infrações político-administrativas, entre elas atrasos no pagamento de servidores municipais.\n\nO União Brasil divulgou nota em que lamentou o assassinato e prestou solidariedade à família e à população do município. O vice-prefeito de Rio Bonito, a quem cabe assumir a prefeitura, pediu paz e cobrou o esclarecimento do crime, de acordo com o site Agenda do Poder.\n\n## Uma semana de execuções no estado\n\nA morte do prefeito ocorreu em meio a uma sequência de assassinatos que chamou atenção no estado. No mesmo período, o contraventor Vinícius Drumond foi morto a tiros no estacionamento de um shopping na Barra da Tijuca, e um policial militar foi assassinado na Barra Olímpica, ambos na Zona Sudoeste da capital, segundo O Globo.\n\n## O que vem agora\n\nA DHNSG deve analisar as imagens, ouvir novas testemunhas e tentar identificar o carro usado na fuga. A posse formal do vice e o destino do processo de cassação dependem de atos da Câmara Municipal.\n\n## O que ainda não está confirmado\n\nA motivação do crime, a identidade dos dois homens e se há ligação com a atuação política de Abrahão ou com os processos que ele enfrentava.\n\nNUMS 64|anos de Marcos Abrahão;2|homens vistos nas imagens do ataque;2018|ano da prisão na Operação Furna da Onça",
+  "fontes": [
+   [
+    "Super Rádio Tupi (vídeo e investigação)",
+    "https://www.tupi.fm/rio/video-mostra-momento-em-que-prefeito-de-rio-bonito-e-morto-a-tiros/"
+   ],
+   [
+    "Extra (trajetória e cassação)",
+    "https://extra.globo.com/rio/noticia/2026/12/prefeito-de-rio-bonito-marcos-abrahao-e-assassinado-no-bairro-bela-vista.ghtml"
+   ],
+   [
+    "O Dia (filho detido)",
+    "https://odia.ig.com.br/rio-bonito/2026/12/7330038-filho-de-prefeito-assasasinado-em-rio-bonito-e-detido-pela-policia.html"
+   ],
+   [
+    "Agenda do Poder (vice-prefeito)",
+    "https://agendadopoder.com.br/vice-prefeito-de-rio-bonito-pede-paz-e-cobra-esclarecimento-do-assassinato-de-marcos-abrahao"
+   ],
+   [
+    "O Globo (execuções no estado)",
+    "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/execucoes-no-rio-expoem-urgencia-de-acao-federal-no-combate-ao-crime.ghtml"
+   ]
+  ],
+  "upd": "Imagens de câmeras mostram dois homens envolvidos e o atirador descendo de um carro preto; nenhuma prisão foi anunciada, o filho e um vereador depuseram, e o vice-prefeito cobrou esclarecimento."
+ }
+}

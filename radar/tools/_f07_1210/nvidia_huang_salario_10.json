@@ -1,0 +1,35 @@
+{
+ "id": "nvidia_huang_salario_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Empresas",
+  "hora": "9/12",
+  "t": "Nvidia corta salário de Jensen Huang para US$ 1 por ano até 2028 após renúncia e volta ao comando",
+  "sub": "Empresa entregou relatório trimestral com atraso e revelou intimação de grande júri sobre suposto contrabando de chips para a China",
+  "dado": {
+   "n": "US$ 1",
+   "l": "salário-base anual de Jensen Huang até o ano fiscal de 2028"
+  },
+  "resumo": "A Nvidia reduziu para US$ 1 por ano o salário-base do presidente e diretor-executivo Jensen Huang até o fim do ano fiscal de 2028, sem bônus em dinheiro nem novas ações, segundo documento enviado à SEC na quarta (9). Huang havia renunciado em 11 de novembro por violações do código de conduta e foi reconduzido em 22 de novembro. A empresa também entregou com atraso seu relatório trimestral e revelou ter recebido intimação de um grande júri sobre a Megaspeed, investigada por contrabando de chips para a China.",
+  "fundo": "A Nvidia, maior fabricante de chips para inteligência artificial do mundo, reduziu para US$ 1 por ano o salário-base de seu presidente e diretor-executivo, Jensen Huang, até o fim do ano fiscal de 2028. A medida foi aprovada na segunda-feira (7) pelo comitê de remuneração do conselho de administração e divulgada na quarta-feira (9) em documento enviado à Comissão de Valores Mobiliários dos Estados Unidos, a SEC.\n\nAlém do corte no salário, Huang fica sem bônus em dinheiro e não receberá novas concessões de ações no ciclo de remuneração previsto para março de 2027. A diretora financeira, Colette Kress, que comandou a empresa interinamente, receberá US$ 250 mil em dinheiro e US$ 20 milhões em ações, e outros quatro executivos terão compensações graduais.\n\n## Renúncia e volta ao cargo\n\nAs medidas foram adotadas depois que Huang deixou temporariamente o comando da companhia. Segundo o documento, ele renunciou à presidência e ao cargo de diretor-executivo em 11 de novembro, após violações do código de conduta e da política de conflito de interesses da empresa. Com a saída, abriu mão de cerca de US$ 189 milhões em remuneração baseada em ações.\n\nO conselho o reconduziu aos cargos em 22 de novembro, com efeito imediato. Um comitê de conselheiros independentes segue investigando o caso, sem prazo para concluir. As ações da Nvidia caíram 4,3% no dia em que a renúncia foi divulgada e subiram 31,5% na recondução. Huang tem fortuna estimada em US$ 145,1 bilhões, concentrada em ações da própria empresa.\n\n## Relatório atrasado e intimação\n\nNo mesmo dia, a Nvidia entregou com atraso seu relatório financeiro trimestral, o formulário 10-Q. A empresa havia perdido o prazo inicial na sexta-feira (4), e a entrega evitou que fosse considerada inadimplente perante as regras do mercado de capitais, o que poderia levar à exclusão da Nasdaq, a bolsa de tecnologia de Nova York.\n\nNo relatório, a Nvidia revelou pela primeira vez ter recebido, em dezembro de 2025, uma intimação de um grande júri da Califórnia com pedido de informações sobre a Megaspeed, empresa sediada em Singapura investigada por contrabandear chips de inteligência artificial para a China. A exportação desses chips para o país asiático é restrita pelo governo americano.\n\n## O peso da empresa\n\nA Nvidia registrou receita de US$ 115,8 bilhões no terceiro trimestre de seu ano fiscal, alta de 103% em um ano, puxada pela venda de chips para centros de dados. A empresa projeta US$ 130 bilhões para o trimestre seguinte. O desempenho da companhia influencia os índices de ações dos Estados Unidos e o humor dos mercados globais com o setor de tecnologia.\n\nNUMS US$ 1|salário-base anual de Huang até 2028;US$ 189 milhões|em ações de que Huang abriu mão;US$ 115,8 bi|receita trimestral da Nvidia",
+  "fontes": [
+   [
+    "g1 (documento à SEC)",
+    "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml"
+   ],
+   [
+    "Metrópoles (comitê de remuneração)",
+    "https://www.metropoles.com/mundo/ceo-da-nvidia-jensen-huang-tera-salario-de-apenas-us-1-ate-2028"
+   ],
+   [
+    "Folha/Financial Times (10-Q e Megaspeed)",
+    "https://c-level.folha.uol.com.br/negocios/2026/12/nvidia-reduz-salario-de-jensen-huang-a-us-1-apos-escandalo-de-traicoes.shtml"
+   ],
+   [
+    "sec-api.io (renúncia, recondução e resultados)",
+    "https://sec-api.io/insights/nvidia-nvda-jensen-huang-reinstated-as-ceo-the-23-nov-8-k-q3-earnings-and-stock-moves-sec-filing-analysis"
+   ]
+  ]
+ }
+}

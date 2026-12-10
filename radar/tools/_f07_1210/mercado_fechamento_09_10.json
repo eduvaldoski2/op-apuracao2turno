@@ -1,0 +1,35 @@
+{
+ "id": "mercado_fechamento_09_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercados",
+  "hora": "9/12",
+  "t": "Dólar cai 0,70% e fecha a R$ 5,68 na Super Quarta; Ibovespa tem a primeira alta de dezembro",
+  "sub": "Fed elevou os juros americanos para a faixa de 4% a 4,25%, e o Copom manteve a Selic em 13,75% depois do fechamento",
+  "dado": {
+   "n": "R$ 5,6843",
+   "l": "cotação do dólar no fechamento de quarta-feira (9)"
+  },
+  "resumo": "O dólar comercial caiu 0,70% na quarta-feira (9) e fechou a R$ 5,6843, de volta abaixo de R$ 5,70, acompanhando a queda da moeda americana diante de outros emergentes. O Ibovespa subiu 0,23%, aos 168,1 mil pontos, na primeira alta de dezembro. À tarde, o Federal Reserve elevou os juros dos Estados Unidos em 0,25 ponto, para a faixa de 4% a 4,25%; à noite, depois do fechamento, o Copom manteve a Selic em 13,75%. Os mercados reagem nesta quinta (10) ao comunicado do Banco Central.",
+  "fundo": "O dólar comercial fechou a quarta-feira (9) em queda de 0,70%, cotado a R$ 5,6843, e voltou a ficar abaixo de R$ 5,70. Na B3, a bolsa de valores de São Paulo, o Ibovespa, principal índice de ações do país, subiu 0,23%, aos 168,1 mil pontos, na primeira alta de dezembro. O pregão foi marcado pela chamada Super Quarta, com decisões de juros nos Estados Unidos e no Brasil no mesmo dia.\n\n## O dia no câmbio\n\nA moeda americana passou a manhã no campo negativo e atingiu a mínima de R$ 5,6728, com recuo de 0,90%, às 11h54, segundo a Agência Brasil, empresa pública de comunicação. O movimento acompanhou a desvalorização do dólar diante de outras moedas de países emergentes. À tarde, depois do anúncio do Federal Reserve, o banco central dos Estados Unidos, o dólar recuperou parte das perdas, mas encerrou o dia em baixa.\n\nO petróleo também fechou em queda, pressionado pelo aumento dos estoques nos Estados Unidos e pelas perspectivas de oferta global. A cotação do barril vinha sendo sustentada pelo prolongamento dos conflitos no Oriente Médio, fator citado tanto pelo Fed quanto pelo Banco Central brasileiro em seus comunicados.\n\n## Fed sobe, Copom mantém\n\nO Fed elevou os juros americanos em 0,25 ponto percentual, para a faixa de 4% a 4,25% ao ano, a segunda alta de 2026. A decisão foi unânime e estava em linha com o esperado. O comunicado afirmou que a inflação permanece elevada e que a atividade econômica americana cresce em ritmo forte. O presidente dos Estados Unidos, Donald Trump, do Partido Republicano, reagiu na rede Truth Social e acusou o Fed de tentar \"matar\" a economia do país.\n\nDepois do fechamento dos mercados, no início da noite, o Comitê de Política Monetária (Copom) do Banco Central manteve a Selic, a taxa básica de juros, em 13,75% ao ano, pela segunda reunião seguida. A decisão era esperada e foi unânime. O comunicado não indicou quando os cortes podem ser retomados e destacou expectativas de inflação elevadas e desaceleração da atividade.\n\n## Por que o câmbio importa\n\nO dólar subiu 3,5% na semana encerrada na sexta-feira (4), quando fechou a R$ 5,70, e o patamar perto de R$ 5,70 é um dos fatores que levaram o Banco Central a interromper os cortes de juros. A moeda mais cara encarece produtos importados e insumos e pressiona a inflação. Na premissa usada pelo Banco Central em outubro, o câmbio estava perto de R$ 5,20.\n\n## O que vem agora\n\nOs investidores reagem nesta quinta-feira (10) ao comunicado do Copom, que não sinalizou o momento de retomada dos cortes, e à perspectiva de novos aumentos de juros nos Estados Unidos em 2027.\n\nNUMS R$ 5,6843|dólar no fechamento de quarta;168,1 mil|pontos do Ibovespa (+0,23%);4%-4,25%|nova faixa dos juros nos EUA",
+  "fontes": [
+   [
+    "Agência Brasil (fechamento)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom"
+   ],
+   [
+    "Valor Econômico (decisão do Fed)",
+    "https://valor.globo.com/financas/noticia/2026/12/09/fed-eleva-juros-pela-segunda-vez-neste-ano-e-leva-taxa-para-4percent-a-425percent-ao-ano.ghtml"
+   ],
+   [
+    "CartaCapital (reação de Trump)",
+    "https://www.cartacapital.com.br/mundo/trump-acusa-fed-de-tentar-matar-economia-dos-eua-ao-elevar-juros/"
+   ],
+   [
+    "Valor Econômico (Copom)",
+    "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml"
+   ]
+  ]
+ }
+}

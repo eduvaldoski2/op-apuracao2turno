@@ -1,0 +1,31 @@
+{
+ "id": "cni_emprego_industria_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Indústria",
+  "hora": "9/12",
+  "t": "Emprego na indústria cai pelo terceiro mês seguido e atinge o menor nível desde julho de 2024",
+  "sub": "Massa salarial, faturamento e horas trabalhadas também recuaram em outubro, no mesmo dia em que o Copom manteve os juros em 13,75%",
+  "dado": {
+   "n": "-0,5%",
+   "l": "emprego na indústria de transformação em outubro, ante setembro"
+  },
+  "resumo": "O emprego na indústria de transformação caiu 0,5% em outubro ante setembro, a terceira queda seguida, e chegou ao menor nível desde julho de 2024, segundo os Indicadores Industriais da CNI divulgados na quarta (9). Em 12 meses, a retração é de 1,3%. A massa salarial caiu 0,9%, e faturamento, horas trabalhadas e uso da capacidade também pioraram. Entidades da indústria atribuem parte da perda de fôlego aos juros, mantidos em 13,75% pelo Copom no mesmo dia.",
+  "fundo": "O emprego na indústria de transformação caiu 0,5% em outubro na comparação com setembro e chegou ao menor nível desde julho de 2024. Foi a terceira queda mensal seguida do indicador, que acumula retração de 1,1% desde agosto. Os dados fazem parte dos Indicadores Industriais divulgados na quarta-feira (9) pela Confederação Nacional da Indústria (CNI), entidade que representa o setor.\n\nNa comparação com outubro de 2025, o emprego industrial recuou 1,3%. No acumulado dos dez primeiros meses de 2026, a queda é de 0,7% em relação ao mesmo período do ano passado. A indústria de transformação reúne as fábricas que convertem matérias-primas em produtos, como alimentos, veículos, máquinas e produtos químicos, e exclui a mineração e a construção.\n\n## Perda de fôlego em vários indicadores\n\nO enfraquecimento não se limita ao número de trabalhadores. A pesquisa registrou piora também na massa salarial, no rendimento médio, no faturamento, nas horas trabalhadas e na utilização da capacidade instalada, que mede quanto do parque fabril está em uso. A massa salarial, soma dos salários pagos pelo setor, caiu 0,9% em outubro, a segunda retração consecutiva.\n\nO quadro se soma a outros sinais de desaceleração da economia. O Produto Interno Bruto (PIB) recuou 0,4% no terceiro trimestre em relação ao segundo, a primeira queda trimestral desde 2021. Em outubro, o Cadastro Geral de Empregados e Desempregados (Caged), registro do Ministério do Trabalho sobre o emprego com carteira assinada, apontou saldo de apenas 3.271 vagas no país, o pior resultado para o mês desde 2020.\n\n## Juros no centro da queixa do setor\n\nA divulgação ocorreu no mesmo dia em que o Comitê de Política Monetária (Copom) do Banco Central manteve a Selic, a taxa básica de juros, em 13,75% ao ano. Entidades industriais criticaram a decisão. A Federação das Indústrias do Estado do Rio de Janeiro (Firjan) afirmou que a indústria acumula perda de 4,5% desde maio e que o crédito às empresas segue caro.\n\nA Firjan calcula que o juro real, descontada a inflação, está entre 8% e 9,5% ao ano, acima dos cerca de 5% que o próprio Banco Central considera neutros. Juros altos encarecem o financiamento da produção e do investimento e reduzem a demanda por bens duráveis, que dependem de crédito. O Banco Central, por sua vez, afirmou no comunicado que a desaceleração da atividade é mais acentuada, mas que as expectativas de inflação seguem acima da meta.\n\n## O que vem agora\n\nO IBGE divulga nas próximas semanas novos dados de produção industrial, e o Caged de novembro deve mostrar se a perda de vagas na indústria se espalhou pelo mercado de trabalho formal.\n\nNUMS -0,5%|emprego industrial em outubro ante setembro;-1,3%|emprego ante outubro de 2025;-0,9%|massa salarial em outubro",
+  "fontes": [
+   [
+    "Agência Brasil (Indicadores Industriais)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos"
+   ],
+   [
+    "O Imparcial (dados da CNI)",
+    "https://oimparcial.com.br/brasil/2026/12/emprego-industrial-atinge-menor-nivel-em-mais-de-dois-anos-aponta-cni/"
+   ],
+   [
+    "InfoMoney (reação da Firjan)",
+    "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/"
+   ]
+  ]
+ }
+}

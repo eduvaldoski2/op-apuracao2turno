@@ -1,0 +1,37 @@
+{
+ "id": "mg_almg_teto_gastos_propag_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas Gerais · ALMG",
+  "hora": "9/12",
+  "t": "Assembleia de Minas aprova em definitivo, por 36 a 0, teto de gastos exigido pelo Propag",
+  "sub": "Limite atrela despesas à inflação e vai pesar sobre o governo eleito de Cleitinho Azevedo; deputados também aprovaram em 1º turno prorrogação do ICMS sobre supérfluos.",
+  "dado": {
+   "n": "36 a 0",
+   "l": "placar do 2º turno do teto de gastos na ALMG"
+  },
+  "resumo": "A Assembleia Legislativa de Minas aprovou em segundo turno, por 36 votos a zero, na quarta-feira (9), o teto de gastos exigido pelo Propag, programa de renegociação das dívidas estaduais com a União. As despesas primárias passam a crescer pela inflação, com parte do ganho real de receita, em todos os Poderes. O texto vai à sanção do governador Mateus Simões (PSD) e vai limitar o governo eleito de Cleitinho Azevedo (Republicanos). A dívida mineira com a União é de cerca de R$ 189 bilhões.",
+  "fundo": "A Assembleia Legislativa de Minas Gerais (ALMG) aprovou em segundo turno, por 36 votos a zero, na quarta-feira (9), o projeto que cria o teto de gastos do estado, exigência do Propag, o programa federal de renegociação das dívidas dos estados com a União. O Projeto de Lei Complementar 71/2025 limita o crescimento das despesas primárias à inflação e segue agora para sanção do governador Mateus Simões, do PSD, partido de centro.\n\n## Como funciona o limite\n\nAs despesas primárias, como folha de pessoal, custeio e investimentos, passam a crescer conforme o Índice Nacional de Preços ao Consumidor Amplo (IPCA), a inflação oficial, com uma parcela do ganho real de receita. Segundo a Rádio Itatiaia, se não houver crescimento real da arrecadação, não há aumento extra; com resultado primário zero ou negativo, o acréscimo é de até 50% do ganho real de receita; com resultado positivo, de até 70%. O resultado primário é o saldo entre receitas e despesas, sem contar juros da dívida.\n\nA regra vale para o Executivo, o Tribunal de Justiça, a própria Assembleia, o Ministério Público, a Defensoria Pública e o Tribunal de Contas do Estado. Ficam fora do limite os mínimos constitucionais de saúde e educação, transferências obrigatórias aos municípios, compromissos do Propag e o pagamento de precatórios, as dívidas judiciais do estado, entre outras exceções.\n\n## Herança para o próximo governo\n\nO projeto foi enviado na gestão de Romeu Zema, do Novo, mas o limite vai pesar sobretudo sobre o governador eleito Cleitinho Azevedo, do Republicanos, partido de direita, que assume em janeiro, segundo o jornal Estado de Minas. A dívida de Minas com a União é estimada em cerca de R$ 189 bilhões. Com a votação, terminou a tramitação dos projetos do Propag que aguardavam análise na ALMG.\n\nA oposição votou a favor. A deputada estadual Bella Gonçalves, do PT, partido de esquerda, disse que a bancada participou da elaboração do Propag, mas reconheceu que a medida restringe a ampliação de políticas públicas, de acordo com o Estado de Minas. Ela afirmou que o estado fecha o ano com déficit orçamentário entre R$ 11 bilhões e R$ 14 bilhões e defendeu o fim de isenções fiscais concedidas nas gestões Zema e Simões.\n\n## ICMS sobre supérfluos\n\nNa mesma sessão, os deputados aprovaram em primeiro turno, por 64 votos a 4, a prorrogação até o fim de 2027 do adicional de 2 pontos percentuais do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) sobre produtos como cerveja, cigarros, refrigerantes e celulares. A cobrança, criada em 2024, vence no fim deste ano e financia o Fundo de Erradicação da Miséria (FEM), que recebeu cerca de R$ 1 bilhão no ano passado.\n\n## O que vem agora\n\nSimões tem de sancionar ou vetar o teto de gastos. A prorrogação do ICMS ainda passa pela Comissão de Fiscalização Financeira e Orçamentária e precisa ser aprovada em segundo turno ainda neste ano para valer em 2027.\n\nNUMS 36 a 0|placar do 2º turno do teto de gastos;R$ 189 bi|dívida de Minas com a União;64 a 4|1º turno da prorrogação do ICMS adicional",
+  "fontes": [
+   [
+    "Estado de Minas (aprovação e ICMS)",
+    "https://www.em.com.br/politica/2026/12/7551910-assembleia-aprova-teto-de-gastos-para-o-governo-cleitinho-azevedo.html"
+   ],
+   [
+    "Por Dentro de Minas (2º turno)",
+    "https://pordentrodeminas.com.br/noticias/politica/2026/12/almg-aprova-em-2o-turno-teto-de-gastos-para-minas-gerais/"
+   ],
+   [
+    "Itatiaia (regras do teto)",
+    "https://www.itatiaia.com.br/politica/almg-marca-data-para-votar-teto-de-gastos-atrelado-ao-propag-em-2o-turno/"
+   ],
+   [
+    "ALMG (votação definitiva)",
+    "https://www.almg.gov.br/comunicacao/noticias/arquivos/Apreciado-em-definitivo-no-Plenario-PLC-71-25-regulamenta-o-teto-de-gastos"
+   ]
+  ],
+  "upd": "A ALMG aprovou o teto de gastos em segundo turno por 36 a 0 na quarta (9); o texto vai à sanção, e a prorrogação do ICMS sobre supérfluos passou em 1º turno por 64 a 4."
+ }
+}

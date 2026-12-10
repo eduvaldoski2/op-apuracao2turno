@@ -1,0 +1,44 @@
+{
+ "id": "pec_limite_gastos_senado_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Ajuste fiscal",
+  "hora": "9/12",
+  "t": "Governo reduz corte de emendas para R$ 5,7 bilhões para destravar PEC que limita gastos no Senado",
+  "sub": "Alcolumbre negociou mudanças com o relator Camilo Santana e o ministro Bruno Moretti e queria votar a proposta na própria quarta-feira.",
+  "dado": {
+   "n": "R$ 5,7 bi",
+   "l": "corte em emendas após acordo, ante R$ 17 bi na proposta original"
+  },
+  "resumo": "O governo Lula fechou acordo na quarta-feira (9) para reduzir de R$ 17 bilhões para R$ 5,7 bilhões o corte em emendas parlamentares na PEC do pacote fiscal, relatada no Senado por Camilo Santana, do PT. O presidente do Senado, Davi Alcolumbre, do União Brasil, disse que ainda havia negociação, mas queria votar no mesmo dia. A PEC limita o crescimento real das despesas a 1,8% quando a dívida sobe e precisa de 49 votos em dois turnos.",
+  "fundo": "O governo Lula fechou na quarta-feira (9) acordo com líderes partidários para reduzir de R$ 17 bilhões para R$ 5,7 bilhões o corte em emendas parlamentares previsto na proposta de emenda à Constituição (PEC) do novo pacote fiscal. A mudança entrou no relatório do senador Camilo Santana, do PT, partido de esquerda, relator da PEC no Senado, e abriu caminho para a votação no plenário da Casa.\n\nO novo valor equivale a 10% das emendas previstas no Orçamento de 2027; o texto original do governo cortava 30%, informou a Exame. O limite às indicações orçamentárias dos parlamentares era a maior rubrica de contenção de despesas do pacote e enfrentava a principal resistência no Congresso.\n\n## Alcolumbre queria votar no mesmo dia\n\nO presidente do Senado, Davi Alcolumbre, do União Brasil, partido de direita, disse na quarta que os senadores ainda negociavam um acordo, depois de se reunir com Camilo Santana e com o ministro do Planejamento e Orçamento, Bruno Moretti. Segundo o Poder360, as conversas envolviam mudanças no limite de crescimento real das despesas e nas emendas. Alcolumbre afirmou que pretendia votar a PEC ainda na quarta, depois da resolução que fixou em 10,5% a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), aprovada em votação simbólica.\n\nPara passar, a PEC precisa de três quintos dos votos em dois turnos em cada Casa, o equivalente a 49 dos 81 senadores e 308 dos 513 deputados. Aprovada com o mesmo texto nas duas Casas, é promulgada pelas Mesas do Congresso, sem sanção presidencial.\n\n## O que a PEC muda\n\nA proposta, apresentada pelo senador Jaques Wagner, do PT, limita o crescimento real das despesas a 1,8% acima da inflação quando a dívida pública sobe, ante o teto atual de 2,5% do arcabouço fiscal, e estende a regra aos três Poderes. O relator da PEC na Câmara, deputado Mauro Filho, do União Brasil, estimou economia de R$ 32 bilhões no período, segundo o Diário do Nordeste. Na véspera, ele havia falado em acordo para cortar R$ 11 bilhões em emendas, valor depois reduzido.\n\nO texto também cria um fundo de investimentos que economistas ouvidos pelo Estadão classificam como medida \"parafiscal\": os aportes contam como despesa primária no início, mas os gastos posteriores ficariam fora do controle orçamentário. O Ministério do Planejamento não se manifestou à reportagem.\n\nA PEC é a metade de despesas do pacote. A outra parte, o projeto de lei 6.155/2026, que eleva tributos de big techs e bancos, tramita na Câmara, onde o relator retirou na quarta a taxação da alta renda do agronegócio, de acordo com o g1.\n\n## O que vem agora\n\nAprovada no Senado, a PEC segue para a Câmara, que já tem relator designado. O recesso parlamentar começa em 23 de dezembro, o que deixa menos de duas semanas para as duas Casas concluírem a análise.\n\n## O que ainda não está confirmado\n\nO resultado da votação no plenário do Senado e o placar dos dois turnos não estavam consolidados no início da manhã desta quinta-feira (10).\n\nNUMS R$ 5,7 bi|corte de emendas após acordo;1,8%|limite de crescimento real das despesas;49|votos necessários no Senado",
+  "fontes": [
+   [
+    "Exame",
+    "https://exame.com/brasil/governo-faz-acordo-para-reduzir-corte-de-emendas-no-pacote-fiscal-para-10/"
+   ],
+   [
+    "Poder360",
+    "https://www.poder360.com.br/poder-congresso/senadores-ainda-negociam-pec-do-ajuste-fiscal-diz-alcolumbre/"
+   ],
+   [
+    "Diário do Nordeste",
+    "https://diariodonordeste.verdesmares.com.br/pontopoder/novo-ajuste-fiscal-tem-acordo-para-cortar-r-11-bi-em-emendas-e-tributar-super-ricos-do-agronegocio-1.3810768"
+   ],
+   [
+    "Estadão",
+    "https://www.estadao.com.br/economia/fundo-de-investimentos-da-pec-do-ajuste-reduz-transparencia-do-orcamento-e-e-visto-como-parafiscal/"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/politica/noticia/2026/12/09/pacote-de-ajuste-fiscal-entenda-discussao-na-camara-e-no-senado.ghtml"
+   ],
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/politica/noticia/2026/12/09/plenrio-do-senado-aprova-em-votao-simblica-alquota-de-105-pontos-percentuais-da-cbs.ghtml"
+   ]
+  ],
+  "upd": "Governo fechou acordo para reduzir o corte de emendas na PEC de R$ 17 bi para R$ 5,7 bi; Alcolumbre negociou mudanças com relator e ministro do Planejamento antes da votação."
+ }
+}

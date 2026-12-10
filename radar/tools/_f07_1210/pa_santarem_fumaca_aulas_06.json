@@ -1,0 +1,41 @@
+{
+ "id": "pa_santarem_fumaca_aulas_06",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Pará · Saúde e meio ambiente",
+  "hora": "9/12",
+  "t": "Chuva volta a Santarém após 138 dias, e focos de queimadas caem mais de 60% no oeste do Pará",
+  "sub": "Boletim dos Bombeiros mostra queda de 1.189 para 474 focos em cinco dias; cidade está em emergência de saúde por causa da fumaça e soma 434 intoxicações no ano.",
+  "dado": {
+   "n": "138",
+   "l": "dias sem chuva em Santarém até a noite de terça (8)"
+  },
+  "resumo": "Santarém, no oeste do Pará, voltou a ter chuva na noite de terça-feira (8), depois de 138 dias de estiagem, mais forte em Alter do Chão e breve na área urbana. Boletim do Corpo de Bombeiros divulgado pelo governo estadual mostra que os focos de queimadas no oeste paraense caíram de 1.189 para 474 entre 3 e 8 de dezembro. A cidade está em emergência de saúde pública por causa da fumaça, soma 434 casos de intoxicação em 2026 e registrou a primeira morte ligada à fumaça.",
+  "fundo": "A chuva voltou a Santarém, no oeste do Pará, na noite de terça-feira (8), depois de 138 dias de estiagem, e trouxe alívio a uma cidade que enfrenta há semanas fumaça de incêndios florestais. A precipitação foi mais forte na região de Alter do Chão, um dos principais destinos turísticos da Amazônia, e mais fraca na área urbana, onde durou poucos minutos, segundo o portal Seles Nafes.\n\n## Queda nos focos de incêndio\n\nNo mesmo período, o governo do Pará informou queda de mais de 60% nos focos de queimadas no oeste do estado. Segundo o boletim diário do Corpo de Bombeiros Militar do Pará (CBMPA), divulgado pela Agência Pará, órgão de comunicação do governo estadual, o número de focos na região caiu de 1.189 para 474 entre 3 e 8 de dezembro, uma redução de 715 ocorrências em cinco dias. O governo atribui o resultado à intensificação das ações de combate e prevenção. Os municípios de Trairão, na região do Tapajós, e Faro, no Baixo Amazonas, zeraram os focos no período, e Jacareacanga e Novo Progresso seguiram sem notificações.\n\nEm Santarém, a chegada da chuva provocou uma onda de comemorações nas redes sociais, com vídeos de moradores tomando banho de chuva e registrando a água escorrendo dos telhados. A medição foi feita pela estação meteorológica da Fazenda Experimental da Universidade Federal do Oeste do Pará (Ufopa), que não registrava chuva havia 138 dias.\n\n## Uma crise de saúde pública\n\nA fumaça transformou a seca em problema de saúde. A Prefeitura de Santarém decretou emergência em saúde pública no fim de novembro por causa das queimadas, segundo o jornal O Liberal. Até o início de dezembro, a cidade somava 434 casos de intoxicação por fumaça em 2026, de acordo com o Brasil de Fato, e chegou a registrar 42 atendimentos do tipo em apenas 24 horas.\n\nNesta semana, Santarém registrou a primeira morte atribuída à fumaça das queimadas: uma mulher de 42 anos, em cujo quadro os médicos apontaram pneumonite química, inflamação dos pulmões provocada pela inalação de substâncias tóxicas. A fumaça também afetou as aulas e o atendimento de saúde no município. O Ministério Público Federal (MPF) cobrou reforço urgente no combate ao fogo, com atenção à situação de Alter do Chão, segundo o Diário do Pará.\n\n## O que vem agora\n\nO combate aos focos continua no oeste do estado, e os boletins diários dos Bombeiros devem mostrar se a redução se mantém nos próximos dias.\n\n## O que ainda não está confirmado\n\nAs autoridades ainda não informaram quando a emergência em saúde pública de Santarém pode ser revogada nem quantas áreas foram queimadas na região neste ano.\n\nNUMS 138|dias sem chuva na estação da Ufopa;-60%|queda nos focos no oeste do Pará em 5 dias;434|casos de intoxicação por fumaça em Santarém em 2026",
+  "fontes": [
+   [
+    "Agência Pará (focos de queimadas)",
+    "https://www.agenciapara.com.br/noticia/81026/para-reduz-em-mais-de-60-os-focos-de-queimadas-no-oeste-do-estado-em-cinco-dias"
+   ],
+   [
+    "Seles Nafes (chuva em Santarém)",
+    "https://selesnafes.com/2026/12/apos-138-dias-de-seca-moradores-comemoram-chegada-da-chuva-em-santarem/"
+   ],
+   [
+    "Brasil de Fato (intoxicações)",
+    "https://www.brasildefato.com.br/2026/12/06/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026/"
+   ],
+   [
+    "O Liberal (emergência em saúde)",
+    "https://www.oliberal.com/para/santarem-decreta-emergencia-em-saude-publica-por-causa-da-fumaca-das-queimadas-1.1199250"
+   ],
+   [
+    "Diário do Pará (MPF)",
+    "https://diariodopara.com.br/para/queimadas-no-para-mpf-cobra-reforco-urgente-e-situacao-em-alter-do-chao-preocupa/"
+   ]
+  ],
+  "upd": "Chuva voltou a Santarém após 138 dias na noite de terça (8), e o governo do Pará informou queda de mais de 60% nos focos de queimadas no oeste do estado em cinco dias."
+ }
+}

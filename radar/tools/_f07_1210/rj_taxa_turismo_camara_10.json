@@ -1,0 +1,40 @@
+{
+ "id": "rj_taxa_turismo_camara_10",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio de Janeiro · Câmara Municipal",
+  "hora": "9/12",
+  "t": "Câmara do Rio aprova em 1ª votação taxa de até R$ 20 por dia para turistas",
+  "sub": "Brasileiros de outros estados pagariam R$ 10; moradores do estado e menores de 18 anos ficam isentos, e o texto ainda precisa de segunda votação antes do recesso.",
+  "dado": {
+   "n": "R$ 20",
+   "l": "taxa diária por pessoa para turistas estrangeiros no Rio"
+  },
+  "resumo": "A Câmara Municipal do Rio aprovou na quarta-feira (9), em primeira discussão, a Taxa VIA Sustentável, cobrança diária sobre turistas hospedados na cidade. O substitutivo prevê R$ 20 por pessoa e por diária para estrangeiros e R$ 10 para brasileiros de outros estados, com isenção para moradores do estado e menores de 18 anos e limite de sete dias. O projeto, do líder do governo, Márcio Ribeiro (PSD), precisa de nova votação antes do recesso de 16 de dezembro para seguir ao prefeito Eduardo Cavaliere (PSD).",
+  "fundo": "A Câmara Municipal do Rio de Janeiro aprovou na quarta-feira (9), em primeira discussão, o projeto que cria uma taxa diária para turistas hospedados na cidade. A versão aprovada prevê cobrança de R$ 20 por pessoa e por diária para estrangeiros que moram fora do país e de R$ 10 para quem reside em outros estados brasileiros. O texto ainda precisa passar por uma segunda votação antes de seguir para o prefeito Eduardo Cavaliere, do PSD, partido de centro.\n\n## O que muda na nova versão\n\nA proposta, batizada de Taxa VIA Sustentável (Visitação, Identidade e Ambiente), é de autoria do vereador Márcio Ribeiro, do PSD, líder do governo na Câmara. O plenário aprovou um substitutivo, texto que substitui o original, reformulado depois de negociações com representantes do setor turístico, segundo o Diário do Rio. O projeto inicial previa R$ 15 por diária, sem distinção entre os visitantes.\n\nPelo novo texto, moradores de todos os municípios do estado do Rio de Janeiro e menores de 18 anos ficam isentos. A cobrança tem limite de sete dias consecutivos e prevê desconto de 10% a partir do quinto dia de hospedagem, com abatimento maior nos dias seguintes, de acordo com o Diário do Grande ABC. A taxa vale para hóspedes de hotéis, pousadas, imóveis de temporada e outras formas de hospedagem temporária, e a responsabilidade pelo recolhimento fica com os estabelecimentos e as plataformas de locação, informou o portal ND Mais.\n\n## Resistência e adiamentos\n\nO projeto chegou ao plenário depois de uma tramitação acidentada. No início de dezembro, a Comissão de Turismo da Câmara se posicionou contra a cobrança de R$ 15 por diária, e a votação chegou a ser adiada, segundo o Diário do Rio e o Correio da Manhã. A reformulação, com valores diferentes por origem do visitante e isenção para fluminenses, foi a saída negociada para destravar a votação.\n\nA discussão sobre taxas de turismo não é exclusiva da capital. Outros municípios fluminenses com forte fluxo de visitantes, como Angra dos Reis, para a Ilha Grande, e Búzios, já aprovaram cobranças próprias. No caso do Rio, o texto ainda pode receber emendas antes de voltar ao plenário.\n\n## O que vem agora\n\nA segunda discussão precisa ocorrer antes do recesso parlamentar, previsto para 16 de dezembro, para que o projeto seja votado ainda neste ano. Se aprovado, o texto vai para Cavaliere, que pode sancionar ou vetar a proposta.\n\n## O que ainda não está confirmado\n\nA data da segunda votação, a destinação exata dos recursos arrecadados e a data em que a cobrança começaria a valer ainda dependem da versão final do texto.\n\nNUMS R$ 20|por dia para turista estrangeiro;R$ 10|por dia para turista de outro estado;7 dias|limite de cobrança consecutiva",
+  "fontes": [
+   [
+    "Diário do Rio (aprovação em 1ª discussão)",
+    "https://diariodorio.com/rio-de-janeiro/2026/12/09/camara-do-rio-aprova-em-primeira-discussao-taxa-para-turistas-de-ate-rs-20-por-dia-de-hospedagem.html"
+   ],
+   [
+    "Diário do Grande ABC (valores e recesso)",
+    "https://www.dgabc.com.br/Noticia/4373430/taxa-de-turismo-no-rio-camara-aprova-proposta-em-primeira-discussao"
+   ],
+   [
+    "ND Mais (quem paga)",
+    "https://ndmais.com.br/turismo/turistas-poderao-pagar-ate-r-20-por-dia-para-se-hospedar-no-rio-de-janeiro-veja-quem-tera-de-pagar-e-quando-comeca-a-valer/"
+   ],
+   [
+    "Diário do Rio (Comissão de Turismo)",
+    "https://diariodorio.com/politica/2026/12/03/comissao-de-turismo-da-camara-do-rio-e-contra-cobranca-de-rs-15-por-diaria-de-turistas.html"
+   ],
+   [
+    "Correio da Manhã (adiamento)",
+    "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/340745-camara-do-rio-adia-votacao-de-taxa-de-rs-15-para-turistas.html"
+   ]
+  ]
+ }
+}
