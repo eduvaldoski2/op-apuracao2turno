@@ -192,3 +192,10 @@ Nas edições feitas com o Haiku 5.5 as matérias novas saíram com ~100–130 p
 - **Atualização é obrigação, não bônus.** `cobertura.cjs` marca `→ATUALIZAR <id>` quando os veículos voltam a noticiar um assunto de matéria antiga; o `publicar.cjs` recusa a edição se menos de 5 dessas matérias (ou todas, se forem menos) forem ATUALIZADAS. Atualizar = reescrever lide, resumo e fundo com o fato novo (`_U`), `upd` novo e fontes novas; o fato anterior vira contexto. Percorra também as pautas P0/P1 do `pautas.json`: todo `proximo` que venceu pede busca e atualização.
 - **Regiões a partir das fontes locais**: o coletor lê, para cada um dos 27 estados, o g1 do estado e 2–4 veículos locais (feeds quando existem, senão a capa). Veja `node radar/tools/cobertura.cjs --regional` (manchetes por UF), escolha o que aparece em mais de um veículo do estado e confirme em fonte aberta. Cada sub-região precisa de ≥5 matérias de estados variados; não repita o estado em todas.
 - Lista de veículos por UF e feeds: ver `radar/tools/coletar_manchetes.cjs` (tabela `LOCAIS`). Fonte que bloquear robô (HTTP 403) pode ser trocada por outra do mesmo estado: edite a tabela.
+
+## Página A nova Esplanada (esplanada/_dados.json)
+A cada edição, se houve rumor, confirmação, anúncio ou desistência sobre ministros do governo Lula 4, atualize `esplanada/_dados.json` no mesmo commit da edição:
+- `atualizado` (data) e `edicao` (hora da edição).
+- Pasta/nome afetado: ajuste `status` (só "confirmado" com anúncio oficial do Planalto ou do próprio nome; escolha relatada pela imprensa continua "rumor", e a `obs` diz isso), `obs` e `fonte` com data. Nome que caiu: remova ou diga na `obs`.
+- Acrescente no INÍCIO de `atualizacoes` um item (`data`, `edicao`, `t`, `fina`, `url` de matéria real, `materia` vazio) por fato novo.
+- Ajuste `pastas_hoje`/`pastas_previsto` se a estrutura mudar. Valide com `python3 -c "import json;json.load(open('esplanada/_dados.json'))"`. Sem fato novo, não mexa na página.
