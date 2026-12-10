@@ -1,6 +1,6 @@
 {
-  "atualizado": "03/12/2026",
-  "edicao": "14h",
+  "atualizado": "09/12/2026",
+  "edicao": "22h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -17,8 +17,8 @@
               "nome": "Camilo Santana",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "É o nome apontado para a Casa Civil nas apurações de 2 e 3/12. O anúncio formal segue pendente.",
-              "fonte": "CNN Brasil (03/12), SBT News (02/12)"
+              "obs": "Segue como o nome dado como certo para a Casa Civil. Até 9/12 não havia anúncio oficial.",
+              "fonte": "Metrópoles (09/12), Correio da Manhã (07/12)"
             }
           ]
         },
@@ -62,6 +62,13 @@
               "partido": "PT-PR",
               "obs": "Está entre as opções para voltar ao primeiro escalão, sem pasta definida.",
               "fonte": "O Tempo"
+            },
+            {
+              "status": "rumor",
+              "nome": "Isnaldo Bulhões",
+              "partido": "MDB-AL",
+              "obs": "O MDB tenta a articulação política com o deputado, mas enfrenta resistência de setores do PT.",
+              "fonte": "Metrópoles (09/12), Correio da Manhã (07/12)"
             }
           ]
         },
@@ -192,7 +199,15 @@
           "hoje": "",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "status": "rumor",
+              "nome": "Aguinaldo Ribeiro",
+              "partido": "PP-PB",
+              "obs": "O PP quer assumir a pasta, e o deputado é o mais cotado.",
+              "fonte": "Metrópoles (09/12)"
+            }
+          ]
         },
         {
           "nome": "Empreendedorismo, Microempresa e Pequena Empresa",
@@ -233,6 +248,13 @@
               "partido": "Republicanos-PE",
               "obs": "O retorno à pasta é uma das possibilidades em discussão no Republicanos.",
               "fonte": "CNN Brasil (03/12)"
+            },
+            {
+              "status": "rumor",
+              "nome": "Anderson Pomini",
+              "partido": "Republicanos",
+              "obs": "Indicado pelo Republicanos, que também disputa a Pesca e Aquicultura.",
+              "fonte": "Metrópoles (09/12)"
             }
           ]
         },
@@ -246,8 +268,8 @@
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "O PSD indica seu presidente nacional para Cidades. MDB e PT disputam espaço, e a nomeação aguarda anúncio.",
-              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+              "obs": "O presidente do PSD chegou a Brasília em 8/12, e uma reunião com Lula no Alvorada estava prevista para 9/12. A pasta segue sem anúncio.",
+              "fonte": "Metrópoles (09/12)"
             }
           ]
         },
@@ -261,8 +283,8 @@
               "nome": "Rui Costa",
               "status": "rumor",
               "partido": "PT-BA",
-              "obs": "Interlocutores do Planalto apontam o ex-chefe da Casa Civil para Minas e Energia, em movimento que atende a um pleito do PT da Bahia. O anúncio formal segue pendente.",
-              "fonte": "CNN Brasil (03/12)"
+              "obs": "O colunista Valdo Cruz, da GloboNews, diz que o senador eleito deve ser o próximo ministro anunciado. A permanência de Alexandre Silveira na pasta ainda estava em debate em 8/12.",
+              "fonte": "Bahia.ba (08/12), Plox (08/12), Metrópoles (09/12)"
             }
           ]
         },
@@ -276,8 +298,8 @@
               "nome": "Pedro Lucas Fernandes",
               "status": "rumor",
               "partido": "União Brasil-MA",
-              "obs": "Indicado pelo União Brasil. A escolha ainda enfrenta resistência de petistas e aguarda anúncio.",
-              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+              "obs": "O Metrópoles diz que Lula o escolheu, mas não houve anúncio oficial até 9/12.",
+              "fonte": "Metrópoles (09/12), Bahia.ba (08/12)"
             }
           ]
         },
@@ -303,8 +325,8 @@
               "nome": "Domingos Neto",
               "status": "rumor",
               "partido": "PSD-CE",
-              "obs": "Indicação da bancada do PSD na Câmara. O atual ministro, André de Paula, também foi citado para a pasta.",
-              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+              "obs": "O PSD quer ficar com a pasta, e o deputado é o nome que deve assumir. Sem anúncio oficial.",
+              "fonte": "Metrópoles (09/12)"
             },
             {
               "nome": "André de Paula",
@@ -334,6 +356,13 @@
               "partido": "PSD-PE",
               "obs": "O atual ministro da Agricultura também é citado para a Pesca na negociação do PSD.",
               "fonte": "CNN Brasil (03/12)"
+            },
+            {
+              "status": "rumor",
+              "nome": "Murilo Galdino",
+              "partido": "Republicanos-PB",
+              "obs": "Indicado pelo Republicanos na disputa pela pasta.",
+              "fonte": "Metrópoles (09/12)"
             }
           ]
         },
@@ -469,8 +498,8 @@
               "nome": "Cláudio Cajado",
               "status": "rumor",
               "partido": "PP-BA",
-              "obs": "O PP articula a indicação do deputado, que foi relator do arcabouço fiscal.",
-              "fonte": "CNN Brasil (02/12)"
+              "obs": "O PP quer manter o Esporte com o deputado. Sem anúncio oficial.",
+              "fonte": "Metrópoles (09/12), Correio da Manhã (07/12)"
             }
           ]
         },
@@ -484,8 +513,8 @@
               "nome": "Moses Rodrigues",
               "status": "rumor",
               "partido": "União Brasil-CE",
-              "obs": "Indicado pelo União Brasil nas negociações para o quarto mandato.",
-              "fonte": "CNN Brasil (02/12), Folha (03/12)"
+              "obs": "O Metrópoles diz que Lula o escolheu, mas não houve anúncio oficial até 9/12.",
+              "fonte": "Metrópoles (09/12), Bahia.ba (08/12)"
             },
             {
               "nome": "Gustavo Feliciano",
@@ -678,6 +707,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "09/12",
+      "edicao": "22h",
+      "t": "Lula assume a negociação com o Centrão e quer fechar a divisão nesta semana",
+      "fina": "Estavam na agenda Kassab no Alvorada, o líder do PP Doutor Luizinho, o presidente do Republicanos Marcos Pereira e o União Brasil, por videoconferência. Só Trabuco e Alckmin foram anunciados oficialmente.",
+      "url": "https://www.metropoles.com/brasil/lula-negocia-pessoalmente-e-quer-terminar-escalacao-do-centrao-na-esplanada",
+      "materia": ""
+    },
+    {
+      "data": "08/12",
+      "edicao": "22h",
+      "t": "Rui Costa deve ser o próximo ministro anunciado, diz colunista",
+      "fina": "Rui Costa seria o novo titular de Minas e Energia. A informação é de Valdo Cruz, da GloboNews, e o nome ainda precisa ser oficializado.",
+      "url": "https://bahia.ba/politica/rui-costa-deve-ser-o-proximo-ministro-anunciado-por-lula-veja-lista/",
+      "materia": ""
+    },
+    {
+      "data": "07/12",
+      "edicao": "22h",
+      "t": "Desenho da nova Esplanada ganha forma, sem mulheres anunciadas",
+      "fina": "O PT mantém as áreas fundamentais e o Centrão disputa Cidades, Agricultura, Esporte, MDIC, Portos e Pesca. As primeiras indicações geraram críticas pela ausência de mulheres.",
+      "url": "https://www.correiodamanha.com.br/politica/2026/12/341079-o-perfil-da-esplanada-dos-ministerios-no-governo-lula-4-comeca-a-ganhar-forma.html",
+      "materia": ""
+    },
     {
       "data": "03/12",
       "edicao": "14h",
