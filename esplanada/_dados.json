@@ -1,6 +1,6 @@
 {
   "atualizado": "10/12/2026",
-  "edicao": "19h",
+  "edicao": "22h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -17,8 +17,8 @@
               "nome": "Camilo Santana",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Relator da PEC do ajuste no Senado (10/12). O Povo diz que pode ser anunciado para a Casa Civil no sábado; sem anúncio oficial.",
-              "fonte": "Metrópoles (09/12), Correio da Manhã (07/12)"
+              "obs": "Segue como nome dado como certo, e a oficialização é esperada entre 10 e 12/12. Ainda sem anúncio oficial.",
+              "fonte": "Metrópoles (10/12), Correio da Manhã (07/12)"
             }
           ]
         },
@@ -60,15 +60,22 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Está entre as opções para voltar ao primeiro escalão, sem pasta definida.",
-              "fonte": "O Tempo"
+              "obs": "Hoje a aposta para ela é o Desenvolvimento Social, não esta pasta.",
+              "fonte": "Metrópoles (10/12)"
             },
             {
               "status": "rumor",
               "nome": "Isnaldo Bulhões",
               "partido": "MDB-AL",
-              "obs": "O MDB tenta a articulação política com o deputado, mas enfrenta resistência de setores do PT.",
-              "fonte": "Metrópoles (09/12), Correio da Manhã (07/12)"
+              "obs": "É o principal cotado, mas setores do PT pressionam para manter a pasta. Segundo Edinho Silva, não há convite formal.",
+              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+            },
+            {
+              "nome": "José Guimarães",
+              "status": "rumor",
+              "partido": "PT-CE",
+              "obs": "Atual titular, tem a permanência defendida pelo PT. A decisão depende da disputa com o MDB.",
+              "fonte": "TVT News (10/12), Blog do Amaury Alencar (10/12)"
             }
           ]
         },
@@ -82,8 +89,15 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Cotada, em discussão e sem decisão. Substituiria Sidônio Palmeira.",
-              "fonte": "Revista Fórum, 27/11"
+              "obs": "Antes citada para a Secom, hoje a aposta é o Desenvolvimento Social.",
+              "fonte": "TVT News (10/12), Metrópoles (10/12)"
+            },
+            {
+              "nome": "Reginaldo Lopes",
+              "status": "rumor",
+              "partido": "PT-MG",
+              "obs": "Aparece como favorito para a Secom em reportagens de 10/12.",
+              "fonte": "TVT News (10/12)"
             }
           ]
         },
@@ -231,8 +245,8 @@
               "nome": "Renan Filho",
               "status": "rumor",
               "partido": "MDB-AL",
-              "obs": "Cotado para a pasta.",
-              "fonte": "Transmissão Política, Revista Oeste"
+              "obs": "É cotado para retornar ao comando da pasta pelo MDB.",
+              "fonte": "TVT News (10/12)"
             }
           ]
         },
@@ -283,8 +297,8 @@
               "nome": "Rui Costa",
               "status": "rumor",
               "partido": "PT-BA",
-              "obs": "O colunista Valdo Cruz, da GloboNews, diz que o senador eleito deve ser o próximo ministro anunciado. A permanência de Alexandre Silveira na pasta ainda estava em debate em 8/12.",
-              "fonte": "Bahia.ba (08/12), Plox (08/12), Metrópoles (09/12)"
+              "obs": "Está entre os petistas que devem ser oficializados entre 10 e 12/12. A permanência de Alexandre Silveira estava em debate.",
+              "fonte": "Metrópoles (10/12), Bahia.ba (08/12)"
             }
           ]
         },
@@ -298,8 +312,8 @@
               "nome": "Pedro Lucas Fernandes",
               "status": "rumor",
               "partido": "União Brasil-MA",
-              "obs": "O Metrópoles diz que Lula o escolheu, mas não houve anúncio oficial até 9/12.",
-              "fonte": "Metrópoles (09/12), Bahia.ba (08/12)"
+              "obs": "Indicado pelo União Brasil, mas a TVT News diz que a escolha está indefinida e que Lula prefere manter Waldez Góes.",
+              "fonte": "TVT News (10/12), Metrópoles (09/12)"
             }
           ]
         },
@@ -308,7 +322,22 @@
           "hoje": "",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "José Priante",
+              "status": "rumor",
+              "partido": "MDB",
+              "obs": "O MDB menciona o nome para Comunicações.",
+              "fonte": "TVT News (10/12)"
+            },
+            {
+              "nome": "Jader Filho",
+              "status": "rumor",
+              "partido": "MDB",
+              "obs": "O MDB menciona o nome para Comunicações.",
+              "fonte": "TVT News (10/12)"
+            }
+          ]
         }
       ]
     },
@@ -332,8 +361,8 @@
               "nome": "André de Paula",
               "status": "rumor",
               "partido": "PSD-PE",
-              "obs": "Cotado; o PSD quer manter a pasta.",
-              "fonte": "Transmissão Política, Revista Oeste"
+              "obs": "Segundo o BP Money, o atual ministro desistiu de permanecer na pasta.",
+              "fonte": "BP Money"
             }
           ]
         },
@@ -418,8 +447,8 @@
               "nome": "Leonardo Barchini",
               "status": "rumor",
               "partido": "",
-              "obs": "Tratado como possível permanência.",
-              "fonte": "Transmissão Política"
+              "obs": "As fontes divergem. O Metrópoles diz que ele vai para a secretaria-executiva da Casa Civil, e a TVT News o vê cotado para ficar no MEC.",
+              "fonte": "Metrópoles (10/12), TVT News (10/12)"
             },
             {
               "nome": "Izolda Cela",
@@ -441,6 +470,13 @@
               "partido": "PT-CE",
               "obs": "Avaliada para a pasta.",
               "fonte": "ND Mais"
+            },
+            {
+              "nome": "Rafael Fonteles",
+              "status": "rumor",
+              "partido": "PT-PI",
+              "obs": "O governador reeleito do Piauí é favorito para o MEC, mas teria de renunciar ao governo estadual.",
+              "fonte": "Metrópoles (10/12), Blog do Amaury Alencar (10/12)"
             }
           ]
         },
@@ -454,8 +490,8 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Citada em outubro para comandar a pasta do Bolsa Família.",
-              "fonte": "Ric.com.br"
+              "obs": "É dada como cotada, com força crescente, para o Desenvolvimento Social, e deve ser oficializada na leva de nomes do PT.",
+              "fonte": "Metrópoles (10/12), TVT News (10/12)"
             }
           ]
         },
@@ -550,7 +586,15 @@
           "hoje": "",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Jack Rocha",
+              "status": "rumor",
+              "partido": "PT-ES",
+              "obs": "A deputada é citada para a pasta na leva de nomes do PT.",
+              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+            }
+          ]
         },
         {
           "nome": "Povos Indígenas",
@@ -564,7 +608,15 @@
           "hoje": "",
           "nova": false,
           "nota": "Governo avalia incorporar a área ao Ministério da Justiça (O Globo, 19/11).",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Marcelo Freixo",
+              "status": "rumor",
+              "partido": "PT",
+              "obs": "Aparece como convidado para a pasta.",
+              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+            }
+          ]
         },
         {
           "nome": "Ministério do Idoso (nome em debate)",
@@ -583,8 +635,8 @@
               "nome": "Benedita da Silva",
               "status": "rumor",
               "partido": "PT-RJ",
-              "obs": "Cotada para a pasta.",
-              "fonte": "Transmissão Política"
+              "obs": "Citada para o Ministério dos Idosos, na lista de nomes do PT a oficializar.",
+              "fonte": "Metrópoles (10/12), TVT News (10/12)"
             }
           ]
         }
@@ -720,6 +772,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "10/12",
+      "edicao": "22h",
+      "t": "Lula prepara live no sábado (12) para anunciar até dez ministros, a maioria do PT",
+      "fina": "A transmissão com André Janones deve oficializar nomes do PT. O Centrão negocia dois ministérios por partido, e nenhum dos nomes foi anunciado oficialmente até agora.",
+      "url": "https://tvtnews.com.br/lula-live-anunciar-dez-ministros-do-proximo-governo/",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "22h",
+      "t": "Gleisi no Desenvolvimento Social, Fonteles no MEC e Reginaldo Lopes na Secom ganham força",
+      "fina": "Também são citados Jack Rocha na Igualdade Racial, Marcelo Freixo nos Direitos Humanos e Benedita da Silva nos Idosos. As fontes divergem sobre Leonardo Barchini, que pode ir para a Casa Civil ou ficar no MEC.",
+      "url": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "22h",
+      "t": "Lula quer antecipar petistas para conter a pressão do PT sobre Isnaldo Bulhões",
+      "fina": "Parte do PT quer manter a SRI. A expectativa é que a nomeação de Camilo, Rui Costa e Gleisi reduza a resistência ao deputado do MDB.",
+      "url": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
+      "materia": ""
+    },
     {
       "data": "10/12",
       "edicao": "19h",
