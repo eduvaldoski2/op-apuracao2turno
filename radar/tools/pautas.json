@@ -524,12 +524,13 @@
     "ucrania_zelensky_prazo_janeiro_25",
     "franca_vistos_russia_05",
     "franca_vistos_russos_06",
-    "ucrania_paz_europa_07"
+    "ucrania_paz_europa_07",
+    "ucrania_misseis_putin_11"
    ],
-   "verificada": "2026-12-11-07h",
+   "verificada": "2026-12-11-11h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10-11/12: depois da coletiva anual de Putin, que chamou de inevitável a tomada do Donbass, Kiev e Europa reagiram; matéria reescrita.",
-   "proximo": "Novas rodadas de negociação e ataques."
+   "ultimo_fato": "A Rússia lançou 16 mísseis balísticos contra Kiev e Dnipro em 10/12, horas depois da entrevista anual de Putin; dois mortos na área de Bucha, segundo autoridades ucranianas.",
+   "proximo": "Reação de Kiev e dos aliados ocidentais ao ataque e o que o Kremlin sinalizar."
   },
   {
    "id": "israel-governo",
@@ -547,12 +548,13 @@
     "israel",
     "israel_oposicao_acusa_netanyahu_golpe_16_11",
     "israel_coalizao_20",
-    "israel_eisenkot_governo_23"
+    "israel_eisenkot_governo_23",
+    "israel_eisenkot_posse_11"
    ],
-   "verificada": "2026-12-11-07h",
+   "verificada": "2026-12-11-11h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10-11/12: Gadi Eisenkot tomou posse como primeiro-ministro após o Knesset aprovar o governo por 58 a 50; conversou por telefone com Trump.",
-   "proximo": "Primeiros atos do governo Eisenkot."
+   "ultimo_fato": "Gadi Eisenkot tomou posse em 10/12 como primeiro-ministro, com 58 votos a 50 no Knesset, encerrando a era Netanyahu; Netanyahu enfrenta três processos por corrupção.",
+   "proximo": "Primeiros testes da coalizão frágil: Gaza e relação com os parceiros europeus."
   },
   {
    "id": "ira-oriente-medio",
@@ -764,8 +766,8 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-11-07h",
-   "achado": "7h: Eisenkot assume em Israel; sem outra queda de chefe de Estado ou governo nas buscas."
+   "feita": "2026-12-11-11h",
+   "achado": "Israel: posse de Eisenkot em 10/12 (DW, BBC, g1); Rússia: 16 mísseis contra Kiev e Dnipro em 11/12 (AFP via UOL). Demais itens desta varredura ainda não pesquisados nesta passada."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
@@ -774,8 +776,8 @@
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-11-07h",
-   "achado": "7h: Ucrânia após coletiva de Putin; Oriente Médio com novo governo em Israel."
+   "feita": "2026-12-11-11h",
+   "achado": "Israel: posse de Eisenkot em 10/12 (DW, BBC, g1); Rússia: 16 mísseis contra Kiev e Dnipro em 11/12 (AFP via UOL). Demais itens desta varredura ainda não pesquisados nesta passada."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
