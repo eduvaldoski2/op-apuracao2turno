@@ -1,0 +1,41 @@
+{
+ "id": "rj_taxa_turismo_camara_10",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio de Janeiro · Câmara",
+  "hora": "10/12",
+  "t": "Câmara do Rio aprova em definitivo taxa de R$ 20 por diária para estrangeiros e R$ 10 para brasileiros",
+  "sub": "Projeto passou por 34 a 11 e vai à sanção do prefeito Eduardo Cavaliere; cobrança só pode começar em 2027",
+  "dado": {
+   "n": "34 a 11",
+   "l": "placar da segunda votação na Câmara do Rio"
+  },
+  "resumo": "A Câmara Municipal do Rio aprovou na quinta-feira (10), em segunda votação, por 34 a 11, a taxa diária para turistas hospedados na cidade: R$ 20 para quem mora no exterior e R$ 10 para visitantes de outros estados, por até sete diárias. Moradores do estado ficam isentos. A receita vai ao Fundo Municipal de Turismo. O texto segue para sanção ou veto do prefeito Eduardo Cavaliere (PSD) e, se virar lei, só pode ser cobrado a partir de 2027, ao menos 90 dias após a publicação.",
+  "fundo": "A Câmara Municipal do Rio de Janeiro aprovou na quinta-feira (10), em segunda e última discussão, por 34 votos a 11, o projeto que cria uma taxa diária para turistas hospedados na cidade. A cobrança será de R$ 20 por pessoa e por diária para visitantes que moram no exterior e de R$ 10 para quem vem de outros estados. O texto segue agora para o prefeito Eduardo Cavaliere, do PSD, partido de centro, que pode sancioná-lo ou vetá-lo, no todo ou em parte.\n\nA votação final ocorreu um dia depois da primeira discussão, na quarta-feira (9), quando o plenário aprovou o substitutivo por 32 votos a 10. Segundo o site Agenda do Poder, os 11 votos contrários de quinta vieram de sete vereadores do PL, partido de direita, três do PSOL, partido de esquerda, e de Pedro Duarte, do PSD.\n\n## Quanto custa e quem paga\n\nO valor depende do local de residência do visitante, e não da nacionalidade. A cobrança vale por no máximo sete diárias consecutivas, com desconto de 10% no quinto dia e de 25% no sexto e no sétimo. A proposta original, do vereador Marcio Ribeiro, do PSD e líder do governo na Câmara, previa R$ 15 por noite sem distinção de origem; o texto foi retirado de pauta na semana passada após reação de entidades do setor e voltou como substitutivo com teto maior.\n\nMoradores de qualquer município do estado do Rio ficam isentos. A primeira versão aprovada também isentava menores de 18 anos; de acordo com o Agenda do Poder, o texto final reduziu esse limite para 12 anos e incluiu a isenção de profissionais que trabalham em eventos na cidade, além de estender a cobrança a passageiros de cruzeiros. A taxa será recolhida por hotéis, pousadas e aluguéis de temporada, inclusive os oferecidos em plataformas digitais, e não pode condicionar a circulação na cidade nem o acesso às praias.\n\n## Para onde vai o dinheiro\n\nA arrecadação irá para o Fundo Municipal de Turismo. Pela versão final descrita pelo Agenda do Poder, 15% serão destinados a projetos do Rio Convention & Visitors Bureau, o Visit Rio, entidade privada de promoção turística, e 5% a proteção ambiental ligada à visitação. A mesma reportagem cita estimativas de arrecadação de R$ 278,2 milhões a R$ 511,8 milhões por ano, conforme o cenário.\n\nRibeiro defendeu o projeto como fonte permanente de recursos para o turismo e afirmou que \"o Rio recebe o mundo e o mundo ajuda a cuidar do Rio\". Rogério Amorim, do PL, e Mônica Benício, do PSOL, classificaram a medida como arrecadatória, e Pedro Duarte voltou a questionar sua constitucionalidade. O governador eleito Douglas Ruas, do PL, disse à CNN Brasil ser contra a criação de novas taxas. A Associação Brasileira de Locadores de Temporada (ABLT) também se opôs e aponta possíveis vícios de inconstitucionalidade.\n\n## O que vem agora\n\nCavaliere ainda não se manifestou publicamente sobre o texto aprovado. Se a lei for sancionada e publicada ainda em 2026, a cobrança só poderá começar em 2027, no mínimo 90 dias após a publicação, e dependerá de regulamentação da prefeitura.\n\n## O que ainda não está confirmado\n\nO nome oficial da taxa e a faixa etária da isenção aparecem de forma diferente nas reportagens sobre a versão final: parte delas fala em Taxa VIA Sustentável e isenção até 18 anos, e outra em Taxa de Promoção e Fomento ao Turismo e isenção até 12 anos. A redação final publicada pela Câmara deve esclarecer os dois pontos.\n\nNUMS 34 a 11|placar da segunda votação;R$ 20|diária para visitante que mora no exterior;R$ 10|diária para turista de outro estado;7|limite de diárias cobradas",
+  "fontes": [
+   [
+    "CNN Brasil (2ª votação e sanção)",
+    "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/politica/taxa-de-ate-r-20-para-turistas-no-rio-e-aprovada-e-vai-a-sancao/"
+   ],
+   [
+    "Agenda do Poder (placar e texto final)",
+    "https://agendadopoder.com.br/taxa-de-turismo-camara-do-rio-aprova-em-definitivo-cobranca-de-ate-r-20-por-diaria-de-hospedagem-na-cidade/"
+   ],
+   [
+    "A Gazeta (valores e regras)",
+    "https://www.agazeta.com.br/brasil/camara-do-rio-aprova-cobranca-de-taxa-de-turismo-cobranca-a-brasileiros-e-de-r-10-ao-dia-1226"
+   ],
+   [
+    "Correio da Manhã (1ª votação)",
+    "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/342223-camara-municipal-do-rio-aprova-criacao-de-taxa-para-turistas.html"
+   ],
+   [
+    "Diário do Rio (1ª discussão)",
+    "https://diariodorio.com/rio-de-janeiro/2026/12/09/camara-do-rio-aprova-em-primeira-discussao-taxa-para-turistas-de-ate-rs-20-por-dia-de-hospedagem.html"
+   ]
+  ],
+  "upd": "A Câmara aprovou o projeto em segunda e última votação na quinta (10), por 34 a 11, e ele seguiu para sanção do prefeito; a versão final fixou R$ 20 para quem mora no exterior e R$ 10 para brasileiros de outros estados."
+ }
+}

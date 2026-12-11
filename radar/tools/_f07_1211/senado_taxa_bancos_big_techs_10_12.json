@@ -1,0 +1,52 @@
+{
+ "id": "senado_taxa_bancos_big_techs_10_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Tributação",
+  "hora": "11/12",
+  "t": "Câmara aprova taxação de big techs, bancos e títulos isentos; texto vai à sanção",
+  "sub": "Deputados derrubaram duas mudanças do Senado, sobre crédito tributário dos bancos e desconto da Cide-Digital; governo prevê R$ 18 bilhões em 2027",
+  "dado": {
+   "n": "R$ 18 bi",
+   "l": "arrecadação prevista com o projeto em 2027"
+  },
+  "resumo": "A Câmara aprovou entre quinta (10) e a madrugada de sexta (11) o projeto do governo que cria a Cide-Digital, contribuição de 5% sobre a receita das big techs no Brasil, eleva a CSLL dos bancos de 20% para 25% a partir de abril de 2027 e cobra 5% de Imposto de Renda sobre LCI, LCA e outros títulos hoje isentos emitidos a partir de 2027. Os deputados derrubaram duas mudanças do Senado e o texto vai à sanção. O governo prevê R$ 18 bilhões em 2027 e R$ 76,2 bilhões até 2030.",
+  "fundo": "A Câmara dos Deputados aprovou, entre a noite de quinta-feira (10) e o início da madrugada desta sexta-feira (11), o projeto de lei do governo do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, que cria uma contribuição de 5% para as grandes empresas de tecnologia, eleva o tributo sobre o lucro dos bancos e passa a cobrar Imposto de Renda de títulos hoje isentos. O texto vai à sanção presidencial.\n\nA votação encerrou a tramitação do Projeto de Lei 6.155/2026, peça de arrecadação do segundo pacote de ajuste fiscal do governo. Os deputados já tinham aprovado a proposta na quarta-feira (9), por 361 votos a 122, mas o Senado alterou o mérito do texto na quinta, ao aprová-lo por 47 votos a 25, e por isso ele voltou à Câmara para a palavra final.\n\n## O que a Câmara derrubou\n\nO relator na Câmara, deputado Cláudio Cajado, do PP, partido de direita, rejeitou as duas principais mudanças feitas pelo relator no Senado, Renan Filho, do MDB, partido de centro, informou o Estadão. A primeira tratava dos bancos: o Senado tinha limitado às carteiras do agronegócio a permissão para que as instituições financeiras convertam em crédito tributário as perdas com a inadimplência de clientes. Cajado retomou a versão original da Câmara, que vale para todas as carteiras.\n\nA segunda mudança derrubada envolvia a nova contribuição das big techs. Os senadores tinham permitido reduzir em até 75% a alíquota para empresas que oferecem serviços considerados essenciais. Os deputados mantiveram o desconto apenas para companhias que usam de forma intensiva mão de obra com carteira assinada no Brasil, e excluíram o critério de essencialidade, segundo o Correio do Povo. O Metrópoles contabilizou que, das nove emendas aprovadas no Senado, Cajado rejeitou três e acolheu seis, cinco delas de redação.\n\n## Quem paga e quanto\n\nO ponto central do projeto é a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais, a Cide-Digital, uma contribuição federal com destinação específica. A alíquota geral é de 5% sobre a receita bruta obtida no Brasil por grandes plataformas, e a cobrança começa em abril de 2027. Pelo texto descrito pela Agência Câmara, o órgão de notícias da Casa, a contribuição alcança grupos com receita global de pelo menos 750 milhões de euros, cerca de R$ 4,5 bilhões, e com ao menos R$ 100 milhões de receita com serviços digitais prestados a usuários no Brasil, como publicidade baseada em atenção, intermediação de vendas e exploração de dados de pessoas no país.\n\nPara os bancos, a Contribuição Social sobre o Lucro Líquido (CSLL), tributo federal sobre o lucro das empresas, sobe de 20% para 25% a partir de abril de 2027, informou a CartaCapital. No caso dos investidores pessoas físicas, o projeto cria cobrança de 5% de Imposto de Renda retido na fonte sobre rendimentos de Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA), além de outros papéis de renda fixa hoje isentos. Títulos emitidos e integralizados até 31 de dezembro de 2026 continuam isentos, mesmo se vendidos depois, segundo a Agência Câmara. Os deputados também mantiveram o Imposto de Renda de 5% sobre rendimentos de fundos imobiliários (FIIs) e de fundos do agronegócio (Fiagros), de acordo com o Poder360.\n\nO texto aprovado incorpora ainda o conteúdo da medida provisória que define as alíquotas do Imposto Seletivo para 2027, informou o Estadão. Esse imposto, criado pela reforma tributária, incide sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas alcoólicas.\n\n## Arrecadação e pacote fiscal\n\nA estimativa do governo é reforçar a arrecadação em R$ 18 bilhões em 2027 e em R$ 76,2 bilhões até 2030, segundo a CartaCapital e o g1. Somadas as medidas da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que corta despesas, o efeito total nas contas públicas deve chegar a R$ 70 bilhões por ano, segundo o ministro do Planejamento, Bruno Moretti.\n\nA PEC avançou na mesma sessão. A Câmara aprovou o texto-base em primeiro turno por 356 votos a 116, com três abstenções, segundo o g1. Por alterar a Constituição, a proposta precisa de 308 votos em cada um dos dois turnos de votação.\n\n## O que vem agora\n\nO projeto segue para sanção ou veto do presidente Lula, que tem 15 dias úteis para decidir. Na Câmara, a votação dos destaques da PEC do ajuste fiscal estava marcada para as 10h desta sexta-feira (11), antes do segundo turno.\n\nNUMS 5%|alíquota da Cide-Digital sobre a receita das big techs;20% para 25%|CSLL dos bancos a partir de abril de 2027;R$ 18 bi|arrecadação prevista em 2027 (R$ 76,2 bi até 2030)",
+  "fontes": [
+   [
+    "Estadão (Câmara derruba mudanças)",
+    "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/"
+   ],
+   [
+    "Agência Câmara (pontos do projeto)",
+    "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+   ],
+   [
+    "Agência Brasil (votação no Senado)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara"
+   ],
+   [
+    "g1 (ajuste fiscal na Câmara)",
+    "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml"
+   ],
+   [
+    "Correio do Povo (texto vai à sanção)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/camara-aprova-novo-pacote-de-ajuste-fiscal-do-governo-federal-1.1772209"
+   ],
+   [
+    "CartaCapital (alíquotas e arrecadação)",
+    "https://www.cartacapital.com.br/politica/camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos/"
+   ],
+   [
+    "Poder360 (FIIs e Fiagros)",
+    "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro/"
+   ],
+   [
+    "Metrópoles (emendas do Senado)",
+    "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-bancos"
+   ]
+  ],
+  "upd": "A Câmara aprovou o projeto na madrugada de sexta (11), derrubou duas mudanças feitas pelo Senado e enviou o texto à sanção presidencial."
+ }
+}

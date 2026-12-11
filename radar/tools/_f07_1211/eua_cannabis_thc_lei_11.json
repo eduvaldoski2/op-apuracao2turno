@@ -1,0 +1,35 @@
+{
+ "id": "eua_cannabis_thc_lei_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · EUA",
+  "hora": "11/12",
+  "t": "Lei dos EUA que limita THC em derivados de cânhamo entra em vigor e ameaça oferta de cannabis medicinal no Brasil",
+  "sub": "Dois terços das formulações importadas pelo Brasil vêm dos EUA; empresas migram para Panamá, Uruguai e Colômbia, com alta de 30% a 40% no custo",
+  "dado": {
+   "n": "0,4 mg",
+   "l": "teto de THC por embalagem de derivado de cânhamo nos EUA a partir de 11/12"
+  },
+  "resumo": "Entra em vigor nesta sexta-feira (11) nos Estados Unidos a regra federal que limita a 0,4 miligrama o THC por embalagem de produtos derivados de cânhamo. A mudança inviabiliza óleos full spectrum e pode afetar pacientes brasileiros, já que dois terços das formulações de cannabis medicinal importadas com autorização da Anvisa vêm dos EUA. Empresas transferem a cadeia para Panamá, Uruguai e Colômbia, o que pode encarecer o produto em 30% a 40% e alongar a entrega de 7 para 20 dias.",
+  "fundo": "Entra em vigor nesta sexta-feira (11) nos Estados Unidos a nova definição federal de cânhamo, a variedade da planta Cannabis com baixo teor de THC, o tetra-hidrocanabinol, principal substância psicoativa da maconha. A regra limita a 0,4 miligrama a quantidade total de THC por embalagem de produto derivado e pode reduzir a oferta de óleos de cannabis medicinal que pacientes brasileiros importam do país.\n\nA mudança está na Seção 781 da Lei Pública 119-37, incluída no pacote de gastos que encerrou a paralisação do governo americano em novembro de 2025 e sancionada pelo presidente Donald Trump, do Partido Republicano, de direita. Produtos acima do teto deixam de ser considerados cânhamo e passam a ser tratados como maconha, ilegal pela lei federal americana. Uma parte da regra, que retirou da definição os canabinoides que a planta não produz naturalmente, já valia desde 12 de novembro.\n\n## O que muda no mercado americano\n\nO limite vale para a embalagem inteira, independentemente do número de doses. A revista americana Newsweek informou que alguns óleos, gomas e outros produtos de CBD, o canabidiol, com traços de THC podem ultrapassar o teto. A U.S. Hemp Roundtable, entidade do setor, estima que as novas regras eliminam cerca de 95% dos produtos do mercado de canabinoides derivados do cânhamo, com perda de mais de US$ 30 bilhões em receita e mais de 200 mil empregos, segundo economistas citados pelo grupo.\n\nNo Congresso, há tentativas de mudar a regra. Os senadores Tim Sheehy, republicano, e Amy Klobuchar, democrata, apresentaram em 17 de novembro um projeto que eleva o teor de THC permitido de 0,3% para 1%. A Casa Branca busca um novo adiamento em um projeto de lei orçamentária, segundo o jornal The Hill citado pela Newsweek, enquanto 14 senadores republicanos se manifestaram contra o adiamento em carta a Trump.\n\n## Efeito sobre os pacientes brasileiros\n\nNa prática, a regra inviabiliza os óleos e extratos chamados full spectrum, que reúnem todos os compostos da planta, inclusive o THC. \"Agora, o teto passa a ser de 0,4 miligramas por embalagem\", disse à Agência Brasil o psiquiatra Pietro Vanni, diretor da clínica Gravital. Segundo ele, esses produtos tendem a virar broad spectrum, versão sem THC.\n\nO peso dos EUA no abastecimento brasileiro é alto. Dois terços das formulações importadas com autorização da Agência Nacional de Vigilância Sanitária (Anvisa) vêm do país, segundo levantamento do portal Algoritmo citado pela Agência Brasil. O Anuário da Cannabis Medicinal 2026, da consultoria Kaya Mind, indica que 41% dos pacientes obtêm o tratamento por importação, 37% em farmácias e 22% por associações; em 2023, a importação respondia por 51%. Em novembro, o total de pacientes que usam cannabis medicinal no país passou de 1 milhão, informou a Folha de Pernambuco.\n\nA TriStar Express, que faz a logística de 45 empresas do setor, diz que 90% do volume desses clientes sai dos EUA e que mais de 400 mil unidades corriam risco de retenção ou apreensão. Por isso, a empresa orientou os clientes a retirar estoques do país em outubro, segundo o diretor-executivo Ricardo Teixeira.\n\n## Rotas alternativas e custo\n\nDesde outubro, empresas reorganizam a cadeia de fornecimento no Panamá, no Uruguai e na Colômbia. O Panamá é o principal polo alternativo, porque lá formulações com até 1% de THC não seguem as regras de substâncias controladas, desde que tenham laudo do país de origem. Teixeira estima que tarifas e impostos encareçam o produto final em 30% a 40% e que o prazo de entrega passe de sete para cerca de 20 dias.\n\nA Anvisa não se manifestou sobre a lei americana. A agência é o órgão que autoriza a importação de produtos à base de cannabis por pacientes com prescrição médica.\n\n## O que vem agora\n\nO efeito sobre os preços e prazos no Brasil deve aparecer nas próximas semanas, à medida que estoques antigos acabarem. Um eventual adiamento depende do Congresso americano, que discute um projeto de financiamento de curto prazo.\n\nNUMS 0,4 mg|teto de THC por embalagem nos EUA;2/3|formulações importadas pelo Brasil que vêm dos EUA;30% a 40%|alta estimada no preço com rotas alternativas",
+  "fontes": [
+   [
+    "Agência Brasil (impacto no Brasil)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/nova-lei-nos-eua-pode-afetar-acesso-cannabis-medicinal-no-brasil"
+   ],
+   [
+    "Diário de Pernambuco",
+    "https://www.diariodepernambuco.com.br/mundo/2026/12/11731220-nova-lei-nos-eua-pode-afetar-acesso-a-cannabis-medicinal-no-brasil.html"
+   ],
+   [
+    "Newsweek (a lei americana)",
+    "https://newsweek.com/hemp-thc-ban-what-it-means-for-americans-12790284"
+   ],
+   [
+    "Folha de Pernambuco (1 milhão de pacientes)",
+    "https://www.folhape.com.br/noticias/total-de-pacientes-canabicos-passa-de-1-milhao-no-brasil/525360/"
+   ]
+  ]
+ }
+}

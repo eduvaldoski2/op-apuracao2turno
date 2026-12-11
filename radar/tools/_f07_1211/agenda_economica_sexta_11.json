@@ -1,0 +1,39 @@
+{
+ "id": "agenda_economica_sexta_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Agenda",
+  "hora": "11/12",
+  "t": "IBGE divulga nesta sexta a inflação de novembro, com IPCA acima do teto da meta em 12 meses",
+  "sub": "Banco Central publica o IBC-Br de outubro; Câmara retoma votação da PEC do ajuste fiscal e Focus sai na segunda (14)",
+  "dado": {
+   "n": "4,63%",
+   "l": "IPCA acumulado em 12 meses até outubro, acima do teto de 4,5%"
+  },
+  "resumo": "O IBGE divulga às 9h desta sexta (11) o IPCA de novembro, e o Banco Central publica o IBC-Br de outubro, prévia do PIB. A inflação em 12 meses estava em 4,63% em outubro, acima do teto de 4,5% da meta, e a prévia de novembro subiu 0,22%. O Copom manteve a Selic em 13,75% na quarta (9), e o Focus projeta inflação de 5,18% em 2026. A Câmara retoma às 10h a votação da PEC do ajuste fiscal. Novo Focus sai na segunda (14).",
+  "fundo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga às 9h desta sexta-feira (11) o Índice de Preços ao Consumidor Amplo (IPCA) de novembro, a inflação oficial do país. No mesmo horário, o Banco Central publica o IBC-Br de outubro, indicador considerado uma prévia do Produto Interno Bruto (PIB), segundo a agenda da semana publicada pelo BP Money.\n\nOs números saem dois dias depois de o Comitê de Política Monetária (Copom), colegiado do Banco Central que define a taxa básica de juros, manter a Selic em 13,75% ao ano na última reunião de 2026. Foi a segunda manutenção seguida desde o início do ciclo de cortes, em março, informou a Forbes.\n\n## O que está em jogo na inflação\n\nEm outubro, o IPCA subiu 0,14%, abaixo da mediana de 0,25% esperada pelo mercado, e a inflação acumulada em 12 meses chegou a 4,63%, acima dos 4,58% de setembro, segundo o Paraíba Business. O resultado ficou acima do teto de 4,5% do sistema de metas, cujo centro é de 3%. A alta dos alimentos, de 1,04% no mês, puxada por tomate e cebola, foi compensada pela queda de 1,92% na conta de luz e de 9,21% nas passagens aéreas.\n\nA prévia de novembro, o IPCA-15, subiu 0,22%, abaixo da mediana de 0,36% das projeções, e acumulou 4,64% em 12 meses. O boletim Focus, pesquisa semanal do Banco Central com economistas do mercado, projeta inflação de 5,18% em 2026 e de 5,32% em 2027, ambas acima do teto da meta. O economista Roberto Luis Troster calcula que, para o ano fechar dentro do intervalo de tolerância, a soma de novembro e dezembro teria de ficar abaixo de 0,38%, o que ele considera improvável.\n\n## Exterior e Congresso\n\nNo Reino Unido, saem às 4h desta sexta o PIB de outubro, a produção industrial e a balança comercial. Nos Estados Unidos, estão previstos discursos de dirigentes do Federal Reserve (Fed), o banco central americano, que elevou os juros em 0,25 ponto percentual na quarta-feira (9), para o intervalo entre 4,00% e 4,25% ao ano. A decisão fortaleceu o dólar, que fechou a quinta-feira (10) a R$ 5,78 no Brasil, com alta de 1,71%, segundo a Agência Brasil.\n\nO mercado também acompanha o Congresso. A Câmara retoma às 10h desta sexta a votação dos destaques da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que precisa de 308 votos em cada um dos dois turnos, informou o g1. O projeto que taxa big techs e eleva o tributo dos bancos já seguiu para sanção.\n\n## O que vem agora\n\nNa segunda-feira (14), o Banco Central publica um novo boletim Focus, o primeiro depois da decisão do Copom e do resultado do IPCA de novembro. Ao longo da semana, o mercado aguarda a ata da última reunião do Copom, que detalha os motivos da manutenção dos juros.\n\nNUMS 13,75%|Selic mantida pelo Copom na quarta (9);4,63%|IPCA acumulado em 12 meses até outubro;5,18%|projeção do Focus para a inflação de 2026",
+  "fontes": [
+   [
+    "BP Money (agenda da semana)",
+    "https://bpmoney.com.br/economia/ultima-super-quarta-2026-copom-fed-ipca-agenda-semana/"
+   ],
+   [
+    "Paraíba Business (IPCA de novembro)",
+    "https://paraibabusiness.com.br/ibge-divulga-ipca-de-novembro-na-sexta-11-inflacao-em-12-meses-e-de-463/"
+   ],
+   [
+    "Forbes (Copom mantém Selic)",
+    "https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/"
+   ],
+   [
+    "Agência Brasil (Fed e dólar)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+   ],
+   [
+    "g1 (PEC na Câmara)",
+    "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml"
+   ]
+  ]
+ }
+}

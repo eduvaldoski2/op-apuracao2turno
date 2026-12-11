@@ -1,0 +1,35 @@
+{
+ "id": "eua_shutdown_prazo_senado_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · EUA",
+  "hora": "10/12",
+  "t": "Senado dos EUA tem até a meia-noite desta sexta para evitar nova paralisação do governo",
+  "sub": "Câmara aprovou financiamento até 19 de março por 344 a 74; pacote do Senado foi derrubado, e democratas querem limitar gastos com a guerra no Irã",
+  "dado": {
+   "n": "344 a 74",
+   "l": "votos na Câmara para a lei provisória que financia o governo até 19/3/2027"
+  },
+  "resumo": "O Senado dos Estados Unidos tem até a meia-noite desta sexta-feira (11), em Washington, para aprovar o financiamento do governo federal e evitar uma paralisação. A Câmara aprovou por 344 votos a 74 uma lei provisória que mantém os gastos até 19 de março de 2027. No Senado, uma proposta mais ampla foi rejeitada por 45 a 50, e o líder republicano John Thune marcou votação do texto da Câmara. Democratas querem usar a negociação para limitar os gastos com a guerra contra o Irã. Seria a quarta paralisação desde a volta de Trump.",
+  "fundo": "O Senado dos Estados Unidos tem até a meia-noite desta sexta-feira (11), no horário de Washington, para aprovar o financiamento do governo federal e evitar uma nova paralisação dos serviços públicos, o chamado shutdown. A Câmara dos Representantes já aprovou, por 344 votos a 74, uma lei provisória que mantém o governo funcionando até 19 de março de 2027, mas os senadores ainda não chegaram a acordo sobre o texto.\n\nSe o prazo passar sem aprovação, será a quarta paralisação desde que o presidente Donald Trump, do Partido Republicano, de direita, voltou ao poder, em janeiro de 2025, segundo a agência Reuters. Os republicanos controlam as duas Casas do Congresso, mas os democratas assumem a maioria na Câmara e no Senado em janeiro, depois da vitória nas eleições de meio de mandato.\n\n## Câmara e Senado em caminhos diferentes\n\nO texto aprovado na Câmara mantém a maior parte dos gastos nos níveis atuais, acrescenta verbas para a construção naval da Marinha e para programas militares de cibernética e inteligência artificial e inclui dois orçamentos anuais, o do próprio Congresso e o de obras militares e assuntos de veteranos. O presidente da Câmara, Mike Johnson, republicano, chamou a proposta de \"a opção responsável\", de acordo com o site States Newsroom.\n\nNo Senado, a liderança republicana tentou montar um pacote maior, com a lei agrícola, a lei de política do Pentágono, a renovação de poderes de vigilância e US$ 12,5 bilhões para a Administração Federal de Aviação (FAA), que pediu mais recursos depois de uma paralisação nacional dos voos em 13 de novembro. A versão do Senado para uma lei provisória foi rejeitada por 45 votos a 50, longe dos 60 necessários para avançar. Os republicanos adiaram duas vezes uma votação de procedimento por falta de apoio, informou a Reuters.\n\nDepois da derrota, o líder da maioria, John Thune, republicano da Dakota do Sul, marcou uma votação para fazer avançar o texto da Câmara, provavelmente nesta sexta. Thune disse que não aprovar o financiamento \"simplesmente não deveria ser uma opção\".\n\n## A guerra com o Irã na negociação\n\nO impasse tem como pano de fundo a guerra dos Estados Unidos contra o Irã. Os democratas querem usar o projeto de financiamento para limitar os gastos com o conflito, que a Reuters descreve como impopular e responsável pela alta dos custos de energia, e dizem que só apoiam o pacote do Senado depois de ver todo o texto. Em novembro, uma resolução sem força de lei contra a guerra fracassou no Senado, mesmo com o apoio dos republicanos Susan Collins, Lisa Murkowski e Rand Paul, segundo a Fox News.\n\nNa segunda-feira (7), Trump ameaçou retirar tropas da Ásia, da Europa e da África e suspender a ajuda externa, inclusive à Ucrânia, caso os democratas forçassem a paralisação. A Reuters noticiou que o secretário de Defesa, Pete Hegseth, preparou um rascunho de memorando, ainda sem assinatura, com essas medidas.\n\nO desfecho também afeta outros temas pendentes. A Casa Branca buscava, segundo a imprensa americana, incluir num projeto orçamentário um novo adiamento da regra que restringe o THC em derivados de cânhamo, que passa a valer nesta sexta.\n\n## O que vem agora\n\nO Senado precisa de 60 votos para aprovar o texto da Câmara até a meia-noite. Sem acordo, órgãos federais começam a suspender atividades não essenciais no sábado (12), e servidores podem ficar sem salário até a aprovação de um novo orçamento.\n\nNUMS 344 a 74|votação da lei provisória na Câmara;45 a 50|votação que derrubou a proposta do Senado;19/3/2027|nova data-limite do financiamento, se aprovado",
+  "fontes": [
+   [
+    "Reuters via Korea Times (Câmara aprova)",
+    "https://koreatimes.co.kr/world/20261210/us-house-votes-to-avert-shutdown-as-senate-struggles-to-align-on-a-strategy"
+   ],
+   [
+    "States Newsroom (Senado e prazo)",
+    "https://www.newsfromthestates.com/article/us-house-passes-short-term-funding-bill-shutdown-nears-amid-senate-delay"
+   ],
+   [
+    "Fox News (Irã no Senado)",
+    "https://www.foxnews.com/politics/dems-gop-rebels-fail-rein-trumps-iran-war-senate-bigger-battle-looms.amp"
+   ],
+   [
+    "Newsweek (adiamento da regra do cânhamo)",
+    "https://newsweek.com/hemp-thc-ban-what-it-means-for-americans-12790284"
+   ]
+  ]
+ }
+}

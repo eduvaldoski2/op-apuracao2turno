@@ -1,0 +1,36 @@
+{
+ "id": "gasolina_pis_cofins_decreto_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Combustíveis",
+  "hora": "10/12",
+  "t": "Governo prorroga até 31 de dezembro tributos federais zerados sobre gasolina e etanol",
+  "sub": "Decreto 13.200 mantém subvenção ao etanol; custo estimado vai de R$ 1,8 bilhão a R$ 2,44 bilhões, compensado com receita do petróleo",
+  "dado": {
+   "n": "R$ 0,89",
+   "l": "tributos federais que deixam de incidir por litro de gasolina"
+  },
+  "resumo": "O governo prorrogou até 31 de dezembro a desoneração de PIS/Pasep, Cofins e Cide sobre a gasolina e dos tributos federais sobre o etanol, pelo Decreto 13.200, publicado na quarta (9). A medida evita a cobrança de R$ 0,89 por litro de gasolina e de R$ 0,19 por litro de etanol, que segue com subvenção de R$ 0,428 por litro. O custo vai de R$ 1,8 bilhão a R$ 2,44 bilhões, conforme a estimativa, e será coberto pela receita extra do petróleo. O subsídio do diesel foi estendido por 30 dias.",
+  "fundo": "O governo federal prorrogou até 31 de dezembro de 2026 a desoneração do PIS/Pasep, da Cofins e da Cide-Combustíveis sobre a gasolina e dos tributos federais sobre o etanol hidratado. O Decreto 13.200/2026 foi publicado no Diário Oficial da União na quarta-feira (9), data em que venciam as medidas, e mantém também a subvenção paga aos produtores de etanol.\n\nPIS/Pasep e Cofins são contribuições federais que incidem sobre o faturamento das empresas, e a Cide-Combustíveis é uma contribuição cobrada sobre a venda de combustíveis. Com os três tributos zerados, a União deixa de arrecadar R$ 0,89 por litro de gasolina A, a gasolina pura que sai das refinarias, sendo R$ 0,79 de PIS/Pasep e Cofins e R$ 0,10 de Cide, informou a Exame.\n\n## Custo e compensação\n\nNo etanol hidratado, a desoneração equivale a R$ 0,19 por litro, somada a uma subvenção de R$ 0,428 por litro paga a produtores e cooperativas de biocombustíveis. A Exame estimou o custo das medidas para gasolina e etanol até o fim de dezembro em cerca de R$ 1,844 bilhão, dos quais R$ 596,51 milhões correspondem à subvenção do etanol. Em reportagem da Agência O Globo reproduzida por veículos regionais, o Ministério da Fazenda calculou o custo em R$ 2,44 bilhões.\n\nO governo afirma que a perda de arrecadação será compensada com a receita extraordinária do petróleo. O Tesouro Nacional projeta R$ 79,3 bilhões em receitas adicionais neste ano com a alta das cotações, segundo a mesma reportagem.\n\n## Por que o governo prorrogou\n\nA Fazenda justificou a prorrogação com a permanência dos riscos de abastecimento e com a exposição do Brasil às oscilações de preço no mercado internacional. O governo argumentou que o fim imediato da desoneração poderia elevar os preços ao consumidor, embora o choque externo de energia tenha perdido intensidade.\n\nA desoneração vem sendo renovada mês a mês. O Decreto 13.159, de 9 de novembro, assinado pelo presidente em exercício Geraldo Alckmin, do PSB, partido de esquerda, tinha estendido as medidas por 30 dias, até 9 de dezembro, segundo a Agência Gov, canal de notícias do governo federal. Na ocasião, o governo citou a alta do petróleo ligada ao conflito no Oriente Médio e o objetivo de evitar pressão inflacionária, além de preservar a vantagem competitiva dos biocombustíveis sobre os combustíveis fósseis.\n\nO diesel tem regras próprias. O subsídio de R$ 2,12 por litro ao diesel rodoviário foi prorrogado por 30 dias, com custo estimado entre R$ 8 bilhões e R$ 10,5 bilhões, e o governo abriu crédito extraordinário de R$ 15,4 bilhões para bancar essa ajuda. O ministro do Planejamento, Bruno Moretti, afirmou que as medidas para combustíveis adotadas desde março somam cerca de R$ 75 bilhões, dos quais R$ 10 bilhões em tributos que deixaram de ser cobrados.\n\n## O que vem agora\n\nA desoneração vale até 31 de dezembro. A partir de janeiro, a cobrança volta a menos que o governo publique nova prorrogação; o governo tem falado em reduzir o subsídio de forma gradual.\n\n## O que ainda não está confirmado\n\nO calendário da retirada do benefício e o efeito da volta dos tributos sobre o preço da gasolina nas bombas não foram definidos.\n\nNUMS R$ 0,89|tributos federais que deixam de ser cobrados por litro de gasolina;R$ 0,428|subvenção por litro de etanol hidratado;R$ 1,8 bi a R$ 2,44 bi|custo estimado da prorrogação até 31/12",
+  "fontes": [
+   [
+    "Exame (decreto e custos)",
+    "https://exame.com/brasil/governo-lula-mantem-impostos-zerados-para-combustiveis-ate-o-final-de-2026/"
+   ],
+   [
+    "Tribuna do Sertão/Agência O Globo (Fazenda)",
+    "https://www.tribunadosertao.com.br/financas/2026/12/10/1041831-governo-prorroga-desoneracao-de-etanol-e-gasolina-ate-o-final-de-2026"
+   ],
+   [
+    "Agência Gov (decreto anterior)",
+    "https://agenciagov.ebc.com.br/noticias/202611/governo-federal-prorroga-por-mais-30-dias-medidas-de-desoneracao-de-tributos-sobre-gasolina-e-etanol"
+   ],
+   [
+    "Diário do Grande ABC",
+    "https://www.dgabc.com.br/Noticia/4373466/governo-prorroga-isencao-de-tributos-federais-sobre-a-gasolina-ate-o-fim-do-ano"
+   ]
+  ],
+  "upd": "Acrescentados o custo estimado da prorrogação (R$ 1,8 bilhão a R$ 2,44 bilhões), a fonte de compensação, a divisão dos R$ 0,89 por tributo e a prorrogação do subsídio ao diesel."
+ }
+}

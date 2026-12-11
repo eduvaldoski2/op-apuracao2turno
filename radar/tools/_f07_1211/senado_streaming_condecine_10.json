@@ -1,0 +1,40 @@
+{
+ "id": "senado_streaming_condecine_10",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Audiovisual",
+  "hora": "10/12",
+  "t": "Regulação do streaming vai à sanção sem voltar à Câmara, com cota de 10% e Condecine de até 3%",
+  "sub": "Relator incorporou mudanças dos deputados sem alterar o mérito; regras valem um ano após a publicação e a cota começa em 2% do catálogo",
+  "dado": {
+   "n": "10%",
+   "l": "do catálogo reservado a obras brasileiras, com teto de 700 títulos"
+  },
+  "resumo": "O projeto que regulamenta o streaming, aprovado pelo Senado na quarta-feira (9), segue para a sanção do presidente Luiz Inácio Lula da Silva sem voltar à Câmara. O texto obriga as plataformas a reservar 10% do catálogo a obras brasileiras, com teto de 700 títulos e metade independente, e cria Condecine progressiva de até 3% do faturamento para serviços como Netflix e de até 0,8% para plataformas como o YouTube. Parte da contribuição pode ser abatida com investimento em produção nacional. A lei vale um ano após publicada.",
+  "fundo": "O projeto que regulamenta o streaming no Brasil, aprovado pelo plenário do Senado na noite de quarta-feira (9), segue para a sanção do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, sem voltar à Câmara dos Deputados. O PL 2.331/2022 obriga as plataformas a reservar 10% do catálogo a obras brasileiras e cria cobrança de até 3% sobre o faturamento por meio da Condecine.\n\nA Condecine é a Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional, tributo cujo dinheiro vai para o Fundo Setorial do Audiovisual (FSA), que financia filmes e séries produzidos no país. As regras atingem plataformas de vídeo sob demanda, de compartilhamento de vídeos e de TV pela internet que atendem usuários no Brasil, mesmo com sede no exterior, segundo a Agência Brasil. Ficam de fora conteúdos jornalísticos e eventos esportivos ao vivo.\n\n## Por que o texto não volta à Câmara\n\nO projeto começou no Senado, aprovado em 2024, e foi alterado pela Câmara em novembro de 2025. O relator no plenário, senador Eduardo Gomes, do PL, partido de direita, incorporou partes do substitutivo dos deputados ao texto original sem mudar o mérito, método que, pelo regimento do Senado, dispensa nova votação na Câmara, segundo o site especializado Teletime. A decisão de enviar o texto à sanção cabe à Mesa Diretora do Senado.\n\nO Teletime registrou que o texto consolidado pode ser questionado por parlamentares ou entidades do audiovisual, com base na regra constitucional que exige a análise das duas Casas, por causa da redação da cota e de mudanças na base de cálculo da Condecine. Pela Constituição, o presidente tem 15 dias úteis, a partir do recebimento, para sancionar ou vetar a proposta.\n\n## O que muda para as plataformas\n\nA cota de 10% tem teto de 700 obras, e metade delas precisa ser de produção independente. A exigência começa em 2% um ano após a publicação da lei e sobe 1,6 ponto por ano. Plataformas com menos de 200 mil usuários cadastrados no Brasil ficam isentas, de acordo com o Teletime. A lei entra em vigor um ano depois de publicada, e as empresas terão 180 dias para se credenciar na Agência Nacional do Cinema (Ancine), a reguladora do setor.\n\nA Condecine é progressiva. Para serviços como Netflix, Globoplay, Prime Video, Disney+ e HBO Max, vai de isenção até 3% da receita bruta anual no país; até 60% do valor pode ser abatido com investimento direto no licenciamento de obras brasileiras independentes e em formação profissional, o que reduz a alíquota efetiva máxima a 1,2%. Plataformas de compartilhamento, como o YouTube, pagam de zero a 0,8%, sem abatimento.\n\n## Alíquota abaixo do pedido do setor\n\nA alíquota ficou abaixo do que pediam governo e classe artística. A expectativa inicial era de 12%, percentual reduzido ao longo dos anos para 6%, 4% e, por fim, 3%, segundo a BBC News Brasil, que registrou críticas de artistas ao valor final. O senador Eduardo Gomes defendeu a ampliação da Condecine como forma de aumentar os recursos para o audiovisual, conforme o Diário do Amapá.\n\n## O que vem agora\n\nA próxima etapa é a sanção presidencial, com possibilidade de vetos parciais, e a publicação da lei no Diário Oficial da União, que inicia a contagem de um ano para a vigência.\n\nNUMS 10%|cota do catálogo para obras brasileiras (teto de 700);3%|Condecine máxima para streaming de vídeo;0,8%|Condecine máxima para plataformas como o YouTube",
+  "fontes": [
+   [
+    "Agência Brasil (aprovação)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial"
+   ],
+   [
+    "Teletime (regras e tramitação)",
+    "https://teletime.com.br/09/12/2026/regulacao-do-streaming-senado/"
+   ],
+   [
+    "BBC News Brasil (alíquota)",
+    "https://www.bbc.com/portuguese/articles/c6e3d7nj09xvo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Diário do Amapá (relator)",
+    "https://www.diariodoamapa.com.br/cadernos/politica-nacional/senado-aprova-regulacao-do-streaming-que-vai-a-sancao/"
+   ],
+   [
+    "News Rondônia (cota)",
+    "https://newsrondonia.com.br/politica/2026/12/10/senado-aprova-regulamentacao-do-streaming-com-cota-de-10-para-obras-nacionais-e-cobranca-de-ate-3-da-condecine/"
+   ]
+  ],
+  "upd": "A matéria passa a explicar por que o texto vai direto à sanção sem voltar à Câmara e detalha as faixas da Condecine, os abatimentos, o escalonamento da cota e o prazo de vigência."
+ }
+}

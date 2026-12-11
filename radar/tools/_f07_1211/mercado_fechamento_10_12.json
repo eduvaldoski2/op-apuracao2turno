@@ -1,0 +1,39 @@
+{
+ "id": "mercado_fechamento_10_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercado",
+  "hora": "10/12",
+  "t": "Dólar sobe 1,7% e fecha a R$ 5,78; Ibovespa cai 1,5% com temor sobre pacote fiscal",
+  "sub": "Alta de juros nos Estados Unidos e dúvidas sobre o ajuste no Congresso pesaram; bolsas de Nova York caíram mais de 2%",
+  "dado": {
+   "n": "R$ 5,78",
+   "l": "dólar no fechamento de quinta (10), alta de 1,71%"
+  },
+  "resumo": "O dólar subiu 1,71% na quinta-feira (10) e fechou a R$ 5,782, perto de R$ 5,80, enquanto o Ibovespa caiu 1,51%, aos 165.566 pontos. Os investidores reagiram ao temor de desidratação do pacote fiscal do governo no Congresso e à alta de 0,25 ponto nos juros dos Estados Unidos, decidida na quarta. Nova York caiu mais de 2%. No Brasil, o Copom manteve a Selic em 13,75% ao ano. À noite, a Câmara aprovou a PEC em primeiro turno e enviou à sanção o projeto que taxa big techs e bancos.",
+  "fundo": "O dólar fechou em alta de cerca de 1,7% nesta quinta-feira (10), cotado a R$ 5,78, e o Ibovespa, principal índice da bolsa brasileira, caiu 1,51%, aos 165.566 pontos. O mercado reagiu ao temor de que o pacote fiscal do governo perca força no Congresso e à perspectiva de juros mais altos nos Estados Unidos.\n\nA moeda norte-americana encerrou a sessão a R$ 5,782, com valorização de 1,71%, segundo a Agência Brasil, empresa pública de comunicação. O g1 registrou alta de 1,69% e cotação de R$ 5,7822. Durante o pregão, o dólar chegou a R$ 5,783 e se aproximou da marca de R$ 5,80.\n\n## O peso do pacote fiscal\n\nNo Brasil, os investidores acompanharam a tramitação do segundo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda. Na quinta, o Senado aprovou a Proposta de Emenda à Constituição (PEC) que estabelece medidas de contenção de gastos públicos e o projeto de lei que taxa as big techs e eleva o tributo sobre os bancos, este com mudanças que o fizeram voltar à Câmara.\n\nO g1 atribuiu a alta do dólar ao temor de desidratação do pacote, já que entre as alterações feitas no Congresso está a redução do corte de despesas previsto inicialmente. A Agência Brasil apontou as incertezas em torno das medidas fiscais e a perspectiva de juros elevados como os fatores que pressionaram a bolsa.\n\nDepois do fechamento do mercado, a Câmara aprovou o texto-base da PEC em primeiro turno, por 356 votos a 116, e concluiu a votação do projeto de arrecadação, que seguiu para sanção. O governo estima reforço de R$ 18 bilhões nas receitas em 2027 com esse projeto.\n\n## Juros no Brasil e nos Estados Unidos\n\nO mercado de juros também operou sob a influência do quadro fiscal. Na quarta-feira (9), o Comitê de Política Monetária (Copom), colegiado do Banco Central que define a taxa básica de juros, manteve a Selic em 13,75% ao ano na última reunião de 2026, a segunda manutenção seguida desde o início do ciclo de cortes, em março, informou a Forbes. As projeções do boletim Focus para a inflação oficial, medida pelo IPCA, subiram para 5,18% em 2026 e 5,32% em 2027, acima do teto de 4,5% da meta.\n\nAs taxas dos contratos de juros futuros, os DIs, que refletem a expectativa do mercado para a Selic, já tinham subido no começo da semana com a desconfiança sobre o pacote. Na segunda-feira (8), o contrato com vencimento em janeiro de 2028 chegou a 13,865% pela manhã, cerca de 0,10 ponto percentual acima do ajuste anterior, segundo a Forbes.\n\nNo exterior, o Federal Reserve (Fed), o banco central dos Estados Unidos, elevou os juros em 0,25 ponto percentual na quarta, para o intervalo entre 4,00% e 4,25% ao ano. A decisão fortaleceu o dólar no mercado internacional. As bolsas de Nova York caíram mais de 2% na quinta, e os investidores também avaliaram novos dados de inflação americana. O petróleo teve desempenho misto, com queda do barril do tipo WTI e alta do Brent, segundo a Agência Brasil.\n\n## O que vem agora\n\nNesta sexta-feira (11), a Câmara retoma às 10h a votação dos destaques da PEC do ajuste fiscal, que ainda precisa passar pelo segundo turno com ao menos 308 votos. O projeto de arrecadação aguarda sanção presidencial.\n\nNUMS R$ 5,78|cotação do dólar no fechamento de quinta (alta de 1,71%);165.566|pontos do Ibovespa (queda de 1,51%);13,75%|Selic mantida pelo Copom na quarta (9)",
+  "fontes": [
+   [
+    "Agência Brasil (fechamento do dólar)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+   ],
+   [
+    "g1 (dólar e Ibovespa)",
+    "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml"
+   ],
+   [
+    "Forbes (Copom mantém Selic)",
+    "https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/"
+   ],
+   [
+    "Forbes (juros futuros)",
+    "https://forbes.com.br/forbes-money/2026/12/juros-futuros-sobem-com-desconfianca-do-mercado-sobre-pacote-fiscal-do-governo/"
+   ],
+   [
+    "g1 (votação na Câmara)",
+    "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml"
+   ]
+  ]
+ }
+}

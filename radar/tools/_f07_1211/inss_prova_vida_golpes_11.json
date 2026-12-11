@@ -1,0 +1,35 @@
+{
+ "id": "inss_prova_vida_golpes_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Previdência",
+  "hora": "11/12",
+  "t": "INSS alerta para golpes da prova de vida e diz que não pede comprovação por telefone ou link",
+  "sub": "Voto nas eleições de 2026 vale como prova de vida automática; mais de 22,4 milhões de benefícios foram atualizados pelo cruzamento de dados",
+  "dado": {
+   "n": "22,4 milhões",
+   "l": "benefícios com prova de vida atualizada pelo cruzamento com a Justiça Eleitoral"
+  },
+  "resumo": "O INSS alertou para o aumento de golpes ligados à prova de vida e informou que não liga nem envia mensagens com links para pedir a comprovação. Golpistas ameaçam bloquear o benefício para obter dados e senhas. A prova de vida é feita sobretudo de forma automática: o voto nas eleições de 2026 conta, e mais de 22,4 milhões de benefícios foram atualizados assim. Quem não votou não perde o benefício por isso. A consulta deve ser feita no Meu INSS ou pela Central 135.",
+  "fundo": "O Instituto Nacional do Seguro Social (INSS), autarquia federal que paga aposentadorias, pensões e outros benefícios, alertou nesta semana para o aumento de golpes envolvendo a prova de vida. O órgão informou que não telefona nem envia mensagens com links para pedir a comprovação e orientou os beneficiários a consultar a situação apenas pelos canais oficiais.\n\nA prova de vida é a confirmação anual de que o titular do benefício está vivo, exigida para evitar pagamentos indevidos. Segundo o INSS, hoje ela é feita sobretudo de forma automática, pelo cruzamento de dados de diferentes bases do governo, sem que o aposentado precise agir.\n\n## Eleição conta como prova de vida\n\nO órgão esclareceu que o voto nas eleições de 2026, em qualquer um dos turnos, pode servir como comprovação automática. Quem não foi às urnas, porém, não tem o benefício bloqueado ou cancelado só por esse motivo, informou a Agência Brasil, empresa pública de comunicação. Neste ano, mais de 22,4 milhões de benefícios tiveram a prova de vida atualizada pelo compartilhamento de dados entre a Justiça Eleitoral e o INSS, dos quais 2,1 milhões no estado do Rio de Janeiro, segundo a Agência Gov, canal de notícias do governo federal.\n\nOutras atividades também valem como comprovação, como a emissão de documentos oficiais com biometria, a atualização do Cadastro Único, o registro de programas sociais do governo, feita pelo responsável familiar, e o comparecimento a perícia médica do INSS. A prova de vida vale por um ano, contado a partir da última atualização, e não depende mais do mês de aniversário do beneficiário.\n\n## Como funciona o golpe\n\nOs golpistas enviam mensagens ou fazem ligações em nome do INSS, ameaçam bloquear ou cancelar o benefício e pedem ação urgente por meio de links suspeitos. O objetivo é obter dados pessoais, senhas e informações bancárias. O INSS afirmou que também não envia representantes às casas dos segurados para pedir documentos, senhas ou dados bancários com esse fim.\n\nAvisos legítimos chegam pelo aplicativo e site Meu INSS, pelos canais do banco pagador, pela caixa de mensagens do aplicativo gov.br ou pela conta oficial do Governo do Brasil no WhatsApp, identificada com selo azul de verificação. Mesmo nesse canal, o governo não pede dados, senhas ou pagamentos nem envia links para regularizar a prova de vida.\n\n## O que fazer\n\nQuem receber mensagem suspeita não deve clicar em links, passar informações pessoais nem fazer pagamentos, orientou o INSS. A situação pode ser consultada no serviço \"Prova de Vida\" do Meu INSS, com login gov.br, ou pela Central 135. Se a comprovação foi feita no banco e ainda aparece como pendente, a atualização pode demorar; persistindo a pendência, a orientação é procurar o banco pagador ou ligar para o 135.\n\nNUMS 22,4 milhões|benefícios com prova de vida atualizada pelo cruzamento com a Justiça Eleitoral em 2026;1 ano|validade da prova de vida;135|central telefônica do INSS",
+  "fontes": [
+   [
+    "Agência Brasil (alerta do INSS)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida"
+   ],
+   [
+    "Agência Gov (orientações do INSS)",
+    "https://agenciagov.ebc.com.br/noticias/202612/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes"
+   ],
+   [
+    "Correio do Estado (MS)",
+    "https://correiodoestado.com.br/economia/2026/12/11/inss-alerta-para-golpes-relacionados-a-prova-de-vida.html"
+   ],
+   [
+    "O Imparcial (MA)",
+    "https://oimparcial.com.br/brasil/2026/12/inss-alerta-beneficiarios-sobre-golpes-relacionados-a-prova-de-vida/"
+   ]
+  ]
+ }
+}
