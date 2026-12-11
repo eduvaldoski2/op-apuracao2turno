@@ -1,0 +1,31 @@
+{
+ "id": "eua_suprema_tps_venezuela_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · EUA",
+  "hora": "10/12",
+  "t": "Governo Trump pede à Suprema Corte que barre proteção a venezuelanos antes de prazo de terça",
+  "sub": "Na véspera, a maioria conservadora da corte sinalizou que pode manter as deportações de migrantes para terceiros países, com limites.",
+  "dado": {
+   "n": "2.000",
+   "l": "venezuelanos detidos que poderiam ser soltos com a volta do TPS"
+  },
+  "resumo": "O governo Donald Trump pediu na quinta-feira (10) à Suprema Corte dos EUA que derrube ou suspenda decisão que restabelece o Status de Proteção Temporária para venezuelanos, que impede deportações e vale a partir de terça (15). Segundo o governo, cerca de 2.000 venezuelanos detidos poderiam ser soltos. Na quarta (9), a corte ouviu argumentos sobre deportações para terceiros países, que já levaram mais de 29 mil migrantes a 31 nações, e a maioria conservadora sinalizou que pode manter a política com limites.",
+  "fundo": "O governo do presidente Donald Trump, do Partido Republicano, de direita, pediu na quinta-feira (10) à Suprema Corte dos Estados Unidos que derrube ou suspenda uma decisão que restabelece o Status de Proteção Temporária (TPS) para venezuelanos. O TPS é um amparo migratório que impede a deportação e permite trabalhar legalmente. Sem intervenção da corte, a proteção volta a valer na terça-feira (15) para centenas de milhares de pessoas.\n\nO pedido chegou um dia depois de a mesma corte ouvir, na quarta (9), os argumentos sobre outra peça da política migratória de Trump: as deportações para \"terceiros países\", nações com as quais o migrante não tem vínculo. Pelo relato da agência AP, a maioria conservadora sinalizou que pode manter a política, ainda que com limites.\n\n## O caso dos venezuelanos\n\nNa terça (8), o Tribunal de Apelações do 9º Circuito, corte federal de segunda instância com sede em São Francisco, confirmou de novo a decisão do juiz federal Edward Chen que anulou o fim do TPS venezuelano, segundo o site especializado SCOTUSblog. O procurador-geral junto à Suprema Corte, D. John Sauer, escreveu que a decisão é \"tão obviamente errada que clama por reversão sumária\", isto é, sem nova rodada de argumentos.\n\nO pedido foi apresentado em nome do Departamento de Segurança Interna (DHS), hoje chefiado por Markwayne Mullin. Segundo o governo, cerca de 2.000 venezuelanos estão detidos e poderiam ser soltos, e mais de 300 ordens finais de deportação ficariam suspensas, de acordo com o site Time Bulletin. O governo diz que reviver a proteção depois de um \"hiato de 19 meses\" seria \"enormemente disruptivo\".\n\nA disputa vem de 2025. Em fevereiro daquele ano, a então secretária do DHS Kristi Noem encerrou a extensão do TPS concedida no governo de Joe Biden, do Partido Democrata. Em outubro de 2025, a Suprema Corte suspendeu a ordem de Chen e liberou deportações enquanto o processo seguia. Em junho de 2026, por 6 votos a 3, decidiu, em casos sobre Síria e Haiti, que tribunais em geral não podem revisar a designação ou o fim do TPS. O 9º Circuito entendeu que essa decisão não impede questionar se o Congresso deu ao secretário poder para agir como agiu.\n\n## Deportações para terceiros países\n\nNa sessão de quarta, o presidente da corte, John Roberts, pareceu concordar com o governo sobre um precedente de 2008 que limita a revisão judicial de decisões do Executivo sobre as condições de outros países. O juiz Samuel Alito disse que os processos poderiam \"durar para sempre\", e Neil Gorsuch indicou que a primeira instância foi ampla demais ao conceder proteção a todo o grupo. Os três juízes do bloco progressista pareceram considerar a política ilegal; Sonia Sotomayor disse que os migrantes pedem apenas aviso prévio e a chance de alegar medo de perseguição ou tortura.\n\nA política permite enviar migrantes sem aviso a países que deram garantias diplomáticas contra perseguição. Mais de 29 mil pessoas já foram mandadas a 31 países que não os seus, a maioria ao México, segundo levantamento de grupos de direitos humanos citado pela AP; entre os destinos estão Sudão do Sul, Gana, Libéria, Serra Leoa e República Centro-Africana. Em fevereiro, o juiz federal Brian Murphy, de Boston, considerou a política contrária ao devido processo, e o 1º Circuito manteve a maior parte da decisão em setembro, mas a Suprema Corte deixou a regra em vigor enquanto o caso corre.\n\n## O que vem agora\n\nA Suprema Corte deve decidir sobre o TPS venezuelano antes de terça (15), quando a ordem de Chen entra em vigor. A decisão sobre as deportações para terceiros países é esperada até o fim de junho de 2027.\n\nNUMS 15/12|data em que o TPS venezuelano volta a valer sem decisão da corte;2.000|venezuelanos detidos que poderiam ser soltos;29 mil|migrantes enviados a 31 terceiros países",
+  "fontes": [
+   [
+    "SCOTUSblog (pedido sobre TPS)",
+    "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/"
+   ],
+   [
+    "AP via Hawaii Tribune-Herald (terceiros países)",
+    "https://www.hawaiitribune-herald.com/2026/12/10/nation-world-news/supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits/"
+   ],
+   [
+    "Time Bulletin (detidos e prazos)",
+    "https://timebulletin.us/trump-administration-asks-supreme-court-to-block-9th-circuit-ruling-restoring-venezuelan-tps/"
+   ]
+  ]
+ }
+}

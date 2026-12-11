@@ -1,0 +1,41 @@
+{
+ "id": "senado_master_vorcaro_oitiva_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Caso Master",
+  "hora": "9/12",
+  "ampliada": true,
+  "t": "Comissão do Senado aprova ouvir Vorcaro na prisão e convidar delegados afastados do caso Master",
+  "sub": "Requerimentos tratam de alegações do banqueiro sobre pressões que, segundo ele, travaram sua colaboração premiada; datas ainda não foram marcadas",
+  "dado": {
+   "n": "3",
+   "l": "requerimentos sobre o caso Master aprovados pela comissão na quarta (9)"
+  },
+  "resumo": "A Comissão de Segurança Pública do Senado aprovou na quarta-feira (9) uma diligência para ouvir o banqueiro Daniel Vorcaro, preso, e um convite a delegados da Polícia Federal afastados do caso Banco Master. O objetivo é apurar pressões que, segundo Vorcaro, impediram o avanço de sua colaboração premiada. As datas ainda serão definidas.",
+  "fundo": "A Comissão de Segurança Pública do Senado Federal aprovou na quarta-feira (9) uma diligência para ouvir o banqueiro Daniel Vorcaro, ex-dono do Banco Master, que está preso, e um convite para que delegados da Polícia Federal (PF) afastados do caso participem de audiência pública. Foram aprovados três requerimentos ligados à investigação, segundo O Liberal.\n\nA diligência é uma agenda externa: em vez de o depoente ir ao Senado, um grupo de senadores vai até ele. O objetivo declarado é ouvir Vorcaro sobre as alegações, apresentadas por ele ao Supremo Tribunal Federal (STF), de pressões e obstáculos que teriam impedido o avanço de sua colaboração premiada, nome técnico da delação. A comissão também quer entender como atuaram os órgãos de segurança pública na apuração.\n\n## O que Vorcaro alega\n\nVorcaro é acusado de comandar fraude bilionária no Banco Master, liquidado pelo Banco Central. Em depoimento ao ministro André Mendonça, do STF, no início de setembro, ele afirmou que a cúpula da PF tentou impedir sua delação e que suas tentativas de colaborar foram bloqueadas por \"pressão de cima para baixo\", relatou a Rádio Itatiaia. Disse ainda que pretendia citar pessoas ligadas ao núcleo político do governo e que o diretor-geral da PF, Andrei Rodrigues, poderia estar entre os nomes. Ele não apresentou provas.\n\nA Procuradoria-Geral da República (PGR) pediu o arquivamento das queixas, por ausência de fatos concretos, e a PF já havia rejeitado duas propostas de delação do banqueiro, em maio e em junho.\n\n## Troca de delegados e convites anteriores\n\nO caso já havia passado pela mesma comissão. Em 11 de novembro, os senadores aprovaram convites ao ministro da Justiça e Segurança Pública, Wellington César Lima e Silva, e a Andrei Rodrigues para explicar a retirada de funções de chefia dos delegados Daniel Mostardeiro Cola e Wedson Cajé Lopes, que atuavam no caso Master, conforme o Diário do Grande ABC. A PF informou à época que as designações são \"atos de gestão\" e que não alteram as equipes dos inquéritos.\n\nOs requerimentos da quarta chegaram em semana de mudanças no Supremo. Na quinta-feira (10), o presidente do STF, Edson Fachin, devolveu a André Mendonça a relatoria das investigações sobre o Master, que estavam com a Presidência da Corte desde setembro, informou o Valor Econômico. Fachin manteve sob seu comando as apurações sobre menções a ministros e pediu à PGR que se manifeste sobre os relatórios da PF que tratam das relações de Alexandre de Moraes, Dias Toffoli, Kassio Nunes Marques e Mendonça com Vorcaro, segundo a CartaCapital.\n\n## O que vem agora\n\nA comissão ainda precisa marcar as datas da diligência e da audiência com os delegados. Como se trata de convite, os delegados não são obrigados a comparecer. Com a relatoria de volta a Mendonça, pedidos ligados ao banqueiro preso passam a ser decididos por ele.\n\nNUMS 3|requerimentos aprovados em 9/12;2|propostas de delação rejeitadas pela PF em 2026;2|delegados do caso tirados de chefias em novembro",
+  "fontes": [
+   [
+    "O Liberal (requerimentos aprovados)",
+    "https://www.oliberal.com/politica/caso-master-comissao-do-senado-aprova-requerimento-para-ouvir-vorcaro-e-delegados-afastados-1.1203177"
+   ],
+   [
+    "Rádio Itatiaia (alegações de Vorcaro)",
+    "https://www.itatiaia.com.br/politica/vorcaro-acusa-diretor-geral-da-pf-de-tentar-impedir-sua-delacao/"
+   ],
+   [
+    "Diário do Grande ABC (troca de delegados)",
+    "https://www.dgabc.com.br/Noticia/4368191/master-senado-aprova-convites-a-ministro-e-diretor-da-pf-para-falar-sobre-troca-de-delegados"
+   ],
+   [
+    "Valor Econômico (relatoria devolvida)",
+    "https://valor.globo.com/politica/noticia/2026/12/10/stf-fachin-devolve-caso-master-a-andre-mendonca.ghtml"
+   ],
+   [
+    "CartaCapital (PGR e relatórios)",
+    "https://www.cartacapital.com.br/justica/fachin-pede-que-pgr-se-manifeste-sobre-relatorios-da-pf-envolvendo-ministros-do-stf/"
+   ]
+  ],
+  "upd": "Matéria ampliada com o andamento do caso Master no Senado e os próximos depoimentos."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "salario_minimo_2027_1744_02",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia",
+  "hora": "7/12",
+  "t": "Inflação de novembro define se salário mínimo de 2027 fica em R$ 1.744",
+  "sub": "Projeção soma INPC de 4,93% e ganho real de 2,5%; aposentados que ganham acima do piso têm só a correção pela inflação.",
+  "dado": {
+   "n": "R$ 1.744",
+   "l": "salário mínimo projetado para 2027, R$ 123 acima do atual"
+  },
+  "resumo": "O IBGE divulga nesta sexta-feira (11) o INPC de novembro, último dado que falta para fechar o salário mínimo de 2027. A projeção é de R$ 1.744, alta de R$ 123 sobre os R$ 1.621 atuais, com inflação de 4,93% e ganho real de 2,5%, o teto da regra fiscal. O valor sobe R$ 3 em relação ao Orçamento por causa da revisão do PIB de 2025. O reajuste integral vale para quem ganha o piso; benefícios acima dele são corrigidos só pela inflação.",
+  "fundo": "O valor do salário mínimo de 2027 depende agora do Índice Nacional de Preços ao Consumidor (INPC), a inflação das famílias com renda de até cinco salários mínimos, cujo resultado de novembro o Instituto Brasileiro de Geografia e Estatística (IBGE) divulga nesta sexta-feira (11). A projeção atual aponta para R$ 1.744 a partir de 1º de janeiro, R$ 123 acima do piso de hoje, de R$ 1.621, uma alta de cerca de 7,6%.\n\n## Como funciona a conta\n\nA regra de reajuste combina duas parcelas. A primeira repõe a inflação medida pelo INPC acumulado em 12 meses até novembro. A segunda dá um ganho real equivalente ao crescimento da economia de dois anos antes, limitado a 2,5% pela regra fiscal, o chamado arcabouço. O resultado é arredondado para o real inteiro acima, como prevê a lei.\n\nSegundo a IstoÉ Dinheiro, a projeção usa INPC de 4,93%, o mesmo da proposta orçamentária. Aplicado sobre R$ 1.621, o índice leva o piso a cerca de R$ 1.701; o ganho real de 2,5% eleva o valor a R$ 1.743,44, arredondado para R$ 1.744. Se a inflação apurada nesta sexta for diferente de 4,93%, o número final muda.\n\nO ganho real chegou ao teto por causa de uma revisão do IBGE. Em 2 de dezembro, o instituto elevou de 2,3% para 2,5% o crescimento do Produto Interno Bruto (PIB) de 2025. Com isso, a projeção subiu R$ 3 em relação aos R$ 1.741 previstos no Projeto de Lei Orçamentária Anual de 2027, enviado ao Congresso em agosto, de acordo com o Extra.\n\n## O que muda para trabalhadores e aposentados\n\nO piso serve de referência para os salários de quem ganha o mínimo, para aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS) no valor de um salário mínimo e para o Benefício de Prestação Continuada (BPC), pago a idosos e pessoas com deficiência de baixa renda. Também baliza o seguro-desemprego e o abono salarial. Segundo levantamento do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) citado pelo NSC Total, mais de 61 milhões de pessoas têm o mínimo como referência de renda.\n\nO reajuste não é igual para todos os aposentados. Quem recebe exatamente o piso tem o aumento integral, com ganho real. Quem recebe acima do mínimo tem o benefício corrigido apenas pelo INPC, sem a parcela ligada ao PIB, conforme explicou o jornal O Povo.\n\nCada real a mais no salário mínimo gera despesa extra estimada em R$ 413,2 milhões para o governo federal, principalmente na Previdência e na assistência social. Por isso, a diferença de R$ 3 em relação ao Orçamento representa algo perto de R$ 1,2 bilhão a mais em gastos no ano.\n\n## O que vem agora\n\nCom o INPC de novembro divulgado, o governo fecha o cálculo e publica o decreto presidencial com o novo valor, que passa a valer em 1º de janeiro de 2027 e aparece nos pagamentos a partir de fevereiro.\n\n## O que ainda não está confirmado\n\nO valor de R$ 1.744 é uma projeção, e não um anúncio oficial. Ele só se confirma com a inflação de novembro e o decreto.\n\nNUMS R$ 1.744|salário mínimo projetado para 2027;R$ 1.621|piso atual;4,93%|INPC projetado em 12 meses;R$ 413,2 milhões|custo de cada R$ 1 a mais no piso",
+  "fontes": [
+   [
+    "IstoÉ Dinheiro (cálculo e INPC)",
+    "https://istoedinheiro.com.br/salario-minimo-2027-1744-aumento-123-reais"
+   ],
+   [
+    "Extra (revisão do PIB)",
+    "https://extra.globo.com/economia/noticia/2026/12/salario-minimo-pode-chegar-a-r-1744-no-ano-que-vem-veja-como-funciona-o-calculo.ghtml"
+   ],
+   [
+    "NSC Total (impacto e beneficiados)",
+    "https://www.nsctotal.com.br/?p=8029710"
+   ],
+   [
+    "O Povo (aposentados acima do piso)",
+    "https://www.opovo.com.br/trends/salario-minimo-projetado-para-2027-pode-mudar-aposentadorias-mas-reajuste-nao-sera-igual-para-todo-mundo/"
+   ],
+   [
+    "ClickPB",
+    "https://www.clickpb.com.br/economia/salario-minimo-2027-chegar.html"
+   ]
+  ],
+  "upd": "A matéria passa a explicar a conta com o INPC projetado de 4,93%, que o IBGE divulga nesta sexta (11), e o efeito do reajuste sobre aposentados e benefícios."
+ }
+}

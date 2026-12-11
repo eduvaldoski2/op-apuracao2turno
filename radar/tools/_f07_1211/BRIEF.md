@@ -1,7 +1,7 @@
 # Brief dos redatores: Radar Oficina Política, edição das 07h de sexta-feira, 11/12/2026
 
 Repo: /home/claude/op-apuracao2turno (já clonado; NÃO faça git, NÃO edite radar/_edicao.php, NÃO rode publicar.cjs; quem monta e publica é o editor).
-Hoje é sexta-feira, 11/12/2026, ~06h25 em Brasília. PRAZO DURO: às 06:52 (horário de Brasília; confira com `TZ=America/Sao_Paulo date`) grave o que tiver e devolva. Passada 2 vai até 07:20. Escreva UMA matéria por vez e grave o arquivo logo que ela estiver pronta (o editor monta o que já estiver na pasta). Prefira 5 boas a 8 apressadas, mas não entregue menos de 5.
+Hoje é sexta-feira, 11/12/2026, ~06h25 em Brasília. PRAZO DURO: às 07:08 (horário de Brasília; confira com `TZ=America/Sao_Paulo date`) grave o que tiver e devolva. A edição fecha às 07:20. Escreva UMA matéria por vez e grave o arquivo logo que ela estiver pronta (o editor monta o que já estiver na pasta). Prefira 5 boas a 8 apressadas, mas não entregue menos de 5.
 
 ## Ferramentas
 - `node radar/tools/artigo.cjs <palavras>` (trechos de reportagens já baixadas; `--url <link>`) - rápido, use primeiro.
@@ -11,7 +11,7 @@ Hoje é sexta-feira, 11/12/2026, ~06h25 em Brasília. PRAZO DURO: às 06:52 (hor
 
 ## Saída: um arquivo JSON por matéria em /home/claude/op-apuracao2turno/radar/tools/_f07_1211/<id>.json
 {"id":"<id>","tipo":"novo"|"upd","o":{ "ed":"politica|economia|mundo|regioes", "reg":"rj|sp|mg|ne|sul|norte|co (só em regioes)", "k":"rótulo curto, ex. 'Política · STF'", "hora":"d/m do fato mais recente, ex. '7/12' ou '6/12'", "t":"manchete: estado atual, sem nome de veículo", "sub":"1-2 frases, 2º fato mais importante, sem veículo", "dado":{"n":"número-chave","l":"o que ele mede"}, "resumo":"50-120 palavras, sem veículo, versão curta e correta de hoje", "fundo":"texto (veja formato)", "fontes":[["Veículo (recorte)","https://..."],...], "upd":"(só tipo upd) 1-2 frases do que mudou desde a edição anterior", "fonteunica":true (só se for fonte única, 160-400 palavras) }}
-- Para tipo "upd": reescreva a matéria INTEIRA (t, sub, dado, resumo, fundo, hora, fontes) com o fato novo no começo; o antigo vira contexto; o `upd` descreve o que mudou. Use o id existente (confira com _show.cjs). Para "novo": id novo, minúsculas, sem acento, terminando em _11 (ex. xx_exemplo_11).
+- Para tipo "upd": reescreva a matéria INTEIRA (t, sub, dado, resumo, fundo, hora, fontes) com o fato novo no começo; o antigo vira contexto; o `upd` descreve o que mudou. Use o id existente (confira com _show.cjs). Para "novo": id novo, minúsculas, sem acento, terminando em _11 (ex. xx_exemplo_11). Para AMPLIAR matéria rasa sem fato novo: tipo "upd" com "ampliada":true dentro de "o", mesmo id, fundo ≥40% maior que o atual e ≥320 palavras, sem "upd"; resumo pode ficar igual; mantenha "hora" original.
 - `fundo` é UMA string; parágrafos separados por linha em branco (\n\n); intertítulo temático com linha começando "## "; fecho opcional "## O que vem agora" (1-3 frases) e "## O que ainda não está confirmado"; números-chave no fim numa linha "NUMS valor|rótulo;valor|rótulo;valor|rótulo". Evite listas. Grave o JSON com node/python (json.dump) para escapar corretamente as aspas e quebras de linha.
 
 ## Padrão de texto (o validador mede e recusa)

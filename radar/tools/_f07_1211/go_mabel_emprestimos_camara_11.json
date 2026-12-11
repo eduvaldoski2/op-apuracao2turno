@@ -1,0 +1,36 @@
+{
+ "id": "go_mabel_emprestimos_camara_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Goiânia · Câmara",
+  "hora": "10/12",
+  "t": "Câmara de Goiânia aprova em 1º turno operações de crédito de R$ 945 milhões pedidas por Mabel",
+  "sub": "Pacote soma novo empréstimo de até R$ 590 milhões com o BNDES e remanejamento de R$ 355 milhões de financiamento do Banco do Brasil; oposição contesta superávit e falta de detalhamento das obras.",
+  "dado": {
+   "n": "R$ 945 milhões",
+   "l": "soma do novo empréstimo e do remanejamento aprovados em 1º turno"
+  },
+  "resumo": "A Câmara Municipal de Goiânia aprovou em primeira votação, na quinta-feira (10), dois projetos do prefeito Sandro Mabel, do União Brasil, partido de direita, que somam R$ 945 milhões. Um autoriza empréstimo de até R$ 590 milhões com o BNDES, com garantia da União, para drenagem, controle de cheias, parques e pontes. O outro permite remanejar até R$ 355 milhões de um financiamento de R$ 710 milhões com o Banco do Brasil. Sete vereadores votaram contra o primeiro e oito contra o segundo. Os textos passam pela Comissão de Finanças nesta sexta (11) antes da votação final.",
+  "fundo": "A Câmara Municipal de Goiânia aprovou em primeira votação, na quinta-feira (10), dois projetos do prefeito Sandro Mabel, do União Brasil, partido de direita, que envolvem R$ 945 milhões em operações de crédito. Os textos entraram na pauta do plenário por inclusão e inversão de pauta, um dia depois de liberados pela Comissão de Constituição, Justiça e Redação (CCJR), e ainda precisam passar por segunda votação.\n\nO primeiro projeto autoriza a prefeitura a contratar empréstimo de até R$ 590 milhões com o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), com garantia da União. O segundo permite mudar a destinação de até metade dos R$ 710 milhões de um financiamento com o Banco do Brasil contratado em 2024, na gestão do ex-prefeito Rogério Cruz, o equivalente a R$ 355 milhões. O empréstimo do BNDES teve sete votos contrários e o remanejamento, oito, segundo o Jornal Opção.\n\n## Para onde vai o dinheiro\n\nOs R$ 590 milhões do BNDES são destinados a infraestrutura urbana, ambiental e social, com obras de micro e macrodrenagem, controle de cheias, recuperação de fundos de vale e construção de pontes. De acordo com o Portal Notícias Goiás, a lista inclui obras contra alagamentos no Jardim Atlântico e na bacia do Córrego Botafogo, 18 pontes e travessias e os parques Linear Barreiro, Atlântico, Bosque dos Buritis e Buracão.\n\nO financiamento original do Banco do Brasil previa a construção de 11 unidades de saúde e 8 de educação. O projeto aprovado autoriza aplicar parte dos recursos em obras que não estavam no anexo original ou cujo custo aumentou. O líder do prefeito na Câmara, Wellington Bessa, do Mobiliza, afirmou que escolas e Centros Municipais de Educação Infantil (Cmeis) não avançaram por falta de licitação ou problemas em processos anteriores, e que a revisão dos projetos de engenharia justifica a mudança. O Executivo diz que serão respeitadas as vinculações legais de gastos com saúde e educação.\n\n## As críticas da oposição\n\nVotaram contra o empréstimo do BNDES os vereadores Aava Santiago, do PSB, partido de esquerda; Kátia Maria e Professor Edward Madureira, do PT, partido de esquerda; Coronel Urzêda e Major Vitor Hugo, do PL, partido de direita; Igor Franco, do Podemos; e Sanches da Federal, do PP, partido de direita. Léo José, do Solidariedade, juntou-se a eles na votação do remanejamento.\n\nKátia Maria questionou a necessidade de novo crédito diante do superávit de R$ 1,2 bilhão anunciado pelo próprio prefeito e de outras operações já autorizadas. Ela também criticou a falta de detalhamento das obras e a flexibilização do uso dos recursos, e protocolou duas petições no Ministério Público de Goiás (MPGO), de acordo com o Jornal Opção. A vereadora prepara ainda ação no Tribunal de Justiça (TJGO).\n\nSanches da Federal cobrou clareza sobre as licitações e disse que \"está tudo muito obscuro\". A oposição também criticou a rapidez da tramitação e o fato de os juros só serem definidos na contratação, conforme o Diário de Goiás. Bessa afirmou que a lista de obras é preliminar e que recebe com tranquilidade a possível judicialização.\n\n## O que vem agora\n\nOs projetos vão à Comissão de Finanças, Orçamento e Economia (CFOE) nesta sexta-feira (11), às 10h, na última reunião do ano. O presidente do colegiado, Welton Lemos, do Novo, quer liberar a pauta antes do recesso para que os textos voltem ao plenário em votação definitiva.\n\nNUMS R$ 590 mi|empréstimo com o BNDES;R$ 355 mi|remanejamento do financiamento do Banco do Brasil;7 e 8|votos contrários em cada projeto",
+  "fontes": [
+   [
+    "Jornal Opção (votação e oposição)",
+    "https://www.jornalopcao.com.br/camara-municipal/camara-aprova-projetos-de-emprestimos-de-mabel-que-envolvem-r-945-milhoes-sob-criticas-da-oposicao-903999/"
+   ],
+   [
+    "Portal Notícias Goiás (obras)",
+    "https://portalnoticiasgoias.com.br/camara-goiania-aprova-945-milhoes-emprestimos-remanejamentos/"
+   ],
+   [
+    "Diário de Goiás (BNDES)",
+    "https://diariodegoias.com.br/camara-aprova-em-primeira-votacao-emprestimo-de-r-590-milhoes-pedido-por-mabel/557127/"
+   ],
+   [
+    "O Hoje (CCJ, 9/12)",
+    "https://ohoje.com/2026/12/09/projetos-de-emprestimo-do-paco-sao-aprovados-na-ccj-da-camara-de-goiania/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "sp_natal_inquerito_mp_07",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Prefeitura",
+  "hora": "10/12",
+  "t": "Ministério Público aponta risco elétrico grave na decoração de Natal do Centro de SP e cobra desligamento imediato",
+  "sub": "Laudo da Promotoria mediu mais de 200 volts em estruturas sem aterramento; Prefeitura tem 24 horas para informar providências no caso que já é alvo de inquérito sobre gastos de R$ 19,7 milhões.",
+  "dado": {
+   "n": "216 V",
+   "l": "tensão medida em conector no chão da Rua Direita pela vistoria do MP"
+  },
+  "resumo": "O Ministério Público de São Paulo recomendou na quinta-feira (10) que a Prefeitura desligue, isole e sinalize imediatamente a decoração de Natal do Centro Histórico, depois que um laudo técnico apontou risco elétrico grave e iminente a pedestres. A vistoria encontrou estruturas metálicas sem aterramento, emendas só com fita isolante e cabos de 220 volts junto a materiais inflamáveis. A Prefeitura tem 24 horas para informar as medidas e cinco dias para resposta formal. A Secretaria de Turismo disse não ter registrado choques nem incêndios. A decoração já é alvo de inquérito civil sobre gastos de R$ 19,7 milhões.",
+  "upd": "Promotoria divulgou na quinta (10) laudo que aponta risco elétrico grave na decoração do Centro e recomendou desligamento imediato, com prazo de 24 horas para a Prefeitura informar providências.",
+  "fundo": "O Ministério Público de São Paulo (MP-SP) recomendou na quinta-feira (10) que a Prefeitura da capital desligue, isole e sinalize imediatamente a decoração de Natal do Centro Histórico, depois que um laudo técnico do próprio órgão apontou \"risco elétrico grave e iminente\" à integridade física de pedestres. A Prefeitura, comandada por Ricardo Nunes, do MDB, partido de centro, tem 24 horas a partir da notificação para informar as providências e cinco dias para responder formalmente.\n\nA vistoria passou pelas ruas José Bonifácio, Quintino Bocaiúva, Direita e São Bento, pelo Viaduto do Chá, pelo entorno do Shopping Light, pela escadaria do Theatro Municipal e pela Praça Ramos de Azevedo. Os técnicos foram aos locais depois de relatos de pessoas que levaram choques, de acordo com o SBT News. Foram medidos 210 volts na base de um pórtico na Rua José Bonifácio e 216 volts em um conector no chão da Rua Direita.\n\n## O que o laudo encontrou\n\nO parecer, assinado pelo promotor Paulo Destro, descreve estruturas metálicas iluminadas sem aterramento, emendas feitas apenas com fita isolante comum, sem proteção contra chuva e umidade, e cabos e lâmpadas de 220 volts encostados em materiais combustíveis, como juta, cordas de náilon, folhagens plásticas e grama sintética. Segundo o Metrópoles, os circuitos decorativos foram ligados diretamente à iluminação pública, sem quadros de distribuição nem disjuntores próprios, e não havia sinalização de perigo.\n\nA recomendação foi enviada às secretarias municipais de Turismo e de Cultura, aos institutos Agon e Girassol, que executam os projetos, à concessionária de iluminação pública Ilumina SP e à agência reguladora SP Regula. O MP também pediu que a Prefeitura preserve provas com fotos e vídeos antes e depois de qualquer intervenção, verifique a segurança das demais estruturas natalinas da cidade e alerte a população sobre os pontos perigosos. A Defesa Civil municipal e o Corpo de Bombeiros foram notificados.\n\nEm nota, a Secretaria Municipal de Turismo informou não ter registrado incidentes com choques ou incêndios desde a inauguração da decoração, em 27 de novembro, embora cerca de 600 mil pessoas circulem diariamente pelo Centro. A pasta afirmou que acompanha os serviços e que a empresa responsável já foi notificada. Até a noite de quinta-feira, não havia informação sobre o desligamento das estruturas.\n\n## O inquérito sobre os gastos\n\nA recomendação faz parte do inquérito civil que o MP-SP abriu em 30 de novembro para apurar possíveis atos de improbidade administrativa nos contratos da decoração de 2026, que somam cerca de R$ 19,7 milhões. São dois projetos: o Natal no Centro Histórico, da Secretaria de Turismo, de R$ 13,6 milhões, executado pelo Instituto Agon, e o Natal Iluminado Paulista 2026, da Secretaria de Cultura, de R$ 6,1 milhões, a cargo do Instituto Girassol.\n\nA portaria cita suspeitas de superfaturamento, direcionamento de contratações, duplicidade de despesas e uso de chamamentos públicos no lugar de licitações. Além de Nunes, são investigados o secretário de Cultura, José Antônio Silva Parente, e o secretário de Turismo, Gustavo Lopes de Souza. O prefeito recebeu 15 dias para explicar planejamento e custos, e o Tribunal de Contas do Município (TCM), 30 dias para relatar inspeções.\n\nDepois da abertura do inquérito, Nunes afastou fiscais e gestores dos contratos nas duas secretarias e os substituiu por auditores da Controladoria Geral do Município (CGM), segundo a CNN Brasil. Antes, em 27 de novembro, o prefeito já havia mandado trocar os enfeites da Avenida Paulista após críticas nas redes sociais; a Prefeitura diz que essas peças integram o contrato de iluminação pública com a Ilumina SP, de 2018.\n\n## O que vem agora\n\nO prazo de 24 horas para a Prefeitura informar as medidas vence nesta sexta-feira (11), e a resposta detalhada é esperada em até cinco dias. O prazo de 15 dias dado ao prefeito no inquérito termina em meados de dezembro.\n\n## O que ainda não está confirmado\n\nNão há conclusão sobre superfaturamento ou outra irregularidade nos contratos; o inquérito civil é um procedimento de apuração e não implica acusação formal.\n\nNUMS R$ 19,7 mi|soma dos dois projetos de decoração;24 horas|prazo para a Prefeitura informar providências;216 V|tensão medida na Rua Direita",
+  "fontes": [
+   [
+    "SBT News (laudo e medições, 11/12)",
+    "https://sbtnews.sbt.com.br/noticia/brasil/ministerio-publico-recomenda-desligar-decoracao-de-natal-em-sp-por-risco"
+   ],
+   [
+    "Metrópoles (recomendação, 10/12)",
+    "https://www.metropoles.com/sao-paulo/mpsp-da-24h-para-nunes-atuar-em-decoracao-de-natal-com-risco-eletrico"
+   ],
+   [
+    "Brasil de Fato (parecer)",
+    "https://www.brasildefato.com.br/2026/12/10/decoracao-de-natal-de-nunes-apresenta-risco-eletrico-grave-e-iminente-diz-mp/"
+   ],
+   [
+    "CNN Brasil (afastamentos)",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nunes-afasta-gestores-ligados-a-decoracao-de-natal-em-sp-apos-inquerito/"
+   ],
+   [
+    "SBT News (inquérito)",
+    "https://sbtnews.sbt.com.br/noticia/brasil/mp-investiga-nunes-por-gastos-com-natal-de-r-19-7-milhoes"
+   ]
+  ]
+ }
+}

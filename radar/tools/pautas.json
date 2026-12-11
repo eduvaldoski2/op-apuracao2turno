@@ -22,10 +22,10 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 4/12: o BC paraguaio ativou o leilão dos ativos do Ueno (mais de US$ 1,5 bi contábeis; rombo de US$ 1,95 bi) e iniciou nova etapa de devolução a clientes; Peña, destituído em 6/11, segue preso.",
-   "proximo": "Resultado das propostas pelos ativos do Ueno e projeto de bônus no Congresso paraguaio."
+   "ultimo_fato": "Em 9-11/12: novo desdobramento do caso Ueno Bank e do leilão de ativos (matéria paraguai_ueno_leilao_09 reescrita na edição das 7h de 11/12).",
+   "proximo": "Andamento do leilão dos ativos do Ueno e da devolução a clientes; reação do governo Peña."
   },
   {
    "id": "transicao-lula",
@@ -33,6 +33,10 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "reginaldo_lopes_secom_10",
+    "lula_supersalarios_pl_11",
+    "bastidores_esplanada_11",
+    "fonteles_mec_lula_11",
     "felipe_salto_equipe_trabuco_09",
     "lula_ministerios_votos_centrao_09",
     "pt_caravanas_posse_09",
@@ -98,10 +102,10 @@
     "bastidor_lula_presidenciaveis_06",
     "bastidor_pp_mdic_aguinaldo_06"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10/12: Lula e Alckmin foram diplomados pelo TSE; GZH diz que Matheus Schuch foi chamado para a Previdência, e o Correio do Povo aponta Paulo Pimenta como principal cotado; Janja pediu espaços do DF para caravanas da posse.",
-   "proximo": "Anúncio dos ministros da Previdência e da Secom, sem data."
+   "ultimo_fato": "Em 10/12: Lula escolheu o governador do Piauí, Rafael Fonteles (PT), para o MEC, segundo relato da imprensa, sem confirmação oficial; Camilo Santana segue cotado para a Casa Civil sob desgaste; Lula anunciou que enviará PL contra supersalários.",
+   "proximo": "Anúncio oficial dos ministros nos próximos dias; posse em 1º/1/2027."
   },
   {
    "id": "tse-acoes",
@@ -123,10 +127,10 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10/12: TSE diplomou Lula e Alckmin; a Meta informou que não preservou parte dos dados pedidos na ação ligada a Flávio Bolsonaro.",
-   "proximo": "Decisão do relator sobre a ação contra Flávio Bolsonaro.",
+   "ultimo_fato": "Em 10/12: TSE, presidido por Kassio Nunes Marques, diplomou Lula e Alckmin; Lula defendeu reforma política e criticou o fundo partidário.",
+   "proximo": "Posse em 1º/1/2027; ações eleitorais pendentes no TSE.",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -135,6 +139,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "nikolas_eduardo_carlos_pl_09",
     "valdemar_eua_pl_07",
     "flavio_senado",
     "bastidor_pl_flavio_lealdade_07",
@@ -152,10 +157,10 @@
     "pl_flavio_motta_consulta_121_deputados_17_11",
     "rockbridge_flavio_pf_18"
    ],
-   "verificada": "2026-12-10-19h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 10/12: Valdemar Costa Neto viaja aos EUA para encontrar Eduardo Bolsonaro e tentar reaproximar Flávio da liderança do PL; decisão de Dino sobre o mandato à distância segue pendente.",
-   "proximo": "Encontro Valdemar-Eduardo nos EUA e decisão de Flávio Dino."
+   "verificada": "2026-12-11-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 10-11/12: Nikolas Ferreira reagiu a Eduardo Bolsonaro e disse que não sai do PL; Valdemar Costa Neto está nos EUA com Eduardo.",
+   "proximo": "Volta de Valdemar dos EUA e decisão de Dino sobre o mandato de Flávio."
   },
   {
    "id": "congresso-novo",
@@ -163,6 +168,9 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "senado_master_vorcaro_oitiva_09",
+    "camara_perda_cargo_estupro_09",
+    "senado_streaming_condecine_10",
     "senado_taxa_bancos_big_techs_10_12",
     "senado_pec_ajuste_fiscal_10_12",
     "congresso_agenda_semana_07",
@@ -228,10 +236,10 @@
     "pl_biblia_05",
     "alcolumbre_cactvs_microcredito_06b"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10/12: Senado aprovou a PEC do ajuste (68 a 7 e 66 a 8), com corte de 10% nas emendas, e o projeto que tributa bancos e big techs (47 a 25); ambos voltam à Câmara.",
-   "proximo": "Votação da PEC do ajuste e das mudanças do Senado na Câmara."
+   "ultimo_fato": "Em 10/12 (noite): Câmara aprovou em 1º turno o texto-base da PEC do ajuste (economia cai de R$ 78 bi para R$ 70 bi ao ano, segundo Bruno Moretti) e concluiu o projeto que tributa bancos, big techs e títulos isentos, que vai à sanção; Senado aprovou a regulamentação do streaming.",
+   "proximo": "Destaques e 2º turno da PEC na Câmara na sexta (11); sanção do projeto de tributação."
   },
   {
    "id": "seguranca-publica",
@@ -239,6 +247,8 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "rs_faccao_lider_bolivia_11",
+    "pf_relatorios_ministros_master_10",
     "dosimetria_virtual_20",
     "vorcaro_pai_domiciliar_negada_09",
     "itamaraty_pm_esplanada_08",
@@ -276,10 +286,10 @@
     "galipolo_pf_vorcaro_20",
     "moraes_suspeito_interferencia_24"
    ],
-   "verificada": "2026-12-10-19h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 9/12: a PF entregou ao STF relatórios antes barrados pelo diretor-geral Andrei Rodrigues com menções a Moraes, Toffoli e Kassio no celular de Vorcaro, e outro sem indícios contra André Mendonça.",
-   "proximo": "Análise de Fachin e do plenário do STF, sem data.",
+   "verificada": "2026-12-11-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 10/12: Fachin devolveu a relatoria do caso Master a André Mendonça e enviou à PGR o relatório da PF que cita Mendonça, Moraes, Nunes Marques e Toffoli, mantendo consigo as apurações sobre ministros.",
+   "proximo": "Manifestação da PGR sobre o relatório; próximos passos de Mendonça no caso Master.",
    "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
   },
   {
@@ -288,6 +298,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "senado_pec_ajuste_fiscal_10_12",
     "dino_6x1",
     "escala_6x1_20",
     "decreto_6x1_19",
@@ -297,10 +308,10 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-10-19h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Em 2/12 (divulgado em 6/12) Dino sinalizou julgamento conjunto de quatro ações (CNI e CACB novas) no plenário do STF antes de 16/12 e pediu ao Trabalho o número de acordos fechados em 30 dias; STF tem só duas sessões presenciais até a data. Sem fato novo de 7-8/12 além do já publicado (GZH, 7/12).",
-   "proximo": "Data do julgamento (Dino/Fachin) e resposta do Ministério do Trabalho sobre acordos; 16/12 jornada de 42 horas."
+   "verificada": "2026-12-11-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 10/12: a inclusão da escala 6x1 na PEC do ajuste gerou impasse na Câmara, pegou o Planalto de surpresa e motivou críticas a Camilo Santana (relatado na matéria da PEC).",
+   "proximo": "Votação dos destaques e 2º turno da PEC na sexta (11)."
   },
   {
    "id": "economia-mercado",
@@ -308,6 +319,12 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "bolsa_familia_10_dezembro_03",
+    "inss_prova_vida_golpes_11",
+    "agenda_economica_sexta_11",
+    "salario_minimo_2027_1744_02",
+    "gasolina_pis_cofins_decreto_11",
+    "mercado_fechamento_10_12",
     "dolar_78_pacote_fiscal_10",
     "fed_juros_alta_425_09",
     "cbs_aliquota_senado_10_5",
@@ -431,10 +448,10 @@
     "dolar_572_08",
     "pacote_fiscal_lula_pec_04_12"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10/12: dólar fechou a R$ 5,7822 (+1,69%) e o Ibovespa caiu 1,71%, aos 165.236 pontos, enquanto o Senado votava o pacote fiscal.",
-   "proximo": "IPCA de novembro na sexta (11) e votação da PEC na Câmara.",
+   "ultimo_fato": "Em 10/12: mercado fechou em meio à votação do pacote fiscal (matéria mercado_fechamento_10_12); desoneração de gasolina e etanol prorrogada até o fim do ano; salário mínimo de 2027 pode ir a R$ 1.744.",
+   "proximo": "Fechamento de sexta (11) e Focus de segunda (14).",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -443,6 +460,9 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "eua_cannabis_thc_lei_11",
+    "eua_suprema_tps_venezuela_11",
+    "eua_shutdown_prazo_senado_11",
     "eua_waltz_porta_voz_06",
     "eua_trump_shutdown_08",
     "waltz_porta_voz_05",
@@ -462,10 +482,10 @@
     "eua_delta_atlanta_atrasos_22",
     "eua_tarifas_china_ue_subsidios_25"
    ],
-   "verificada": "2026-12-10-19h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 8-9/12: O diretor de comunicação da Casa Branca, Steven Cheung, anunciou na terça-feira (8) que deixará o governo Trump no início de 2027, após dois anos no cargo, para atuar no setor privado.",
-   "proximo": "Nome do novo embaixador na ONU e posse de Waltz em 1/1.",
+   "verificada": "2026-12-11-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 10-11/12: prazo de financiamento do governo no Senado dos EUA e risco de shutdown; Suprema Corte e TPS de venezuelanos.",
+   "proximo": "Votação do financiamento no Congresso dos EUA.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
   },
   {
@@ -506,10 +526,10 @@
     "franca_vistos_russos_06",
     "ucrania_paz_europa_07"
    ],
-   "verificada": "2026-12-10-19h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 10/12: na coletiva anual, Putin disse que a libertação total do Donbass é inevitável, recusou prazo para o fim da guerra, convidou Zelensky a negociar em Moscou e prometeu reforçar Kaliningrado; Zelensky recusa e sugere outro local.",
-   "proximo": "Reação de Kiev e dos governos europeus; não há rodada de negociação marcada."
+   "verificada": "2026-12-11-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Em 10-11/12: depois da coletiva anual de Putin, que chamou de inevitável a tomada do Donbass, Kiev e Europa reagiram; matéria reescrita.",
+   "proximo": "Novas rodadas de negociação e ataques."
   },
   {
    "id": "israel-governo",
@@ -529,10 +549,10 @@
     "israel_coalizao_20",
     "israel_eisenkot_governo_23"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10/12: Knesset aprovou o governo de Gadi Eisenkot por 58 a 50, com 11 abstenções, e Netanyahu deixou o cargo após quase 19 anos.",
-   "proximo": "Composição do gabinete de Eisenkot e primeiros atos do governo."
+   "ultimo_fato": "Em 10-11/12: Gadi Eisenkot tomou posse como primeiro-ministro após o Knesset aprovar o governo por 58 a 50; conversou por telefone com Trump.",
+   "proximo": "Primeiros atos do governo Eisenkot."
   },
   {
    "id": "ira-oriente-medio",
@@ -555,9 +575,9 @@
     "houthis_pif_tower_20",
     "ira_cantora_chibatadas_24"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false,
-   "ultimo_fato": "Em 8-9/12: Os houthis do Iêmen atingiram na madrugada desta quarta-feira (9) o Kingdom Centre, torre de 99 andares no centro de Riad, e deixaram 13 feridos, seis deles estrangeiros.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 8-9/12: Os houthis do Iêmen atingiram na madrugada desta quarta-feira (9) o Kingdom Centre, torre de 99 andares no centro de Riad, e deixaram 13 feridos, seis deles estrangeiros.",
    "proximo": "Acompanhar a investigação e as ações no Golfo."
   },
   {
@@ -567,10 +587,10 @@
    "materias": [
     "interpol_forca_tarefa_sul_01_12"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países com sede em Buenos Aires; sem fato novo em 6-7/12.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países com sede em Buenos Aires; sem fato novo em 6-7/12.",
    "proximo": "Operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -581,10 +601,10 @@
     "chile_bc_rosanna_costa_02",
     "chile_bc_sucessao_costa_06"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Rosanna Costa anunciou em 1/12 a saída do BC do Chile a partir de 3/2/2027; sem indicação do sucessor verificada em 6-7/12.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Rosanna Costa anunciou em 1/12 a saída do BC do Chile a partir de 3/2/2027; sem indicação do sucessor verificada em 6-7/12.",
    "proximo": "Indicação do novo presidente ao Senado.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -595,10 +615,10 @@
     "venezuela_indultos_delcy_02",
     "venezuela_indultos_delcy_06"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Até 7/12 não havia decreto, lista nem critérios para os indultos anunciados por Delcy Rodríguez em 1º/12; o governo diz ter libertado 400 presos políticos, número contestado pelo El Espectador.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Até 7/12 não havia decreto, lista nem critérios para os indultos anunciados por Delcy Rodríguez em 1º/12; o governo diz ter libertado 400 presos políticos, número contestado pelo El Espectador.",
    "proximo": "Decreto e lista de beneficiados ao longo de dezembro; contagem do Foro Penal.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -610,10 +630,10 @@
     "mg_propag_teto_plenario_02",
     "mg_teto_gastos_propag_08"
    ],
-   "ultimo_fato": "Em 9/12: a Assembleia de Minas aprovou em segundo turno, por 36 a 0, o teto de gastos exigido pelo Propag.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 9/12: a Assembleia de Minas aprovou em segundo turno, por 36 a 0, o teto de gastos exigido pelo Propag.",
    "proximo": "Sanção do governador e adesão formal ao Propag.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -625,10 +645,10 @@
     "rj_upa_greve_medicos_07",
     "rj_upas_plantao_medicos_08"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Em 30/11 e 1º/12 o Diário do Rio informou que as UPAs estaduais passaram a atender só urgências e terão redução de salário; em 3/12 o sindicato marcou reunião com o governo para a semana seguinte.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 30/11 e 1º/12 o Diário do Rio informou que as UPAs estaduais passaram a atender só urgências e terão redução de salário; em 3/12 o sindicato marcou reunião com o governo para a semana seguinte.",
    "proximo": "Reunião do sindicato com o governo (semana de 7/12) e decisão sobre a greve.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -638,10 +658,10 @@
    "materias": [
     "sp_pastelaria_pcc_contratos_02"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Em 2-3/12 o Gaeco/MPSP cumpriu 69 mandados, três prisões preventivas (incluindo o pregoeiro de Barueri) e afastou seis servidores por 180 dias; nova apuração aponta oito pregões de Barueri sob suspeita; sem desdobramento judicial em 6-7/12. (a menção a delegada presa na pauta refere-se à Operação Serpens, de janeiro.)",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 2-3/12 o Gaeco/MPSP cumpriu 69 mandados, três prisões preventivas (incluindo o pregoeiro de Barueri) e afastou seis servidores por 180 dias; nova apuração aponta oito pregões de Barueri sob suspeita; sem desdobramento judicial em 6-7/12. (a menção a delegada presa na pauta refere-se à Operação Serpens, de janeiro.)",
    "proximo": "Acompanhar denúncia, sindicâncias de Barueri e Osasco e novas medidas dentro dos 180 dias.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -652,10 +672,10 @@
     "leilao_baterias_aneel_02_12",
     "leilao_baterias_06"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam 2,99 GW e R$ 20,4 bilhões; a Justiça Federal negou em 25/11 suspender os leilões e o rateio de custos segue no Congresso (PL 3.716/2026) e no STF; nada novo verificado em 6-7/12.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam 2,99 GW e R$ 20,4 bilhões; a Justiça Federal negou em 25/11 suspender os leilões e o rateio de custos segue no Congresso (PL 3.716/2026) e no STF; nada novo verificado em 6-7/12.",
    "proximo": "Homologação, contratos e PL do rateio na Câmara.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -665,10 +685,10 @@
    "materias": [
     "lula_paaf_contratos_publicos_02_12"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). Lula assinou o projeto em 2/12; sem protocolo ou relator verificado até 7/12.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Lula assinou o projeto em 2/12; sem protocolo ou relator verificado até 7/12.",
    "proximo": "Protocolo e distribuição no Congresso.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -679,10 +699,10 @@
     "rj_alerj_saude_municipios_250mi_02",
     "rj_alerj_repasse_saude_08"
    ],
-   "ultimo_fato": "Sem fato novo verificado em 8-9/12 (busca da edição das 7h de 9/12). A Alerj aprovou em 2/12 o PL 8.535/26, de R$ 250 milhões para 92 municípios; até 7/12 não havia registro de sanção.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). A Alerj aprovou em 2/12 o PL 8.535/26, de R$ 250 milhões para 92 municípios; até 7/12 não havia registro de sanção.",
    "proximo": "Sanção ou veto do governador em exercício e publicação no Diário Oficial.",
    "aberta": true,
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false
   },
   {
@@ -695,9 +715,9 @@
     "brb_cldf_projeto_08",
     "brb_bloqueio_bens_05"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false,
-   "ultimo_fato": "Em 9/12: a Câmara Legislativa aprovou em primeiro turno, por 17 a 7, o projeto que autoriza federalizar ou privatizar o BRB, depois da fala do presidente do banco.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 9/12: a Câmara Legislativa aprovou em primeiro turno, por 17 a 7, o projeto que autoriza federalizar ou privatizar o BRB, depois da fala do presidente do banco.",
    "proximo": "Segundo turno na CLDF."
   },
   {
@@ -709,9 +729,9 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": false,
-   "ultimo_fato": "Em 9/12: apoiadores do Hezbollah fizeram greve e bloquearam acessos ao aeroporto de Beirute; o Exército foi acionado.",
+   "ultimo_fato": "Sem fato novo verificado em 10-11/12 (busca da edição das 7h de 11/12). Em 9/12: apoiadores do Hezbollah fizeram greve e bloquearam acessos ao aeroporto de Beirute; o Exército foi acionado.",
    "proximo": "Decisão do Conselho Judicial e novas mobilizações."
   },
   {
@@ -722,9 +742,9 @@
    "materias": [
     "juscelino_stf_julgamento_15_12"
    ],
-   "verificada": "2026-12-10-19h",
-   "fato_novo": true,
-   "ultimo_fato": "Em 10/12: STF marcou para 15/12 o julgamento da denúncia contra Juscelino Filho e outras cinco pessoas; relator Flávio Dino já votou para aceitá-la.",
+   "verificada": "2026-12-11-07h",
+   "fato_novo": false,
+   "ultimo_fato": "Em 10/12: STF marcou para 15/12 o julgamento da denúncia contra Juscelino Filho e outras cinco pessoas; relator Flávio Dino já votou para aceitá-la (matéria ampliada em 11/12).",
    "proximo": "Julgamento na Primeira Turma em 15/12."
   },
   {
@@ -735,72 +755,72 @@
    "materias": [
     "rio_bonito_prefeito_morto_09"
    ],
-   "verificada": "2026-12-10-19h",
+   "verificada": "2026-12-11-07h",
    "fato_novo": true,
-   "ultimo_fato": "Em 10/12: polícia identificou arma e carro usados no crime; suspeitos estavam nervosos e a placa foi adulterada, segundo a Folha.",
-   "proximo": "Autoria, motivação e eventual prisão; cremação prevista para sábado (12)."
+   "ultimo_fato": "Em 10-11/12: avanço na investigação do assassinato do prefeito de Rio Bonito (matéria reescrita na edição das 7h de 11/12).",
+   "proximo": "Prisões e identificação dos autores."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: Netanyahu deixa o cargo após voto de confiança a Eisenkot (58 a 50); sem outra queda de chefe de Estado nas buscas."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Eisenkot assume em Israel; sem outra queda de chefe de Estado ou governo nas buscas."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: Paraguai sem fato novo verificado nesta passada além do leilão do Ueno já registrado."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Milei completa 3 anos (matéria atualizada); Peru: censura a chanceler; Paraguai: caso Ueno atualizado."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: sem fato novo verificado nesta passada além do registrado nas edições anteriores."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Ucrânia após coletiva de Putin; Oriente Médio com novo governo em Israel."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: Câmara dos EUA aprova proibição de carros chineses até 2042 (manchete de cinco veículos); Milei promulga reforma do Banco Central argentino (manchete de quatro veículos)."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: EUA: prazo de financiamento no Senado e TPS de venezuelanos na Suprema Corte; UE: orçamento e Sánchez."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "19h: Fed elevou juros para 4%-4,25% na véspera; dólar e Ibovespa reagiram no Brasil.",
-   "feita": "2026-12-10-19h"
+   "achado": "7h: nada novo de crise bancária; mercado brasileiro sob o pacote fiscal.",
+   "feita": "2026-12-11-07h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: Janja pede espaços do DF para caravanas da posse; Previdência com dois nomes gaúchos em disputa."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Lula diplomado, PL dos supersalários, Fonteles no MEC (relato), bastidores da Esplanada."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: Senado aprova PEC do ajuste (corte de 10% em emendas) e projeto de tributação de bancos e big techs; Câmara aprovou perda de cargo por estupro (9/12)."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Câmara aprova PEC do ajuste em 1º turno e conclui tributação de bancos e big techs; Senado aprova streaming."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: STF marca para 15/12 o julgamento de Juscelino Filho; Mendonça nega domiciliar ao Careca do INSS; comissão do Senado aprova ouvir Vorcaro."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Fachin devolve Master a Mendonça e envia relatório da PF à PGR; Juscelino julgado em 15/12."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: sem pesquisa nova de aprovação nesta passada."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: Ipsos-Ipec: aprovação de Lula 51%; Nikolas x Eduardo no PL."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: dólar R$ 5,78 (+1,69%); Ibovespa -1,71%; orçamento de 2027 prevê R$ 26,7 bilhões extras."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: fechamento de 10/12, gasolina, salário mínimo, agenda."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: RJ: Alerj adia aumento do salário do governador e prefeito de Rio Bonito é morto; DF: criança morre em Águas Claras; PA: R$ 1 mi para queimadas."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: RJ (taxa de turismo, Rio Bonito), SP, MG (Cleitinho, chuvas), NE (TCE-PE, Noronha), Sul (facção RS, barco), Norte (Belém, descartada por fonte única), CO (MS, Goiânia)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-10-19h",
-   "achado": "19h: pautas P0/P1 verificadas; fato novo em transição, TSE, Congresso, Israel, economia, Juscelino e Rio Bonito."
+   "feita": "2026-12-11-07h",
+   "achado": "7h: todas as pautas P0/P1 verificadas; ver ultimo_fato."
   }
  ]
 }

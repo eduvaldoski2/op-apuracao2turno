@@ -1,0 +1,52 @@
+{
+ "id": "lula_ministerios_votos_centrao_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Planalto",
+  "hora": "10/12",
+  "t": "Centrão aprova PEC fiscal na Câmara enquanto Lula fecha ministros; Fonteles é convidado para o MEC",
+  "sub": "Texto-base passou por 356 a 116 com votos do bloco que negocia pastas; Lula prepara lista de ministros para sábado (12).",
+  "dado": {
+   "n": "356",
+   "l": "votos a favor da PEC do ajuste fiscal no 1º turno da Câmara"
+  },
+  "resumo": "A Câmara aprovou na quinta-feira (10), em primeiro turno, o texto-base da PEC do ajuste fiscal por 356 votos a 116, com apoio do Centrão, que negocia ministérios no quarto mandato de Lula. Os destaques são votados nesta sexta (11). Lula convidou o governador do Piauí, Rafael Fonteles (PT), para o MEC, e pretende divulgar uma lista de ministros no sábado (12). PSD, MDB, União Brasil e PP já apresentaram nomes para Cidades, Agricultura, Transportes, Turismo e outras pastas.",
+  "fundo": "A Câmara dos Deputados aprovou na quinta-feira (10), em primeiro turno, o texto-base da proposta de emenda à Constituição (PEC) do ajuste fiscal, por 356 votos a 116, com três abstenções. A votação era o principal teste para os partidos do Centrão, bloco de legendas de centro e de direita, que negociam ministérios no quarto mandato do presidente Lula, do PT, partido de esquerda. Os deputados retomam nesta sexta-feira (11) a análise dos destaques.\n\nSegundo o Poder360, o Centrão garantiu a aprovação mesmo com votos contrários de parlamentares governistas. Uma PEC precisa de 308 votos em cada turno na Câmara. Lula condiciona a entrega de pastas a partidos como PSD, MDB, União Brasil, PP e Republicanos ao apoio nas votações do Congresso, e a aprovação do pacote é o primeiro termômetro dessa troca.\n\n## Novos nomes na Esplanada\n\nDo lado do PT, Lula convidou o governador reeleito do Piauí, Rafael Fonteles, para o Ministério da Educação, segundo o Estadão. Os dois se reuniram na quarta-feira (9), no Palácio da Alvorada, e o anúncio deve sair nos próximos dias. Fonteles foi reeleito no primeiro turno com 70,9% dos votos válidos e chegou a ser cotado para a Fazenda, antes da escolha do banqueiro Luiz Carlos Trabuco, conforme o Jornal Opção.\n\nA escolha coloca Fonteles ao lado do senador Camilo Santana, do PT do Ceará e escolhido para a Casa Civil, entre os possíveis sucessores de Lula em 2030. Camilo chega ao cargo com desgaste: uma ala do governo criticou sua condução como relator da PEC no Senado, aprovada na quinta (10) após adiamentos e choques com o Planalto, segundo a Folha de S.Paulo.\n\nA deputada Benedita da Silva, do PT do Rio de Janeiro, foi convidada para o futuro Ministério dos Idosos e aceitou, segundo aliados do presidente. Lula pretende divulgar uma lista de ministros no sábado (12). Até agora, foram anunciados oficialmente Trabuco, na Fazenda, e o vice-presidente Geraldo Alckmin, do PSB, partido de esquerda, na Segurança Pública.\n\n## O que o Centrão pede\n\nEntre os nomes do Centrão encaminhados ou pedidos pelos partidos estão Gilberto Kassab, presidente do PSD, partido de centro, para as Cidades, e o deputado Domingos Neto (PSD-CE) para a Agricultura, de acordo com a Folha de Pernambuco. O MDB, também de centro, pede Renan Filho para os Transportes e o deputado Isnaldo Bulhões Jr. (MDB-AL) para a Secretaria de Relações Institucionais, responsável pela articulação com o Congresso. Do União Brasil, partido de direita, Pedro Lucas Fernandes (MA) deve ir para a Integração e Desenvolvimento Regional e Moses Rodrigues (CE) para o Turismo. O PP pede Cláudio Cajado para o Esporte e Aguinaldo Ribeiro para a Indústria e Comércio.\n\nA negociação também chega aos estados. No Tocantins, os deputados Jair Farias, do União Brasil, e Lucas Campelo, do Republicanos, começaram a se aproximar da base do governo em troca da indicação de cerca de 40 cargos federais no estado, entre diretorias e superintendências, segundo o portal T1 Notícias.\n\n## O que vem agora\n\nA Câmara vota nesta sexta (11) os destaques e, depois, o segundo turno da PEC. O resultado deve pesar na lista de sábado (12) e na distribuição das pastas do Centrão.\n\n## O que ainda não está confirmado\n\nFonteles, Benedita, Camilo e os nomes do Centrão não foram oficializados pelo Planalto. A data do anúncio pode mudar.\n\nNUMS 356|votos a favor da PEC no 1º turno da Câmara;308|votos mínimos para aprovar PEC;12/12|data prevista para a lista de ministros;40|cargos federais negociados no Tocantins",
+  "fontes": [
+   [
+    "g1 (votação na Câmara)",
+    "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml"
+   ],
+   [
+    "Poder360 (Centrão salva PEC)",
+    "https://www.poder360.com.br/poder-congresso/com-votos-contrarios-de-governistas-centrao-salva-pec-fiscal-de-lula/"
+   ],
+   [
+    "Estadão (Fonteles no MEC)",
+    "https://www.estadao.com.br/politica/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/"
+   ],
+   [
+    "Jornal Opção (Fonteles)",
+    "https://www.jornalopcao.com.br/ultimas-noticias/lula-escolhe-governador-reeleito-do-piaui-rafael-fonteles-para-assumir-ministerio-da-educacao-904172/"
+   ],
+   [
+    "Folha de S.Paulo (Camilo)",
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ala-do-governo-lula-critica-conducao-de-camilo-na-pec-do-ajuste-fiscal-e-liga-alerta-sobre-casa-civil.shtml"
+   ],
+   [
+    "Folha de S.Paulo (Benedita)",
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-convida-benedita-para-futuro-ministerio-dos-idosos-afirmam-aliados.shtml"
+   ],
+   [
+    "Folha de Pernambuco (nomes do Centrão)",
+    "https://www.folhape.com.br/politica/psd-apresenta-nomes-de-kassab-para-cidades-e-domingos-neto-para/527710/"
+   ],
+   [
+    "T1 Notícias (cargos no Tocantins)",
+    "https://t1noticias.com.br/blog-da-tum/jair-farias-e-lucas-campelo-integrarao-base-de-lula-e-indicarao-cargos-federais/145040/"
+   ]
+  ],
+  "upd": "A Câmara aprovou na quinta (10) o texto-base da PEC fiscal com votos do Centrão, e Lula convidou Rafael Fonteles para o MEC."
+ }
+}

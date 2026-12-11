@@ -1,0 +1,41 @@
+{
+ "id": "stf_consulta_indigenas_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "9/12",
+  "ampliada": true,
+  "t": "STF mantém exigência de consulta prévia a indígenas antes de obras que os afetem",
+  "sub": "Por unanimidade, o plenário rejeitou ação de Roraima apresentada em 2018; para o relator, Luiz Fux, a consulta não é um veto absoluto e a regulamentação cabe ao Congresso.",
+  "dado": {
+   "n": "8 anos",
+   "l": "tempo entre a ação de Roraima (2018) e o julgamento"
+  },
+  "resumo": "Por unanimidade, o STF rejeitou nesta quarta (9) a ADI 5905, ação do governo de Roraima, e manteve a exigência de consulta prévia aos povos indígenas e comunidades tradicionais antes de medidas ou obras que os afetem diretamente. Para o relator, ministro Luiz Fux, a consulta não tem efeito de veto: o poder público pode seguir sem consentimento, desde que considere as manifestações e fundamente a decisão.",
+  "fundo": "O Supremo Tribunal Federal (STF) manteve por unanimidade, na quarta-feira (9), a exigência de consulta prévia aos povos indígenas e às comunidades tradicionais antes de medidas do poder público que possam afetá-los diretamente. O plenário rejeitou a Ação Direta de Inconstitucionalidade (ADI) 5905, apresentada pelo governo de Roraima, e fixou que a consulta não dá a esses grupos poder de veto.\n\nA regra vem da Convenção 169 da Organização Internacional do Trabalho (OIT), tratado sobre povos indígenas e tribais que o Brasil ratificou e que prevê consulta livre, prévia e informada. Segundo o Estadão Conteúdo, reproduzido por O Liberal, a exigência vale para obras públicas, propostas legislativas e decisões administrativas.\n\n## A ação de Roraima\n\nO governo de Roraima, então chefiado por Suely Campos, entrou com a ação em 2018 contra os decretos legislativo e presidencial que incorporaram a Convenção 169 ao direito brasileiro. O estado alegava que a consulta prévia como condição para obras prejudicava o desenvolvimento socioeconômico local e afrontava a autonomia estadual.\n\nO pedido de liminar tinha um alvo concreto: liberar a construção da linha de transmissão de energia entre Manaus e Boa Vista, que conectaria Roraima ao Sistema Interligado Nacional, a rede que integra a geração e a distribuição de eletricidade no país. Roraima era o único estado fora dessa rede, e o traçado do linhão atravessa a Terra Indígena Waimiri-Atroari. O relator, ministro Luiz Fux, não analisou a liminar e levou o mérito diretamente ao plenário, segundo o mesmo relato.\n\n## O que diz a tese\n\nFux afirmou que a Convenção 169 concretiza direitos já previstos na Constituição de 1988, como a autonomia dos povos indígenas, e propôs o que chamou de tese minimalista, acompanhada por todos os ministros. Pelo texto aprovado, o poder público pode seguir com a medida mesmo sem o consentimento dos consultados, desde que leve em conta as manifestações e apresente fundamentação adequada.\n\nA consulta deve ocorrer sem pressões ou constrangimentos e com informações suficientes para os grupos afetados. O Supremo não definiu procedimentos detalhados: para o relator, o Congresso Nacional tem melhores condições institucionais de regulamentar o tema. Conforme a Folha BV, a exigência alcança, entre outros, linhas de transmissão e distribuição de energia, redes de comunicação e estradas.\n\n## O que vem agora\n\nCom a decisão, a consulta segue como etapa obrigatória para obras e medidas que afetem territórios indígenas em todo o país, mas sem efeito de veto. A regulamentação do procedimento, se ocorrer, depende de lei aprovada pelo Congresso.\n\nNUMS 2018|ano em que Roraima apresentou a ação;unânime|placar no plenário do STF;169|número da convenção da OIT mantida",
+  "fontes": [
+   [
+    "O Liberal (Estadão Conteúdo)",
+    "https://www.oliberal.com/politica/stf-confirma-exigencia-de-consulta-previa-a-indigenas-para-obras-e-acoes-do-poder-publico-1.1202898"
+   ],
+   [
+    "News Rondônia",
+    "https://newsrondonia.com.br/politica/2026/12/09/stf-mantem-consulta-previa-aos-povos-indigenas/"
+   ],
+   [
+    "Folha BV",
+    "https://www.folhabv.com.br/politica/stf-rejeita-acao-do-governo-suely-contra-consulta-previa-aos-povos-indigenas-para-execucao-de-obras-publicas/"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/politica/noticia/2026/12/09/stf-decide-que-e-constitucional-convencao-que-exige-consulta-previa-a-indigenas-sobre-obras-em-seus-territorios.ghtml"
+   ],
+   [
+    "Correio da Manhã",
+    "https://www.correiodamanha.com.br/economia/justica/2026/12/341709-stf-retoma-debate-sobre-consulta-a-povos-indigenas-no-brasil.html"
+   ]
+  ],
+  "upd": "Matéria ampliada com a base legal da consulta prévia, os casos em julgamento e o que vem no STF."
+ }
+}

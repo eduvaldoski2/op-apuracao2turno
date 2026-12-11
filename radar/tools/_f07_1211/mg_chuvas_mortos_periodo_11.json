@@ -1,0 +1,36 @@
+{
+ "id": "mg_chuvas_mortos_periodo_11",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas · Chuvas",
+  "hora": "10/12",
+  "t": "Mortes no período chuvoso em Minas sobem para cinco após inundação em Caratinga e raio em Braúnas",
+  "sub": "Balanço da Defesa Civil estadual registra 263 desabrigados, cerca de 2,8 mil desalojados e 70 decretos de situação de emergência desde 1º de outubro.",
+  "dado": {
+   "n": "5",
+   "l": "mortes ligadas às chuvas em MG desde 1º de outubro"
+  },
+  "resumo": "Subiu para cinco o número de mortos em Minas Gerais no período chuvoso iniciado em 1º de outubro, segundo balanço da Defesa Civil estadual divulgado na quinta-feira (10). As duas mortes mais recentes ocorreram no Vale do Rio Doce: um homem atingido por um raio na zona rural de Braúnas e outro, de cerca de 40 anos, encontrado morto em casa após a cheia do Rio Caratinga. O balanço registra 263 desabrigados, cerca de 2,8 mil desalojados, aproximadamente 503 mil pessoas afetadas e 70 decretos de situação de emergência.",
+  "fundo": "O número de mortes ligadas às chuvas em Minas Gerais no período chuvoso 2026/2027 subiu para cinco, de acordo com o balanço da Coordenadoria Estadual de Defesa Civil (Cedec) divulgado na quinta-feira (10). As duas vítimas mais recentes morreram no Vale do Rio Doce, no Leste do estado, durante os temporais do início da semana. O período chuvoso é contado pela Defesa Civil de 1º de outubro a 31 de março.\n\nEm Caratinga, um homem de cerca de 40 anos foi encontrado morto dentro de casa, às margens do Rio Caratinga, depois que o rio subiu durante a noite e inundou o imóvel. O corpo foi localizado pela Polícia Militar na manhã de quarta-feira (9). Segundo o boletim de ocorrência citado pelo jornal O Tempo, moradores disseram que ele foi orientado a deixar a casa na noite de terça-feira (8), mas se recusou a sair.\n\nNa zona rural de Braúnas, município da mesma região, um homem morreu atingido por um raio enquanto procurava abrigo sob uma árvore durante uma tempestade. Sexo e idade da vítima não foram divulgados pelas autoridades, de acordo com o Metrópoles.\n\n## As mortes anteriores\n\nA primeira morte do período ocorreu em 30 de outubro, em Guarará, na Zona da Mata, onde um homem foi arrastado pela correnteza. Em 2 de novembro, feriado de Finados, um motociclista de 23 anos caiu da moto no bairro Camargos, na região Oeste de Belo Horizonte, foi levado pela enxurrada até um bueiro e morreu no local.\n\nEm 20 de novembro, em Lagoa dos Patos, no Norte de Minas, um homem de 49 anos foi levado pela correnteza de um córrego ao tentar salvar o filho, que havia caído durante a travessia. O filho sobreviveu, e o corpo do pai foi encontrado por moradores preso a uma árvore, a cerca de 5 quilômetros do ponto da queda, segundo o portal BHAZ.\n\n## Desabrigados e emergências\n\nAlém das mortes, o balanço estadual contabiliza 263 desabrigados, pessoas que perderam a casa e dependem de abrigo público, e cerca de 2,8 mil desalojados, que deixaram suas residências e estão em casas de parentes ou amigos. A Defesa Civil estima em aproximadamente 503 mil o número de pessoas afetadas de alguma forma pelos temporais. Há 70 decretos municipais de situação de emergência registrados no período.\n\nNa própria quinta-feira, novas chuvas fortes atingiram Belo Horizonte e cidades da Região Metropolitana, com registros de alagamentos em vídeos divulgados por moradores.\n\nO período anterior, 2025/2026, terminou com mais de 90 mortes, o mais letal em 20 anos na série da Defesa Civil estadual. O recorde anterior da série recente era de 74 mortes, em 2019/2020, temporada marcada pelas enchentes de janeiro na capital e na Grande BH.\n\n## O que vem agora\n\nO período chuvoso vai até 31 de março, e dezembro e janeiro concentram historicamente os maiores volumes de chuva no estado. A Defesa Civil orienta moradores de áreas de risco a deixar as casas quando houver alerta de cheia.\n\nNUMS 5|mortes no período chuvoso;263|desabrigados;70|decretos de situação de emergência",
+  "fontes": [
+   [
+    "O Tempo (balanço, 10/12)",
+    "https://www.otempo.com.br/cidades/2026/12/10/sobe-para-cinco-numero-de-mortos-em-mg-no-atual-periodo-chuvoso"
+   ],
+   [
+    "Metrópoles (números da Defesa Civil)",
+    "https://www.metropoles.com/minas-gerais/sobe-para-5-o-numero-de-mortos-pelas-chuvas-em-minas-gerais"
+   ],
+   [
+    "BHAZ (vítimas)",
+    "https://bhaz.com.br/noticias/minas-gerais/periodo-chuvoso-cinco-mortes-minas-gerais/"
+   ],
+   [
+    "O Tempo (chuva em BH, 10/12)",
+    "https://otempo.com.br/cidades/2026/12/10/videos-bh-e-cidades-da-regiao-metropolitana-sao-atingidas-por-fortes-chuvas-nesta-quinta-10-12"
+   ]
+  ]
+ }
+}

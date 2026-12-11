@@ -1,0 +1,44 @@
+{
+ "id": "ar_milei_tres_anos_economia_07c",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Argentina",
+  "hora": "10/12",
+  "t": "Milei completa três anos de governo lançando campanha de 2027 em Buenos Aires e atacando Kicillof",
+  "sub": "Na véspera, o presidente promulgou a reforma do Banco Central que proíbe financiar o Tesouro; a inflação está em 33,1% e a atividade caiu dois trimestres seguidos.",
+  "dado": {
+   "n": "33,1%",
+   "l": "inflação argentina em 12 meses até outubro"
+  },
+  "resumo": "O presidente argentino Javier Milei, do A Liberdade Avança, de direita, marcou na quinta-feira (10) três anos de governo lançando em Pilar a campanha do partido na província de Buenos Aires para 2027. Ele prometeu vencer no primeiro turno e acusou o governador peronista Axel Kicillof pela insegurança. Na quarta (9), promulgou a reforma do Banco Central que proíbe financiar o Tesouro. O governo exibe superávit fiscal e reservas de US$ 48 bilhões, mas a inflação está em 33,1% em 12 meses e o desemprego, em 7,9%.",
+  "fundo": "O presidente argentino, Javier Milei, do partido A Liberdade Avança (LLA), de direita, marcou na quinta-feira (10) o terceiro aniversário de sua posse com o lançamento da campanha do partido na província de Buenos Aires para as eleições de 2027. Em congresso num hotel de Pilar, na Grande Buenos Aires, ele prometeu \"pintar de violeta\" a província, a cor do partido, e disse que a LLA vencerá no primeiro turno.\n\nO alvo principal foi o governador bonaerense, Axel Kicillof, peronista e um dos principais nomes da oposição. Milei disse que a província vive um \"banho de sangue\" pela \"inoperância\" do kirchnerismo, a corrente peronista ligada à ex-presidente Cristina Kirchner, e afirmou que Kicillof entregou a política aos criminosos, segundo o Diario Popular. \"Há três anos nos diziam que era impossível\", disse o presidente.\n\n## Campanha antecipada\n\nO congresso reuniu mais de 1.300 pessoas, entre elas a secretária-geral da Presidência e irmã do presidente, Karina Milei, o presidente da Câmara dos Deputados, Martín Menem, e o chefe de Gabinete, Diego Santilli, apontado como provável candidato da LLA ao governo da província. Santilli ficou em segundo plano, e sua candidatura não foi mencionada no palco, de acordo com o site Examedia. Milei elogiou integrantes de sua equipe, como Sandra Pettovello, Patricia Bullrich e Alejandra Monteoliva.\n\nVinte e uma mesas temáticas entregaram ao presidente um livro com propostas para a província sob o lema \"A Província que Queremos\". O documento propõe reformar a Constituição provincial e acabar com o Legislativo de duas Casas, cortar 70% do organograma do governo estadual, reduzir aos poucos o imposto sobre Ingressos Brutos, que incide sobre o faturamento das empresas, e reestruturar o IOMA, o plano de saúde dos servidores bonaerenses.\n\nNa véspera, quarta-feira (9), Milei comandou na sede do Banco Central da República Argentina (BCRA) o ato de promulgação da reforma da Carta Orgânica da instituição, aprovada pelo Congresso em 26 de novembro. A nova lei, que entra em vigor em 18 de dezembro, faz da preservação do valor da moeda a missão principal do banco e proíbe adiantamentos ao Tesouro e a compra direta de títulos públicos na emissão, segundo a Forbes Argentina. Antes do discurso, o presidente arrancou as letras de uma placa com o artigo 3º da antiga carta, instalada no governo de Cristina Kirchner.\n\n## O balanço do governo e a economia real\n\nA Porta-Voz da Presidência publicou um balanço intitulado \"Três anos do governo mais reformista da história\". O texto lista superávit fiscal em 2024, 2025 e nos dez primeiros meses de 2026, inflação de 211,4% em 2023, 117,8% em 2024 e 31,5% em 2025, saldo comercial acima de US$ 24 bilhões de janeiro a outubro e reservas brutas acima de US$ 48 bilhões, segundo o Examedia. Dentro do governo, porém, um auxiliar próximo de Karina Milei admitiu à agência Noticias Argentinas que \"a foto ainda não é boa\".\n\nA inflação está em 33,1% nos 12 meses até outubro, acima do fechamento de 2025. A atividade caiu 0,6% no segundo trimestre e 1,8% no terceiro, segundo o Indec, o instituto de estatísticas argentino, o que abriu debate sobre recessão técnica; o ministro da Economia, Luis Caputo, contesta o termo. O desemprego chegou a 7,9% no segundo trimestre, ante 5,7% no fim de 2023, e a informalidade, a 45%.\n\nO Centro de Economia Política Argentina (Cepa), centro de estudos crítico ao governo, calcula a perda de mais de 467 mil empregos formais entre novembro de 2023 e agosto de 2026. A pobreza medida pelo Indec ficou em 32,3% no primeiro semestre de 2026, abaixo dos 41,7% do fim de 2023, mas acima do fim de 2025; o Observatório da Dívida Social da Universidade Católica Argentina (UCA) estima 43,4%.\n\n## O que vem agora\n\nO PIB oficial do terceiro trimestre sai em 16 de dezembro, e a nova carta do Banco Central passa a valer dois dias depois. A eleição presidencial está prevista para 24 de outubro de 2027.\n\nNUMS 33,1%|inflação em 12 meses até outubro;7,9%|desemprego no 2º trimestre;US$ 48 bi|reservas brutas do Banco Central",
+  "fontes": [
+   [
+    "Diario Popular (congresso em Pilar)",
+    "https://www.diariopopular.com.ar/politica/javier-milei-lanzo-la-campana-la-libertad-avanza-la-provincia-vamos-pintarla-violeta-n933502"
+   ],
+   [
+    "Examedia (propostas e balanço oficial)",
+    "https://www.examedia.com.ar/portada/post/88402468"
+   ],
+   [
+    "Noticias Argentinas (balanço no governo)",
+    "https://noticiasargentinas.com/politica/tres-anos-de-milei--balance-positivo-en-el-gobierno--pero-con-cuentas-pendientes_a6b19fe324c6370a760276e9f"
+   ],
+   [
+    "Forbes Argentina (reforma do BCRA)",
+    "https://www.forbesargentina.com/today/milei-promulgo-bcra-nueva-carta-organica-descolgo-una-placa-instalada-durante-gobierno-cristina-n104289"
+   ],
+   [
+    "Examedia (indicadores)",
+    "https://www.examedia.com.ar/portada/post/88393142"
+   ],
+   [
+    "Emol (recessão técnica)",
+    "https://www.emol.com/noticias/Economia/2026/11/29/1218439/argentina-economia-recesion-tecnica-milei.html"
+   ]
+  ],
+  "upd": "Milei marcou os três anos de governo na quinta (10) com o lançamento da campanha da LLA na província de Buenos Aires para 2027 e ataques a Kicillof; o balanço oficial e a promulgação da reforma do Banco Central entraram no texto."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "camara_perda_cargo_estupro_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Congresso",
+  "hora": "9/12",
+  "ampliada": true,
+  "t": "Câmara aprova perda automática de cargo público em condenação por estupro",
+  "sub": "Texto altera o Código Penal e inclui mandato eletivo; hoje a perda depende de decisão expressa do juiz. Proposta segue para o Senado",
+  "dado": {
+   "n": "2",
+   "l": "crimes que passam a gerar perda automática do cargo: estupro e estupro de vulnerável"
+  },
+  "resumo": "A Câmara dos Deputados aprovou na quarta-feira (9) a perda automática de cargos, funções públicas e mandatos eletivos de quem for condenado por estupro e por estupro de vulnerável. Hoje, a perda do cargo depende de o juiz declará-la de forma fundamentada na sentença. O texto altera o Código Penal e segue para votação no Senado Federal.",
+  "fundo": "A Câmara dos Deputados aprovou na quarta-feira (9) um projeto que torna automática a perda de cargo, função pública ou mandato eletivo para quem for condenado por estupro ou estupro de vulnerável. O texto altera o Código Penal e segue agora para o Senado Federal, onde precisa ser aprovado antes de virar lei.\n\nA mudança mexe nos chamados efeitos da condenação, consequências que se somam à pena de prisão. Hoje, a perda do cargo depende de o juiz declará-la de forma expressa e fundamentada na sentença, e não ocorre por si só. Com a nova regra, a condenação por esses crimes basta para afastar o servidor ou o político do posto, segundo o Correio do Estado e a Folha de Pernambuco.\n\n## Uma pauta que circula há anos no Congresso\n\nA proposta tem antecedentes nas duas Casas. Em agosto de 2025, a Comissão de Constituição e Justiça (CCJ) da Câmara aprovou o PL 4754/2024, do deputado Cabo Gilberto Silva, do PL, partido de direita, relatado por Carlos Jordy, também do PL, que previa a destituição imediata de cargo ou mandato em caso de condenação por estupro de vulnerável, informou o Congresso em Foco. Para o relator, a perda da função passaria a prescindir de fundamentação, sem a necessidade de ligar o cargo ao crime cometido.\n\nNo Senado, a Comissão de Direitos Humanos aprovou em março de 2025 o PL 499/2023, da senadora Damares Alves, do Republicanos, partido de direita, com relatoria de Flávio Arns, do PSB, partido de esquerda. O texto prevê a perda de cargo para condenados por crimes sexuais contra crianças, adolescentes, pessoas com deficiência ou mulheres e proíbe que assumam funções públicas por até cinco anos depois de cumprida a pena.\n\n## Endurecimento das penas\n\nA votação desta semana se soma a outra mudança aprovada pelos deputados neste ano. Em 6 de maio, a Câmara aprovou o PL 3984/2025, chamado de Lei da Dignidade Sexual, da deputada Delegada Katarina, do PSD, partido de centro, que eleva a pena básica do estupro de 6 a 10 anos para 8 a 12 anos de reclusão e a do assédio sexual de 1 a 2 anos para 2 a 4 anos de detenção, conforme a Band. Esse texto também aguarda análise do Senado.\n\n## O que vem agora\n\nO projeto aprovado na quarta segue para o Senado, que pode aprová-lo como está, alterá-lo ou rejeitá-lo; se houver mudança, volta à Câmara. Enquanto não for sancionado, a regra atual continua valendo, e a perda do cargo depende de decisão expressa do juiz na sentença.\n\n## O que ainda não está confirmado\n\nAs reportagens sobre a votação não informam o número do projeto aprovado, o autor nem o placar, e não está claro se o texto é o mesmo que passou pela CCJ em 2025.\n\nNUMS 2|crimes abrangidos (estupro e estupro de vulnerável);8 a 12 anos|nova pena básica de estupro no projeto aprovado em maio;5 anos|proibição de função pública após a pena no projeto do Senado",
+  "fontes": [
+   [
+    "Correio do Estado",
+    "https://correiodoestado.com.br/cidades/2026/12/10/camara-aprova-perda-automatica-de-cargo-publico-em-casos-de-condenacao-por-estupro.html"
+   ],
+   [
+    "Folha de Pernambuco",
+    "https://www.folhape.com.br/politica/camara-aprova-perda-automatica-de-cargo-publico-em-casos-de-condenacao/529074/"
+   ],
+   [
+    "Congresso em Foco (CCJ, 2025)",
+    "https://www.congressoemfoco.com.br/noticia/111220/ccj-aprova-perda-automatica-de-cargo-por-estupro-de-vulneravel"
+   ],
+   [
+    "Congresso em Foco (CDH do Senado, 2025)",
+    "https://www.congressoemfoco.com.br/noticia/106910/cdh-do-senado-aprova-perda-de-cargo-para-condenados-por-crimes-sexuais"
+   ],
+   [
+    "Band (Lei da Dignidade Sexual)",
+    "https://www.band.com.br/politica/camara-aprova-aumento-de-penas-para-estupro-e-assedio-sexual"
+   ]
+  ],
+  "upd": "Matéria ampliada com o conteúdo da proposta, a tramitação e as reações."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bolsa_familia_10_dezembro_03",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Benefícios",
+  "hora": "10/12",
+  "t": "Bolsa Família de dezembro é pago a todas as famílias em data única",
+  "sub": "Antecipação atinge cerca de 15 milhões de famílias que receberiam no dia 14; não há 13º, e o mínimo segue em R$ 691.",
+  "dado": {
+   "n": "15 milhões",
+   "l": "famílias que tiveram o pagamento antecipado de 14 para 10 de dezembro"
+  },
+  "resumo": "A Caixa liberou na quinta-feira (10) o Bolsa Família de dezembro para todas as famílias, sem escalonamento por final do NIS. O calendário original previa pagamentos nos dias 10, 11 e 14; cerca de 15 milhões de famílias receberam quatro dias antes. O governo atribui a antecipação a medidas preventivas contra efeitos do El Niño. Os valores não mudam: o mínimo por família é R$ 691, e não há 13º nem parcela extra. O calendário de 2027 ainda não foi divulgado.",
+  "fundo": "A Caixa Econômica Federal liberou na quinta-feira (10) o pagamento do Bolsa Família de dezembro para todas as famílias beneficiárias, independentemente do final do Número de Identificação Social (NIS). Foi a última parcela do programa em 2026 e a primeira paga em data única no ano, depois que o governo federal antecipou e unificou o calendário que previa depósitos nos dias 10, 11 e 14.\n\nSegundo a Agência Gov, portal oficial do governo federal, cerca de 15 milhões de famílias que só receberiam na segunda-feira (14) tiveram o dinheiro disponível quatro dias antes. A mudança não alterou o valor dos benefícios e, de acordo com o governo, não gera impacto orçamentário adicional, porque segue o cronograma financeiro já previsto.\n\n## Por que o calendário mudou\n\nO Ministério do Desenvolvimento e Assistência Social (MDS) informou que a antecipação faz parte de medidas preventivas para reduzir os efeitos do El Niño, fenômeno climático que aquece o oceano Pacífico e altera o regime de chuvas e secas no Brasil, sobre a população mais vulnerável. A IstoÉ acrescentou que a medida também busca preservar a capacidade da rede bancária e dos canais digitais e evitar a concentração de saques no sábado (12), quando as agências não abrem.\n\nA data única é excepcional. O governo não informou se o calendário de janeiro de 2027 seguirá o mesmo formato, e a antecipação não significa que os pagamentos seguintes serão unificados automaticamente.\n\n## Quanto cada família recebe\n\nO pagamento de dezembro não inclui parcela extra nem 13º. O valor mínimo por família é de R$ 691, fixado pelo Decreto nº 13.120, de 17 de setembro de 2026, que elevou o piso de R$ 600. A conta parte da Renda de Cidadania, de R$ 164 por integrante, e soma o Benefício Primeira Infância, de R$ 173 por criança de até seis anos, e o Benefício Variável Familiar, de R$ 58, pago por gestante, nutriz e criança ou adolescente de 7 a 18 anos. Quando a soma fica abaixo do mínimo, um complemento completa os R$ 691.\n\nAs famílias na Regra de Proteção, que tiveram aumento de renda e recebem 50% do benefício calculado, também receberam na data unificada, desde que tivessem parcela autorizada. Para entrar no programa, a família precisa estar inscrita no Cadastro Único, o registro federal de programas sociais, com renda mensal de até R$ 218 por pessoa, segundo o SBT News.\n\nO dinheiro é depositado na conta do responsável familiar e pode ser movimentado pelo aplicativo Caixa Tem, com Pix, transferências e pagamento de contas. O saque pode ser feito em agências da Caixa, lotéricas, correspondentes Caixa Aqui e caixas eletrônicos. A parcela fica disponível por 180 dias.\n\n## O que vem agora\n\nO MDS ainda deve divulgar o calendário do Bolsa Família de 2027, que dirá se o escalonamento por final de NIS volta em janeiro.\n\nNUMS 15 milhões|famílias que tiveram o pagamento antecipado do dia 14 para o dia 10;R$ 691|valor mínimo por família;R$ 218|renda máxima por pessoa para entrar no programa;180 dias|prazo para sacar a parcela",
+  "fontes": [
+   [
+    "Agência Gov (antecipação e El Niño)",
+    "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-antecipa-e-unifica-pagamentos-do-bolsa-familia-para-10-de-dezembro"
+   ],
+   [
+    "IstoÉ (regras e valores)",
+    "https://istoe.com.br/bolsa-familia-pagamento-10-dezembro-2026-todos-nis"
+   ],
+   [
+    "SBT News (pagamento único)",
+    "https://sbtnews.sbt.com.br/noticia/economia/bolsa-familia-de-dezembro-sera-pago-de-uma-so-vez-amanha-10"
+   ]
+  ],
+  "upd": "O pagamento unificado foi liberado na quinta (10); a matéria agora detalha valores, ausência de 13º, Regra de Proteção e formas de saque."
+ }
+}
