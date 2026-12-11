@@ -1,6 +1,6 @@
 {
-  "atualizado": "10/12/2026",
-  "edicao": "22h",
+  "atualizado": "11/12/2026",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -96,8 +96,8 @@
               "nome": "Reginaldo Lopes",
               "status": "rumor",
               "partido": "PT-MG",
-              "obs": "Aparece como favorito para a Secom em reportagens de 10/12.",
-              "fonte": "TVT News (10/12)"
+              "obs": "Lula estuda levá-lo à Secom; decisão deve sair \"nos próximos dias\", segundo o Metrópoles (10/12). Sem anúncio oficial.",
+              "fonte": "Metrópoles (10/12)"
             }
           ]
         },
@@ -475,8 +475,8 @@
               "nome": "Rafael Fonteles",
               "status": "rumor",
               "partido": "PT-PI",
-              "obs": "O governador reeleito do Piauí é favorito para o MEC, mas teria de renunciar ao governo estadual.",
-              "fonte": "Metrópoles (10/12), Blog do Amaury Alencar (10/12)"
+              "obs": "Lula o chamou para conversar sobre a montagem da equipe; o convite é relatado pela imprensa (Metrópoles, 10/12) e ainda não foi confirmado pelo Planalto.",
+              "fonte": "Metrópoles (10/12)"
             }
           ]
         },
@@ -772,6 +772,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "11/12",
+      "edicao": "15h",
+      "t": "Benedita da Silva é convidada para o Ministério dos Idosos, com anúncio previsto para sábado (12)",
+      "fina": "Coluna do Metrópoles (10/12) diz que Lula estuda Reginaldo Lopes para a Secom e cogita Fátima Bezerra para o MDS; o PT deve manter o MDS, e Wellington Dias deve voltar ao Senado. O convite a Rafael Fonteles para o MEC é relato de imprensa, sem confirmação oficial.",
+      "url": "https://www.metropoles.com/colunas/matheus-leitao/lula-pode-levar-reginaldo-fonteles-benedita-e-fatima-para-a-esplanada",
+      "materia": ""
+    },
     {
       "data": "10/12",
       "edicao": "22h",
