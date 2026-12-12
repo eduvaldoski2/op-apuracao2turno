@@ -22,7 +22,7 @@
         "itaipu_diretor_destituido_20",
         "paraguai_alliana_mes_ueno_07"
       ],
-      "verificada": "2026-12-12-07h",
+      "verificada": "2026-12-12-15h",
       "fato_novo": true,
       "ultimo_fato": "Em 11/12 o BC do Paraguai recebeu sete ofertas na segunda venda de ativos do Ueno e adiou para o início da próxima semana as transferências da primeira rodada (US$ 213 milhões); clientes protestaram em Assunção e Encarnación.",
       "proximo": "Transferências da primeira rodada no início da semana de 14/12; terceira concorrência prevista para quarta (16)."
@@ -105,7 +105,7 @@
         "bastidor_lula_presidenciaveis_06",
         "bastidor_pp_mdic_aguinaldo_06"
       ],
-      "verificada": "2026-12-12-07h",
+      "verificada": "2026-12-12-15h",
       "fato_novo": true,
       "ultimo_fato": "Em 12/12 Lula prepara para as 11h, em live com Janones, o anúncio de até 11 ministros (Camilo esperado na Casa Civil; Gleisi no Desenvolvimento Social); em 11/12 Kassab aceitou o convite para Cidades e o PT reclamou da perda da articulação ao MDB.",
       "proximo": "Live deste sábado (12); nomes do Centrão devem ficar para depois do G20."
@@ -786,63 +786,63 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-12-07h",
-      "achado": "Sem queda, golpe, renúncia ou eleição presidencial nova desde sexta à tarde nas buscas."
+      "feita": "2026-12-12-15h",
+      "achado": "Israel trocou de primeiro-ministro: o Knesset deu voto de confiança a Eisenkot por 58 a 50 em 10/12, e Netanyahu convocou protesto para 13/12."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-12-07h",
-      "achado": "Peru manteve o chanceler; Venezuela condenou um argentino a 30 anos; BC do Paraguai recebeu sete ofertas por ativos do Ueno."
+      "feita": "2026-12-12-15h",
+      "achado": "Equador: militares apreenderam 10 crocodilos e prenderam ao menos 4 ligados à Las Águilas (12/12). Paraguai: BCP recebeu 7 ofertas por Ueno e adiou transferências para a semana seguinte."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-12-07h",
-      "achado": "Zelensky apoiou as tréguas de fim de ano; ataques russos em Zaporizhzhia mataram ao menos 25; alertas houthis a Riad e Jeddah em 11/12."
+      "feita": "2026-12-12-15h",
+      "achado": "Ucrânia: buscas trouxeram ataques e negociações sem avanço, sem fato novo datado no período. Israel: protesto de Netanyahu marcado para sábado (13)."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-12-07h",
-      "achado": "Senado dos EUA aprovou verba até março (82 a 14); ataque a mesquita em Milwaukee; Lecornu sobreviveu a censuras; convocação de protesto em Israel."
+      "feita": "2026-12-12-15h",
+      "achado": "EUA: Senado aprovou financiamento até março por 82 a 14 na sexta (11); texto vai a Trump. Inglaterra: morte de Ethel Caterham, a pessoa mais velha do mundo, em 10/12."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Sem crise bancária ou decisão nova de banco central; petróleo em queda na sexta.",
-      "feita": "2026-12-12-07h"
+      "achado": "Nenhuma crise bancária nova nas buscas. Dólar e Ibovespa pesquisados sem fato de banco central novo além do Copom brasileiro.",
+      "feita": "2026-12-12-15h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-12-07h",
-      "achado": "Live de Lula às 11h com até 11 ministros; Kassab aceitou Cidades; PT reclama da articulação com o MDB; Motta reivindica indicar o presidente da Caixa (data exata não conferida)."
+      "feita": "2026-12-12-15h",
+      "achado": "Lula deve anunciar até 11 ministros em live com Janones neste sábado; Kassab aceitou o Ministério das Cidades (11/12)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-12-07h",
-      "achado": "EC 143 promulgada com doações de empresas sem teto global (212 a 174 foi pela manutenção dos limites, abaixo de 308)."
+      "feita": "2026-12-12-15h",
+      "achado": "Câmara aprovou Imposto Seletivo de 2027 (9/12, 361 a 122). Senado aprovou cota de 10% de obras brasileiras no streaming (PL 2.331/2022, 9/12)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-12-07h",
-      "achado": "Fachin mantém Mendonça no caso Master; Mendonça reage à apuração sobre o Instituto Iter; Augusto Lima internado; PGR pede adiamento da escala 5x2."
+      "feita": "2026-12-12-15h",
+      "achado": "Dino enviou a Fachin pedido da PF sobre o Iter; Mendonça reagiu (11/12). PGR pediu adiamento da escala 5x2 no STF (11/12)."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-12-07h",
-      "achado": "Flávio e Eduardo pedem a Valdemar o comando da fundação do PL."
+      "feita": "2026-12-12-15h",
+      "achado": "PT-PE se reúne neste sábado (12) para definir posição sobre o governo Raquel Lyra. Flávio e Eduardo Bolsonaro pediram a Valdemar o comando da fundação do PL, nos EUA."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-12-07h",
-      "achado": "Dólar a R$ 5,75, Ibovespa -0,24%, IBC-Br +0,1% em outubro, salário mínimo de R$ 1.743."
+      "feita": "2026-12-12-15h",
+      "achado": "IPCA de novembro em 0,36%, puxado por alimentos (IBGE, 11/12). Salário mínimo de 2027 simulado em R$ 1.744. Portaria do Trabalho sobre a escala 5x2 publicada."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-12-07h",
-      "achado": "RJ (Rio Bonito, UPAs, júri de Jeff Machado), SP (megablocos, Robinho), MG (greve de ônibus em BH), Nordeste (TCE-MA, emergência hídrica em Estância), Sul (licitações no PR, aviso de temporal), Norte (investigação em Marabá) e Centro-Oeste (Dysnomia no DF, inativos em MT) com material na edição."
+      "feita": "2026-12-12-15h",
+      "achado": "SP: orçamento de R$ 411,2 bi e Sabesp na Baixada. PE: PT-PE. BA: empréstimo de R$ 131 mi. MG: greve de ônibus e liminar do TRT-MG. PA: Secretaria de Economia e PGE. CE, RS, PR, SC e AM: sem fato novo datado nas buscas."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-12-07h",
-      "achado": "Todas as pautas abertas verificadas; fato novo em transição, Paraguai, Flávio, segurança, 6x1, economia, EUA, Ucrânia, Israel e Rio Bonito."
+      "feita": "2026-12-12-15h",
+      "achado": "Atualizadas: Paraguai (Ueno), Lula e ministros, escala 5x2 e Mendonça. Sem fato novo verificado: Rio Bonito, Flávio no Senado e demais pautas, que seguem com a verificação de 07h."
     }
   ]
 }
