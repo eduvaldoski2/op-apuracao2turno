@@ -1,0 +1,32 @@
+{
+ "id": "para_area_queimada_recorde_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Pará · Queimadas",
+  "hora": "11/12",
+  "t": "Pará queima 1,19 milhão de hectares e bate recorde para novembro na série iniciada em 2019",
+  "sub": "Estado concentrou metade da área queimada no país no mês e tem os dez municípios mais atingidos",
+  "dado": {
+   "n": "1,19 milhão",
+   "l": "hectares queimados no Pará em novembro"
+  },
+  "resumo": "O Pará teve 1,19 milhão de hectares queimados em novembro, recorde para o mês na série iniciada em 2019 e 588% acima de novembro de 2025. O estado respondeu por metade da área atingida no país e reúne os dez municípios que mais queimaram. No acumulado do ano, são 3,3 milhões de hectares. Pesquisadores associam o avanço do fogo à seca agravada pelo El Niño.",
+  "fundo": "O Pará teve 1,19 milhão de hectares queimados em novembro, a maior área registrada no estado para o mês na série do Monitor do Fogo, iniciada em 2019. O levantamento, divulgado na sexta-feira (11) pelo MapBiomas, rede que mapeia o uso da terra no país, mostra que o estado respondeu por 50,4% de tudo o que queimou no Brasil no mês.\n\nA área paraense ficou 588% acima da registrada em novembro de 2025 e 196% acima da média histórica. No país, o fogo atingiu 2,36 milhões de hectares, 1,59 milhão a mais que um ano antes.\n\n## Onde o fogo avançou\n\nOs dez municípios que mais queimaram no mês são todos paraenses. Almeirim lidera, com 84 mil hectares, seguido por Uruará, com 75 mil, Óbidos, com 70 mil, e Oriximiná, com 68 mil.\n\nOutros estados também tiveram alta na comparação com novembro de 2025. O Amazonas registrou crescimento de 529%, o Amapá, de 451%, o Acre, de 161%, e o Roraima, de 107%. O Maranhão queimou 418 mil hectares, o dobro de um ano antes. Na direção oposta, houve queda no Piauí, no Tocantins e em Mato Grosso.\n\n## O acumulado do ano\n\nDe janeiro a novembro, o Pará soma 3,3 milhões de hectares queimados, alta de 226% sobre o mesmo período de 2025, e lidera o ranking nacional. Mato Grosso aparece em seguida, com 1,94 milhão, à frente de Tocantins e Maranhão. A Amazônia concentrou 7,4 milhões dos 13,3 milhões de hectares queimados no país, o equivalente a 56%.\n\n## Seca e ação humana\n\nOs pesquisadores associam o quadro ao El Niño, aquecimento das águas do Pacífico que reduz as chuvas na região. \"Com menos chuva e a vegetação mais seca, o fogo escapa com mais facilidade e avança sobre a floresta\", afirmou Felipe Martenexen, do Instituto de Pesquisa Ambiental da Amazônia (Ipam). Ane Alencar, diretora de ciência do instituto e coordenadora do MapBiomas Fogo, disse que o cenário poderia ter sido ainda pior.\n\nTécnicos e especialistas apontam que a maioria dos incêndios tem origem humana, e que a estiagem agrava a propagação. Dados do Instituto Nacional de Pesquisas Espaciais (Inpe) já indicavam a escalada: nos primeiros 20 dias de novembro, o Pará somou 8.120 focos, o maior número para o período desde 2016.\n\n## Efeito sobre a população\n\nA fumaça pressionou a saúde no oeste do estado. Santarém decretou emergência em saúde pública por 180 dias e contava ao menos 172 atendimentos ligados à fumaça até 28 de novembro.\n\n## O que vem agora\n\nEspecialistas avaliam que o déficit de água acumulado em 2026 tende a tornar mais severa a estiagem de 2027.\n\nNUMS 1,19 milhão|hectares queimados no Pará em novembro;50,4%|participação do Pará no total do país no mês;3,3 milhões|hectares queimados no estado de janeiro a novembro",
+  "fontes": [
+   [
+    "Amazonas Atual (Agência Brasil)",
+    "https://amazonasatual.com.br/para-teve-em-novembro-maior-area-de-floresta-queimada-desde-2019/"
+   ],
+   [
+    "Canal Rural (dados do MapBiomas)",
+    "https://www.canalrural.com.br/diversos/para-registra-recorde-de-119-milhao-de-hectares-queimados-em-novembro/"
+   ],
+   [
+    "O Liberal (focos e saúde)",
+    "https://www.oliberal.com/para/para-tem-recorde-de-8-120-focos-de-queimadas-em-novembro-1.1199482"
+   ]
+  ]
+ }
+}

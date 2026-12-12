@@ -1,0 +1,40 @@
+{
+ "id": "f16_ormuz_05",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Oriente Médio",
+  "hora": "11/12",
+  "t": "Irã vai proibir em Ormuz navios que fizerem escala em portos de Israel",
+  "sub": "Veto de 24 meses vale a partir de 1º de janeiro e amplia as restrições a embarcações ligadas a Israel",
+  "dado": {
+   "n": "24 meses",
+   "l": "tempo sem passar por Ormuz"
+  },
+  "resumo": "O órgão iraniano que regula a navegação no Estreito de Ormuz anunciou na sexta (11) que navios com escala em portos israelenses a partir de 1º de janeiro de 2027 ficarão 24 meses proibidos de atravessar a via. Embarcações ligadas a Israel por origem, destino, propriedade ou afretamento já eram barradas. A medida amplia a pressão sobre armadores numa rota central para o comércio de energia, em meio ao impasse com os Estados Unidos.",
+  "fundo": "O Irã anunciou que vai proibir de atravessar o Estreito de Ormuz, por 24 meses, os navios que fizerem escala em portos de Israel a partir de 1º de janeiro de 2027. A medida foi divulgada na sexta-feira (11) pela Autoridade do Estreito do Golfo Pérsico (PGSA, na sigla em inglês), órgão iraniano que regula a navegação na via.\n\nOrmuz liga o Golfo Pérsico ao mar aberto e é uma rota central do comércio mundial de energia. No comunicado, publicado na rede X, o órgão se referiu aos terminais israelenses como portos da \"Palestina ocupada\", já que Teerã não reconhece o Estado de Israel.\n\n## O alcance da regra\n\nA PGSA também reafirmou que continuam barrados os navios ligados ao que chama de regime sionista por origem, destino, propriedade ou afretamento. A novidade é atingir embarcações sem vínculo atual de dono ou afretador com Israel, pelo simples fato de terem passado por um porto do país. Para Ali Vaez, do centro de estudos International Crisis Group, ouvido pela rede Al Jazeera, o prazo de 24 meses é o recado: o Irã passou a tratar o estreito como um portão que pretende manter, e não como instrumento de uma crise pontual.\n\nSegundo a publicação especializada Seatrade Maritime, é a primeira sanção formal do órgão a navios por ligação com Israel. Até então, as punições miravam quem descumpria as regras de trânsito. A lista de embarcações em situação irregular somava 273 na sexta, das quais 148 classificadas como de alto risco.\n\n## O pano de fundo\n\nO Irã fechou o estreito em março, depois que Estados Unidos e Israel começaram, em 28 de fevereiro, a atacar o país, e depois passou a liberar a passagem apenas a nações que considera amigas. Os americanos impuseram em abril um bloqueio naval aos portos iranianos. Um memorando entre Washington e Teerã, firmado em junho, ruiu em semanas.\n\nO tráfego segue irregular. Dados da plataforma MarineTraffic mostram 118 travessias na semana até o dia 6, alta de 10,3% sobre a anterior, mas ainda abaixo das 149 registradas duas semanas antes. Teerã condiciona a reabertura a sete exigências, entre elas o fim do bloqueio e das sanções.\n\nA tensão militar também continua. No domingo (6), o Comando Central dos EUA informou, em avaliação preliminar, que um caça F-16 perdido perto de Ormuz no dia 4 foi atingido por engano por outro avião americano. O piloto foi resgatado em boas condições.\n\n## Reações\n\nEstados Unidos e Israel não tinham respondido ao anúncio quando a Al Jazeera publicou seu relato. O Reino Unido e países europeus já haviam condenado o bloqueio iraniano, sem aderir ao bloqueio americano, e defendem um cessar-fogo. Países do Golfo se opõem ao controle unilateral da via.\n\n## O que vem agora\n\nA proibição passa a valer em 1º de janeiro, e armadores terão de decidir se mantêm escalas em Israel ou o acesso ao Golfo Pérsico.\n\nNUMS 24 meses|duração da proibição de trânsito;1º/1|início da regra;273|navios na lista de irregulares do órgão iraniano",
+  "fontes": [
+   [
+    "Al Jazeera (o que se sabe)",
+    "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+   ],
+   [
+    "Seatrade Maritime (lista de navios)",
+    "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel"
+   ],
+   [
+    "Press TV (emissora estatal iraniana)",
+    "https://www.presstv.co.uk/Detail/2026/12/10/782841/iran-bars-vessels-calling-at-ports-of-israel-from-strait-of-hormuz-transit-for-24-months"
+   ],
+   [
+    "CBS News (F-16)",
+    "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+   ]
+  ],
+  "upd": "O Irã anunciou que navios com escala em Israel ficarão 24 meses proibidos de passar por Ormuz; a queda do F-16 americano passa a contexto."
+ }
+}

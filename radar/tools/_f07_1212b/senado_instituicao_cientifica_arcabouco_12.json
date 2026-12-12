@@ -1,0 +1,31 @@
+{
+ "id": "senado_instituicao_cientifica_arcabouco_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Senado",
+  "hora": "11/12",
+  "t": "Senado se declara instituição científica e pode tirar gastos do limite do arcabouço fiscal",
+  "sub": "Casa pede que o Orçamento de 2027 já reflita a mudança e afirma que o ato não autoriza novas despesas",
+  "dado": {
+   "n": "R$ 27,8 mi",
+   "l": "gastos do Senado fora do limite em 2027"
+  },
+  "resumo": "O presidente do Senado, Davi Alcolumbre, do União Brasil, classificou a Casa como instituição científica, tecnológica e de inovação, o que permite excluir do limite do arcabouço fiscal despesas pagas com receitas próprias. O Senado pediu na sexta (11) ajuste no Orçamento de 2027, com R$ 27,8 milhões fora do teto. Em nota, afirma que a medida não autoriza novos gastos nem amplia automaticamente a margem.",
+  "fundo": "O presidente do Senado, Davi Alcolumbre, do União Brasil, partido de direita, classificou a Casa como instituição científica, tecnológica e de inovação (ICT), condição que permite deixar parte das despesas fora do limite de gastos federal. O ato, assinado em 3 de novembro, ganhou efeito prático na sexta-feira (11), quando o Senado pediu ajuste no Orçamento de 2027.\n\nICT é a categoria de órgãos como a Fundação Oswaldo Cruz (Fiocruz), a Empresa Brasileira de Pesquisa Agropecuária (Embrapa) e as universidades federais. A lei do arcabouço fiscal, a regra aprovada em 2023 que limita o crescimento das despesas da União, deixa fora do teto os gastos dessas instituições quando pagos com receitas próprias ou com convênios e contratos.\n\n## O que muda no Orçamento\n\nA diretora-geral do Senado, Ilana Trombka, enviou ofício ao senador Eduardo Braga, do MDB do Amazonas, partido de centro, relator-geral do Orçamento de 2027, para que o projeto seja adequado ainda durante a tramitação. O valor que deixa de contar no limite é de R$ 27,8 milhões no próximo ano. Somadas as demais instituições enquadradas, as despesas fora do teto devem chegar a R$ 1,3 bilhão em 2027.\n\nA mudança pode abrir espaço dentro do limite para outras despesas, inclusive a cota parlamentar, verba que custeia gastos do mandato dos senadores, segundo o Estadão.\n\n## A justificativa\n\nA Advocacia do Senado deu parecer favorável e sustentou que a pesquisa é atribuição permanente de diversas unidades da Casa. A lista inclui o Instituto DataSenado, que faz pesquisas de opinião, o Prodasen, área de tecnologia, o Instituto Legislativo Brasileiro (ILB) e as consultorias Legislativa e de Orçamento. Para os advogados, a Lei de Inovação não exige que a atividade científica seja exclusiva ou a finalidade principal do órgão.\n\nO Senado também se apoiou no precedente do Tribunal de Contas da União (TCU), que se reconheceu como ICT pública em 2025. Outros órgãos federais, como o Instituto Brasileiro de Geografia e Estatística (IBGE), o Instituto de Pesquisa Econômica Aplicada (Ipea) e a Advocacia-Geral da União (AGU), também buscaram o enquadramento.\n\n## A resposta da Casa\n\nEm nota, o Senado afirmou que o ato \"não autoriza novas despesas\" nem amplia automaticamente a margem de gastos. O efeito depende de identificar as despesas elegíveis e de revisar a base de cálculo de 2023, em conversa com a Secretaria de Orçamento Federal. Qualquer gasto continua sujeito a autorização orçamentária e às regras fiscais.\n\n## O contexto do ajuste\n\nA iniciativa vem à tona logo depois de o Senado aprovar a proposta de ajuste fiscal do governo Lula, que reduz de 2,5% para 1,8% ao ano o crescimento do limite de despesas de todos os Poderes caso a dívida pública suba. Os gastos das ICTs ficam fora desse limite.\n\n## O que vem agora\n\nBraga terá de decidir se incorpora o ajuste ao relatório do Orçamento de 2027.\n\nNUMS R$ 27,8 mi|despesas do Senado fora do limite em 2027;R$ 1,3 bi|total previsto fora do teto nas instituições enquadradas;3/11|data de assinatura do ato",
+  "fontes": [
+   [
+    "Terra (Estadão Conteúdo)",
+    "https://www.terra.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal,c462a69ecb93aa167524eb19b6a0db90gptjh8q4.html"
+   ],
+   [
+    "Tribuna do Sertão (ofício e parecer)",
+    "https://www.tribunadosertao.com.br/financas/2026/12/11/1043032-alcolumbre-declara-o-senado-instituicao-cientifica-e-abre-caminho-para-gastos-fora-do-arcabouco-fiscal"
+   ],
+   [
+    "TMC (nota do Senado)",
+    "https://tmc.com.br/politica/senado-alcolumbre-ict-arcabouco-fiscal-gastos/"
+   ]
+  ]
+ }
+}
