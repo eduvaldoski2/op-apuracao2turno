@@ -1,0 +1,32 @@
+{
+ "id": "norte_pa_maraba_exterminio_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Regiões · Norte",
+  "hora": "11/12",
+  "t": "Operação contra suposto grupo de extermínio em Marabá tem seis presos e dois mortos",
+  "sub": "Um policial militar está entre os detidos; grupo é investigado por homicídios e extorsões há mais de dez anos no sudeste do Pará",
+  "dado": {
+   "n": "6",
+   "l": "presos no balanço parcial da operação"
+  },
+  "resumo": "A Polícia Civil do Pará fez na sexta (11), em Marabá, a Operação Pé na Porta contra um suposto grupo de extermínio que atuaria há mais de dez anos. Balanço parcial registrava seis presos e dois investigados mortos em ações policiais. Um policial militar foi preso, suspeito de dar apoio a um assassinato.",
+  "fundo": "A Polícia Civil do Pará deflagrou na sexta-feira (11) a Operação Pé na Porta em Marabá, no sudeste do Estado, contra um grupo investigado por homicídios, extorsões e outros crimes. Balanço parcial registrava seis presos e dois investigados mortos em intervenções policiais, que a polícia atribui a reação à abordagem.\n\nOs investigadores dizem que o grupo atua no município há mais de dez anos e tem ramificações em outras cidades e fora do Pará. O nome da operação se refere ao método atribuído aos suspeitos, que arrombariam portas para invadir imóveis e cometer os crimes.\n\n## Mandados e apreensões\n\nA corporação informou o cumprimento de dez mandados de prisão, sete temporários e três preventivos. Balanço divulgado ao longo do dia falava em 11 mandados de prisão e 23 de busca e apreensão, com armas, munições e carregadores recolhidos. A ação é conduzida pela Diretoria de Polícia do Interior, responsável pela superintendência regional.\n\nA temporária tem prazo curto e serve à investigação, enquanto a preventiva não tem data para terminar e depende de revisão periódica pela Justiça.\n\n## Policial preso\n\nEntre os detidos está o policial militar Ronaldo Machado, lotado na Vila Sororó. Ele é suspeito de ter dado apoio ao assassinato de Ronaldo Pinheiro Neves, em frente a um escritório de advocacia na avenida Minas Gerais, no bairro Belo Horizonte. A polícia não detalhou qual teria sido a participação do militar, que já havia sido ouvido antes e teve a prisão autorizada a partir de novas provas.\n\nA apuração sobre esse homicídio está a cargo da Delegacia de Homicídios. As informações são da fase de investigação, e nenhum dos suspeitos foi julgado.\n\n## O que ainda não está confirmado\n\nOs dois números de mandados refletem momentos diferentes da divulgação, e não há balanço final da operação. A polícia também não informou quantos homicídios atribui ao grupo nem os nomes dos demais presos.\n\n## O que vem agora\n\nA polícia mantém a operação em andamento para cumprir as ordens restantes e analisar o material apreendido.\n\nNUMS 6|presos no balanço parcial;2|mortos em intervenções;23|mandados de busca",
+  "fontes": [
+   [
+    "Agência Pará",
+    "https://www.agenciapara.com.br/noticia/81067/policia-civil-cumpre-dez-mandados-de-prisao-contra-grupo-de-exterminio-em-maraba"
+   ],
+   [
+    "Portal Debate (balanço)",
+    "https://debatecarajas.com.br/operacao-contra-grupo-de-exterminio-termina-com-seis-presos-e-dois-mortos-em-maraba/"
+   ],
+   [
+    "Portal Debate (PM preso)",
+    "https://debatecarajas.com.br/policial-militar-esta-entre-presos-em-operacao-contra-grupo-de-exterminio-em-maraba/"
+   ]
+  ]
+ }
+}

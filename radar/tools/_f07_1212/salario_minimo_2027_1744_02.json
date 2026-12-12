@@ -1,0 +1,36 @@
+{
+ "id": "salario_minimo_2027_1744_02",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Salário mínimo",
+  "hora": "11/12",
+  "t": "Novo mínimo de R$ 1.743 vai reajustar 30,6 milhões de benefícios do INSS em janeiro",
+  "sub": "Piso sobe R$ 122 em 2027; aposentadorias acima do mínimo terão correção menor, apenas pela inflação.",
+  "dado": {
+   "n": "R$ 1.743",
+   "l": "salário mínimo a partir de 1º de janeiro de 2027"
+  },
+  "resumo": "O salário mínimo de R$ 1.743, R$ 122 acima do atual, vale a partir de 1º de janeiro de 2027 e alcança cerca de 30,6 milhões de benefícios do INSS. Os cerca de 12,17 milhões pagos acima do piso serão corrigidos apenas pela inflação, com índice anunciado em janeiro. BPC, seguro-desemprego, abono salarial e a contribuição do MEI também acompanham o novo valor.",
+  "fundo": "O salário mínimo de R$ 1.743, que passa a valer em 1º de janeiro de 2027, será o novo valor de cerca de 30,6 milhões de benefícios do Instituto Nacional do Seguro Social (INSS) hoje pagos em até um piso. O número, confirmado na sexta-feira (11) pelo Ministério do Planejamento e Orçamento, representa aumento de R$ 122, ou cerca de 7,5%, sobre os atuais R$ 1.621.\n\nO novo pagamento entra na folha de janeiro, depositada entre o fim daquele mês e o começo de fevereiro. Os cerca de 12,17 milhões de benefícios acima do mínimo seguem outra regra: são corrigidos apenas pela inflação, com percentual que será anunciado em janeiro, e terão reajuste menor.\n\n## Como se chega ao valor\n\nA fórmula em vigor tem duas partes. Primeiro, o salário é corrigido pelo Índice Nacional de Preços ao Consumidor (INPC), que mede a inflação para famílias de renda mais baixa e acumulou 4,89% em 12 meses até novembro. Depois vem o ganho real, acima da inflação, ligado ao crescimento da economia de dois anos antes e limitado a 2,5%.\n\nO crescimento da economia em 2025 foi revisado pelo IBGE de 2,3% para 2,5% no início do mês. Essa mudança explica por que o piso ficou R$ 2 acima dos R$ 1.741 previstos no projeto de Orçamento de 2027, enviado ao Congresso em agosto. Só em novembro, o INPC subiu 0,41%.\n\n## O que mais muda\n\nO mínimo também é a referência do Benefício de Prestação Continuada (BPC), pago a idosos e a pessoas com deficiência de famílias de baixa renda. O valor mais baixo da parcela do seguro-desemprego sobe junto, assim como o abono salarial do PIS/Pasep, pago a trabalhadores formais de menor renda.\n\nPara o microempreendedor individual (MEI), o reajuste altera a contribuição mensal à Previdência, calculada sobre o piso. Também muda o teto das causas nos Juizados Especiais, que julgam ações de menor valor e têm seus limites medidos em salários mínimos.\n\nComo boa parte das despesas obrigatórias da União acompanha o piso, o valor final pesa nas contas de 2027, ano em que o governo do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, busca conter o crescimento dos gastos com o pacote fiscal concluído pelo Congresso na própria sexta.\n\n## O que vem agora\n\nO percentual de reajuste dos benefícios acima do mínimo será conhecido em janeiro, quando o IBGE fechar o INPC de 2026.\n\nNUMS R$ 1.743|salário mínimo a partir de janeiro;R$ 122|aumento sobre o valor atual;30,6 milhões|benefícios do INSS de até um mínimo",
+  "upd": "Foram detalhados os efeitos do novo piso: cerca de 30,6 milhões de benefícios do INSS passam a R$ 1.743, e os acima do mínimo terão só a correção pela inflação.",
+  "fontes": [
+   [
+    "InfoMoney (efeitos do novo piso)",
+    "https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/"
+   ],
+   [
+    "BPMoney (benefícios)",
+    "https://bpmoney.com.br/economia/salario-minimo-r-1743-2027-reajuste-novo-piso/"
+   ],
+   [
+    "Correio do Povo (cálculo)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/economia/salario-minimo-deve-ser-de-r-1743-em-2027-entenda-o-calculo-1.1772432"
+   ],
+   [
+    "Agência Brasil (INPC)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses"
+   ]
+  ]
+ }
+}

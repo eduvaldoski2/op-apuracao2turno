@@ -1,0 +1,32 @@
+{
+ "id": "sul_pr_londrina_centrofarma_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Regiões · Sul",
+  "hora": "11/12",
+  "t": "Londrina decreta emergência após incêndio destruir todo o estoque de remédios",
+  "sub": "Prejuízo é estimado em R$ 30 milhões; polícia apura se o fogo foi criminoso e postos tinham suprimento para cerca de quatro dias",
+  "dado": {
+   "n": "R$ 30 mi",
+   "l": "prejuízo estimado pela prefeitura"
+  },
+  "resumo": "Um incêndio na madrugada de quinta (10) destruiu a central que guardava os medicamentos da rede municipal de Londrina, no Paraná. A prefeitura estima perdas de R$ 30 milhões, com 1.147 medicamentos afetados, e decretou emergência para comprar sem licitação regular. A polícia investiga se o fogo foi acidental ou criminoso.",
+  "fundo": "Um incêndio destruiu na madrugada de quinta-feira (10) a Central de Abastecimento Farmacêutico (Centrofarma) de Londrina, no Norte do Paraná, depósito que abastecia a rede municipal de saúde. A prefeitura estima prejuízo de R$ 30 milhões e decretou emergência, medida que seguia em vigor na sexta-feira (11).\n\nHavia 1.147 medicamentos no local, além de insumos, móveis e equipamentos. Ninguém se feriu. Na primeira avaliação, as unidades de saúde tinham suprimentos para cerca de quatro dias, e pacientes de uso contínuo foram orientados a retirar apenas a quantidade habitual.\n\n## Compras de emergência\n\nO decreto do prefeito Tiago Amaral (PSD), partido de centro, vale por 90 dias. Permite compras emergenciais de remédios, materiais e equipamentos, contratação de empresas para armazenar e distribuir e aluguel de um espaço provisório. A secretaria de Saúde remaneja estoques entre os postos conforme a demanda, e um comitê de crise foi formado.\n\nA reposição pelas atas de registro de preços, contratos já licitados que permitem pedidos imediatos, deve começar na segunda-feira (14). A Secretaria de Estado da Saúde prometeu os primeiros kits para sexta, com prioridade para itens críticos, como a insulina. Os 22 municípios da associação regional se mobilizaram para ajudar.\n\n## Investigação\n\nAs polícias Civil e Científica apuram se o fogo foi acidental ou criminoso. Os bombeiros encontraram a porta do barracão arrombada, e os investigadores tentam recuperar imagens das câmeras internas. A prefeitura diz que o imóvel passava por fiscalizações e tinha recebido revisão elétrica e troca do telhado.\n\nO governador eleito Sergio Moro (PL), partido de direita, disse que o próximo governo vai repor o estoque caso a situação não esteja resolvida até a posse.\n\nO prefeito afirmou que a perda foi generalizada, mas que a administração tem um plano de contingência para reduzir o risco à população, e agradeceu o apoio do governador Ratinho Junior (PSD), partido de centro.\n\n## O que vem agora\n\nA prioridade é recompor o estoque a partir de segunda-feira. O resultado das perícias sobre a causa não tem prazo divulgado.\n\nNUMS 1.147|medicamentos afetados;90 dias|duração da emergência;R$ 30 mi|prejuízo estimado",
+  "fontes": [
+   [
+    "D'Ponta News",
+    "https://dpontanews.com.br/saude/postos-de-saude-de-londrina-tem-estoque-para-quatro-dias-apos-incendio-na-centrofarma/"
+   ],
+   [
+    "Ric",
+    "https://ric.com.br/politica/londrina-perde-todo-estoque-de-medicamentos-apos-incendio/"
+   ],
+   [
+    "g1 PR",
+    "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/11/incendio-medicamentos-prejuizo-londrina.ghtml"
+   ]
+  ]
+ }
+}

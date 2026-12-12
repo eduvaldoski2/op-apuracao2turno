@@ -1,0 +1,32 @@
+{
+ "id": "sp_megablocos_estudo_justica_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "Regiões · São Paulo",
+  "hora": "11/12",
+  "t": "Justiça barra autorização definitiva de blocos em São Paulo sem estudo de segurança",
+  "sub": "Prefeitura tem até 5 de janeiro para concluir avaliações dos dez circuitos de megablocos do Carnaval de 2027",
+  "dado": {
+   "n": "5/1",
+   "l": "prazo para os estudos dos dez circuitos"
+  },
+  "resumo": "A Justiça de São Paulo proibiu a Prefeitura de dar autorização definitiva a blocos do Carnaval de Rua de 2027 sem avaliação técnica prévia de segurança. A liminar, pedida pelo Ministério Público, exige até 5 de janeiro estudos sobre os dez circuitos de megablocos. A Prefeitura informa que foi notificada e que as providências estão em andamento.",
+  "fundo": "A Justiça de São Paulo proibiu a Prefeitura da capital de conceder autorizações definitivas para blocos do Carnaval de Rua de 2027 sem avaliação técnica prévia de segurança. A liminar, de quinta-feira (10) e divulgada na sexta (11), atende a pedido do Ministério Público de São Paulo (MP-SP).\n\nA decisão é do juiz Randolfo Ferraz de Campos, da 14ª Vara da Fazenda Pública. Ela obriga o município a contratar profissional ou equipe habilitada para estudar a viabilidade e a segurança dos dez circuitos de megablocos, os desfiles que arrastam as maiores multidões, até 5 de janeiro.\n\n## O que os estudos devem cobrir\n\nOs relatórios precisam estimar o público, a ocupação das vias, a circulação e a dispersão, além de acessibilidade e mobilidade. Devem definir também critérios de acompanhamento, medidas de prevenção e de contingência e o dimensionamento de atendimento de saúde, banheiros e água potável.\n\nA Prefeitura tem dois dias úteis, depois de receber os estudos, para levá-los à Justiça com a metodologia e as conclusões. Para os demais blocos e desfiles, precisa informar em dez dias os critérios técnicos que vai usar. Se optar por solução diferente da recomendada, terá de justificar tecnicamente. A liminar não suspende preparativos nem desfiles em vias específicas.\n\n## Superlotação na Consolação\n\nA ação nasceu de uma investigação da Promotoria de Habitação e Urbanismo sobre os desfiles de 8 de fevereiro deste ano na região da Rua da Consolação. Segundo o MP, o público superou a capacidade da via, o que exigiu restrição de acessos e interrupção temporária do metrô.\n\nA Promotoria aponta ainda falta de estudos sobre capacidade e fluxos, alertas anteriores da Polícia Militar sobre dificuldade de circulação, dúvidas sobre as estimativas de público feitas pelos organizadores e critérios insuficientes para distribuir ambulâncias, banheiros e pontos de água.\n\nA Prefeitura, comandada por Ricardo Nunes (MDB), partido de centro, informou que foi notificada e que as providências para o Carnaval de 2027 já estão em andamento.\n\n## O que vem agora\n\nO prazo de 5 de janeiro pode ser ajustado somente com pedido justificado, apresentado antes à 14ª Vara. A liminar é provisória e admite recurso.\n\nNUMS 10|circuitos de megablocos a estudar;5/1|prazo para concluir os estudos;10 dias|prazo para informar critérios dos demais blocos",
+  "fontes": [
+   [
+    "MPSP",
+    "https://www.mpsp.mp.br/w/carnaval-de-rua-de-sp-tera-de-contar-com-estudos-sobre-capacidade-e-seguranca-dos-circuitos"
+   ],
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/sao-paulo/justica-proibe-sp-de-autorizar-megablocos-de-carnaval-sem-avaliacao-tecnica"
+   ],
+   [
+    "g1 SP",
+    "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/11/justica-determina-estudos-de-seguranca-para-o-carnaval-de-rua-em-sp-antes-da-autorizacao-dos-desfiles-de-2027.ghtml"
+   ]
+  ]
+ }
+}

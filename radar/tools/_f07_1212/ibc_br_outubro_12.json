@@ -1,0 +1,31 @@
+{
+ "id": "ibc_br_outubro_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Atividade",
+  "hora": "11/12",
+  "t": "Prévia do PIB sobe 0,1% em outubro, mas trimestre tem queda de 0,4%",
+  "sub": "Indicador do Banco Central ficou abaixo do esperado, com indústria em baixa e serviços estáveis.",
+  "dado": {
+   "n": "+0,1%",
+   "l": "variação do IBC-Br em outubro na comparação com setembro"
+  },
+  "resumo": "O IBC-Br, índice do Banco Central que antecipa o comportamento do PIB, subiu 0,1% em outubro, abaixo da alta de 0,2% esperada. No trimestre encerrado no mês, houve queda de 0,4%. A indústria recuou 0,2% e os serviços ficaram praticamente estáveis. Depois da retração do PIB no terceiro trimestre, parte do mercado passou a ver risco de recessão técnica.",
+  "fundo": "A atividade econômica do Brasil cresceu 0,1% em outubro na comparação com setembro, segundo o IBC-Br, índice que o Banco Central divulgou na sexta-feira (11). O resultado veio abaixo da alta de 0,2% esperada pelo mercado. No trimestre encerrado em outubro, o indicador ficou 0,4% menor que nos três meses anteriores.\n\nO Índice de Atividade Econômica do Banco Central, o IBC-Br, é calculado todo mês e serve como prévia do Produto Interno Bruto (PIB), a soma dos bens e serviços produzidos no país. O PIB oficial é apurado a cada três meses pelo IBGE, o instituto federal de estatística.\n\n## Setores sem tração\n\nNa série com ajuste sazonal, que desconta efeitos típicos de cada época do ano, a indústria recuou 0,2% em outubro. Os serviços, que têm o maior peso no índice, ficaram praticamente estáveis, e a agropecuária caiu 0,1%. O número de setembro foi revisado para um recuo de 0,25%, ante queda de 0,2% informada antes.\n\nNa comparação com outubro de 2025, o índice baixou 0,7%. No acumulado de janeiro a outubro, ainda há alta de 1,2%, e em 12 meses o avanço é de 1,3%. A agropecuária lidera no ano, com 2,4%, seguida por serviços, com 1,6%, enquanto a indústria cresce 0,2%.\n\n## O que dizem as projeções\n\nO dado vem depois de o IBGE informar, no início do mês, que o PIB caiu 0,4% no terceiro trimestre, a primeira retração desde 2021. Uma segunda queda seguida caracterizaria a chamada recessão técnica. A gestora ASA projeta recuo de 0,2% no quarto trimestre, e a XP passou a ver probabilidade maior desse cenário.\n\nPara o ano, a XP estima crescimento de 1,6%, e de apenas 0,3% em 2027. O boletim Focus, pesquisa semanal do Banco Central com instituições financeiras, apontava em 7 de dezembro altas de 1,70% em 2026 e 0,71% no ano que vem.\n\nO comércio mostrou o mesmo quadro. As vendas do varejo subiram 0,1% em outubro, segundo o IBGE, mas sete das oito atividades pesquisadas recuaram, e só hipermercados e supermercados cresceram. No varejo ampliado, que inclui veículos e material de construção, houve queda de 0,8%.\n\n## Juros e inflação\n\nO crédito segue caro. O Comitê de Política Monetária (Copom) manteve na quarta-feira (9) a Selic, taxa básica de juros, em 13,75% ao ano. A inflação oficial, o IPCA, acumula 4,82% em 12 meses até novembro, acima do teto de 4,5% da meta, o que limita o espaço para novos cortes.\n\n## O que vem agora\n\nA ata do Copom, com a justificativa da decisão sobre os juros, é o próximo documento do Banco Central acompanhado pelo mercado, junto com o novo boletim Focus na segunda-feira (14).\n\nNUMS +0,1%|IBC-Br em outubro ante setembro;-0,4%|trimestre encerrado em outubro;+1,3%|acumulado em 12 meses",
+  "fontes": [
+   [
+    "InfoMoney (IBC-Br)",
+    "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-outubro-2026/"
+   ],
+   [
+    "TradeMap (setores)",
+    "https://trademap.com.br/noticias/news-8701328"
+   ],
+   [
+    "Central do Varejo (projeções e varejo)",
+    "https://centraldovarejo.com.br/previa-do-pib-ibc-br-sobe-01-em-outubro-mas-trimestre-acumula-queda-de-04-e-atividade-segue-sem-tracao/"
+   ]
+  ]
+ }
+}

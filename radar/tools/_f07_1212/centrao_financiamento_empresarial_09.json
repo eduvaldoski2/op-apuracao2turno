@@ -1,0 +1,44 @@
+{
+ "id": "centrao_financiamento_empresarial_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Eleições",
+  "hora": "11/12",
+  "t": "Doação de empresas volta sem teto global, e especialistas alertam para risco de corrupção",
+  "sub": "Limites do Senado caíram por não alcançar os 308 votos; PSOL promete ir ao STF, e as regras ainda dependem de lei",
+  "dado": {
+   "n": "212",
+   "l": "votos pela manutenção dos limites, abaixo dos 308 necessários"
+  },
+  "resumo": "A emenda do ajuste fiscal, promulgada na sexta (11), voltou a permitir doações de empresas a campanhas, sem teto global. Os limites aprovados pelo Senado tiveram 212 votos na Câmara, contra 174, mas precisavam de 308 para ficar. O PSOL anunciou que vai ao STF, que proibiu a prática em 2015. Especialistas alertam para risco de corrupção e pedem transparência, e a regulamentação depende de lei.",
+  "fundo": "A liberação de doações de empresas a campanhas eleitorais, sem teto global, deve virar disputa no Supremo Tribunal Federal (STF) um dia depois de entrar na Constituição. O PSOL, partido de esquerda, anunciou na sexta-feira (11) que vai à Corte contra a forma como a Câmara retirou os limites que o Senado havia imposto.\n\nO argumento, apresentado pelo deputado Glauber Braga (PSOL-RJ), é de rito. Mudar a Constituição exige o apoio de três quintos de cada Casa em dois turnos, e na Câmara isso significa 308 votos. A manutenção das restrições reuniu 212, contra 174, número insuficiente para preservá-las no texto, embora fosse maioria no plenário.\n\n## O que passou a valer\n\nA mudança veio por um destaque, votação em separado de um trecho, apresentado pelo deputado Doutor Luizinho (PP-RJ), do PP, partido de direita. Caíram o teto para o conjunto das doações empresariais, equivalente a 30% do Fundo Eleitoral de 2026 corrigido pela inflação, algo perto de R$ 1,5 bilhão, e a regra que só permitia o dinheiro privado quando houvesse corte no fundo público.\n\nA Emenda Constitucional 143, promulgada na mesma sexta, passou a admitir o financiamento por pessoas físicas e jurídicas nos termos da lei. Essa lei ainda não existe. Os limites de gasto de cada candidato, fixados pelo Tribunal Superior Eleitoral (TSE) para cada cargo, continuam a valer. Hoje, as pessoas físicas podem doar até 10% do rendimento bruto do ano anterior.\n\nNa defesa da medida, o líder da Maioria, Silvio Costa Filho, do Republicanos de Pernambuco, partido de direita, argumentou que o fundo público cai de cerca de R$ 5 bilhões para R$ 3,5 bilhões e que a diferença será buscada na iniciativa privada, como ocorre em outros países.\n\n## O veto de 2015\n\nO STF proibiu as doações de empresas em 2015, por 8 votos a 3, em meio às investigações da Operação Lava Jato. A maioria concluiu que o poder econômico desequilibrava a disputa. Dois anos depois, o Congresso criou o Fundo Eleitoral, que chegou a quase R$ 5 bilhões em 2026.\n\nAgora a regra está no próprio texto constitucional, e juristas divergem sobre o que a Corte pode fazer. Francisco Zardo, especialista em direito eleitoral e público, afirma que o tribunal pode ser provocado e derrubar a mudança ou fixar uma interpretação para ela, embora ele defenda as contribuições de empresas com limites. Jonatas Moreth, conselheiro da seccional do Distrito Federal da Ordem dos Advogados do Brasil (OAB), avalia que o país não tem maturidade política para reativar o mecanismo, mesmo com restrições.\n\n## Os riscos apontados\n\nOutros especialistas alertam que a volta do dinheiro empresarial pode estimular a corrupção e a concessão de vantagens a doadores, com prejuízo para os cofres públicos. Parte deles pondera que o risco diminui se vierem regras de transparência e limites claros por empresa. Uma crítica adicional é a de que o tema não deveria ter entrado como contrapartida dentro de um ajuste fiscal.\n\nO analista político Igor Felippe Santos prevê maior influência do grande capital sobre governos e parlamentares, a começar pela escolha dos candidatos que receberão apoio.\n\n## O que vem agora\n\nO PSOL precisa protocolar a ação, e o Congresso terá de aprovar a lei que regulamenta as doações.\n\nNUMS 308|votos necessários para manter os limites;212 a 174|placar pela manutenção das restrições;2015|ano em que o STF proibiu doações de empresas",
+  "fontes": [
+   [
+    "Estadão (votação e travas)",
+    "https://www.estadao.com.br/politica/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes/"
+   ],
+   [
+    "O Antagonista (ação do PSOL)",
+    "https://oantagonista.com.br/brasil/psol-vai-ao-stf-contra-retomada-de-doacoes-empresariais-a-campanhas/"
+   ],
+   [
+    "SpaceMoney (juristas)",
+    "https://www.spacemoney.com.br/politica/doacoes-empresas-campanhas-stf"
+   ],
+   [
+    "Folha (riscos)",
+    "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml"
+   ],
+   [
+    "Agência Câmara (debate)",
+    "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+   ],
+   [
+    "g1 (STF em 2015)",
+    "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml"
+   ]
+  ],
+  "upd": "A emenda foi promulgada e o PSOL anunciou ação no STF. Corrige o placar: os 212 votos foram pela manutenção dos limites, que caíram por não alcançar os 308 necessários."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "sp_natal_inquerito_mp_07",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "Regiões · São Paulo",
+  "hora": "11/12",
+  "t": "Prefeitura de SP desliga parte da decoração de Natal do Centro após alerta de choque",
+  "sub": "Ministério Público apontou risco elétrico grave em vias como a Rua Direita; município tem cinco dias para detalhar correções e diz não ter registrado incidentes",
+  "dado": {
+   "n": "216 V",
+   "l": "tensão medida em vistoria nas estruturas"
+  },
+  "resumo": "A Prefeitura de São Paulo desligou a energia de parte da decoração de Natal do Centro depois que o Ministério Público apontou risco elétrico grave e iminente a pedestres. A empresa responsável apresentou um cronograma de manutenção, e o município tem cinco dias para informar as correções. A pasta de Turismo diz que não houve choques nem incêndios desde a inauguração.",
+  "fundo": "A Prefeitura de São Paulo desligou a energia de instalações da decoração de Natal no Centro da capital após o Ministério Público (MP-SP) apontar risco elétrico grave e iminente para pedestres. A informação do município veio na sexta-feira (11), um dia depois da recomendação.\n\nA empresa responsável pelos enfeites afirmou ter cortado a energia nos pontos indicados na noite de quinta (10) e apresentou um cronograma de manutenção e adequação dos cabos. A Secretaria Municipal de Turismo diz que não houve registro de choques ou incêndios desde a inauguração, em 27 de novembro, e tem cinco dias para informar ao MP o que foi corrigido.\n\n## O que a vistoria encontrou\n\nAs inspeções de 4 e 7 de dezembro mediram até 216 volts em estruturas metálicas e em um conector no chão. Os técnicos apontaram falta de aterramento e de dispositivos de proteção, fiação exposta perto da água e risco de incêndio. O parecer descreve circuitos ligados direto à iluminação pública, sem quadros de distribuição nem disjuntores próprios, e emendas feitas só com fita isolante.\n\nOs pontos citados incluem as ruas José Bonifácio, Quintino Bocaiúva, Direita e São Bento, o Viaduto do Chá, o entorno do Shopping Light e a escadaria do Theatro Municipal. A Defesa Civil e o Corpo de Bombeiros foram notificados.\n\n## Gastos sob inquérito\n\nO alerta se soma a um inquérito civil, aberto em 30 de novembro, sobre contratos da decoração de 2026 que somam cerca de R$ 19,7 milhões. A apuração trata de suspeitas de superfaturamento, direcionamento de contratações e despesas em duplicidade. Entre os investigados estão o prefeito Ricardo Nunes (MDB), partido de centro, e os secretários de Cultura e de Turismo.\n\nDepois da abertura do inquérito, Nunes afastou gestores e fiscais dos contratos e colocou auditores da Controladoria Geral do Município no lugar. Não há conclusão sobre irregularidades, e o inquérito não equivale a acusação formal.\n\n## O que vem agora\n\nO MP aguarda a resposta detalhada do município sobre as correções. O prazo dado ao prefeito para explicar o planejamento e os custos termina em meados de dezembro.\n\nNUMS 216 V|tensão máxima medida;R$ 19,7 mi|contratos sob inquérito;5 dias|prazo para informar correções",
+  "fontes": [
+   [
+    "g1 SP (desligamento)",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/prefeitura-de-sp-desliga-enfeites-de-natal-no-centro-apos-mp-apontar-risco-de-choques-eletricos.ghtml"
+   ],
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-desliga-energia-de-decoracao-de-natal-apos-risco-de-choque"
+   ],
+   [
+    "SBT News",
+    "https://sbtnews.sbt.com.br/noticia/brasil/prefeitura-de-sp-desliga-decoracao-de-natal-apos-alerta-de-risco-de-choque"
+   ],
+   [
+    "CNN Brasil (afastamentos)",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nunes-afasta-gestores-ligados-a-decoracao-de-natal-em-sp-apos-inquerito/"
+   ]
+  ],
+  "upd": "A Prefeitura desligou a energia nos pontos apontados pelo Ministério Público, e a empresa apresentou cronograma de manutenção."
+ }
+}

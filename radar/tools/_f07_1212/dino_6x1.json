@@ -1,0 +1,40 @@
+{
+ "id": "dino_6x1",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Escala 5x2",
+  "hora": "11/12",
+  "t": "PGR pede ao STF que adie a escala 5x2, a cinco dias do início previsto",
+  "sub": "Gonet considera insuficiente o prazo de dois meses; julgamento virtual começa na segunda (14) e termina na terça (15).",
+  "dado": {
+   "n": "16/12",
+   "l": "data prevista para a jornada de 42 horas, que a PGR quer adiar"
+  },
+  "resumo": "O procurador-geral da República, Paulo Gonet, pediu ao STF o adiamento da primeira etapa da redução da jornada, marcada para quarta (16), por considerar insuficiente o prazo de dois meses. Ele quer manter 2027 como data do teto de 40 horas. O plenário virtual julga as regras de transição na segunda (14) e na terça (15).",
+  "fundo": "O procurador-geral da República, Paulo Gonet, pediu nesta sexta-feira (11) ao Supremo Tribunal Federal (STF) que adie o início da redução da jornada de trabalho, previsto para quarta-feira (16). O parecer chegou ao tribunal três dias antes do julgamento que começa na segunda (14), em plenário virtual, sobre as regras de transição.\n\nA primeira etapa da emenda constitucional que acabou com a escala 6x1 (seis dias de trabalho por um de descanso) reduz a jornada semanal de 44 para 42 horas e garante dois dias de repouso remunerado por semana. A emenda foi promulgada em outubro e deu dois meses para a adaptação.\n\n## O que pede a Procuradoria\n\nPara Gonet, que chefia a Procuradoria-Geral da República (PGR), órgão máximo do Ministério Público Federal, o intervalo é insuficiente para que as empresas reorganizem escalas, contratem pessoal e negociem novos acordos e convenções com os sindicatos. Distribuir 42 horas em cinco dias pode exigir mais de oito horas diárias, o que dependeria de negociação coletiva.\n\nO parecer não fixa uma nova data. Propõe que o teto de 42 horas, o segundo dia de descanso e a perda de validade das cláusulas coletivas incompatíveis sejam prorrogados juntos, sob um mesmo prazo. As novas regras poderiam valer de imediato onde houver acordo coletivo, e as empresas ficariam impedidas de ampliar por conta própria a jornada até a escala 5x2 entrar em vigor.\n\nGonet defende manter 16 de dezembro de 2027 como a data em que a jornada cai de 42 para 40 horas. Ele também rejeita um prazo extra específico para pequenas empresas.\n\n## Onde diverge de Dino\n\nA manifestação foi enviada em ações relatadas pelo ministro Flávio Dino. Elas foram propostas pela Confederação Nacional da Indústria (CNI) e pela Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), que consideram curto o prazo entre a promulgação e a vigência, coincidente com o aumento de demanda das festas de fim de ano. O parecer acolhe em parte os argumentos das duas entidades.\n\nDino, porém, manteve em decisão provisória o início na quarta. Para viabilizar a mudança, autorizou que, na falta de acordo coletivo até 15 de dezembro, as empresas distribuam as 42 horas em cinco dias, com até 8h24 de trabalho diário, sem pagar os 24 minutos excedentes como hora extra. A PGR pede ainda que o STF derrube o trecho da liminar que trata da compensação de folgas por portaria.\n\nA CNI comemorou o parecer. Seu presidente, Ricardo Alban, afirmou em nota que a manifestação é \"uma medida responsável\", e a entidade disse esperar que o plenário estenda o prazo de adaptação.\n\n## O calendário do julgamento\n\nO julgamento havia sido interrompido por um pedido de destaque do ministro Luiz Fux, instrumento que retira o processo da votação eletrônica para levá-lo à sessão presencial. Fux cancelou o pedido, e o presidente do STF, Edson Fachin, incluiu o caso em sessão virtual que vai de segunda (14) a terça-feira (15). Os ministros registram os votos no sistema, sem debate ao vivo.\n\nO calendário é apertado. O resultado precisa sair até terça para que empresas e sindicatos saibam, antes da quarta-feira, se a redução começa na data prevista e em que condições. Um parecer da PGR não obriga os ministros, que podem confirmar, mudar ou derrubar as medidas do relator.\n\n## O que vem agora\n\nO plenário virtual abre a votação na segunda (14) e a encerra na terça (15). Sem decisão em contrário, a jornada de 42 horas e o segundo dia de folga passam a valer na quarta (16).\n\nNUMS 42h|jornada semanal prevista a partir de 16 de dezembro;2 meses|prazo de adaptação considerado insuficiente pela PGR;16/12/2027|data em que a jornada cai para 40 horas",
+  "fontes": [
+   [
+    "O Tempo (parecer e calendário)",
+    "https://www.otempo.com.br/politica/judiciario/2026/12/11/gonet-defende-que-transicao-entre-escalas-6x1-e-5x2-seja-adiada"
+   ],
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/brasil/noticia/2026/12/11/escala-5x2-pgr-defende-que-stf-adie-incio-da-reduo-da-jornada.ghtml"
+   ],
+   [
+    "Folha de Pernambuco",
+    "https://www.folhape.com.br/politica/pgr-defende-adiamento-do-inicio-da-escala-5x2/529357/"
+   ],
+   [
+    "Tribuna do Sertão (detalhes do parecer)",
+    "https://www.tribunadosertao.com.br/financas/2026/12/11/1042965-escala-5x2-pgr-pede-adiamento-da-primeira-etapa-da-reducao-da-jornada"
+   ],
+   [
+    "Brasil 247 (reação da CNI)",
+    "https://brasil247.com/economia/cni-celebra-parecer-de-gonet-sobre-fim-da-escala-6x1"
+   ]
+  ],
+  "upd": "A PGR pediu ao STF, na sexta (11), o adiamento do início da jornada de 42 horas e do segundo dia de folga; a CNI apoiou o parecer."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "eua_shutdown_prazo_senado_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · EUA",
+  "hora": "11/12",
+  "t": "Senado dos EUA aprova verba até março e afasta paralisação do governo",
+  "sub": "Texto aprovado por 82 a 14 segue para sanção de Trump, que indicou apoio; restrições à guerra com o Irã ficaram de fora",
+  "dado": {
+   "n": "82 a 14",
+   "l": "votação final no Senado"
+  },
+  "resumo": "O Senado dos Estados Unidos aprovou na sexta (11), por 82 votos a 14, o financiamento provisório do governo federal até 19 de março de 2027, horas antes do prazo que levaria à paralisação de serviços. O texto, já aprovado pela Câmara, vai para a sanção de Donald Trump, que indicou apoio. Restrições à guerra com o Irã ficaram de fora, e os democratas assumem o Congresso em janeiro.",
+  "fundo": "O Senado dos Estados Unidos aprovou na noite de sexta-feira (11), por 82 votos a 14, o financiamento provisório do governo federal até 19 de março de 2027 e afastou o risco de paralisação horas antes do prazo, que vencia à meia-noite. O texto seguiu para a sanção do presidente Donald Trump, do Partido Republicano, de direita, que já indicou apoio à proposta.\n\nOs senadores adotaram sem mudanças a versão que a Câmara dos Representantes havia aprovado na quarta-feira (9), por 344 votos a 74. A proposta mantém a maior parte das agências federais com os níveis atuais de gasto e evita o chamado shutdown, a suspensão de serviços que ocorre quando o Congresso não autoriza despesas.\n\nTrês áreas recebem recursos para o ano fiscal inteiro, até 30 de setembro de 2027: o Departamento de Assuntos de Veteranos, as obras militares e o próprio Legislativo. Para o restante do governo, o prazo termina em março.\n\n## Horário de verão atrasou o voto\n\nA votação final ficou travada por horas. O senador republicano Rick Scott, da Flórida, condicionou o acordo à análise de um projeto que torna o horário de verão permanente. Todos os senadores precisavam concordar para que a votação ocorresse antes da meia-noite.\n\nScott retirou a objeção depois que Trump escreveu, na rede Truth Social, que apoia o horário de verão permanente, mas não quer nada que atrapalhe o esforço do Senado para evitar a paralisação. Um porta-voz do senador disse que ele espera votar o projeto antes do fim do ano.\n\n## O que ficou de fora\n\nA saída pelo texto curto encerrou a tentativa da liderança republicana de montar um pacote maior, que juntava a lei de política de defesa, um programa agrícola de cinco anos e a renovação de poderes de vigilância. Esse pacote foi derrotado na quarta-feira por 45 votos a 50, longe dos 60 necessários para avançar.\n\nTambém não entraram restrições à guerra contra o Irã, reivindicadas pela oposição democrata, nem verbas adicionais para o Pentágono. A senadora democrata Tammy Duckworth sustentou que o partido não pode esperar para agir sobre o conflito, e a lei anual de defesa segue parada por causa dessa disputa.\n\nO líder da maioria, John Thune, republicano da Dakota do Sul, afirmou que o próximo ano abre uma nova fase, em que muitos temas terão de ser negociados. Os democratas assumem o controle da Câmara e do Senado em 3 de janeiro, quando toma posse o Congresso eleito, e a disputa sobre o orçamento de março já ocorrerá nesse novo cenário.\n\nAntes disso, o Senado pretende analisar na próxima semana um projeto agrícola com apoio dos dois partidos. Os republicanos também querem confirmar cerca de uma dúzia de indicados ao Judiciário enquanto ainda têm maioria.\n\n## O que vem agora\n\nA assinatura de Trump transforma o texto em lei. O Congresso volta a enfrentar o prazo de financiamento em 19 de março de 2027, já sob maioria democrata.\n\nNUMS 82 a 14|votação final no Senado;344 a 74|votação na Câmara;19/3/2027|novo prazo do financiamento",
+  "fontes": [
+   [
+    "Federal News Network (aprovação e próximos passos)",
+    "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+   ],
+   [
+    "SBS News (placares e envio a Trump)",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008889874"
+   ],
+   [
+    "CP24/AP (atraso de Rick Scott)",
+    "https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/"
+   ],
+   [
+    "Government Executive (conteúdo do projeto)",
+    "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+   ],
+   [
+    "Jornal de Brasília (aprovação)",
+    "https://jornaldebrasilia.com.br/noticias/mundo/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo/"
+   ]
+  ],
+  "upd": "O Senado aprovou o texto da Câmara por 82 a 14 na noite de sexta, antes do prazo da meia-noite, e o enviou para a sanção de Trump."
+ }
+}

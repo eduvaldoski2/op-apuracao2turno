@@ -1,0 +1,36 @@
+{
+ "id": "ne_se_estancia_emergencia_hidrica_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Regiões · Nordeste",
+  "hora": "11/12",
+  "t": "Estância, em Sergipe, vai decretar emergência hídrica e cancela o Réveillon",
+  "sub": "Escassez no rio Piauitinga leva município a suspender festas e desviar dinheiro para reservatórios, poços e tubulação",
+  "dado": {
+   "n": "14/12",
+   "l": "data prevista para o decreto de emergência"
+  },
+  "resumo": "A Prefeitura de Estância, em Sergipe, anunciou na sexta (11) que vai decretar emergência hídrica na segunda (14) por causa da escassez no rio Piauitinga. O Réveillon na Praia do Abaís e outros eventos públicos foram cancelados, assim como atividades não essenciais. O dinheiro da festa será usado em reservatórios, poços e tubulação.",
+  "fundo": "A Prefeitura de Estância, no sul de Sergipe, anunciou na sexta-feira (11) que vai decretar emergência hídrica na segunda-feira (14) por causa da escassez de água no rio Piauitinga. Como primeira medida, cancelou o Réveillon da Praia do Abaís e outros eventos e festividades públicas.\n\nO prefeito André Graça (PSD), partido de centro, informou em entrevista coletiva que uma festa de grande porte seria incompatível com a gravidade do cenário. A celebração vinha sendo planejada desde agosto. A administração também anunciou contenção de despesas e a suspensão de atividades consideradas não essenciais.\n\n## Para onde vai o dinheiro\n\nOs recursos previstos para o Réveillon serão redirecionados para comprar reservatórios, construir bases de armazenamento na zona rural, perfurar poços e ampliar a rede de tubulação e abastecimento. O prefeito pediu ainda que a Secretaria de Assistência Social levante as famílias inscritas no Cadastro Único, o registro federal de baixa renda, que não têm reservatório em casa.\n\nA prefeitura pediu que os moradores economizem água e diz que a prioridade é o abastecimento humano. Outras determinações só serão detalhadas depois que o decreto for publicado.\n\n## Base para a emergência\n\nO decreto vai se apoiar em informações de órgãos estaduais, da concessionária de água Iguá e do governo de Sergipe. Uma portaria estadual de 2026 já reconhece a escassez hídrica superficial na bacia do Piauitinga, e boletins sobre o El Niño, fenômeno de aquecimento do Pacífico que altera o regime de chuvas, também serão considerados.\n\nNa capital e arredores, a barragem do Poxim, que abastece a Grande Aracaju, caiu a 16,9% da capacidade no começo de dezembro, agravando o racionamento em vigor na capital. O quadro mostra que a estiagem atinge mais de uma região do Estado.\n\n## O que vem agora\n\nO decreto municipal deve sair na segunda-feira (14), com o detalhamento das restrições e das ações de emergência. Não há calendário de racionamento anunciado para o município.\n\nNUMS 14/12|publicação do decreto;2026/2027|Réveillon cancelado",
+  "fontes": [
+   [
+    "Infonet",
+    "https://infonet.com.br/noticias/cidade/estancia-cancela-reveillon-do-abais-e-anuncia-medidas-contra-crise-hidrica/"
+   ],
+   [
+    "g1 SE",
+    "https://g1.globo.com/se/sergipe/noticia/2026/12/11/crise-hidrica-em-estancia-prefeitura-cancela-eventos-publicos.ghtml"
+   ],
+   [
+    "Fan F1",
+    "https://fanf1.com.br/2026/12/11/prefeito-de-estancia-anuncia-cancelamento-da-festa-de-reveillon-no-abais-devido-a-crise-hidrica/"
+   ],
+   [
+    "g1 SE (Barragem do Poxim)",
+    "https://g1.globo.com/se/sergipe/noticia/2026/12/04/nivel-da-barragem-do-poxim-continua-caindo-veja-situacao-de-todos-os-reservatorios-de-sergipe.ghtml"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "greve_onibus_bh_mpmg_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Regiões · Minas Gerais",
+  "hora": "11/12",
+  "t": "Liminar exige 60% dos ônibus em BH, e rodoviários mantêm greve marcada para segunda",
+  "sub": "Acordo prevê serviço restabelecido no fim de semana; audiência de conciliação está marcada para segunda (14)",
+  "dado": {
+   "n": "60%",
+   "l": "frota mínima de trabalhadores exigida durante a greve"
+  },
+  "resumo": "O Tribunal Regional do Trabalho mandou, na noite de sexta (11), que ao menos 60% dos rodoviários necessários sigam em atividade durante a greve em Belo Horizonte, sob multa diária de R$ 35 mil. A prefeitura informou que o serviço volta no sábado e no domingo, mas a paralisação deve ser retomada na segunda (14), quando há audiência de conciliação.",
+  "fundo": "O Tribunal Regional do Trabalho de Minas Gerais determinou na noite de sexta-feira (11) que pelo menos 60% dos trabalhadores necessários ao transporte coletivo de Belo Horizonte continuem em atividade, em todas as escalas, enquanto durar a greve. O descumprimento pode gerar multa de R$ 35 mil por dia.\n\nA liminar, assinada pelo 1º vice-presidente do tribunal, desembargador José Marlon de Freitas, atende em parte a um pedido do SetraBH, sindicato das empresas de transporte. Ela não declara a greve abusiva ou ilegal, mas proíbe violência, depredação, bloqueio de veículos e o impedimento de quem queira trabalhar.\n\n## Fim de semana e segunda-feira\n\nApós reunião com empresas e rodoviários, a Prefeitura de Belo Horizonte informou que a operação será restabelecida no sábado (12) e no domingo (13). Parte dos motoristas, porém, ameaçava seguir parada no fim de semana, contra a orientação do sindicato da categoria. A greve deve ser retomada na segunda-feira (14).\n\nA paralisação estava prevista para essa data e foi antecipada para sexta, sem aviso, depois do cancelamento de uma reunião de negociação na quinta (10). O governo estadual estimou que 83 mil passageiros foram afetados, e estações como Barreiro, Diamante e Venda Nova ficaram paradas.\n\n## O que está em disputa\n\nOs rodoviários pedem reajuste acima da inflação, aumento do vale-alimentação, hoje em torno de R$ 900, e a incorporação ao salário de um adicional pago a motoristas que também cobram passagens. Dizem que a oferta das empresas, de 2%, não cobre a inflação acumulada de 4,5%.\n\nO SetraBH classificou a antecipação como irregular e atribuiu a demora nas negociações à Emenda Constitucional 141, de 2026. O Ministério Público de Minas também abriu procedimento e recomendou que os patrões garantam frota suficiente.\n\n## O que vem agora\n\nUma audiência de conciliação por videoconferência está prevista para segunda-feira (14). Sem acordo, a greve pode voltar a parar linhas da capital já no primeiro dia útil da próxima semana.\n\nNUMS 60%|mínimo em atividade;R$ 35 mil|multa diária;83 mil|passageiros afetados na sexta",
+  "fontes": [
+   [
+    "Itatiaia (liminar)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/liminar-pede-funcionamento-minimo-de-60-dos-onibus-durante-greve-em-bh/"
+   ],
+   [
+    "Hoje em Dia",
+    "https://www.hojeemdia.com.br/minas/liminar-do-trt-determina-funcionamento-minimo-de-60-dos-onibus-durante-greve-em-bh-1.1144373"
+   ],
+   [
+    "Estado de Minas (fim de semana)",
+    "https://www.em.com.br/gerais/2026/12/7553415-greve-de-onibus-operacao-sera-restabelecida-no-fim-de-semana-diz-pbh.html"
+   ],
+   [
+    "O Tempo (motivos)",
+    "https://www.otempo.com.br/cidades/2026/12/11/saiba-o-motivo-da-greve-de-onibus-em-bh-e-regiao-metropolitana"
+   ],
+   [
+    "BHAZ",
+    "https://bhaz.com.br/noticias/bh/motoristas-manter-paralisacao-onibus-no-fim-de-semana-grandebh/"
+   ]
+  ],
+  "upd": "A Justiça do Trabalho exigiu 60% dos trabalhadores em atividade, e a prefeitura acertou a volta do serviço no fim de semana, com greve prevista para retornar na segunda."
+ }
+}

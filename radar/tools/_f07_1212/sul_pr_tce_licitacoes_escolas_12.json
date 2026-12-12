@@ -1,0 +1,32 @@
+{
+ "id": "sul_pr_tce_licitacoes_escolas_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Regiões · Sul",
+  "hora": "11/12",
+  "t": "Tribunal de Contas trava licitações de R$ 235 milhões para escolas do Paraná",
+  "sub": "Pregões de painéis de LED e de pisos esportivos têm falhas de planejamento e de preço, segundo o tribunal; governo diz que ambos estão suspensos e em análise",
+  "dado": {
+   "n": "R$ 235,7 mi",
+   "l": "valor máximo estimado das duas licitações"
+  },
+  "resumo": "O Tribunal de Contas do Paraná suspendeu duas licitações do governo estadual para as escolas, que somam R$ 235,73 milhões: a locação de painéis de LED e a compra de pisos esportivos modulares. O tribunal aponta falhas na pesquisa de preços, falta de justificativa para as quantidades e risco de gasto em duplicidade. A Secretaria da Educação diz que revisa os processos.",
+  "fundo": "O Tribunal de Contas do Estado do Paraná (TCE-PR) suspendeu duas licitações do governo estadual voltadas à rede de ensino, que somam R$ 235,73 milhões em valor máximo estimado. Os pregões tratam do aluguel de painéis de LED e do registro de preços para pisos esportivos modulares.\n\nA maior fatia é a dos pisos, com teto de R$ 189,29 milhões para 480 mil metros quadrados, em disputa conduzida pelo Instituto Paranaense de Desenvolvimento Educacional (Fundepar). Os painéis, licitados pela Secretaria de Estado da Educação, têm estimativa de R$ 46,44 milhões.\n\n## Falhas nos painéis\n\nSegundo o tribunal, o governo montou o preço de referência só com cotações de empresas, sem considerar contratos públicos mais baratos. Também não demonstrou que alugar seria melhor do que comprar, já que a diferença entre as duas opções ficou abaixo de 1% e o Estado não ficaria com os aparelhos.\n\nO edital previa 11 locais, mas permitia contratar até 160 pontos sem justificativa, além de exigir tamanhos exatos de tela, o que restringe a concorrência. A suspensão foi ordenada em decisão cautelar do conselheiro Maurício Requião de Mello e Silva e confirmada por unanimidade.\n\n## Área das quadras\n\nNo caso dos pisos, o planejamento calculou a área multiplicando 600 quadras por uma média de 800 metros quadrados, sem vistoria em cada escola. Uma outra licitação, da Secretaria da Administração, com estimativa de R$ 192,21 milhões, previa a mesma quantidade de material, o que abre risco de duplicidade. O processo ainda aguarda decisão formal, mas já está paralisado.\n\nA Secretaria da Educação informou que os dois pregões estão suspensos e em análise para atender ao tribunal, e que enviou esclarecimentos dentro do prazo. Ela defende os painéis como meio de comunicação nas escolas, para avisos de matrícula e vacinação, por exemplo. Sobre os pisos, afirmou que o outro pregão é um registro de preços, que não obriga compra imediata.\n\n## O que vem agora\n\nO Estado não pode assinar contratos nem fazer pagamentos ligados aos processos travados até corrigir ou explicar os pontos. O julgamento final pelo tribunal não tem data.\n\nNUMS R$ 189,29 mi|teto da licitação dos pisos;R$ 46,44 mi|estimativa dos painéis de LED;160|pontos que o edital permitia contratar",
+  "fontes": [
+   [
+    "Tribuna do Paraná",
+    "https://www.tribunapr.com.br/noticias/parana/licitacoes-para-escolas-parana-suspensas-tce/"
+   ],
+   [
+    "Gazeta do Povo",
+    "https://www.gazetadopovo.com.br/parana/tribunal-de-contas-suspende-gastos-de-rdollar-235-milhoes-na-educacao-do-parana/"
+   ],
+   [
+    "Ric",
+    "https://ric.com.br/justica/tribunal-de-contas-suspende-licitacoes-para-compra-de-equipamentos-escolares-no-parana/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "portaria_5x2_compensacao_folgas_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "11/12",
+  "t": "Ministério do Trabalho permite a mais categorias compensar folgas na escala 5x2",
+  "sub": "Regime vale por 180 dias, exige acordo coletivo e não reduz salário de quem recebe por hora, dia, tarefa ou peça.",
+  "dado": {
+   "n": "180 dias",
+   "l": "prazo do regime especial de compensação para novas categorias"
+  },
+  "resumo": "O Ministério do Trabalho publicou na sexta-feira (11) a Portaria 2.184, que permite a mais categorias compensar folgas, por 180 dias, quando for inviável dar dois descansos na mesma semana. A medida exige acordo ou convenção coletiva. A norma também garante que horistas, diaristas e trabalhadores por produção mantenham o salário. A jornada máxima cai para 42 horas na quarta-feira (16).",
+  "fundo": "O Ministério do Trabalho e Emprego publicou na sexta-feira (11) uma portaria que permite a mais categorias compensar folgas durante a implantação da escala 5x2, com cinco dias de trabalho e dois de descanso. A norma, assinada pelo ministro Luiz Marinho, também assegura que quem recebe por hora, dia, tarefa ou peça não perca salário com a jornada menor.\n\nA Portaria 2.184 saiu em edição extra do Diário Oficial da União, a cinco dias do início das novas regras. Ela altera duas normas anteriores que regulamentam a Emenda Constitucional 141, responsável por acabar com a escala 6x1, de seis dias de trabalho para um de folga.\n\n## Quem pode compensar folgas\n\nCategorias que não estavam nas regras anteriores passam a poder adotar, por 180 dias, um regime especial de compensação de horários e descansos. Isso vale apenas quando condições técnicas ou operacionais inviabilizarem, de forma temporária, a concessão de duas folgas na mesma semana. Comércio, hotelaria, bares e restaurantes, indústria e agronegócio aparecem como exemplos, mas o enquadramento não é automático.\n\nA mudança depende de convenção ou acordo coletivo, negociado com o sindicato, e não pode ser imposta pelo empregador. O acordo precisa garantir média de dois dias de descanso a cada sete, fixar um limite de folgas adiadas e registrar as que foram concedidas e as que estão pendentes. Intervalos e pausas obrigatórios continuam valendo.\n\nUma portaria do início do mês já havia aberto a exceção a categorias como telefonistas, radialistas, jornalistas, operadores de telemarketing e mineiros de subsolo. Também estavam contemplados motoristas de longa distância, petroleiros em plataformas, aquaviários embarcados, aeronautas e trabalhadores de mineração em áreas remotas.\n\nA nova norma ainda permite a compensação para quem fica em alojamentos, longe de casa ou da base de contratação, mesmo fora dos regimes especiais. Nesse caso, só uma das duas folgas semanais pode ser acumulada, e a regra não tem prazo para acabar.\n\n## Salários e calendário\n\nPara horistas, diaristas e quem ganha por produção, o valor de cada unidade de pagamento deve ser reajustado de modo a manter a remuneração mensal anterior. Para os trabalhadores avulsos, contratados sem vínculo fixo por intermédio de sindicato ou órgão gestor, o adicional de descanso semanal será de 19,05% entre 16 de dezembro de 2026 e 15 de dezembro de 2027, e de 20% depois disso.\n\nO calendário da emenda não muda. A jornada máxima cai de 44 para 42 horas semanais na quarta-feira (16), quando passam a valer os dois dias de descanso remunerado, e chega a 40 horas em 16 de dezembro de 2027. O limite diário de oito horas é mantido, e um dos descansos deve ocorrer de preferência aos domingos.\n\nAs regras atingem empregados urbanos e rurais com carteira assinada, domésticos e empregados públicos contratados pela CLT, a Consolidação das Leis do Trabalho. Servidores estatutários seguem as normas próprias de seus regimes.\n\n## O que vem agora\n\nO Supremo Tribunal Federal (STF) retoma na segunda-feira (14), em plenário virtual, o julgamento de ações da indústria e do comércio contra as regras de transição, com votos até terça (15), véspera da entrada em vigor.\n\nNUMS 180 dias|prazo do regime especial para novas categorias;42 horas|jornada semanal máxima a partir de 16/12;19,05%|adicional de descanso dos avulsos no primeiro ano",
+  "fontes": [
+   [
+    "Agência Brasil (portaria)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
+   ],
+   [
+    "CNN Brasil (exceções)",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/"
+   ],
+   [
+    "O Tempo (salários e jornada)",
+    "https://www.otempo.com.br/politica/congresso/2026/12/11/governo-publica-portaria-com-regras-para-manter-salarios-e-compensar-folgas-na-escala-5x2"
+   ],
+   [
+    "O Tempo (categorias especiais)",
+    "https://www.otempo.com.br/politica/governo/2026/12/4/escala-5x2-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais"
+   ],
+   [
+    "A Gazeta (julgamento no STF)",
+    "https://www.agazeta.com.br/economia/escala-5x2-portaria-amplia-compensacao-de-folgas-a-mais-categorias-1226"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "mercado_fechamento_11_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercado",
+  "hora": "11/12",
+  "t": "Dólar cai a R$ 5,75 e Ibovespa recua 0,24% com tombo do petróleo",
+  "sub": "Na semana, a moeda subiu 0,74% e a bolsa perdeu cerca de 3%, em meio a dúvidas sobre o alcance do pacote fiscal.",
+  "dado": {
+   "n": "R$ 5,75",
+   "l": "cotação do dólar no fechamento de sexta (11)"
+  },
+  "resumo": "O dólar caiu 0,54% na sexta-feira (11) e fechou a R$ 5,7503, mas acumulou alta de 0,74% na semana. O Ibovespa recuou 0,24%, aos 165.174 pontos, puxado pela Petrobras depois de o petróleo Brent cair 6%, e perdeu cerca de 3% em cinco dias. Os investidores também avaliaram o pacote fiscal aprovado pelo Congresso e a inflação de novembro, de 0,36%.",
+  "fundo": "O dólar fechou a sexta-feira (11) em queda de 0,54%, cotado a R$ 5,7503, e o Ibovespa, principal índice da bolsa brasileira, recuou 0,24%, aos 165.174,38 pontos. No câmbio, o alívio devolveu parte da alta de 1,71% de quinta (10). Na bolsa, a queda do petróleo derrubou as ações da Petrobras.\n\nA moeda dos Estados Unidos oscilou entre R$ 5,723 e R$ 5,759 ao longo do dia. Mesmo com o recuo, terminou a semana com alta de 0,74% e acumula ganho de 3,28% em dezembro e de 4,76% em 2026. A perda de força do dólar em relação a outras moedas no exterior ajudou o real.\n\n## Petróleo pesa na bolsa\n\nO barril do tipo Brent, referência internacional, caiu 6% e fechou a US$ 84,77 nos contratos para fevereiro, com expectativa de menor tensão no Oriente Médio. Na semana, a baixa chegou a 7,48%. As ações preferenciais da Petrobras perderam cerca de 4%, e as da petroleira Prio, 6,5%.\n\nComo a Petrobras tem grande peso no índice, a alta de bancos e da mineradora Vale não bastou para levar o Ibovespa ao terreno positivo. O índice chegou a 166.708 pontos na máxima e encerrou a semana com perda de cerca de 3%. Em dezembro, a queda é de 7,39%, mas o saldo do ano ainda é positivo, de 2,51%.\n\n## Pacote fiscal e inflação\n\nNo cenário interno, os investidores acompanharam o desfecho do segundo pacote de ajuste das contas do governo do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda. A Câmara concluiu a votação da Proposta de Emenda à Constituição (PEC) que contém gastos, promulgada na própria sexta pelo Congresso. A redução do corte nas emendas parlamentares, de 30% para 10%, alimentou dúvidas sobre o alcance da medida.\n\nA inflação também entrou na conta. O IPCA, índice oficial calculado pelo IBGE, subiu 0,36% em novembro e somou 4,82% em 12 meses, acima do teto de 4,5% da meta. O dado reforçou a expectativa de juros altos por mais tempo, dois dias depois de o Banco Central manter a Selic, a taxa básica, em 13,75% ao ano.\n\nOutro indicador do dia foi o IBC-Br, índice do Banco Central que funciona como prévia do Produto Interno Bruto (PIB). Ele avançou 0,1% em outubro, abaixo da expectativa de 0,2%, e caiu 0,4% no trimestre encerrado naquele mês.\n\nEm Nova York, o resultado foi misto. O índice Dow Jones caiu 0,31%, enquanto o S&P 500 subiu 0,28% e o Nasdaq, que reúne empresas de tecnologia, avançou 1,09%.\n\n## O que vem agora\n\nNa semana que começa na segunda-feira (14), o mercado acompanha a ata da reunião do Comitê de Política Monetária (Copom), que explica a decisão sobre os juros, e o boletim Focus, pesquisa do Banco Central com projeções de instituições financeiras.\n\nNUMS R$ 5,7503|dólar no fechamento de sexta;165.174|pontos do Ibovespa;-6%|queda do petróleo Brent no dia",
+  "fontes": [
+   [
+    "Agência Brasil (fechamento)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
+   ],
+   [
+    "Diário do Sudoeste (bolsa)",
+    "https://diariodosudoeste.com.br/ibovespa-cai-024-nesta-sexta-e-perde-3-na-semana/"
+   ],
+   [
+    "O Repórter (câmbio e ações)",
+    "https://oreporter.com/economia/dolar-cai-054-fecha-57503-ibovespa-recua-024-11-dezembro-2026"
+   ]
+  ]
+ }
+}

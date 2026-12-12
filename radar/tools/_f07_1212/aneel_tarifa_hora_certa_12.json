@@ -1,0 +1,35 @@
+{
+ "id": "aneel_tarifa_hora_certa_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Energia",
+  "hora": "11/12",
+  "t": "Aneel aprova conta de luz com preço por horário para quem consome a partir de 500 kWh por mês",
+  "sub": "Implantação começa em 2028 pelos maiores consumidores e atinge cerca de 5,7 milhões de unidades; famílias da Tarifa Social ficam de fora.",
+  "dado": {
+   "n": "5,7 milhões",
+   "l": "unidades consumidoras que passam à tarifa por horário até 2031"
+  },
+  "resumo": "A Aneel aprovou na sexta-feira (11) a Tarifa Hora Certa, em que o preço da energia varia ao longo do dia. A cobrança será mais alta nas três horas de pico, em geral no início da noite, e mais barata no restante do dia e nos fins de semana. A implantação começa em abril de 2028, por quem gasta a partir de 1.800 kWh mensais, e chega à faixa de 500 kWh em 2031. A maioria das residências não é afetada.",
+  "fundo": "A Agência Nacional de Energia Elétrica (Aneel), órgão que regula o setor elétrico, aprovou na sexta-feira (11) a Tarifa Hora Certa, modelo em que o preço da luz muda conforme o horário de consumo. A regra começa a valer em abril de 2028, de forma gradual, para quem usa ao menos 500 quilowatts-hora (kWh) por mês na baixa tensão.\n\nA baixa tensão é a rede que atende casas, propriedades rurais, lojas e pequenas indústrias. Segundo a agência, cerca de 5,7 milhões de unidades consumidoras entram no modelo, entre elas bares, mercados e frigoríficos. A maioria das famílias fica de fora, porque o consumo residencial médio no país é de cerca de 160 kWh por mês.\n\n## Três faixas de preço\n\nNos dias úteis, o dia passa a ser dividido em três períodos. A ponta, mais cara, dura três horas seguidas, em geral no início da noite. O intermediário corresponde às horas imediatamente antes e depois dela, e o restante é o fora de ponta, o mais barato. Sábados, domingos e feriados nacionais contam inteiros como fora de ponta.\n\nOs horários e os valores vão variar de uma distribuidora para outra. Em um exemplo da área atendida pela Cemig, distribuidora de Minas Gerais, o kWh sairia por cerca de R$ 0,75 fora de ponta e R$ 1,73 na ponta, ante R$ 0,90 na tarifa convencional, que hoje tem um valor único.\n\nO objetivo declarado é deslocar o consumo para os períodos de menor demanda, quando fornecer energia custa menos. O uso no horário de pico continua permitido, mas quem concentra o gasto nele paga mais.\n\n## Entrada escalonada\n\nA primeira etapa, em abril de 2028, alcança unidades com consumo médio a partir de 1.800 kWh mensais. A segunda, em abril de 2029, inclui quem gasta a partir de 1.000 kWh, e a terceira, em abril de 2031, chega à faixa de 500 kWh. Quem consome menos permanece na tarifa convencional e pode migrar por vontade própria.\n\nAntes da mudança, o consumidor passa a receber, por três meses, faturas informativas que mostram quanto pagaria no novo modelo. Também haverá uma tarifa plana temporária, de preço único, para quem não quiser a cobrança por horário de imediato. O prazo dessa alternativa foi ampliado de dois para três anos em cada etapa, no voto da relatora, a diretora Ludimila Lima da Silva.\n\nFicam fora da regra os beneficiários da Tarifa Social e do Desconto Social, programas de redução da conta para famílias de baixa renda, além da iluminação pública e das unidades com pré-pagamento.\n\n## Efeito para quem gera a própria energia\n\nA Aneel estima que 66% dos consumidores atingidos que não têm geração própria pagariam menos, com economia média de R$ 18 por mês. Para quem produz energia, como nos telhados com painéis solares, a projeção é outra: 66% desse grupo, de cerca de 730 mil unidades, teriam alta média de R$ 118 mensais se não mudassem os hábitos. Isso ocorre porque a compensação dos créditos de energia passa a considerar o horário.\n\nApós pressão do setor solar, a agência permitiu que os consumidores mais antigos da geração distribuída, com sistemas conectados ou solicitados até 7 de janeiro de 2023, fiquem na tarifa plana até 31 de dezembro de 2045. Já novos pedidos de geração própria ou de recarga de veículos elétricos feitos 90 dias após a publicação da norma entram direto na cobrança por horário.\n\nA Tarifa Hora Certa substitui na prática a Tarifa Branca, opção por horário criada em 2018 e que teve adesão inferior a 0,1%. A diferença agora é que o enquadramento passa a ser automático para os grandes consumidores.\n\n## O que vem agora\n\nA resolução passa a valer com a publicação no Diário Oficial da União. As distribuidoras têm 120 dias para propor ajustes, que a Aneel vai analisar com consulta pública, incluindo os horários de cada faixa.\n\nNUMS 5,7 milhões|unidades consumidoras alcançadas;500 kWh|consumo mensal mínimo;abril de 2028|início da implantação",
+  "fontes": [
+   [
+    "Agência Brasil (aprovação)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
+   ],
+   [
+    "CNN Brasil (cronograma e faixas)",
+    "https://www.cnnbrasil.com.br/infra/aneel-aprova-tarifa-de-energia-com-precos-diferentes-por-horario/"
+   ],
+   [
+    "Tribuna do Sertão (impacto estimado)",
+    "https://www.tribunadosertao.com.br/financas/2026/12/11/1043029-aneel-aprova-conta-de-luz-que-varia-por-horario-entenda-como-vai-funcionar"
+   ],
+   [
+    "Correio do Estado (exemplo da Cemig)",
+    "https://correiodoestado.com.br/cidades/2026/12/12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo.html"
+   ]
+  ]
+ }
+}

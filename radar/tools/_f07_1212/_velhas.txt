@@ -1,0 +1,1 @@
+[["senado_pec_ajuste_fiscal_10_12","superada por pec_ajuste_camara_2turno_11"],["eua_shutdown_senado_11","superada por eua_shutdown_prazo_senado_11"],["israel_eisenkot_posse_11","superada por israel_eisenkot_coalizao_19"],["supersalarios_lula_pl_11","superada por lula_supersalarios_pl_11"],["pt_caravanas_posse_09","superada por janja_caravanas_posse_2027"]]

@@ -1,0 +1,37 @@
+{
+ "id": "rio_bonito_prefeito_morto_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Regiões · Rio de Janeiro",
+  "hora": "11/12",
+  "t": "Polícia prende suposto atirador e vê crime encomendado na morte do prefeito de Rio Bonito",
+  "sub": "Investigadores descartam latrocínio e procuram o mandante e o motorista do carro usado no ataque contra Marcos Abrahão",
+  "dado": {
+   "n": "1",
+   "l": "suspeito preso; motorista e mandante ainda são procurados"
+  },
+  "resumo": "A Polícia Civil prendeu na sexta-feira (11), na Avenida Brasil, o homem apontado como autor dos tiros que mataram o prefeito de Rio Bonito, Marcos Abrahão, na quarta (9). Os investigadores descartam assalto, dizem que o atentado foi planejado e trabalham com a hipótese de crime encomendado. O motorista do carro usado na fuga e o eventual mandante ainda não foram identificados publicamente. O vice Carlos Magno Albino Pereira assumiu a prefeitura.",
+  "fundo": "A Polícia Civil do Rio prendeu na sexta-feira (11), na Avenida Brasil, o homem apontado como autor dos tiros que mataram o prefeito de Rio Bonito, Marcos Abrahão, na quarta (9). Para os investigadores, o ataque foi planejado, e a hipótese de roubo seguido de morte está descartada.\n\nO preso é identificado como Valdemir Macedo e foi localizado por agentes da Delegacia de Homicídios de Niterói, São Gonçalo e Itaboraí, com apoio da Polícia Militar. Segundo a investigação, a polícia chegou a ele ao rastrear o carro usado no crime e cruzar dados de celular e movimentações bancárias. Os agentes apreenderam telefones. O jornal O Dia informou na sexta que o homem confessou o crime à polícia.\n\n## Carro clonado e rota de fuga\n\nA apuração indica que o crime foi cometido com um revólver e um carro de placa clonada, furtado ou roubado em Itaboraí e depois encontrado queimado. Na fuga, o veículo passou por uma estrada de terra para desviar das câmeras do pedágio. Mais de dez pessoas já prestaram depoimento.\n\nA polícia trabalha com a hipótese de que a morte foi paga e ordenada por outra pessoa. O delegado Rômulo Assis, que conduz o caso, e sua equipe procuram identificar quem encomendou o ataque e o comparsa que dirigia o carro. A motivação não foi esclarecida.\n\nMacedo já cumpria pena em regime semiaberto, segundo registros do processo citados na cobertura do caso. Ele foi condenado em 2007 por um duplo homicídio cometido em 2004 em Saquarema, na Região dos Lagos, a um total de 32 anos, pena mantida pelo Tribunal de Justiça do Rio em 2008. A condenação anterior não prova a participação dele no novo crime.\n\n## Cassação em andamento\n\nAbrahão, ex-policial militar da reserva, ex-vereador e ex-deputado estadual, foi eleito prefeito em 2024. Ele foi morto por volta das 6h, quando caminhava na ciclovia da avenida Manuel Duarte, no bairro Bela Vista.\n\nEm novembro, a Câmara Municipal de Rio Bonito havia aberto, por 7 votos a 2, um processo de cassação contra o prefeito. A denúncia tratava de atrasos nos salários de servidores e da falta de repasses ao instituto de previdência do município. Não há informação oficial que ligue o processo ao assassinato. Com a morte, o vice-prefeito, Carlos Magno Albino Pereira, assumiu o cargo.\n\n## O que vem agora\n\nA Delegacia de Homicídios tenta chegar ao motorista e ao possível mandante. Até eventual julgamento, o preso é suspeito do crime.\n\nNUMS 7 a 2|placar que abriu o processo de cassação;32 anos|pena anterior do suspeito por duplo homicídio;mais de 10|pessoas já ouvidas",
+  "fontes": [
+   [
+    "g1 (prisão e investigação)",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/-preso-na-avenida-brasil.ghtml"
+   ],
+   [
+    "Enfoco (mandante e condenação anterior)",
+    "https://enfoco.com.br/noticias/seguranca-publica/suspeito-matar-prefeito"
+   ],
+   [
+    "O Tempo (prisão e cassação)",
+    "https://www.otempo.com.br/brasil/2026/12/11/caso-marcos-abrahao-suspeito-pela-morte-do-prefeito-de-rio-bonito-e-preso"
+   ],
+   [
+    "O Dia",
+    "https://odia.ig.com.br/rio-de-janeiro/2026/12/7330923-suspeito-de-matar-prefeito-de-rio-bonito-confessa-crime-a-policia.html"
+   ]
+  ],
+  "upd": "A polícia passou a tratar o crime como encomendado, descartou latrocínio e detalhou como chegou ao suspeito de atirar; o mandante e o motorista seguem procurados."
+ }
+}
