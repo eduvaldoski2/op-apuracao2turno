@@ -1,0 +1,36 @@
+{
+ "id": "paraguai_ueno_leilao_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Paraguai",
+  "hora": "11/12",
+  "t": "Banco Central do Paraguai recebe sete ofertas na segunda venda do Ueno e adia transferências para a próxima semana",
+  "sub": "Poupadores da primeira rodada, de US$ 213 milhões, ainda não receberam o dinheiro; terceira concorrência está prevista para quarta-feira (16).",
+  "dado": {
+   "n": "7",
+   "l": "ofertas de bancos e financeiras na segunda rodada"
+  },
+  "resumo": "O Banco Central do Paraguai recebeu na sexta-feira (11) sete propostas de bancos e financeiras na segunda concorrência por ativos e passivos do Ueno Bank, instituição em resolução. A autoridade monetária informou que as transferências da primeira rodada, de US$ 213 milhões, devem ocorrer no início da próxima semana, após falhas de energia e internet. Uma terceira concorrência está prevista para quarta-feira (16).",
+  "upd": "O prazo de ofertas terminou na sexta (11) com sete propostas; o BCP adiou para o início da próxima semana as transferências da primeira rodada e indicou uma terceira concorrência para o dia 16.",
+  "fundo": "O Banco Central do Paraguai (BCP) recebeu na sexta-feira (11) sete ofertas de bancos e financeiras na segunda concorrência pelos ativos e passivos do Ueno Bank, instituição em processo de resolução. Na mesma data, o órgão informou que as transferências decididas na primeira rodada só devem se concretizar no início da próxima semana.\n\nSegundo o jornal La Nación, de Assunção, as sete propostas já estão em avaliação. O BCP espera concluir a análise, escolher os vencedores e formalizar os contratos nos primeiros dias da semana que vem. O valor das ofertas não foi divulgado.\n\n## Depositantes seguem à espera\n\nA primeira concorrência foi adjudicada na segunda-feira (7) a dez bancos e financeiras, num total de US$ 213 milhões em ativos e passivos. Até a noite de sexta, nenhum cliente do Ueno havia sido avisado pelas compradoras nem recebido recursos, de acordo com o diário ABC Color.\n\nO BCP atribuiu o atraso a cortes de energia elétrica e de internet que afetaram os sistemas, depois do temporal desta semana. A autoridade monetária reconheceu que a demora gera incerteza entre os depositantes e disse manter o compromisso com o processo.\n\nO mesmo temporal já havia levado a Superintendência de Bancos a estender de quarta (9) para sexta (11) o prazo de entrega das propostas da segunda rodada. Depois da assinatura dos contratos, cada instituição compradora tem até três dias para informar os novos clientes de que passaram a integrar sua carteira.\n\n## Próximas concorrências\n\nUma terceira concorrência está prevista para quarta-feira (16), informaram La Nación e ABC Color. O ABC Color estima em cerca de US$ 1,5 bilhão o volume de ativos sadios do banco que podem ser transferidos a outras instituições, ante os US$ 213 milhões já adjudicados.\n\nPara quem tem empréstimo no Ueno, as parcelas com vencimento em novembro e dezembro foram empurradas para o fim do contrato, sem juros adicionais, multas ou comissões.\n\nA crise bancária tem peso político no país. O Senado aprovou na quarta (9) a convocação do presidente do BCP, Jorge Schreiner, para explicar a devolução aos poupadores, e um projeto que cria uma etapa especial de 180 dias na resolução do banco, com exclusão de acionistas e dirigentes da ordem de pagamento. O texto seguiu para a Câmara dos Deputados.\n\nO rombo patrimonial do Ueno é estimado em cerca de US$ 1,9 bilhão. O ex-presidente Santiago Peña, do Partido Colorado, de direita, destituído pelo Congresso, cumpre prisão preventiva e é acusado pela Promotoria de crimes como associação criminosa e lavagem de dinheiro no caso; ele nega.\n\n## O que vem agora\n\nO BCP deve anunciar os vencedores da segunda rodada e assinar os contratos nos próximos dias. A terceira concorrência está marcada para o dia 16.\n\nNUMS 7|ofertas na segunda rodada;US$ 213 mi|ativos adjudicados na primeira;16/12|terceira concorrência",
+  "fontes": [
+   [
+    "La Nación PY (sete ofertas)",
+    "https://www.lanacion.com.py/negocios/2026/12/11/transferencias-activos-y-pasivos-de-ueno-bank-se-concretarian-a-inicios-de-la-proxima-semana/"
+   ],
+   [
+    "ABC Color (poupadores)",
+    "https://www.abc.com.py/economia/2026/12/11/bcp-recibio-7-ofertas-por-activos-y-pasivos-de-ueno-en-segunda-licitacion/"
+   ],
+   [
+    "ADN Digital (cronograma)",
+    "https://www.adndigital.com.py/ahorristas-de-ueno-deberan-esperar-otra-semana-por-novedades-sobre-sus-fondos/"
+   ],
+   [
+    "ABC Color (projeto no Senado)",
+    "https://www.abc.com.py/politica/2026/12/09/senado-aprueba-adelantar-venta-de-activos-de-ueno-prioriza-pagos-y-excluye-a-sus-accionistas/"
+   ]
+  ]
+ }
+}

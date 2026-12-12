@@ -1,0 +1,36 @@
+{
+ "id": "covid_alta_dez_estados_04",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "k": "Brasil · Saúde",
+  "hora": "12/12",
+  "t": "Covid cresce em dez estados e no DF, e quatro unidades da federação entram em alerta",
+  "sub": "Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais passaram ao nível de alerta; vírus já responde por 58% das mortes por síndrome respiratória grave em quatro semanas.",
+  "dado": {
+   "n": "58%",
+   "l": "das mortes por síndrome respiratória grave em quatro semanas foram por covid"
+  },
+  "resumo": "Os casos graves de covid-19 crescem há seis semanas no país, em dez estados e no Distrito Federal, segundo o boletim InfoGripe, da Fiocruz. DF, Rio de Janeiro, Espírito Santo e Minas Gerais entraram em nível de alerta. O Ministério da Saúde afirmou na sexta-feira (11) que o cenário não se compara a uma nova pandemia e reforçou o pedido de vacinação dos grupos prioritários antes das festas de fim de ano.",
+  "upd": "Quatro unidades da federação (DF, RJ, ES e MG) entraram em nível de alerta, o avanço chegou ao Nordeste e o Ministério da Saúde divulgou dados sobre doses e variantes.",
+  "fundo": "O Ministério da Saúde manteve na sexta-feira (11) o alerta para o aumento de casos de covid-19 no país, com crescimento há seis semanas das internações por Síndrome Respiratória Aguda Grave (SRAG), quadro que exige hospitalização por dificuldade para respirar. Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais entraram em nível de alerta.\n\nOs dados vêm do InfoGripe, boletim semanal da Fundação Oswaldo Cruz (Fiocruz) que monitora essas internações. O aumento aparece na Bahia, no DF e em nove estados do Centro-Sul: Espírito Santo, Goiás, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Rio de Janeiro, Santa Catarina e São Paulo. No Nordeste, o avanço também começa a atingir Pernambuco e Sergipe, segundo o ministério, que inclui o Rio Grande do Sul na lista.\n\n## O peso do vírus\n\nNas últimas quatro semanas epidemiológicas, o coronavírus respondeu por 35,7% dos casos de SRAG e por 58% das mortes. No acumulado de 2026, as parcelas são bem menores, de 5,1% e 15,9%. A incidência de casos graves é maior em crianças com menos de 2 anos, e a mortalidade, entre idosos. Em Minas e em Mato Grosso do Sul, a alta se concentra nas pessoas mais velhas.\n\nNa comparação com 2023, o quadro é mais brando. Os casos de SRAG por covid caíram de 22.776 para 4.178, e as mortes, de 4.086 para 494, considerando registros até a primeira quinzena de novembro de cada ano.\n\nO ministro da Saúde, Alexandre Padilha, do PT, partido de esquerda, disse que o país não vive um cenário semelhante a uma nova pandemia, mas que isso não é motivo para baixar a guarda. Infectologistas ouvidos pelo Metrópoles também avaliam que não há razão para alarme, embora peçam atenção a sintomas respiratórios nas confraternizações de fim de ano.\n\n## Vacina e variantes\n\nO ministério informou ter aplicado 9,2 milhões de doses em 2026. Em novembro, distribuiu cerca de 4,5 milhões de doses aos estados e ao DF, das quais 2,7 milhões extras, e prevê mais 2,69 milhões adicionais em dezembro.\n\nDesde 2024, a vacina integra o calendário nacional para crianças de 6 meses a menos de 5 anos, gestantes e idosos. Quem tem 60 anos ou mais deve tomar uma dose por ano, com intervalo mínimo de seis meses desde a anterior. Imunocomprometidos a partir de 5 anos recebem uma dose a cada seis meses.\n\nA pasta identificou 148 linhagens do coronavírus neste ano, com predomínio da família XFG, presente em 76% dos sequenciamentos. A linhagem PJ.2.1 aparece em 5% das amostras, predomina no Rio de Janeiro e foi classificada pela Organização Mundial da Saúde (OMS) como variante sob monitoramento, com risco considerado baixo.\n\n## O que vem agora\n\nA recomendação é procurar um posto de saúde para atualizar a vacina e buscar atendimento logo nos primeiros sintomas, no caso de idosos e imunocomprometidos. O antiviral oferecido pelo SUS precisa ser iniciado nos primeiros cinco dias.\n\nNUMS 6|semanas seguidas de alta;58%|das mortes por SRAG em quatro semanas;2,69 mi|doses extras previstas em dezembro",
+  "fontes": [
+   [
+    "Ministério da Saúde / Agência Gov",
+    "https://agenciagov.ebc.com.br/noticias/202612/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-medidas-de-prevencao-e-a-vacinacao-dos-grupos-recomendados"
+   ],
+   [
+    "O Povo / Agência Brasil (estados em alerta)",
+    "https://opovo.com.br/noticias/saude/2026/12/11/quatro-estados-estao-em-nivel-de-alerta-para-alta-de-covid-19.html"
+   ],
+   [
+    "Metro1 (Bahia)",
+    "https://www.metro1.com.br/noticias/saude/192725,casos-graves-de-covid-19-seguem-em-alta-no-pais-e-bahia-registra-avanco-da-doenca"
+   ],
+   [
+    "TV Sim Brasil (infectologistas)",
+    "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/12/infectologistas-alta-covid-nao-pede-panico-atencao"
+   ]
+  ]
+ }
+}

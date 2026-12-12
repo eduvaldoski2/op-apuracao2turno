@@ -1,0 +1,35 @@
+{
+ "id": "peru_dengue_elnino_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Saúde",
+  "hora": "11/12",
+  "t": "Peru planeja emergência sanitária após mortes por dengue mais que triplicarem",
+  "sub": "País soma 193 óbitos e 154 mil casos no ano; autoridades ligam avanço ao calor provocado pelo El Niño",
+  "dado": {
+   "n": "193",
+   "l": "mortes por dengue no Peru em 2026"
+  },
+  "resumo": "O Peru registra 193 mortes por dengue em 2026, mais que o triplo das 56 do ano anterior, e 154.415 casos até 10 de dezembro. Autoridades atribuem o avanço às altas temperaturas ligadas ao El Niño. O governo planeja declarar emergência sanitária para agilizar compras e contratações, enquanto hospitais da costa norte relatam superlotação.",
+  "fundo": "O Peru registra 193 mortes por dengue em 2026, mais do que o triplo das 56 do ano anterior, informaram autoridades médicas na sexta-feira (11). O governo planeja declarar emergência sanitária por causa da doença, que atinge a maioria das regiões do país.\n\nOs dados do Ministério da Saúde, fechados em 10 de dezembro, apontam 154.415 casos, contra 39.211 no ano anterior. As autoridades associam o avanço às temperaturas excepcionalmente altas provocadas pelo El Niño, fenômeno climático que aquece as águas do Oceano Pacífico e altera o regime de chuvas.\n\nA dengue é uma infecção viral transmitida por mosquito, que causa febre, manchas na pele e dores musculares intensas. Nos casos graves, pode levar à falência de órgãos e à morte.\n\n## Onde a doença se concentra\n\nAs regiões de La Libertad, Lambayeque e Piura, no norte, concentram boa parte das infecções, ao lado de Lima e de áreas amazônicas onde os termômetros passam de 30ºC há várias semanas. Na costa norte, as autoridades de saúde relatam hospitais superlotados em La Libertad e Lambayeque.\n\nA declaração de emergência permitiria ao governo agilizar compras e contratações. A presidente Keiko Fujimori, da Força Popular, partido de direita, vinha sendo pressionada a adotar a medida em meio às chuvas intensas e ao aumento dos casos.\n\n## Vacinação e prevenção\n\nO país também aposta na imunização. No início da semana, o ministro da Saúde, Luis Dyer, informava que 150.595 pessoas haviam recebido a primeira dose e 16.848, a segunda, e que a faixa etária elegível passou de 10 a 20 anos para 6 a 20 anos.\n\nUm reforço de 1,15 milhão de doses é esperado em duas remessas, entre a terceira semana de janeiro e a primeira de fevereiro de 2027. O ministério também promove fumigação e pede à população que elimine criadouros, já que a chuva deixa água parada e a seca leva famílias a armazená-la em recipientes abertos.\n\n## O quadro nas Américas\n\nO avanço peruano contrasta com o restante do continente. A Organização Pan-Americana da Saúde (Opas) informou na quarta-feira (9) que os casos nas Américas caíram 52% em 2026 na comparação com o mesmo período de 2025, embora a região andina tenha registrado alta de cerca de 40%, puxada por Peru e Equador.\n\nO diretor da Opas, o brasileiro Jarbas Barbosa, disse que a queda é um sinal positivo, mas não significa que o risco tenha desaparecido. Especialistas alertam que o pico de transmissão ainda está por vir em parte da América do Sul, que entra nos meses mais quentes.\n\n## O que vem agora\n\nO governo peruano prepara a declaração de emergência sanitária, enquanto aguarda as novas doses de vacina previstas para o início de 2027.\n\nNUMS 193|mortes por dengue em 2026;154.415|casos até 10 de dezembro;1,15 milhão|doses adicionais previstas",
+  "fontes": [
+   [
+    "Al Jazeera (Opas)",
+    "https://www.aljazeera.com/amp/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru"
+   ],
+   [
+    "CartaCapital (AFP)",
+    "https://www.cartacapital.com.br/mundo/peru-tem-surto-de-dengue-intensificado-pelo-el-nino/"
+   ],
+   [
+    "Jornal de Brasília (AFP)",
+    "https://jornaldebrasilia.com.br/noticias/mundo/peru-tem-surto-de-dengue-intensificado-pelo-el-nino/"
+   ],
+   [
+    "Extra (Equador)",
+    "https://www.extra.ec/noticia/mundo/peru-registra-194-muertes-dengue-contagios-aumentan-281-170123.html"
+   ]
+  ]
+ }
+}

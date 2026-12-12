@@ -1,6 +1,6 @@
 {
-  "atualizado": "11/12/2026",
-  "edicao": "15h",
+  "atualizado": "12/12/2026",
+  "edicao": "07h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -67,8 +67,8 @@
               "status": "rumor",
               "nome": "Isnaldo Bulhões",
               "partido": "MDB-AL",
-              "obs": "É o principal cotado, mas setores do PT pressionam para manter a pasta. Segundo Edinho Silva, não há convite formal.",
-              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+              "obs": "Lula indicou ao MDB que aceita o nome; os três indicados do partido devem ser recebidos na quarta (16). Sem anúncio oficial.",
+              "fonte": "95 FM (12/12), Terra (11/12)"
             },
             {
               "nome": "José Guimarães",
@@ -282,8 +282,8 @@
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "O presidente do PSD chegou a Brasília em 8/12, e uma reunião com Lula no Alvorada estava prevista para 9/12. A pasta segue sem anúncio.",
-              "fonte": "Metrópoles (09/12)"
+              "obs": "Convidado por Lula em 11/12, no Alvorada, e aceitou, segundo a imprensa. Sem anúncio oficial; os aliados devem ser anunciados depois do G20.",
+              "fonte": "Terra/Estadão (11/12), Jornal Opção (11/12)"
             }
           ]
         },
@@ -354,8 +354,8 @@
               "nome": "Domingos Neto",
               "status": "rumor",
               "partido": "PSD-CE",
-              "obs": "O PSD quer ficar com a pasta, e o deputado é o nome que deve assumir. Sem anúncio oficial.",
-              "fonte": "Metrópoles (09/12)"
+              "obs": "Convidado para a pasta na reunião de 11/12, segundo a imprensa. Sem anúncio oficial.",
+              "fonte": "Terra (11/12)"
             },
             {
               "nome": "André de Paula",
@@ -772,6 +772,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "12/12",
+      "edicao": "07h",
+      "t": "Kassab aceita convite para Cidades, e Lula prepara anúncio de ministros em live neste sábado",
+      "fina": "Segundo a imprensa, o PSD leva Cidades e é convidado para a Agricultura, e o MDB deve ficar com a articulação política. Nenhum desses nomes foi anunciado oficialmente.",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-escolhe-kassab-para-assumir-ministerio-das-cidades,9e16652b118bd2e8aa6ccbaf8ea3e3c4zqr7f9ka.html",
+      "materia": ""
+    },
     {
       "data": "11/12",
       "edicao": "15h",

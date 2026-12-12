@@ -1,0 +1,40 @@
+{
+ "id": "colombia_espriella_helicoptero_10",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Colômbia",
+  "hora": "11/12",
+  "t": "Colômbia prende quatro suspeitos do ataque com drone contra o presidente De la Espriella",
+  "sub": "Governo atribui atentado em Pasto a uma frente dissidente das Farc; dois civis, pai e filha, morreram na explosão.",
+  "dado": {
+   "n": "4",
+   "l": "presos pelo atentado em Pasto"
+  },
+  "resumo": "A polícia da Colômbia prendeu quatro suspeitos de participar do ataque com drone explosivo contra o presidente Abelardo de la Espriella, em Pasto, na quarta-feira (9). O artefato atingiu uma casa e matou dois civis, pai e filha. O governo atribui a ação à frente Franco Benavides, dissidência das Farc. Nas buscas, foram apreendidos explosivos, armas e uma motocicleta.",
+  "upd": "Quatro suspeitos foram presos um dia depois do ataque, as duas vítimas foram identificadas e o material apreendido foi divulgado.",
+  "fundo": "A polícia da Colômbia prendeu quatro suspeitos de envolvimento no ataque com drone explosivo contra o presidente Abelardo de la Espriella em Pasto, no sudoeste do país. As capturas, anunciadas pelo próprio presidente, ocorreram na quinta-feira (10), um dia depois do atentado, duas delas na cidade e duas em outros locais.\n\nUm dos presos, conhecido como \"Franco\", é apontado como homem de confiança de Luis Mario Caviche Ulcue, o \"Caregato\", também chamado de \"Jimmy Saavedra\", a quem as autoridades atribuem o planejamento da ação. Outro detido é apresentado como o responsável por acionar a carga. Há recompensa de até 2,018 bilhões de pesos colombianos, cerca de US$ 560 mil, por informações sobre Caviche.\n\n## O que foi apreendido\n\nAs buscas resultaram na apreensão de explosivos, armas de fogo, equipamento militar e uma motocicleta, informou a agência Ansa. Também foram achados mapas com possíveis alvos no perímetro preparado para a chegada do presidente.\n\nO aparelho era um drone comercial, controlado por rádio e adaptado para levar duas granadas de morteiro, segundo a revista colombiana Semana, citada pela Infobae. A explosão ocorreu a cerca de 500 metros do perímetro de segurança presidencial, de acordo com a vice-ministra Claudia Carrasquilla, que classificou o episódio como atentado terrorista direto contra o chefe de Estado.\n\n## As vítimas e a autoria\n\nDe la Espriella, advogado de direita que governa desde agosto, chegava de helicóptero a Pasto, capital do departamento de Nariño, para um conselho de segurança. Ele não se feriu. O artefato atingiu uma casa no bairro El Bosque e matou Miriam Riascos, de 62 anos, e o pai dela, Hugo Francisco Riascos, de 87.\n\nO ministro da Defesa, Jorge Mora, general da reserva, responsabilizou a frente Franco Benavides, dissidência das antigas Forças Armadas Revolucionárias da Colômbia (Farc), guerrilha que assinou a paz em 2016. Segundo o governo, o grupo se liga a Néstor Gregorio Vera Fernández, o \"Iván Mordisco\", chefe dissidente que rejeita o acordo. Nariño, na fronteira com o Equador, é disputado por dissidentes, pelo Exército de Libertação Nacional (ELN) e por narcotraficantes.\n\nO presidente afirmou que as operações vão continuar até a identificação de executores e mandantes, e disse que os responsáveis têm pela frente a prisão ou o túmulo. Antes das capturas, havia determinado a militarização de Pasto e acusado, sem apresentar provas, aliados do ex-presidente Gustavo Petro, de esquerda, de querer matá-lo.\n\nO uso de drones por grupos armados é crescente no país. Documento do Ministério da Defesa citado pela agência AFP registra 358 ataques do tipo de janeiro a novembro, e no mesmo dia do atentado outra ação com drone matou três pessoas na região do Catatumbo, perto da Venezuela.\n\n## O que vem agora\n\nA investigação tenta chegar a quem ordenou o ataque e localizar Caviche, que segue foragido. O governo promete manter a ofensiva militar e policial em Nariño.\n\nNUMS 4|suspeitos presos;2|civis mortos em Pasto;358|ataques com drones de janeiro a novembro",
+  "fontes": [
+   [
+    "Infobae (prisões)",
+    "https://infobae.com/colombia/2026/12/10/capturaron-a-cuatro-personas-por-el-atentado-fallido-con-dron-contra-el-presidente-abelardo-de-la-espriella-en-pasto"
+   ],
+   [
+    "ColombiaOne (vítimas e recompensa)",
+    "https://colombiaone.com/2026/12/11/four-arrested-over-alleged-plot-to-attack-de-la-espriella/"
+   ],
+   [
+    "Ansa Brasil",
+    "https://ansabrasil.com.br/brasil/noticias/mundo/2026/12/11/policia-colombiana-prende-4-por-ataque-com-drone-contra-presidente_ccf1f479-99c9-4ecf-a7fa-8a0d575aacfe.html"
+   ],
+   [
+    "Primicias",
+    "https://www.primicias.ec/internacional/abelardo-espriella-colombia-cuatro-detenidos-atentado-drones-explosivo-pasto-muertes-139191/"
+   ],
+   [
+    "Excélsior/AFP (ataques com drones)",
+    "https://excelsior.com.mx/internacional/cinco-muertos-colombia-por-ataques-con-drones-contra-helicoptero-presidencial"
+   ]
+  ]
+ }
+}

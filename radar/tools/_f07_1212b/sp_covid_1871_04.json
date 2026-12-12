@@ -1,0 +1,37 @@
+{
+ "id": "sp_covid_1871_04",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Saúde",
+  "hora": "11/12",
+  "t": "São Paulo soma 1.871 casos graves de covid enquanto alta persiste no país",
+  "sub": "Estado não está entre os que entraram em alerta, mas integra a região onde a doença vinha crescendo; avanço chega ao Nordeste",
+  "dado": {
+   "n": "1.871",
+   "l": "casos graves de covid em São Paulo no ano, até 2/12"
+  },
+  "resumo": "São Paulo somava 1.871 casos graves de covid e 240 mortes no ano até 2 de dezembro, menos que em 2025. A doença segue em alta no país há seis semanas e agora avança também no Nordeste. O estado não está entre os quatro em alerta, mas integra o centro-sul, onde o crescimento vinha se concentrando.",
+  "fundo": "São Paulo acumulava 1.871 casos graves de covid-19 e 240 mortes no ano até 2 de dezembro, e a doença segue em alta no país há seis semanas, segundo o boletim InfoGripe, da Fundação Oswaldo Cruz (Fiocruz), divulgado na sexta-feira (11). O crescimento, concentrado no centro-sul, agora também avança no Nordeste.\n\n## A situação em São Paulo\n\nSão Paulo não está entre as quatro unidades da federação em alerta, mas aparece na região em que os casos vinham subindo.\n\nOs números paulistas, da Secretaria Estadual de Saúde, são bem menores que os de 2025, quando houve 5.174 casos graves e 864 mortes. A pasta havia registrado, porém, aumento recente da proporção de exames positivos na região metropolitana da capital e em Campinas.\n\nO indicador acompanhado é a síndrome respiratória aguda grave (SRAG), quadro que leva à internação por dificuldade para respirar. Nas últimas quatro semanas analisadas, o coronavírus respondeu por 35,7% dos casos de SRAG com vírus identificado e por 58% das mortes. No acumulado do ano, as fatias são de 5,1% e 15,9%.\n\nA incidência de casos graves é maior entre crianças com menos de dois anos, e a mortalidade, entre idosos. Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais estão em nível de alerta para a doença.\n\n## Alerta, sem sinal de nova pandemia\n\nO ministro da Saúde, Alexandre Padilha, do PT, partido de esquerda, disse que o país não vive um cenário parecido com o de uma nova pandemia, mas que isso não é motivo para relaxar os cuidados. A pasta reforçou a vacinação dos grupos recomendados, sobretudo por causa das festas de fim de ano.\n\nSegundo o ministério, as internações registradas até a primeira metade de novembro caíram 81% em relação ao mesmo período de 2023, de 22.776 para 4.178, e as mortes, 88%, de 4.086 para 494. Em novembro, foram distribuídas cerca de 4,5 milhões de doses, e outras 2,69 milhões extras estavam previstas para dezembro.\n\nA vigilância genômica identificou 148 linhagens do coronavírus no país em 2026, com predomínio da família XFG, responsável por 76% das sequências. A pesquisadora Tatiana Portella, do InfoGripe, havia afirmado no fim de novembro que ainda não havia dados para associar uma nova linhagem, a PJ.2.1, ao aumento de casos, e que a vacina segue como principal proteção contra formas graves.\n\n## O que vem agora\n\nOs próximos boletins vão indicar se a alta se mantém no centro-sul e qual o ritmo do avanço no Nordeste. Quem tiver falta de ar deve procurar atendimento sem demora.\n\nNUMS 58%|das mortes por SRAG viral ligadas à covid em quatro semanas;4|unidades da federação em alerta;1.871|casos graves em São Paulo no ano até 2/12",
+  "upd": "Novo boletim nacional de sexta (11) mostra que a alta de casos graves de covid continua e chegou ao Nordeste; São Paulo não está entre as quatro unidades da federação em alerta.",
+  "fontes": [
+   [
+    "Metro1 (InfoGripe)",
+    "https://www.metro1.com.br/noticias/saude/192725,casos-graves-de-covid-19-seguem-em-alta-no-pais-e-bahia-registra-avanco-da-doenca"
+   ],
+   [
+    "O Povo (alerta nos estados)",
+    "https://www.opovo.com.br/noticias/saude/2026/12/11/quatro-estados-estao-em-nivel-de-alerta-para-alta-de-covid-19.html"
+   ],
+   [
+    "Agência Fiocruz",
+    "https://agencia.fiocruz.br/infogripe-casos-de-covid-19-seguem-aumentando-no-brasil"
+   ],
+   [
+    "Agência Brasil (balanço de SP)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano"
+   ]
+  ]
+ }
+}

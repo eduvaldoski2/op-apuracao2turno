@@ -1,0 +1,33 @@
+{
+ "id": "sul_aviso_temporal_01_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Nordeste · Clima",
+  "hora": "12/12",
+  "t": "Calor extremo segue com alerta vermelho em 147 cidades de cinco estados até segunda",
+  "sub": "Bahia concentra 104 municípios sob o aviso do Inmet; Sul, São Paulo e Mato Grosso do Sul têm alerta para temporais no fim de semana.",
+  "dado": {
+   "n": "147",
+   "l": "cidades sob alerta vermelho de onda de calor"
+  },
+  "resumo": "O Instituto Nacional de Meteorologia mantém neste sábado (12) o alerta vermelho, de grande perigo, para onda de calor em 147 cidades da Bahia, de Minas Gerais, de Goiás, do Piauí e do Tocantins, válido até segunda-feira (14). As temperaturas podem ficar 5°C ou mais acima da média por mais de cinco dias. No Sul, em São Paulo e em Mato Grosso do Sul, o risco é de temporais com granizo e ventania.",
+  "upd": "O alerta foi mantido e, neste sábado (12), alcança 147 municípios, 104 deles na Bahia; há aviso de temporais para Sul, SP e MS no fim de semana.",
+  "fundo": "O Instituto Nacional de Meteorologia (Inmet) mantém neste sábado (12) o alerta vermelho, de grande perigo, para onda de calor em 147 cidades de cinco estados: Bahia, Minas Gerais, Goiás, Piauí e Tocantins. O aviso, que começou na quarta-feira (9), vale pelo menos até segunda-feira (14).\n\nA Bahia concentra a maior parte da área, com 104 municípios, segundo levantamento do jornal O Tempo a partir dos avisos ativos do órgão federal. Minas tem 20, Goiás e Piauí têm 8 cada um, e o Tocantins, 7. A previsão é de temperaturas 5°C ou mais acima da média por mais de cinco dias seguidos, com risco à saúde.\n\n## Onde o calor aperta\n\nNa Bahia, o alerta atinge o centro-sul, o centro-norte, o extremo oeste e o Vale São-Franciscano, informou a Agência Brasil. Entre os municípios listados estão Barreiras, Irecê, Guanambi e Brumado. O modelo europeu de previsão ECMWF indica máximas de até 40°C no estado.\n\nEm Minas, o aviso cobre o Norte e o Noroeste, incluindo Januária. No Tocantins, sete cidades do leste estão na área, entre elas Dianópolis, Mateiros e Taguatinga. No Piauí, o aviso vale para o sudoeste, e em Goiás, para municípios do leste e do norte.\n\nA orientação em caso de emergência é procurar a Defesa Civil pelo telefone 199. O calor vem acompanhado de ar seco em boa parte do país, com alerta amarelo de baixa umidade, o menos grave da escala, para cidades de 12 estados.\n\n## Temporais no Sul\n\nEnquanto o interior do Nordeste esquenta, o Sul e parte do Sudeste e do Centro-Oeste lidam com instabilidade. O Inmet emitiu alerta laranja, de perigo, para tempestades, com chuva de até 100 milímetros em um dia, rajadas de até 100 km/h e granizo. Os danos possíveis incluem cortes de energia, queda de árvores, alagamentos e perdas em plantações.\n\nA previsão é que a tempestade avance neste sábado para o leste do Paraná e de Santa Catarina, ainda afetando Mato Grosso do Sul, São Paulo e Rio Grande do Sul. No domingo (13), o sistema deve se deslocar para o sul e atingir grande parte do território gaúcho, além de áreas de Mato Grosso do Sul, Paraná e Santa Catarina.\n\n## O que vem agora\n\nO alerta de calor segue até as últimas horas de segunda-feira (14) e pode ser atualizado pelo Inmet nos próximos dias, com mudança de área ou de prazo. O aviso laranja de temporais vale até domingo (13), e a recomendação é acompanhar os comunicados da Defesa Civil.\n\nNUMS 147|cidades em alerta vermelho;104|municípios baianos sob o aviso;14/12|fim previsto do alerta de calor",
+  "fontes": [
+   [
+    "O Tempo (147 cidades)",
+    "https://www.otempo.com.br/tempo/2026/12/12/onda-de-calor-poe-147-cidades-em-alerta-vermelho-ate-segunda-14-em-5-estados"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-de-onda-de-calor-no-nordeste"
+   ],
+   [
+    "Conexão Tocantins",
+    "https://conexaoto.com.br/2026/12/11/inmet-mantem-alerta-vermelho-de-onda-de-calor-no-tocantins-e-outros-quatro-estados"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "pautas": {
+  "paraguai-pena": {
+   "ultimo_fato": "Em 11/12 o BC do Paraguai recebeu sete ofertas na segunda venda de ativos do Ueno e adiou para o início da próxima semana as transferências da primeira rodada (US$ 213 milhões); clientes protestaram em Assunção e Encarnación.",
+   "proximo": "Transferências da primeira rodada no início da semana de 14/12; terceira concorrência prevista para quarta (16).",
+   "fato_novo": true
+  },
+  "transicao-lula": {
+   "ultimo_fato": "Em 12/12 Lula prepara para as 11h, em live com Janones, o anúncio de até 11 ministros (Camilo esperado na Casa Civil; Gleisi no Desenvolvimento Social); em 11/12 Kassab aceitou o convite para Cidades e o PT reclamou da perda da articulação ao MDB.",
+   "proximo": "Live deste sábado (12); nomes do Centrão devem ficar para depois do G20.",
+   "fato_novo": true
+  },
+  "tse-acoes": {
+   "ultimo_fato": "Em 10/12 o TSE diplomou Lula e Alckmin; a ação do Novo (admitida em novembro) e as ações de Flávio Bolsonaro contra a chapa seguem pendentes. Sem fato novo verificado em 12/12.",
+   "proximo": "Posse em 1º/1/2027; andamento das ações no TSE.",
+   "fato_novo": false
+  },
+  "flavio-senado": {
+   "ultimo_fato": "Em 11/12 Flávio e Eduardo disseram ter pedido a Valdemar, nos EUA, o comando da fundação do PL e cargos estratégicos; não há resposta pública do dirigente.",
+   "proximo": "Resposta de Valdemar e da bancada; racha com Nikolas Ferreira.",
+   "fato_novo": true
+  },
+  "congresso-novo": {
+   "ultimo_fato": "Em 11/12 o Congresso promulgou a PEC do ajuste (EC 143); as doações de empresas ficaram sem teto global. O destaque que mantinha os limites teve 212 votos a 174, abaixo dos 308 necessários, e os limites caíram. Sem fato novo verificado em 12/12.",
+   "proximo": "Ação do PSOL no STF (o tribunal já analisa pedido do Solidariedade sobre o tema); projeto de lei complementar ao pacote fiscal.",
+   "fato_novo": false
+  },
+  "seguranca-publica": {
+   "ultimo_fato": "Em 11/12 à noite, no caso Master, Fachin manteve Mendonça na relatoria e disse não cogitar mudança antes de decidir sobre o Instituto Iter; Mendonça falou em intimidação; Augusto Lima foi internado em Brasília, com alta prevista para 12/12 (alta ainda não verificada).",
+   "proximo": "Alta de Augusto Lima e decisão de Mendonça sobre a prisão; decisão de Fachin sobre o pedido ligado ao Instituto Iter.",
+   "fato_novo": true
+  },
+  "escala-6x1": {
+   "ultimo_fato": "Em 11/12 a PGR pediu ao STF o adiamento do início da jornada de 42 horas e do segundo dia de folga, previsto para 16/12; o Ministério do Trabalho publicou portaria que estende a compensação de folgas a mais categorias.",
+   "proximo": "Plenário virtual de segunda (14) a terça (15).",
+   "fato_novo": true
+  },
+  "economia-mercado": {
+   "ultimo_fato": "Em 11/12 o dólar fechou a R$ 5,75 (alta de 0,74% na semana) e o Ibovespa caiu 0,24%; o IBC-Br subiu 0,1% em outubro, com queda de 0,4% no trimestre.",
+   "proximo": "Focus de segunda (14); decisões sobre a equipe de Trabuco e medidas fiscais para 2027.",
+   "fato_novo": true
+  },
+  "eua-meio-mandato": {
+   "ultimo_fato": "Em 11/12 à noite o Senado dos EUA aprovou por 82 a 14 a verba provisória até 19/3/2027 e a enviou à sanção de Trump, que indicou apoio; a assinatura não foi verificada.",
+   "proximo": "Sanção de Trump.",
+   "fato_novo": true
+  },
+  "ucrania-paz": {
+   "ultimo_fato": "Em 11-12/12 Zelensky apoiou as tréguas de 31/12 a 2/1 e de 6 a 8/1 (a de 24 a 26/12 está em análise); ataques russos a ônibus em Zaporizhzhia mataram ao menos 25, e um carro-bomba em Kiev matou quatro, entre eles um general.",
+   "proximo": "Troca de 3.404 prisioneiros (15 e 16/12) e resposta russa sobre a pausa de Natal.",
+   "fato_novo": true
+  },
+  "israel-governo": {
+   "ultimo_fato": "Netanyahu convocou para este sábado (12), às 15h30 de Brasília, protesto em Tel Aviv contra o governo Eisenkot, que fez a primeira reunião de gabinete em 11/12.",
+   "proximo": "Protestos deste sábado e primeiros testes do governo de minoria.",
+   "fato_novo": true
+  },
+  "ira-oriente-medio": {
+   "ultimo_fato": "Em 11/12 a Arábia Saudita interceptou drones houthis, os houthis mandaram esvaziar o distrito financeiro de Riad e o porto de Jeddah, a coalizão atacou Sanaa e Hodeida e os EUA alertaram seus cidadãos na região; a Guarda iraniana afirmou que dois petroleiros atingiram minas em Ormuz. Sem fato novo verificado em 12/12.",
+   "proximo": "Retaliações no Golfo e situação em Ormuz.",
+   "fato_novo": false
+  },
+  "equipe-interpol-sul": {
+   "ultimo_fato": "Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países, com sede em Buenos Aires. Sem fato novo verificado em 12/12.",
+   "proximo": "Operações coordenadas, sem data.",
+   "fato_novo": false
+  },
+  "transicao-bc-chile": {
+   "ultimo_fato": "Rosanna Costa anunciou em 1º/12 a saída do BC do Chile a partir de 3/2/2027; circulam nomes e negociações, sem indicação formal verificada. Sem fato novo verificado em 12/12.",
+   "proximo": "Indicação do sucessor ao Senado.",
+   "fato_novo": false
+  },
+  "indultos-venezuela": {
+   "ultimo_fato": "Em 1º/12 Delcy Rodríguez anunciou indultos para dezembro, sem lista; em 3/12 o Foro Penal pediu cautela e transparência. Sem fato novo verificado em 12/12.",
+   "proximo": "Decreto e lista de beneficiados.",
+   "fato_novo": false
+  },
+  "minas-teto-propag": {
+   "ultimo_fato": "Em 9/12 a Assembleia de Minas aprovou em segundo turno, por 36 a 0, o teto de gastos exigido pelo Propag; sanção não verificada. Sem fato novo verificado em 12/12.",
+   "proximo": "Sanção do governador e adesão formal ao Propag.",
+   "fato_novo": false
+  },
+  "rj-plantao-upas": {
+   "ultimo_fato": "Em 10/12 sindicato, Fundação Saúde e empresas negociaram; as empresas ficaram de formalizar proposta de recomposição pelo IPCA, abaixo do valor anterior, e a greve continua (publicado em 11/12). Sem fato novo verificado em 12/12.",
+   "proximo": "Proposta formal das empresas e assembleia dos médicos.",
+   "fato_novo": false
+  },
+  "sp-operacao-pastelaria": {
+   "ultimo_fato": "Em 2-3/12 o Gaeco/MPSP cumpriu 69 mandados, com prisões e afastamento de servidores em Barueri e Osasco. Sem fato novo verificado em 12/12.",
+   "proximo": "Denúncia e sindicâncias.",
+   "fato_novo": false
+  },
+  "leilao-baterias-2026": {
+   "ultimo_fato": "Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam 2,99 GW e R$ 20,4 bilhões. Sem fato novo verificado em 12/12.",
+   "proximo": "Homologação, contratos e PL 3.716/2026 sobre o rateio.",
+   "fato_novo": false
+  },
+  "projeto-antifaccoes-contratos": {
+   "ultimo_fato": "Lula assinou o projeto em 2/12; sem relator verificado. Sem fato novo verificado em 12/12.",
+   "proximo": "Protocolo e distribuição no Congresso.",
+   "fato_novo": false
+  },
+  "rj-repasse-saude": {
+   "ultimo_fato": "O PL de R$ 250 milhões virou a Lei 11.385/26, sancionada e publicada no Diário Oficial de 8/12 (Folha do Leste). Sem fato novo verificado em 12/12.",
+   "proximo": "Liberação dos recursos aos 92 municípios; a pauta pode ser fechada (lei sancionada).",
+   "fato_novo": false
+  },
+  "brb-federalizacao": {
+   "ultimo_fato": "Em 9/12 a CLDF aprovou em dois turnos o PL 2.551/2026, que autoriza transferir o controle do BRB e segue à governadora, e em primeiro turno a emenda à Lei Orgânica, por 17 a 7. Sem fato novo verificado em 12/12.",
+   "proximo": "Sanção do PL e 2º turno da emenda (fontes divergem: 21 ou 23/12); operação depende de avaliação e do Banco Central.",
+   "fato_novo": false
+  },
+  "libano-hezbollah": {
+   "ultimo_fato": "Em 11/12 os protestos pró-Hezbollah seguiram e o grupo disse que os manterá pelo tempo que for preciso; sem mediação bem-sucedida. Sem fato novo verificado em 12/12.",
+   "proximo": "Decisão do Conselho Judicial e novas mobilizações.",
+   "fato_novo": false
+  },
+  "juscelino-stf": {
+   "ultimo_fato": "Em 10/12 o STF marcou para terça (15) o julgamento presencial da Primeira Turma sobre a denúncia contra Juscelino Filho. Sem fato novo verificado em 12/12.",
+   "proximo": "Julgamento em 15/12.",
+   "fato_novo": false
+  },
+  "rio-bonito-prefeito": {
+   "ultimo_fato": "Em 11/12 o suspeito Valdemir Macedo, preso na Avenida Brasil, confessou o crime, segundo a polícia, que passou a tratá-lo como encomendado.",
+   "proximo": "Identificar o mandante e o motorista do carro.",
+   "fato_novo": true
+  }
+ },
+ "varredura_regioes": "RJ (Rio Bonito, UPAs, júri de Jeff Machado), SP (megablocos, Robinho), MG (greve de ônibus em BH), Nordeste (TCE-MA, emergência hídrica em Estância), Sul (licitações no PR, aviso de temporal), Norte (investigação em Marabá) e Centro-Oeste (Dysnomia no DF, inativos em MT) com material na edição.",
+ "achados": {
+  "planalto": "Live de Lula às 11h com até 11 ministros; Kassab aceitou Cidades; PT reclama da articulação com o MDB; Motta reivindica indicar o presidente da Caixa (data exata não conferida).",
+  "congresso": "EC 143 promulgada com doações de empresas sem teto global (212 a 174 foi pela manutenção dos limites, abaixo de 308).",
+  "judiciario": "Fachin mantém Mendonça no caso Master; Mendonça reage à apuração sobre o Instituto Iter; Augusto Lima internado; PGR pede adiamento da escala 5x2.",
+  "partidos": "Flávio e Eduardo pedem a Valdemar o comando da fundação do PL.",
+  "economia": "Dólar a R$ 5,75, Ibovespa -0,24%, IBC-Br +0,1% em outubro, salário mínimo de R$ 1.743."
+ }
+}
