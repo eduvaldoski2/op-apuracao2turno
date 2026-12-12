@@ -1,0 +1,35 @@
+{
+ "id": "anvisa_lote_tutti_quitute_12",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Consumidor",
+  "hora": "11/12",
+  "t": "Anvisa proíbe lote de coxinha congelada da Tutti Quitute por duas bactérias",
+  "sub": "Lote L 02102026 tinha Salmonella e E. coli acima do limite; agência também suspendeu todos os suplementos da marca Tomix",
+  "dado": {
+   "n": "2",
+   "l": "bactérias acima do limite no lote: Salmonella sp. e E. coli"
+  },
+  "resumo": "A Anvisa proibiu na sexta (11) a venda, a distribuição e o consumo do lote L 02102026 da coxinha de carne sabor costela congelada da Tutti Quitute, válido até 2 de janeiro de 2027, por Salmonella sp. e Escherichia coli acima do limite. O recolhimento é voluntário. No mesmo dia, a agência suspendeu todos os suplementos da marca Tomix, que não estavam regularizados.",
+  "fundo": "A Agência Nacional de Vigilância Sanitária (Anvisa) proibiu na sexta-feira (11) a venda, a distribuição e o consumo de um lote de coxinha de carne sabor costela congelada da marca Tutti Quitute. Análises encontraram as bactérias Salmonella sp. e Escherichia coli acima do limite permitido.\n\nA proibição alcança o lote L 02102026, com validade até 2 de janeiro de 2027, e não se estende a outros produtos ou lotes da fabricante, a Tutti Quitute Produtos Alimentícios. A medida foi publicada no Diário Oficial da União.\n\n## Recolhimento partiu da fabricante\n\nO recolhimento é voluntário e foi comunicado à agência pela própria empresa. A Tutti Quitute disse ter identificado a irregularidade em outubro, durante uma análise de rotina, e avisado a Anvisa em novembro. A fabricante afirmou ainda que descartou o que restava do lote em estoque e procurou os clientes que já haviam comprado o produto.\n\nCom a decisão da agência, que é o órgão federal responsável por fiscalizar alimentos, remédios e outros produtos ligados à saúde, o lote fica fora do mercado. Quem tiver o produto em casa deve conferir o número do lote e a data de validade impressos na embalagem e não consumi-lo caso coincidam com os informados.\n\nSegundo a Anvisa, as duas bactérias podem provocar problemas gastrointestinais, como diarreia, dor abdominal, febre e vômito.\n\n## Suplementos também foram suspensos\n\nNo mesmo dia, a agência suspendeu todos os suplementos alimentares da marca Tomix, fabricados pela Tomix Suplementos. A ordem vale para todos os lotes e proíbe a fabricação, a venda, a distribuição, a propaganda e o uso dos produtos.\n\nO motivo é diferente do caso da coxinha. Os suplementos eram fabricados e vendidos sem a notificação prévia à autoridade sanitária, ou seja, não estavam regularizados no Sistema Nacional de Vigilância Sanitária, a rede que reúne a Anvisa e os órgãos de fiscalização de estados e municípios. A decisão sobre a marca não aponta contaminação nas informações divulgadas.\n\n## O que vem agora\n\nA fabricante da coxinha responde pelo recolhimento das unidades do lote que ainda estejam com clientes. Os suplementos da Tomix seguem suspensos enquanto a medida da Anvisa estiver em vigor.\n\nNUMS L 02102026|lote de coxinha proibido;2/1/2027|validade do lote;2|bactérias acima do limite",
+  "fontes": [
+   [
+    "Agência Brasil (coxinha e suplementos)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-suspende-suplementos-e-proibe-venda-de-coxinha-contaminada"
+   ],
+   [
+    "Amazonas Atual (lote e validade)",
+    "https://amazonasatual.com.br/anvisa-proibe-lote-de-coxinha-congelada-da-marca-tutti-quitute/"
+   ],
+   [
+    "O Povo (suplementos)",
+    "https://opovo.com.br/noticias/saude/2026/12/11/anvisa-proibe-lote-de-coxinha-e-interrompe-venda-de-suplementos.html"
+   ],
+   [
+    "Agência GBC (Diário Oficial)",
+    "https://agenciagbc.com/2026/12/11/anvisa-proibe-lote-de-coxinha-apos-identificar-bacterias-acima-do-limite-permitido/"
+   ]
+  ]
+ }
+}
