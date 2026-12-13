@@ -316,6 +316,8 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "escala_6x1_20",
+        "portaria_5x2_compensacao_folgas_12",
         "portaria_5x2_compensacao_folgas_12",
         "senado_pec_ajuste_fiscal_10_12",
         "dino_6x1",
@@ -328,9 +330,9 @@
         "escala_6x1_transicao_natal_06b"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": false,
-      "ultimo_fato": "Em 12/12 a AGU e a Presidência pediram ao STF que mantenha o início em 16/12, e Lula criticou os pedidos de adiamento na live (antes do evento da noite).",
-      "proximo": "STF retoma o julgamento na segunda (14) em plenário virtual; entrada em vigor prevista para 16/12 segundo o pedido da AGU."
+      "fato_novo": true,
+      "ultimo_fato": "11/12: Fux retirou o pedido de destaque em 10/12 e o caso volta ao plenário virtual; Dino concedeu liminar que flexibiliza a folga de 5x2 e manteve o regime e as 42 horas a partir de 16/12. Portaria MTE nº 2.184 publicada em 11/12.",
+      "proximo": "Plenário virtual com retomada na segunda (14); nova jornada vale na quarta (16)."
     },
     {
       "id": "economia-mercado",
@@ -338,6 +340,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "bets_bloqueio_126_mil_11",
         "pente_fino_beneficios_precatorios_19",
         "ibc_br_outubro_12",
         "mercado_fechamento_11_12",
@@ -474,7 +477,7 @@
         "tce_mg_terras_raras_11"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": false,
+      "fato_novo": true,
       "ultimo_fato": "Em 11/12 o dólar fechou a R$ 5,75 (alta de 0,74% na semana) e a bolsa caiu 0,24% (perda de 3% na semana). Mercados fechados no fim de semana.",
       "proximo": "Focus (14/12) e ata do Copom (15/12).",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
@@ -766,11 +769,12 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "rio_bonito_prefeito_morto_09",
         "rio_bonito_prefeito_morto_09"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": false,
-      "ultimo_fato": "Em 12/12 Valdemir Macedo, que confessou o crime, ingressou no sistema prisional (matéria rio_bonito_prefeito_morto_09; horário posterior a 19h não confirmado).",
+      "fato_novo": true,
+      "ultimo_fato": "11/12: polícia prende na Avenida Brasil o suspeito de matar o prefeito Marcos Abrahão; a polícia diz que o prefeito era o alvo. Ainda não há confirmação de confissão nem de decisão judicial nos textos lidos.",
       "proximo": "Identificar o segundo participante e eventual mandante."
     }
   ],
