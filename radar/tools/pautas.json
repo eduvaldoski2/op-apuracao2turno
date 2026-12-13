@@ -108,8 +108,8 @@
         "bastidor_lula_presidenciaveis_06",
         "bastidor_pp_mdic_aguinaldo_06"
       ],
-      "verificada": "2026-12-13-11h",
-      "fato_novo": true,
+      "verificada": "2026-12-13-15h",
+      "fato_novo": false,
       "ultimo_fato": "13/12 (manhã): Lula embarca neste domingo para o G20 em Miami, onde terá reuniões com Xi Jinping e sindicalistas americanos (g1). Ele adiou o anúncio dos ministros para depois da volta.",
       "proximo": "Projeto de supersalários (segunda, 14/12); G20 em Miami (14 e 15/12); anúncio de ministros na volta."
     },
@@ -246,10 +246,10 @@
         "alcolumbre_cactvs_microcredito_06b",
         "pec_ajuste_camara_2turno_11"
       ],
-      "verificada": "2026-12-13-07h",
-      "fato_novo": false,
-      "ultimo_fato": "Em 11/12 o Congresso promulgou a EC 143 (ajuste fiscal), com doações de empresas sem teto constitucional. Sem fato novo desde 12/12 19h.",
-      "proximo": "Última semana antes do recesso: LDO e Orçamento de 2027, projeto de supersalários, maioridade penal."
+      "verificada": "2026-12-13-15h",
+      "fato_novo": true,
+      "ultimo_fato": "Em 11/12 o Congresso aprovou a PEC do ajuste fiscal: a Câmara retirou o limite a repasses a estados e municípios e o limite de doações de empresas a campanhas; Motta mandou promulgar a liberação das doações sem nova votação no Senado (Estado de Minas, 12/12).",
+      "proximo": "Última semana antes do recesso: LDO e Orçamento de 2027, projeto de supersalários e projeto sobre bancos e pessoas politicamente expostas."
     },
     {
       "id": "seguranca-publica",
