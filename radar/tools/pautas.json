@@ -108,10 +108,10 @@
         "bastidor_lula_presidenciaveis_06",
         "bastidor_pp_mdic_aguinaldo_06"
       ],
-      "verificada": "2026-12-13-07h",
+      "verificada": "2026-12-13-11h",
       "fato_novo": true,
-      "ultimo_fato": "Na noite de 12/12, na abertura do Natal do Alvorada, Lula disse que tenta formar um governo de coalizão, incluindo quem trabalhou contra sua reeleição; mais cedo, adiou os ministros para depois do G20.",
-      "proximo": "Envio do projeto de supersalários (14/12); G20 (14-15/12); anúncio de ministros e partidos na volta."
+      "ultimo_fato": "13/12 (manhã): Lula embarca neste domingo para o G20 em Miami, onde terá reuniões com Xi Jinping e sindicalistas americanos (g1). Ele adiou o anúncio dos ministros para depois da volta.",
+      "proximo": "Projeto de supersalários (segunda, 14/12); G20 em Miami (14 e 15/12); anúncio de ministros na volta."
     },
     {
       "id": "tse-acoes",
@@ -481,34 +481,12 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
-        "eua_censo_migrantes_13",
-        "eua_cannabis_thc_lei_11",
-        "eua_suprema_tps_venezuela_11",
-        "eua_shutdown_prazo_senado_11",
-        "eua_waltz_porta_voz_06",
-        "eua_trump_shutdown_08",
-        "waltz_porta_voz_05",
-        "eua_schumer_lider_senado_02",
-        "eua_trump_cidadania_acao_gracas_28",
-        "eua_secao301_capacidade_25",
-        "eua",
-        "rubio_gabinete",
-        "eua_meio_mandato_placar",
-        "eua_senado_mississippi_alasca",
-        "eua_tarifas_300",
-        "alasca_senado_peltola_sullivan_16_11",
-        "alasca_peltola_sullivan_tabulacao_18_11",
-        "alasca_peltola_18",
-        "jeffries_20",
-        "eua_democratas_258_camara_22",
-        "eua_delta_atlanta_atrasos_22",
-        "eua_tarifas_china_ue_subsidios_25",
-        "eua_shutdown_senado_11"
+        "eua_censo_imigrantes_13"
       ],
-      "verificada": "2026-12-13-07h",
+      "verificada": "2026-12-13-11h",
       "fato_novo": true,
-      "ultimo_fato": "11-12/12: Departamento de Justiça revogou o parecer de 1988 que exigia contar imigrantes sem documentos no censo; a verba provisória até março foi sancionada por Trump (matéria do shutdown).",
-      "proximo": "Regras do censo de 2030 e prazo da Suprema Corte sobre proteção a venezuelanos.",
+      "ultimo_fato": "11 e 12/12: o Departamento de Justiça revogou o parecer de 1988 que exigia contar imigrantes sem documento no censo, segundo Agência Brasil e Valor (12/12). A mudança ainda não tem data para valer.",
+      "proximo": "Regras do censo de 2030 e eventual contestação judicial.",
       "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
     },
     {
