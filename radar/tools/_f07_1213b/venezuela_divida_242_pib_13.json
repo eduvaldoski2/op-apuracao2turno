@@ -1,0 +1,39 @@
+{
+ "id": "venezuela_divida_242_pib_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Venezuela",
+  "hora": "12/12",
+  "t": "Venezuela expõe dívida de 242% do PIB e enfrenta dúvidas sobre o cálculo antes de renegociar",
+  "sub": "Governo interino reconhece US$ 237,5 bilhões em passivos; economistas questionam a conta e pedem auditoria.",
+  "dado": {
+   "n": "US$ 237,5 bi",
+   "l": "dívida pública externa reconhecida pelo governo venezuelano"
+  },
+  "resumo": "O governo interino da Venezuela reconhece uma dívida de US$ 237,5 bilhões, equivalente a 242% do PIB, no primeiro retrato amplo das contas em quase uma década. O número, bem acima do que o mercado estimava, abre caminho para a renegociação com credores, mas economistas questionam o cálculo e pedem auditoria.",
+  "fundo": "A Venezuela passou a admitir uma dívida de US$ 237,5 bilhões, o equivalente a 242% de tudo o que sua economia produz em um ano, e agora precisa convencer credores e economistas de que a conta está certa. É o primeiro retrato amplo das finanças públicas do país em quase uma década, divulgado pelo governo interino como ponto de partida para renegociar os débitos.\n\nOs dados estão no relatório Venezuela Renasce, apresentado pela presidente interina, Delcy Rodríguez, à Assembleia Nacional em 1º de dezembro. Ela assumiu depois que forças dos Estados Unidos capturaram Nicolás Maduro, em janeiro. O governo classifica o endividamento como insustentável e reconhece o calote prolongado. Analistas estimavam um passivo em torno de US$ 180 bilhões.\n\n## De que é feita a dívida\n\nA maior fatia são títulos emitidos no exterior, que somam US$ 110,1 bilhões, dos quais US$ 45,9 bilhões em juros atrasados. Vêm depois US$ 67,3 bilhões em obrigações não financeiras da PDVSA, a estatal de petróleo, e US$ 26,3 bilhões em decisões de arbitragem, muitas delas ligadas a expropriações feitas no governo de Hugo Chávez (1999-2013).\n\nEntre os governos credores, a China tem US$ 16,9 bilhões a receber, e a Rússia, US$ 5,1 bilhões. Organismos multilaterais respondem por US$ 4,2 bilhões. O país deixou de pagar os títulos em 2017, ficou fora dos mercados internacionais e parou de publicar os números.\n\n## Dúvidas sobre a conta\n\nEconomistas receberam a publicação como um avanço, com ressalvas. José Manuel Puente, do Instituto de Estudos Superiores de Administração, a tratou como o melhor material disponível após anos sem informação fiscal, segundo a BBC. Há, porém, questionamentos sobre o cálculo e pedidos de auditoria. A própria conta mistura itens da PDVSA e dívidas entre órgãos do governo, que, pelos padrões internacionais, não entrariam no total.\n\nO economista Giorgio Cunto avalia que o Estado multiplicou por cinco a dívida mesmo durante o auge do petróleo, até 2014, e gastou o dinheiro sobretudo com despesas correntes, subsídios ao câmbio e corrupção. Já o deputado chavista Ramón Lobo atribui parte do problema às sanções americanas, que afetaram pagamentos, financiamento e receitas do petróleo.\n\n## A renegociação\n\nO governo diz que fará uma reestruturação com todos os grupos de credores, e Rodríguez afirmou buscar um acordo amigável, sem entregar os ativos do país. A consultoria americana Centerview Partners foi contratada para assessorar o processo. Os títulos venezuelanos e da PDVSA subiram depois da publicação, e o Fundo Monetário Internacional disse que ainda analisava os dados.\n\nO plano oficial supõe que a produção de petróleo suba de cerca de 1 milhão de barris por dia, em 2025, para 2,9 milhões em 2036, com investimentos de perto de US$ 160 bilhões. As contas públicas só voltariam ao equilíbrio em 2031.\n\n## O que vem agora\n\nOs investidores esperam uma análise completa da sustentabilidade da dívida, sem a qual não há como saber o tamanho do desconto que será pedido. O governo não informou quando vai publicá-la.\n\nNUMS 242%|do PIB em dívida;US$ 110,1 bi|em títulos no exterior;US$ 16,9 bi|devidos à China",
+  "fontes": [
+   [
+    "BBC News Brasil",
+    "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Folha",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-divida-de-242-do-pib-afeta-a-recuperacao-economica-da-venezuela.shtml"
+   ],
+   [
+    "Forbes Argentina (Reuters)",
+    "https://www.forbesargentina.com/today/venezuela-reconoce-una-deuda-us-237500-millones-prepara-una-reestructuracion-integral-n103263"
+   ],
+   [
+    "El Diario (EFE)",
+    "https://eldiario.com/2026/12/02/venezuela-desafio-pagar-deuda-publica-mas-grande-su-historia/"
+   ],
+   [
+    "Portafolio",
+    "https://portafolio.co/internacional/venezuela-revela-deuda-externa-de-us-237-544-millones-y-abre-la-puerta-a-una-compleja-reestructuracion-financiera-507019"
+   ]
+  ]
+ }
+}

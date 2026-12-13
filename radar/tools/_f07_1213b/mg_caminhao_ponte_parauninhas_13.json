@@ -1,0 +1,36 @@
+{
+ "id": "mg_caminhao_ponte_parauninhas_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas · Chuva",
+  "hora": "12/12",
+  "t": "Caminhão cai de ponte em Conceição do Mato Dentro e motorista morre em rio cheio pela chuva",
+  "sub": "Corpo foi retirado do Rio Parauninhas após cerca de sete horas de trabalho dos bombeiros; polícia investiga a queda",
+  "dado": {
+   "n": "7 horas",
+   "l": "duração aproximada do trabalho para retirar o corpo"
+  },
+  "resumo": "Um motorista de caminhão morreu depois que o veículo caiu de uma ponte de cerca de 10 metros no Rio Parauninhas, na zona rural de Conceição do Mato Dentro (MG), na sexta (11). Os bombeiros levaram cerca de sete horas para retirar o corpo, em meio à cheia provocada pela chuva. As polícias Militar e Civil apuram o acidente.",
+  "fundo": "Um caminhão caiu de uma ponte na zona rural de Conceição do Mato Dentro, na Região Central de Minas Gerais, na tarde de sexta-feira (11), e o motorista morreu. O veículo foi parar no Rio Parauninhas, e o corpo só foi retirado após cerca de sete horas de trabalho do Corpo de Bombeiros.\n\nA queda ocorreu em uma estrada vicinal da região do Tabuleiro, via local de ligação entre comunidades rurais. A ponte fica a cerca de 10 metros acima do rio, em um ponto de difícil acesso. Os bombeiros foram chamados por volta das 15h28.\n\n## Buscas com o rio em alta\n\nO caminhoneiro ficou preso sob o veículo, o que obrigou as equipes a mergulhar no rio para localizá-lo. A chuva elevou o nível da água durante a operação e dificultou o trabalho. Dois militares encontraram e retiraram o corpo.\n\nDepois do resgate, o caminhão foi ancorado com cabo de aço, para não ser arrastado, e içado no sábado (12). A Polícia Militar e a perícia da Polícia Civil, responsável por examinar o local, foram acionadas. A causa da queda ainda não foi informada.\n\n## Chuva em Minas\n\nO acidente ocorreu em um fim de semana de temporais no Estado. Em Belo Horizonte, oito das nove regionais, as subdivisões administrativas da prefeitura, entraram em alerta de risco geológico forte, válido até segunda-feira (14). O aviso indica chance de deslizamentos em razão do volume de chuva acumulado no solo. Não há informação de que o mesmo alerta alcance a área rural onde o caminhão caiu. Na tarde de sábado, uma árvore de grande porte derrubada pelo temporal fechou a BR-381 em Sabará, na Grande Belo Horizonte, nos dois sentidos, ligação importante entre a capital e o interior. Não havia informação sobre feridos nem previsão de liberação da pista quando o bloqueio foi divulgado.\n\n## O que vem agora\n\nA perícia e a investigação policial devem apontar o que levou o caminhão a sair da ponte.",
+  "fontes": [
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/gerais/2026/12/7553518-caminhao-cai-de-ponte-e-corpo-de-motorista-e-encontrado-7-horas-depois.html"
+   ],
+   [
+    "O Tempo",
+    "https://www.otempo.com.br/cidades/2026/12/12/video-caminhao-cai-de-ponte-em-mg-corpo-de-motorista-e-encontrado-apos-7-horas-de-buscas"
+   ],
+   [
+    "Estado de Minas (BR-381)",
+    "https://www.em.com.br/gerais/2026/12/7553623-queda-de-arvore-interdita-totalmente-a-br-381-em-sabara.html"
+   ],
+   [
+    "O Tempo (alerta em BH)",
+    "https://www.otempo.com.br/cidades/2026/12/12/chuva-coloca-oito-regionais-de-belo-horizonte-em-alerta-de-risco-geologico-forte"
+   ]
+  ]
+ }
+}

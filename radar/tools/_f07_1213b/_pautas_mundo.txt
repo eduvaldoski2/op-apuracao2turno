@@ -1,0 +1,60 @@
+{
+ "pautas": [
+  {
+   "id": "paraguai-pena",
+   "ultimo_fato": "13/12: ABC Color revela que o ex-presidente do IPS Jorge Brítez teria recebido G. 1,25 bilhão em CDAs do Ueno após o instituto aplicar G. 250 bilhões no banco; em 12/12 o BCP seguia sem concluir a primeira transferência de ativos.",
+   "proximo": "Primeira transferência no início da semana de 14/12; terceira concorrência prevista para quarta (16).",
+   "fato_novo": true,
+   "materia": "paraguai_ueno_leilao_09"
+  },
+  {
+   "id": "ucrania-paz",
+   "ultimo_fato": "13/12: Rússia lançou 105 drones contra a Ucrânia; em 12/12 Trump disse que Putin irá ao G20 por vídeo e a Ucrânia apoiou tréguas de fim de ano.",
+   "proximo": "Troca de prisioneiros (15 e 16/12), G20 em Miami (14 e 15/12) e resposta sobre a pausa de Natal.",
+   "fato_novo": true,
+   "materia": "ucrania_russia_ondas_drones_13"
+  },
+  {
+   "id": "eua-meio-mandato",
+   "ultimo_fato": "11-12/12: Departamento de Justiça revogou o parecer de 1988 que exigia contar imigrantes sem documentos no censo; a verba provisória até março foi sancionada por Trump (matéria do shutdown).",
+   "proximo": "Regras do censo de 2030 e prazo da Suprema Corte sobre proteção a venezuelanos.",
+   "fato_novo": true,
+   "materia": "eua_censo_migrantes_13"
+  },
+  {
+   "id": "israel-governo",
+   "ultimo_fato": "12/12: apoiadores de Netanyahu bloquearam a rodovia Ayalon, em Tel Aviv, e houve confronto; ato maior celebrou o governo Eisenkot.",
+   "proximo": "Primeiros testes do governo Eisenkot no Parlamento.",
+   "fato_novo": true,
+   "materia": "israel_eisenkot_coalizao_19"
+  },
+  {
+   "id": "transicao-bc-chile",
+   "ultimo_fato": "Em 2/12 o ministro Jorge Quiroz abriu negociações para substituir Rosanna Costa, que deixa o BC do Chile em 3/2/2027; circulam Fontaine, Larraín, Claro e Cerda. Sem fato novo verificado em 12-13/12.",
+   "proximo": "Indicação do sucessor ao Senado.",
+   "fato_novo": false,
+   "materia": "chile_bc_sucessao_costa_06"
+  },
+  {
+   "id": "indultos-venezuela",
+   "ultimo_fato": "Em 1º/12 Delcy Rodríguez anunciou indultos para dezembro, sem lista. Sem fato novo verificado em 12-13/12.",
+   "proximo": "Decreto e lista de beneficiados.",
+   "fato_novo": false,
+   "materia": "venezuela_indultos_delcy_11"
+  },
+  {
+   "id": "libano-hezbollah",
+   "ultimo_fato": "12/12: 12º dia de protestos, com ato na rua Hamra e confrontos noturnos; Salam e Aoun não recuam.",
+   "proximo": "Tramitação no Conselho Judicial e novas mobilizações.",
+   "fato_novo": true,
+   "materia": "libano_hezbollah_protestos_08"
+  }
+ ],
+ "varredura": {
+  "Mundo: chefes": "Trump diz que Putin participará do G20 por vídeo (12/12), com Lavrov presente; Modi e Carney fecham negociação de acordo em Ottawa.",
+  "Mundo: vizinhos": "Paraguai: revelação sobre CDAs do ex-chefe da previdência no caso Ueno (13/12); Venezuela: dívida de 242% do PIB em debate; indultos sem lista.",
+  "Mundo: guerras": "Rússia lança 105 drones na madrugada de 13/12; Hezbollah no 12º dia de protestos; explosões em fábrica de explosivos na Sérvia sob investigação.",
+  "Mundo: EUA": "Justiça revoga parecer sobre contagem de imigrantes no censo.",
+  "Mundo: economia": "Canadá e Índia concluem Cepa; UE não fecha reforma do mercado de carbono e adia para 2027."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "vorcaro_pai_domiciliar_negada_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Caso Master",
+  "hora": "9/12",
+  "t": "Fachin nega prisão domiciliar ao pai de Daniel Vorcaro",
+  "sub": "Presidente do STF afirma que persistem os motivos da prisão preventiva e que o preso recebe tratamento médico na unidade prisional.",
+  "resumo": "O presidente do STF, Edson Fachin, negou nesta quarta (9) os pedidos de soltura e de prisão domiciliar de Henrique Moura Vorcaro, pai do banqueiro Daniel Vorcaro, ex-controlador do Banco Master. Ele está preso preventivamente desde 14 de maio, na Penitenciária Nelson Hungria, em Minas Gerais. Para o ministro, os motivos da prisão continuam válidos e não há razão humanitária para a troca.",
+  "fundo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, negou na quarta-feira (9) os pedidos de soltura e de prisão domiciliar de Henrique Moura Vorcaro, pai do banqueiro Daniel Vorcaro, ex-controlador do Banco Master. Ele está preso preventivamente desde 14 de maio na Penitenciária Nelson Hungria, em Minas Gerais.\n\nPrisão preventiva é a decretada antes do julgamento para proteger a investigação ou a ordem pública. Fachin entendeu que os riscos que a justificaram continuam e que medidas mais brandas, como o monitoramento, não bastam. A decisão acompanhou o procurador-geral da República, Paulo Gonet, que em 1º de dezembro se manifestou pela manutenção da prisão.\n\n## Saúde e acusação\n\nA defesa alega hipertensão, doença coronariana e crises repetidas de diverticulite, inflamação no intestino, com indicação de cirurgia, e sustenta que a detenção passou de 90 dias sem reavaliação. Para o ministro, não ficou provado que o tratamento seja impossível na prisão. Informações da administração penitenciária, da Justiça de Minas e do Ministério Público Federal indicam atendimento regular.\n\nSegundo a decisão, Henrique teria atuado como mandante, beneficiário e operador financeiro de um grupo chamado \"A Turma\", ao lado do filho. A Polícia Federal atribui ao grupo a obtenção de informações sigilosas e o monitoramento de desafetos do banqueiro. O pai teria pedido serviços e recursos para a estrutura mesmo depois das primeiras fases da investigação, a Operação Compliance Zero. Em 30 de novembro, a polícia o indiciou por organização criminosa. A defesa afirma que os vínculos com os demais investigados eram empresariais e que os valores se referiam a negócios imobiliários.\n\n## Histórico no tribunal\n\nA prisão foi ordenada pelo ministro André Mendonça, relator do caso. Em junho, a Segunda Turma, colegiado de cinco ministros, a confirmou. Na ocasião, Gilmar Mendes propôs trocar o regime fechado por domiciliar com tornozeleira para Henrique e para Felipe Cançado, primo de Daniel, enquanto Mendonça e Luiz Fux votaram pela manutenção.\n\n## O que vem agora\n\nA defesa pode recorrer. A investigação segue na Polícia Federal e no STF, onde o caso voltou a Mendonça na quinta-feira (10).",
+  "fontes": [
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/politica/fachin-nega-prisao-domiciliar-e-mantem-pai-de-vorcaro-preso/"
+   ],
+   [
+    "Veja",
+    "https://veja.abril.com.br/brasil/fachin-nega-prisao-domiciliar-para-pai-de-daniel-vorcaro/"
+   ],
+   [
+    "Diário de Pernambuco",
+    "https://www.diariodepernambuco.com.br/brasil/2026/12/11731124-edson-fachin-nega-prisao-domiciliar-a-pai-de-daniel-vorcaro.html"
+   ],
+   [
+    "Money Times (Estadão Conteúdo)",
+    "https://www.moneytimes.com.br/fachin-nega-prisao-domiciliar-a-pai-de-daniel-vorcaro-mazv/"
+   ],
+   [
+    "CNN Brasil (julgamento de junho)",
+    "https://www.cnnbrasil.com.br/politica/gilmar-defende-domiciliar-e-outras-cautelares-para-pai-e-primo-de-vorcaro/"
+   ]
+  ],
+  "ampliada": true,
+  "dado": {
+   "n": "14/5",
+   "l": "data da prisão preventiva de Henrique Vorcaro"
+  },
+  "upd": "Texto ampliado com antecedentes, reações e próximos passos; não há fato novo."
+ }
+}

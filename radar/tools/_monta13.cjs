@@ -1,16 +1,16 @@
 // Monta o bloco da edição das 07h de 13/12 a partir de radar/tools/_f07_1213/*.json (idempotente).
 const fs=require('fs');const dir='radar/tools/_f07_1213/';
-const arts=fs.readdirSync(dir).filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync(dir+f,'utf8')));
-const by=Object.fromEntries(arts.map(a=>[a.id,a]));
-const lead={politica:['dino_6x1','lula_diplomado_11','stf_reta_final_master_13','congresso_ultima_semana_13','michelle_flavio_marinho_13','maioridade_stf_clausula_petrea_13','sarney_internado_12'],
-economia:['semana_orcamento_copom_13','oab_emenda_beneficios_inss_13','escala_5x2_acordos_setores_13','inadimplencia_pequenos_negocios_13','exportacoes_asia_europa_13','consumo_frango_recorde_13'],
+const by={};[dir,'radar/tools/_f07_1213b/'].forEach(d=>fs.readdirSync(d).filter(f=>f.endsWith('.json')).forEach(f=>{const a=JSON.parse(fs.readFileSync(d+f,'utf8'));by[a.id]=a}));
+const arts=Object.values(by);
+const lead={politica:['dino_6x1','lula_diplomado_11','lula_coalizao_alvorada_13','stf_reta_final_master_13','congresso_ultima_semana_13','michelle_flavio_marinho_13','maioridade','sarney_internado_12'],
+economia:['semana_orcamento_copom_13','portaria_5x2_compensacao_folgas_12','oab_emenda_beneficios_inss_13','escala_5x2_acordos_setores_13','inadimplencia_pequenos_negocios_13','exportacoes_asia_europa_13','consumo_frango_recorde_13'],
 mundo:['servia_explosao_fabrica_12','israel_eisenkot_coalizao_19','eua_china_jantar_g20_13','ucrania_russia_ondas_drones_13','alemanha_protestos_ultradireita_13','eua_shutdown_prazo_senado_11','italia_protesto_roma_custo_vida_13','malasia_sarawak_eleicao_13'],
 regioes:['sul_naufragio_pesqueiro_tramandai_12','rj_praias_revista_12','pa_santarem_fumaca_aulas_06','sp_cariani_deputado_inquerito_13','mg_cleitinho_primeiro_escalao_13','rio_bonito_prefeito_morto_09']};
 const velhas=fs.existsSync(dir+'_velhas.txt')?JSON.parse(fs.readFileSync(dir+'_velhas.txt','utf8')):[];
 let out='\n/* ===== PASSADA EDITORIAL 2026-12-13 07h ===== */\nEDICAO = {hora:\'07h\', data:\'Domingo, 13 de dezembro de 2026\'};\nAMANHA = [];\n';
 arts.forEach(a=>{const o=Object.assign({},a.o);if(a.tipo!=='upd')delete o.upd;out+='_UO('+JSON.stringify(a.id)+', '+JSON.stringify(o)+');\n'});
 velhas.forEach(([i,m])=>{out+='if(S['+JSON.stringify(i)+']){S['+JSON.stringify(i)+'].velha=true;S['+JSON.stringify(i)+'].velhaMotivo='+JSON.stringify(m)+';}\n'});
-const ord={};arts.forEach(a=>{(ord[a.o.ed]=ord[a.o.ed]||[]).push(a.id)});
+const ord={};arts.filter(a=>!a.o.ampliada).forEach(a=>{(ord[a.o.ed]=ord[a.o.ed]||[]).push(a.id)});
 for(const ed of Object.keys(ord)){const l=(lead[ed]||[]).filter(i=>ord[ed].includes(i));const rest=ord[ed].filter(i=>!l.includes(i));
  out+='ORDER.'+ed+' = _top((ORDER.'+ed+'||[]), '+JSON.stringify(l.concat(rest))+');\n';}
 out+='HOME_LEAD = "dino_6x1";\nHOME_ROW = ["lula_diplomado_11","sul_naufragio_pesqueiro_tramandai_12"];\n';

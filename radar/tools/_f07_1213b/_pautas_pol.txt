@@ -1,0 +1,117 @@
+{
+ "pautas": [
+  {
+   "id": "transicao-lula",
+   "ultimo_fato": "Na noite de 12/12, na abertura do Natal do Alvorada, Lula disse que tenta formar um governo de coalizão, incluindo quem trabalhou contra sua reeleição; mais cedo, adiou os ministros para depois do G20.",
+   "proximo": "Envio do projeto de supersalários (14/12); G20 (14-15/12); anúncio de ministros e partidos na volta.",
+   "fato_novo": true,
+   "materia": "lula_coalizao_alvorada_13"
+  },
+  {
+   "id": "tse-acoes",
+   "ultimo_fato": "Em 10/12 o TSE diplomou Lula e Alckmin; a ação do Novo (admitida em novembro) e as de Flávio Bolsonaro seguem pendentes. Sem fato novo em 13/12.",
+   "proximo": "Posse em 1º/1/2027; andamento das ações no TSE.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "flavio-senado",
+   "ultimo_fato": "Em 12/12 Michelle Bolsonaro respondeu a Flávio sobre o apoio a Rogério Marinho para presidir o Senado (matéria michelle_flavio_marinho_13; horário posterior a 19h não confirmado). Sobre voto remoto, nada novo.",
+   "proximo": "Resposta de Valdemar ao pedido sobre a fundação do PL; disputa pela presidência do Senado.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "congresso-novo",
+   "ultimo_fato": "Em 11/12 o Congresso promulgou a EC 143 (ajuste fiscal), com doações de empresas sem teto constitucional. Sem fato novo desde 12/12 19h.",
+   "proximo": "Última semana antes do recesso: LDO e Orçamento de 2027, projeto de supersalários, maioridade penal.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "seguranca-publica",
+   "ultimo_fato": "Em 11/12 Fachin manteve Mendonça na relatoria do caso Master; em 12/12 Gilmar Mendes disse que o caso do chefe da PF está com Fachin e cabe ao plenário. Alta de Augusto Lima não verificada. Sem fato confirmado após 12/12 19h.",
+   "proximo": "Fachin ouvir a PGR sobre o Instituto Iter; decisão sobre a prisão de Augusto Lima.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "escala-6x1",
+   "ultimo_fato": "Em 12/12 a AGU e a Presidência pediram ao STF que mantenha o início em 16/12, e Lula criticou os pedidos de adiamento na live (antes do evento da noite).",
+   "proximo": "Plenário virtual de segunda (14) a terça (15); entrada em vigor na quarta (16).",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "economia-mercado",
+   "ultimo_fato": "Em 11/12 o dólar fechou a R$ 5,75 (alta de 0,74% na semana) e a bolsa caiu 0,24% (perda de 3% na semana). Mercados fechados no fim de semana.",
+   "proximo": "Focus (14/12) e ata do Copom (15/12).",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "equipe-interpol-sul",
+   "ultimo_fato": "Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países, com sede em Buenos Aires. Sem fato novo em 13/12.",
+   "proximo": "Operações coordenadas, sem data.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "sp-operacao-pastelaria",
+   "ultimo_fato": "Em 2-3/12 o Gaeco cumpriu mandados em Barueri e Osasco. A busca não trouxe fato novo em 13/12.",
+   "proximo": "Denúncia e sindicâncias.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "leilao-baterias-2026",
+   "ultimo_fato": "Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam cerca de 3 GW. A busca não trouxe fato novo em 13/12.",
+   "proximo": "Homologação, contratos e PL 3.716/2026 sobre o rateio.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "projeto-antifaccoes-contratos",
+   "ultimo_fato": "Lula assinou o projeto em 2/12; sem relator verificado. A busca não trouxe fato novo em 13/12.",
+   "proximo": "Protocolo e distribuição no Congresso.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "juscelino-stf",
+   "ultimo_fato": "Em 10/12 o STF marcou para 15/12 o julgamento presencial da Primeira Turma sobre a denúncia contra Juscelino Filho. Sem fato novo em 13/12.",
+   "proximo": "Julgamento na terça (15).",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "minas-teto-propag",
+   "ultimo_fato": "Em 9/12 a Assembleia de Minas aprovou em segundo turno o teto de gastos do Propag; sanção não verificada. A busca não trouxe fato novo em 13/12.",
+   "proximo": "Sanção do governador e adesão formal ao Propag.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "brb-federalizacao",
+   "ultimo_fato": "Em 9/12 a Câmara Legislativa do DF aprovou o PL 2.551/2026, que autoriza transferir o controle do BRB. A busca não trouxe fato novo em 13/12.",
+   "proximo": "Sanção do PL e 2º turno da emenda à Lei Orgânica; avaliação e Banco Central.",
+   "fato_novo": false,
+   "materia": ""
+  },
+  {
+   "id": "rio-bonito-prefeito",
+   "ultimo_fato": "Em 12/12 Valdemir Macedo, que confessou o crime, ingressou no sistema prisional (matéria rio_bonito_prefeito_morto_09; horário posterior a 19h não confirmado).",
+   "proximo": "Identificar o segundo participante e eventual mandante.",
+   "fato_novo": false,
+   "materia": ""
+  }
+ ],
+ "varredura": {
+  "Política: Planalto": "Lula falou em governo de coalizão no Natal do Alvorada (12/12 à noite), prometeu projeto contra supersalários para 14/12 e embarca para o G20 sem anunciar ministros.",
+  "Política: Congresso": "Nada novo depois da promulgação da EC 143 (11/12); última semana antes do recesso com Orçamento, supersalários e maioridade penal. Placar do PL na PEC do ajuste não localizado.",
+  "Política: Judiciário": "Gilmar disse em 12/12 que o caso do chefe da PF cabe ao plenário; AGU defendeu no STF o início da escala 5x2 em 16/12; julgamento virtual em 14-15/12.",
+  "Política: partidos": "Michelle respondeu a Flávio sobre a disputa no Senado; aliados de Flávio se queixam e citam avanço do grupo de Nikolas Ferreira (Estadão).",
+  "Economia": "Portaria 2.184 e defesa da escala 5x2; tarifa hora certa em três etapas (2028-2031); balanço de bets; alerta de golpes de Natal. Mercados sem pregão no fim de semana.",
+  "Pautas abertas": "Fato novo pós-12/12 19h só em transicao-lula (coalizão). Demais pautas sem fato novo confirmado nesse intervalo."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "eua_censo_migrantes_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Estados Unidos",
+  "hora": "12/12",
+  "t": "Justiça dos EUA diz que governo não é obrigado a contar imigrantes sem documentos no censo",
+  "sub": "Parecer derruba orientação de 1988 e abre caminho para mudar a divisão das cadeiras da Câmara entre os estados após 2030.",
+  "dado": {
+   "n": "1988",
+   "l": "ano da orientação revogada pelo Departamento de Justiça"
+  },
+  "resumo": "O Departamento de Justiça dos Estados Unidos revogou um parecer de 1988 que exigia contar no censo quem vive no país sem autorização. A nova orientação, divulgada na sexta-feira (11), diz que o governo não é obrigado a incluir essas pessoas. A mudança pode alterar a distribuição de cadeiras na Câmara e de verbas federais, mas tende a ser contestada na Justiça.",
+  "fundo": "O Departamento de Justiça dos Estados Unidos concluiu que o governo não é obrigado a contar no censo os imigrantes que vivem no país sem autorização. O parecer, divulgado na sexta-feira (11), revoga uma orientação de 1988 que afirmava o contrário e pode mudar a divisão do poder político entre os estados a partir de 2030.\n\nO documento foi produzido pelo Escritório de Assessoria Jurídica, órgão do departamento que interpreta a lei para as agências federais. O texto é assinado pelo secretário-adjunto de Justiça T. Elliot Gaiser, que orientou o governo a não tratar mais o parecer antigo como a posição atual do escritório. Gaiser escreveu que mudanças na jurisprudência lançaram dúvida sobre a conclusão anterior.\n\n## O que muda\n\nO censo americano é feito a cada dez anos, e o próximo levantamento completo está marcado para 2030. A contagem define quantas das cadeiras da Câmara dos Representantes cabem a cada estado, serve de base para o desenho de distritos legislativos e orienta a distribuição de ajuda federal.\n\nA retirada do parecer não altera por si só o formulário nem o método de contagem. Ela remove um obstáculo interno para que o governo adote a exclusão. O novo texto admite essa possibilidade desde que haja fundamentação administrativa adequada e não apresenta uma leitura completa da cláusula constitucional sobre o tema, em parte porque as regras do censo de 2030 ainda estão em elaboração.\n\nExcluir os imigrantes sem documentos teria efeito maior em estados com grandes populações estrangeiras, como Califórnia e Texas. Críticos da ideia avaliam que a mudança tiraria representação de estados e cidades governados pelo Partido Democrata, de centro-esquerda, e favoreceria o Partido Republicano, de direita.\n\n## A disputa constitucional\n\nA dificuldade jurídica está no texto da própria Constituição. A 14ª Emenda determina que as cadeiras sejam repartidas conforme o número total de pessoas em cada estado, sem mencionar cidadania, e o Artigo 1º também fala em pessoas. O parecer de 1988 se apoiava nessa redação. A nova análise se concentra no que significa estar em um estado para fins de contagem.\n\nO presidente Donald Trump, republicano, critica há anos a inclusão desses imigrantes. No primeiro mandato, ele tentou incluir no censo de 2020 uma pergunta sobre cidadania, barrada pela Suprema Corte, que considerou artificial a justificativa do governo. Outra tentativa, de tirar os imigrantes sem documentos da conta das cadeiras, chegou à mesma corte, que julgou a ação prematura.\n\nA nova orientação se soma a uma proposta apresentada em setembro pelo governo para restringir a contagem a cidadãos e residentes permanentes. Essa versão deixaria de fora também pessoas em situação regular sem residência permanente, como refugiados e solicitantes de asilo. A proposta recebeu quase 150 mil comentários públicos, a maioria contrária, segundo levantamento da revista Forbes.\n\n## O que vem agora\n\nO parecer, por ser uma orientação interna, não pode ser contestado diretamente nos tribunais. As ações judiciais são esperadas se o Escritório do Censo, responsável pela contagem, adotar a exclusão nas regras de 2030.\n\nNUMS 1988|ano do parecer revogado;2030|próximo censo completo;150 mil|comentários sobre a proposta de setembro",
+  "fontes": [
+   [
+    "Agência Brasil (Reuters)",
+    "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo"
+   ],
+   [
+    "Democracy Docket",
+    "https://www.democracydocket.com/news-alerts/trump-admin-takes-another-step-toward-leaving-noncitizens-off-census-to-reshape-congressional-maps/"
+   ],
+   [
+    "US News America",
+    "https://usnewsamerica.com/justice-department-withdraws-1988-memo-that-said-census-must-count-people-in-the-us-illegally/"
+   ]
+  ]
+ }
+}

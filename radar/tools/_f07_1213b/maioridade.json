@@ -1,9 +1,9 @@
 {
- "id": "maioridade_stf_clausula_petrea_13",
- "tipo": "novo",
+ "id": "maioridade",
+ "tipo": "upd",
  "o": {
   "ed": "politica",
-  "k": "Política · STF",
+  "k": "Política · Congresso",
   "hora": "13/12",
   "t": "Ministros do STF preveem que redução da maioridade penal chegará à Corte se o Congresso aprovar",
   "sub": "Debate deve girar sobre cláusula pétrea; líderes da Câmara discutem na terça (15) se a PEC vai ao plenário neste ano.",
@@ -30,6 +30,7 @@
     "NC News (próximos passos)",
     "https://ncnews.com.br/2026/12/09/pec-que-reduz-maioridade-penal-deve-ficar-para-semana-que-vem-veja-os-proximos-passos/"
    ]
-  ]
+  ],
+  "upd": "Ministros do STF avaliam que a redução da maioridade penal chegará à Corte se passar no Congresso, e líderes da Câmara discutem na terça (15) se a PEC vai ao plenário."
  }
 }

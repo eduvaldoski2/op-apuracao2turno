@@ -1,0 +1,35 @@
+{
+ "id": "ue_mercado_carbono_impasse_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · União Europeia",
+  "hora": "12/12",
+  "t": "Ministros da UE não chegam a acordo sobre reforma do mercado de carbono, que fica para 2027",
+  "sub": "Parlamento Europeu também adiou a votação; países divergem sobre licenças gratuitas e uso do dinheiro dos leilões.",
+  "dado": {
+   "n": "2027",
+   "l": "ano para o qual a reforma foi empurrada"
+  },
+  "resumo": "Os ministros do Meio Ambiente da União Europeia não conseguiram, na sexta-feira (11), aprovar uma posição comum sobre a reforma do mercado de carbono do bloco, depois de mais de dez horas de negociação. O Parlamento Europeu já havia adiado a sua votação. A decisão passa para 2027, sob a presidência lituana do Conselho.",
+  "fundo": "Os ministros do Meio Ambiente da União Europeia encerraram sem acordo, na sexta-feira (11), a negociação sobre a reforma do mercado de carbono do bloco, após mais de dez horas de conversas em Bruxelas. A decisão fica para 2027, quando a Lituânia assume a presidência rotativa do Conselho da União Europeia, a instância que reúne os governos dos países-membros.\n\nO Sistema de Comércio de Emissões, conhecido pela sigla em inglês ETS, obriga empresas poluentes a comprar licenças para cada tonelada de gás de efeito estufa que emitem. É a principal ferramenta europeia para cobrar pelo carbono e induzir a indústria a poluir menos. A revisão em debate define o ritmo de redução das licenças, quantas delas são distribuídas de graça e o destino da arrecadação.\n\n## Onde travou\n\nA presidência irlandesa apresentou um texto de compromisso que mantinha o ritmo de corte próximo da proposta da Comissão Europeia, o braço executivo do bloco, reservava cerca de 40% da receita dos leilões a investimentos verdes, ampliava licenças gratuitas a setores expostos à concorrência externa e desistia de estender o sistema a certos voos.\n\nA Itália rejeitou o pacote, com apoio de Polônia, República Tcheca, Hungria, Eslováquia, Grécia e Romênia. No sentido oposto, França e Holanda resistiram a ampliar as licenças gratuitas. Sem atingir a maioria qualificada, que exige 55% dos países reunindo ao menos 65% da população do bloco, a reunião terminou sem posição comum.\n\nO ministro irlandês do Clima e Energia, Darragh O'Brien, chamou o resultado de decepcionante. O comissário europeu do Clima, Wopke Hoekstra, disse que um grupo de países decidiu não aceitar um acordo antes mesmo de ver o texto final. Os ministros aprovaram apenas uma mudança mais restrita, na reserva que regula a oferta de licenças, elevando de 400 milhões para 700 milhões o limite a partir do qual o excedente é anulado.\n\n## Parlamento também adiou\n\nO Parlamento Europeu já havia retirado a votação prevista para a semana de segunda-feira (14), com nova data esperada no plenário de janeiro ou fevereiro. A comissão de Meio Ambiente tinha aprovado um compromisso em 7 de dezembro, por 54 votos a 31, mas parlamentares dos Verdes acusam o Partido Popular Europeu, de centro-direita, de querer reabrir pontos já acertados. O atraso põe sob pressão a meta de um acordo político até o fim do primeiro trimestre de 2027.\n\nA disputa se mistura à negociação do orçamento de longo prazo do bloco. A Comissão propôs que 30% da receita dos leilões passe a financiar o orçamento comum, algo entre 8 bilhões e 9,4 bilhões de euros por ano, e países do Leste e a Itália se opõem. O presidente do Conselho Europeu, António Costa, já adiou para janeiro a discussão orçamentária.\n\n## O que vem agora\n\nA presidência lituana herda o dossiê. O Parlamento precisa definir sua posição no começo de 2027 para que as negociações com os governos possam começar.\n\nNUMS 10h+|de negociação sem acordo;40%|da receita para investimentos verdes no texto recusado;700 mi|novo limite de licenças na reserva",
+  "fontes": [
+   [
+    "EUalive",
+    "https://eualive.net/eu-ets-reform-stalls-after-late-night-talks-adds-pressure-to-mff-deal/"
+   ],
+   [
+    "World Today Journal",
+    "https://world-today-journal.com/eu-environment-ministers-failed-to-reach-qualified-majority-on-ets-revision/"
+   ],
+   [
+    "S&P Global (adiamento no Parlamento)",
+    "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120926-eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson"
+   ],
+   [
+    "EU Perspectives",
+    "https://euperspectives.eu/2026/12/carbon-market-vote-slips-as-epp-eyes-deal-without-greens/"
+   ]
+  ]
+ }
+}

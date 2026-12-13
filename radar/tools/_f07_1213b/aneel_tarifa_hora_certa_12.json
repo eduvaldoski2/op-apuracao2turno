@@ -1,0 +1,41 @@
+{
+ "id": "aneel_tarifa_hora_certa_12",
+ "tipo": "upd",
+ "o": {
+  "ampliada": true,
+  "ed": "economia",
+  "k": "Economia · Energia",
+  "hora": "11/12",
+  "t": "Aneel aprova tarifa hora certa: a conta de luz vai variar conforme o horário de consumo",
+  "sub": "Mudança será feita em três etapas, de 2028 a 2031, para quem consome mais de 500 kWh por mês.",
+  "dado": {
+   "n": "5,75 milhões",
+   "l": "de unidades consumidoras no público da nova tarifa"
+  },
+  "resumo": "A Aneel aprovou na sexta (11) a chamada tarifa hora certa, que cobra preços diferentes de energia conforme o horário do consumo. A modalidade atinge unidades de baixa tensão com consumo acima de 500 kWh por mês, cerca de 5,75 milhões, e moderniza a tarifa branca. A migração ocorre em três etapas, de 2028 a 2031.",
+  "fundo": "A conta de luz de consumidores de maior porte passará a variar conforme a hora do consumo, em uma mudança que será feita por etapas entre 2028 e 2031. A Agência Nacional de Energia Elétrica (Aneel), órgão que regula o setor, aprovou a chamada tarifa hora certa por unanimidade na sexta-feira (11).\n\nA modalidade vale para consumidores de baixa tensão que usam mais de 500 quilowatts-hora (kWh) por mês, pela média dos últimos 12 meses. São cerca de 5,75 milhões de unidades consumidoras. Como o consumo médio das residências brasileiras é de aproximadamente 160 kWh mensais, o público principal deve ser formado por comércios, bares, mercados, frigoríficos e pequenas indústrias.\n\n## O calendário em três etapas\n\nA primeira fase começa em abril de 2028 e alcança quem consome mais de 1.800 kWh por mês, cerca de 1 milhão de unidades. Em abril de 2029 entram os clientes acima de 1.000 kWh, aproximadamente 1,1 milhão. A última leva, com o piso de 500 kWh e cerca de 3,6 milhões de unidades, fica para abril de 2031.\n\nA migração será automática, mas a distribuidora terá de avisar o consumidor com pelo menos três meses de antecedência, informar a data de início e a possibilidade de saída e apresentar uma simulação de quanto ele pagaria no novo modelo.\n\n## Como funcionam os horários\n\nNos dias úteis haverá três faixas de preço. A de ponta, mais cara, dura três horas seguidas, em geral no começo da noite. A intermediária corresponde à hora anterior e à hora posterior à ponta. Todo o restante do dia é fora de ponta, com o menor valor. Aos sábados, domingos e feriados nacionais, a tarifa mais barata vale durante as 24 horas.\n\nOs horários exatos e a diferença de preço entre as faixas vão depender de cada distribuidora e serão definidos pela Aneel. As empresas têm até 120 dias para apresentar os ajustes. A lógica é tirar consumo do horário em que a demanda é maior e a geração custa mais, o que reduziria despesas de todo o sistema elétrico.\n\n## Quem pode sair e quem fica de fora\n\nQuem for migrado e não quiser o preço por horário poderá pedir uma tarifa plana temporária, sem variação ao longo do dia, por até três anos. A área técnica havia proposto dois, e a diretora Ludimila Lima da Silva, relatora do processo, ampliou o prazo. Essa opção, porém, é mais cara que a tarifa convencional atual.\n\nHá também uma regra para quem produz a própria energia, com painéis solares, por exemplo, modelo conhecido como geração distribuída. Quem pediu conexão até janeiro de 2023 poderá permanecer na tarifa plana até 2045. Já as novas conexões desse tipo e os novos pontos de recarga de veículos elétricos entram no preço por horário sem opção de saída.\n\nOs consumidores abaixo de 500 kWh continuam na tarifa convencional e podem aderir ao novo modelo se quiserem. Beneficiários da Tarifa Social e do Desconto Social, voltados a famílias de baixa renda, ficam excluídos, qualquer que seja o consumo.\n\n## O efeito no bolso\n\nEstudo da Aneel indica que cerca de seis em cada dez dos consumidores atingidos pagariam o mesmo ou menos sem mudar hábitos. Os demais dependem de deslocar parte do uso de máquinas e equipamentos para horários mais baratos, o que nem sempre é possível em um comércio que funciona à noite.\n\nO Sindienergia do Ceará, sindicato das empresas do setor de energia no estado, estimou que um pequeno mercado de Fortaleza poderia pagar até R$ 572 a mais por mês. A nova modalidade reformula a tarifa branca, criada em 2018, que já cobrava valores diferentes ao longo do dia.\n\n## Por que a agência mudou a regra\n\nA tarifa branca era opcional e dependia de o consumidor pedir a adesão. Com a nova modalidade, a lógica se inverte para o grupo de maior consumo: o preço por horário passa a ser o padrão, e quem não quiser precisa solicitar a saída. A Aneel começa pelos maiores consumidores, que têm mais peso sobre a demanda, e só depois chega aos demais.\n\nPara se preparar, o comerciante pode olhar o consumo médio dos últimos 12 meses na fatura e identificar quais equipamentos funcionam no começo da noite. Câmaras frias, fornos e aparelhos de ar-condicionado são exemplos de cargas que pesam na conta, mas nem todas podem ter o horário de uso alterado.\n\n## O que vem agora\n\nAs distribuidoras preparam os ajustes das faixas, e a primeira migração está marcada para abril de 2028. Até lá, a aprovação não muda a conta de ninguém.\n\nNUMS 5,75 milhões|unidades consumidoras no público da tarifa;abril de 2028|início da primeira etapa;3 anos|prazo máximo da tarifa plana temporária",
+  "fontes": [
+   [
+    "g1",
+    "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml"
+   ],
+   [
+    "Agência Infra",
+    "https://agenciainfra.com/blog/aneel-aprova-novo-modelo-de-cobranca-na-conta-de-luz-a-partir-de-2028/"
+   ],
+   [
+    "Diário do Nordeste (etapas e geração própria)",
+    "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/aneel-aprova-tarifa-hora-certa-com-alivio-para-quem-produz-a-propria-energia-veja-o-que-muda-1.3811359"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/aneel-aprova-tarifa-de-energia-por-horario-para-unidades-com-alto-consumo-entenda"
+   ],
+   [
+    "Metro 1",
+    "https://www.metro1.com.br/noticias/brasil/192754,tarifa-hora-certa-aneel-aprova-cobranca-de-energia-por-horario-de-consumo"
+   ]
+  ],
+  "upd": "Texto ampliado com antecedentes, reações e próximos passos; não há fato novo."
+ }
+}

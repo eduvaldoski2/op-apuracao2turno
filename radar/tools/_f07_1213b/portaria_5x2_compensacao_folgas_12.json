@@ -1,0 +1,44 @@
+{
+ "id": "portaria_5x2_compensacao_folgas_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "12/12",
+  "t": "Governo defende no STF regras da escala 5x2, que já permitem a mais categorias compensar folgas",
+  "sub": "Lula chamou pedido de adiamento de \"bobagem\"; julgamento recomeça na segunda (14), dois dias antes da jornada de 42 horas.",
+  "dado": {
+   "n": "16/12",
+   "l": "início da jornada máxima de 42 horas semanais"
+  },
+  "resumo": "O governo pediu ao STF no sábado (12) que mantenha as regras da escala 5x2, e Lula criticou os pedidos de adiamento. A portaria publicada na sexta (11) permite a mais categorias compensar folgas por 180 dias, mediante acordo coletivo, e protege o salário de horistas e trabalhadores por produção. A jornada máxima cai para 42 horas na quarta (16).",
+  "upd": "No sábado (12), a AGU e a Presidência defenderam no STF o decreto e a portaria da escala 5x2, e Lula criticou os pedidos de adiamento.",
+  "fundo": "O governo Lula defendeu no Supremo Tribunal Federal (STF), no sábado (12), a validade das regras que editou para a escala 5x2, entre elas a portaria do Ministério do Trabalho sobre folgas. Na sexta-feira (11), a pasta havia publicado nova portaria que permite a mais categorias compensar descansos e protege o salário de quem recebe por hora, dia, tarefa ou peça.\n\nAs manifestações foram assinadas pela Advocacia-Geral da União (AGU), que representa o governo na Justiça, e pela Presidência da República, a pedido do relator, ministro Flávio Dino. O argumento é que a redução da jornada vem da Emenda Constitucional 141, promulgada em 16 de outubro, e que o decreto presidencial e a portaria apenas detalham como aplicá-la.\n\n## O que muda com a nova portaria\n\nA Portaria 2.184, assinada pelo ministro Luiz Marinho e publicada em edição extra do Diário Oficial da União, altera duas normas anteriores. Categorias que não estavam contempladas podem adotar, por 180 dias, um regime especial de compensação quando condições técnicas ou operacionais impedirem temporariamente a concessão de duas folgas na mesma semana. Comércio, hotelaria, bares e restaurantes, indústria e agronegócio aparecem como exemplos, mas o enquadramento não é automático.\n\nA mudança depende de convenção ou acordo coletivo negociado com o sindicato e não pode ser imposta pelo empregador. O acordo precisa garantir média de dois dias de descanso a cada sete, limitar o número de folgas adiadas e registrar as concedidas e as pendentes. Intervalos e pausas obrigatórios continuam valendo.\n\nPara horistas, diaristas e quem ganha por produção, o valor de cada unidade de pagamento deve ser reajustado para manter a remuneração mensal anterior. Os trabalhadores avulsos, contratados sem vínculo fixo por intermédio de sindicato ou órgão gestor, terão adicional de descanso semanal de 19,05% no primeiro ano e de 20% depois.\n\nUma portaria do início do mês já havia aberto exceção para telefonistas, radialistas, jornalistas, operadores de telemarketing, motoristas de longa distância, petroleiros em plataformas e aeronautas, entre outros.\n\n## Disputa no Supremo\n\nA Confederação Nacional da Indústria (CNI) e a confederação dos estabelecimentos de ensino contestam as regras, e há pedidos de adiamento de entidades do comércio e dos transportes. O procurador-geral da República, Paulo Gonet, manifestou-se a favor de adiar, por considerar curto o prazo de adaptação.\n\nEm transmissão ao vivo no sábado, o presidente Lula, do PT, partido de esquerda, chamou o pedido de adiamento de \"bobagem\" e disse que ligou para Gonet para expressar sua discordância. Segundo ele, a mudança já cumpriu os trâmites constitucionais e não há necessidade de atraso.\n\nO plenário virtual do STF, em que os ministros registram os votos a distância, retoma a análise às 9h de segunda-feira (14) e vai até 23h55 de terça (15). Quando o julgamento foi interrompido, em novembro, o placar era de 4 a 0 para confirmar uma decisão provisória de Dino sobre a transição.\n\n## O que vem agora\n\nA jornada máxima cai de 44 para 42 horas semanais na quarta-feira (16), com dois dias de descanso remunerado e sem corte de salário, e chega a 40 horas em 16 de dezembro de 2027. O calendário só muda se o STF decidir de outra forma.\n\nNUMS 180 dias|prazo do regime especial de compensação;42 horas|jornada semanal máxima a partir de 16/12;4 a 0|placar no STF quando o julgamento parou",
+  "fontes": [
+   [
+    "Correio Braziliense (defesa no STF)",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7553602-governo-vai-ao-stf-contra-adiamento-da-escala-5x2.html"
+   ],
+   [
+    "Agência Brasil (portaria)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
+   ],
+   [
+    "Veja (Lula e PGR)",
+    "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/"
+   ],
+   [
+    "Agência Brasil (julgamento)",
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2"
+   ],
+   [
+    "CNN Brasil (exceções)",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/"
+   ],
+   [
+    "O Tempo (categorias especiais)",
+    "https://www.otempo.com.br/politica/governo/2026/12/4/escala-5x2-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais"
+   ]
+  ]
+ }
+}

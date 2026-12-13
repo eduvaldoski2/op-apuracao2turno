@@ -1,0 +1,53 @@
+{
+ "id": "pf_relatorios_ministros_master_10",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "10/12",
+  "t": "Fachin devolve caso Master a Mendonça e envia à PGR novos relatórios da PF sobre ministros do STF",
+  "sub": "Presidente do Supremo manteve sob seu controle as investigações que envolvem ministros da Corte; PGR vai se manifestar.",
+  "resumo": "O presidente do STF, Edson Fachin, devolveu na quinta (10) a André Mendonça a relatoria principal do caso Banco Master, que estava na Presidência desde setembro, e enviou à PGR os relatórios complementares da PF sobre ministros da Corte. O órgão tem dez dias para analisar o material. A polícia não viu relevância penal nas menções a Mendonça.",
+  "fundo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, devolveu na quinta-feira (10) ao ministro André Mendonça a relatoria da investigação principal do caso Banco Master e enviou à Procuradoria-Geral da República (PGR) novos relatórios da Polícia Federal que citam ministros da Corte. A PGR tem dez dias para analisar o material e se manifestar.\n\nRelator é o ministro que conduz o processo e decide sobre buscas, quebras de sigilo e prisões. A investigação, chamada de Operação Compliance Zero, apura fraudes no banco que pertenceu a Daniel Vorcaro e estava sob a Presidência do STF desde 12 de setembro, quando surgiram menções a integrantes do próprio tribunal no material apreendido.\n\n## O que dizem os relatórios\n\nOs documentos complementares apontam possíveis irregularidades envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. Sobre Mendonça, a polícia concluiu não haver elementos de relevância penal, e esse relatório se tornou público a pedido do próprio ministro. A menção a um nome em mensagens não indica, por si só, irregularidade.\n\nA primeira versão se limitava às citações literais dos nomes, critério que impedia cruzar dados e analisar documentos e áudios. Após pedido da PGR, Fachin mandou a polícia completar o trabalho. Entre as informações que tinham ficado de fora estava um contrato de R$ 131 milhões do Master com o escritório de Viviane Barci de Moraes, mulher de Moraes.\n\n## Por que o caso voltou\n\nFachin avaliou que as circunstâncias excepcionais que justificaram a concentração na Presidência deixaram de existir, porque os procedimentos sobre ministros foram separados da apuração central. A decisão saiu um dia antes do fim do prazo da medida temporária. As partes que envolvem integrantes da Corte seguem sob controle do presidente do STF, e atos de investigação contra ministros dependem de autorização do plenário, depois de ouvida a PGR.\n\nA devolução não encerra a investigação sobre Vorcaro nem julga a responsabilidade de ninguém. No mesmo dia, o ministro Flávio Dino enviou a Fachin um pedido de apuração sobre o Instituto Iter, fundado por Mendonça, tema tratado em matéria à parte.\n\n## O que vem agora\n\nCabe ao procurador-geral, Paulo Gonet, dizer se há base para abrir inquéritos ou se os casos sem indício de crime devem ser arquivados.",
+  "fontes": [
+   [
+    "Estadão",
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-devolve-relatoria-do-caso-do-banco-master-a-andre-mendonca/"
+   ],
+   [
+    "GZH",
+    "https://gauchazh.clicrbs.com.br/politica/noticia/2026/12/fachin-decide-devolver-relatoria-do-caso-master-a-andre-mendonca-cmxi9yhgp01jl0165idfosnst.html"
+   ],
+   [
+    "Gazeta do Povo",
+    "https://www.gazetadopovo.com.br/republica/fachin-envia-a-pgr-novos-relatorios-da-pf-sobre-citacoes-a-ministros-no-caso-master/"
+   ],
+   [
+    "Itatiaia",
+    "https://www.itatiaia.com.br/politica/fachin-devolve-caso-master-mendonca-stf/"
+   ],
+   [
+    "Metrópoles (Dino e Iter)",
+    "https://www.metropoles.com/colunas/manoela-alcantara/dino-envia-a-fachin-fatos-que-podem-levar-a-investigacao-de-mendonca"
+   ],
+   [
+    "O Liberal (Estadão Conteúdo)",
+    "https://www.oliberal.com/politica/fachin-envia-a-pgr-relatorios-da-pf-com-indicios-de-crimes-de-ministros-do-stf-1.1203393"
+   ],
+   [
+    "Times Brasil",
+    "https://timesbrasil.com.br/brasil/caso-master-fachin-encaminha-a-pgr-investigacao-da-pf-sobre-moraes-toffoli-e-nunes-marques/"
+   ],
+   [
+    "IstoÉ",
+    "https://istoe.com.br/fachin-devolve-investigacao-banco-master-andre-mendonca-stf"
+   ]
+  ],
+  "ampliada": true,
+  "dado": {
+   "n": "10 dias",
+   "l": "prazo da PGR para se manifestar"
+  },
+  "upd": "Texto ampliado com antecedentes, reações e próximos passos; não há fato novo."
+ }
+}

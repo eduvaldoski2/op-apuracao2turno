@@ -1,0 +1,31 @@
+{
+ "id": "golpes_compras_natal_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Consumo",
+  "hora": "13/12",
+  "t": "Golpes miram compras de Natal de última hora, e 22% dizem já ter sido alvo",
+  "sub": "No ano passado, quase três em cada quatro tentativas de fraude de dezembro ocorreram nos primeiros 20 dias do mês.",
+  "dado": {
+   "n": "22%",
+   "l": "dos entrevistados já receberam tentativa de golpe de Natal"
+  },
+  "resumo": "Levantamento da Serasa Experian feito em novembro mostra que 22% dos entrevistados já receberam tentativa de golpe ligada às compras de Natal. Em dezembro de 2025 foram mais de 155 mil tentativas de fraude no comércio eletrônico, a maioria nos primeiros 20 dias. Especialistas recomendam evitar links recebidos, conferir o recebedor do Pix e usar cartão virtual.",
+  "fundo": "Quem deixou os presentes de Natal para a última hora entra na temporada em que os golpes na internet se multiplicam. Levantamento da Serasa Experian, empresa de análise de crédito, mostra que 22% dos entrevistados já receberam alguma tentativa de fraude ligada às compras deste fim de ano, e outros 11% desconfiam ter sido vítimas.\n\nA pesquisa foi feita em novembro. No ano passado, a mesma empresa registrou mais de 155 mil tentativas de fraude no comércio eletrônico em dezembro, e 73,7% delas se concentraram nos primeiros 20 dias do mês, justamente o intervalo em que o consumidor corre para garantir a entrega antes da ceia.\n\n## O ritmo antes do Natal\n\nOs números deste ano já indicam movimento intenso. Entre 1º e 14 de novembro, a Serasa Experian contabilizou 50,3 mil tentativas de fraude no comércio eletrônico brasileiro, segundo o portal BPMoney: foram 23,1 mil na primeira semana e 27,2 mil na segunda. Entre as modalidades mais comuns estão sites falsos, golpes com o Pix, falsos entregadores e pedidos de doação inventados.\n\nA inteligência artificial também passou a fazer parte do repertório. Pesquisa do Reclame Aqui, plataforma de queixas de consumidores, apontou que a parcela de pessoas que disseram ter encontrado golpes criados com essa tecnologia subiu de 26% em 2025 para 32% em 2026.\n\n\"Períodos de Dia das Crianças, Black Friday, Natal são aqueles em que o número de mensagens que as pessoas recebem sempre cresce\", afirmou Evandro Carlos Teruel, coordenador dos cursos de segurança da informação do Senac, o Serviço Nacional de Aprendizagem Comercial.\n\n## Como se proteger\n\nA recomendação central é não clicar em links de ofertas recebidos por rede social, e-mail ou mensagem de texto. O caminho mais seguro é abrir o aplicativo oficial da loja ou digitar o endereço no navegador. O ícone de cadeado não basta como garantia: levantamento da empresa Site Confiável com 1.017 páginas clonadas, feito em novembro, encontrou o símbolo em 94,3% delas.\n\nAntes de pagar, vale comparar o preço com o de outras lojas, desconfiar de descontos muito abaixo do mercado e consultar o CNPJ, o cadastro da empresa, no site da Receita Federal. No Pix, o nome do recebedor deve ser o da loja, e não o de uma pessoa física. No cartão, o número virtual temporário, oferecido por muitos bancos, reduz o risco de vazamento.\n\nTambém ajuda ativar os avisos de compras no aplicativo do banco, reduzir o limite do Pix à noite e ligar a verificação em duas etapas no WhatsApp e no e-mail. Ninguém deve informar senhas ou códigos nem instalar aplicativos de acesso remoto a pedido de desconhecidos.\n\n## Se o golpe acontecer\n\nA primeira providência é avisar o banco imediatamente. Em pagamentos por Pix, a vítima pode acionar o Mecanismo Especial de Devolução (MED), criado pelo Banco Central para tentar recuperar o dinheiro, em até 80 dias. Em compras no cartão, é possível contestar a cobrança. Os especialistas recomendam guardar comprovantes e conversas, registrar boletim de ocorrência e, se for o caso, procurar o Procon, órgão de defesa do consumidor.\n\nÉ preciso ainda desconfiar de quem se oferece para recuperar o dinheiro em troca de pagamento antecipado, que costuma ser um segundo golpe.\n\nNUMS 22%|receberam tentativa de golpe ligada ao Natal;155 mil|tentativas de fraude em dezembro de 2025;32%|encontraram golpes feitos com inteligência artificial",
+  "fontes": [
+   [
+    "TNH1 (Agência Brasil)",
+    "https://www.tnh1.com.br/noticia/nid/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online/"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online"
+   ],
+   [
+    "BPMoney (dados de novembro)",
+    "https://bpmoney.com.br/inovacao/tecnologia/golpes-digitais-compras-natal-como-se-proteger/"
+   ]
+  ]
+ }
+}
