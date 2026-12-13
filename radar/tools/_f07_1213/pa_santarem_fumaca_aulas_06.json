@@ -1,0 +1,45 @@
+{
+ "id": "pa_santarem_fumaca_aulas_06",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Pará · Saúde e meio ambiente",
+  "hora": "12/12",
+  "t": "Santarém confirma segunda morte por intoxicação pela fumaça das queimadas",
+  "sub": "Prefeitura não identificou a vítima; município, em emergência de saúde desde novembro, soma 558 atendimentos ligados à fumaça e registrou 72 só no sábado (12).",
+  "dado": {
+   "n": "558",
+   "l": "atendimentos ligados à fumaça em Santarém desde o início da crise"
+  },
+  "resumo": "A Prefeitura de Santarém, no oeste do Pará, confirmou no sábado (12) a segunda morte por intoxicação causada pela fumaça das queimadas. A identidade da vítima não foi divulgada, e uma pessoa segue internada. Desde o início da crise, 558 pessoas procuraram a rede de saúde, 72 delas no sábado, entre as quais 27 crianças e dez idosos. A primeira morte havia sido registrada na terça-feira (8). O município está em emergência de saúde pública desde o fim de novembro.",
+  "upd": "A prefeitura confirmou no sábado (12) a segunda morte ligada à fumaça; os atendimentos chegaram a 558, com 72 em um único dia.",
+  "fundo": "A Prefeitura de Santarém, no oeste do Pará, confirmou no sábado (12) a segunda morte por intoxicação causada pela fumaça das queimadas que atingem a região. A identidade da vítima não foi divulgada. Uma pessoa continua internada no município, que está em situação de emergência em saúde pública desde o fim de novembro.\n\nO boletim do sábado mostra que a pressão sobre a rede de saúde continua. Foram 72 atendimentos relacionados à fumaça em um único dia, incluindo 27 crianças e dez idosos, e o maior grupo tinha entre 20 e 59 anos. Desde o início da crise, 558 pessoas procuraram o sistema de saúde local por causa da exposição.\n\nA primeira morte havia sido registrada na terça-feira (8). A vítima, Marcélia Esteves Nunes, tinha 42 anos, e a prefeitura citou pneumonia e inflamação aguda nos pulmões provocadas pela inalação de fumaça.\n\n## Caso de idosa em apuração\n\nDois dias antes do novo boletim, na noite de quinta-feira (10), uma mulher de 73 anos morreu no Hospital Municipal de Santarém. Segundo a prefeitura, a declaração de óbito apontou choque cardiogênico, insuficiência cardíaca aguda, agravamento de doença pulmonar obstrutiva crônica (enfisema ou bronquite persistente) e exposição à fumaça. A Secretaria Municipal de Saúde informou na ocasião que ainda aguardava a definição do fluxo de investigação do caso.\n\nA Secretaria de Saúde do Pará (Sespa) contabilizou 758 casos de intoxicação por fumaça no estado em 2026 e, naquele momento, não registrava na rede estadual mortes ligadas às queimadas. O órgão disse que os dados de internações por problemas respiratórios não permitem relacionar diretamente os casos ao fogo e recomendou hidratação, uso de máscara e busca de atendimento em caso de sintomas.\n\n## Justiça manda investigar\n\nA crise já chegou à Justiça. No dia 3, um juiz federal atendeu a pedido do Ministério Público Federal (MPF) e mandou a Polícia Federal abrir inquérito sobre os incêndios florestais no Pará, que podem configurar crime. A decisão também obrigou o governo estadual a publicar todos os dias, em linguagem simples, dados sobre a qualidade do ar e as plumas de fumaça em 28 municípios.\n\nO processo tem como réus a União, o estado, os 28 municípios e órgãos federais como o Ibama, instituto responsável pela fiscalização ambiental. De acordo com o MPF, outubro teve 12.457 focos de calor no Pará, o maior número em um único mês desde o início da série, em 1998. Em 25 de novembro, a estação de monitoramento de Santarém marcou 207 no índice de qualidade do ar, faixa classificada como muito insalubre.\n\n## Reforço federal e previsão do tempo\n\nO governo federal montou uma força-tarefa coordenada pelo Ministério da Justiça e Segurança Pública. Em 8 de dezembro, os ministros do Meio Ambiente, João Paulo Capobianco, e da Integração Regional, Waldez Góes, foram a Santarém, e a operação reunia mais de 300 bombeiros, brigadistas e agentes de segurança. Dos 144 municípios paraenses, 108 tinham emergência reconhecida.\n\nA chuva voltou a Santarém na noite do dia 8, depois de 138 dias de estiagem, mas o alívio foi parcial. O Instituto Nacional de Meteorologia (Inmet) previu naquele dia apenas pancadas isoladas e de baixo volume no oeste do estado e apontou alta probabilidade de chuva abaixo da média em grande parte do Pará entre dezembro e fevereiro.\n\n## O que vem agora\n\nA prefeitura publica boletins diários sobre focos de queimadas, intoxicações e qualidade do ar. A Polícia Federal tem 30 dias, contados da notificação, para informar à Justiça as medidas adotadas na investigação.\n\n## O que ainda não está confirmado\n\nA prefeitura não informou se a segunda morte confirmada é a da mulher de 73 anos ou a de outro paciente.\n\nNUMS 2|mortes por intoxicação pela fumaça em Santarém;558|atendimentos ligados à fumaça desde o início da crise;72|atendimentos no sábado (12)",
+  "fontes": [
+   [
+    "Jornal de Brasília (segunda morte)",
+    "https://jornaldebrasilia.com.br/noticias/brasil/santarem-registra-segunda-morte-por-intoxicacao-pela-fumaca-das-queimadas/"
+   ],
+   [
+    "Agência Brasil (boletim de sábado)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas"
+   ],
+   [
+    "O Liberal (morte de idosa e dados da Sespa)",
+    "https://www.oliberal.com/para/idosa-de-73-anos-morre-em-santarem-obito-cita-exposic-o-a-fumaca-1.1203647"
+   ],
+   [
+    "MPF (decisão judicial)",
+    "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/justica-atende-a-pedido-do-mpf-e-ordena-que-a-pf-investigue-incendios-florestais-criminosos-no-para"
+   ],
+   [
+    "O Liberal (reforço federal)",
+    "https://www.oliberal.com/para/governo-federal-reforca-combate-aos-incendios-florestais-no-para-1.1202447"
+   ],
+   [
+    "Inmet (previsão de chuva)",
+    "https://portal.inmet.gov.br/noticias/queimadas-no-pará-fumaça-compromete-a-qualidade-do-ar-e-previsão-indica-chuvas-abaixo-da-média-nos-próximos-meses"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "sp_cariani_deputado_inquerito_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Justiça",
+  "hora": "13/12",
+  "t": "Promotoria diz que deputado atuou para arquivar inquérito contra Cariani",
+  "sub": "Memoriais citam mensagens de 2022 e 2023 de Delegado Bruno Lima; ele afirma que o conteúdo foi tirado de contexto.",
+  "dado": {
+   "n": "59",
+   "l": "operações com notas falsas apontadas pela Promotoria"
+  },
+  "resumo": "O Ministério Público de São Paulo afirma que o deputado federal Delegado Bruno Lima (Podemos) atuou para arquivar um inquérito contra o empresário Renato Cariani, réu sob acusação de tráfico. A Promotoria enviou ofícios à PGR e ao STF. O deputado diz que as mensagens foram tiradas de contexto, e Cariani nega as acusações.",
+  "fundo": "O Ministério Público de São Paulo (MPSP) sustenta que o deputado federal Delegado Bruno Lima, do Podemos, atuou para arquivar um inquérito policial contra o influenciador e empresário Renato Cariani, hoje réu sob acusação de tráfico de drogas. O parlamentar diz que as mensagens foram tiradas de contexto, e Cariani nega as acusações.\n\nA informação está nos memoriais do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), braço da Promotoria especializado em organizações criminosas. O inquérito em questão apurava notas fiscais fraudulentas emitidas pela Anidrol, empresa de produtos químicos de Diadema da qual Cariani era sócio-administrador.\n\nSegundo a Promotoria, a companhia usava indevidamente o nome da farmacêutica AstraZeneca para encobrir o desvio de insumos para a produção de drogas. O inquérito foi arquivado em 2023.\n\n## As mensagens citadas\n\nEm áudio de julho de 2022 ao policial civil André Dziuba, Cariani cobra o encerramento da apuração e menciona que o deputado já havia se reunido com o delegado seccional, chefe regional da Polícia Civil. Em janeiro de 2023, a equipe de Lima pediu o número exato do inquérito para tratar do arquivamento, e o empresário repassou o dado obtido com o policial.\n\nNo dia 27 daquele mês, o parlamentar escreveu a Cariani que estava tudo em andamento, e recebeu um agradecimento. Os dois são próximos: o influenciador foi padrinho de casamento do deputado em 2023.\n\nA Promotoria também atribui ao policial Dziuba o favorecimento de Cariani, com informações sobre o andamento da investigação e a oferta de marcar o depoimento na data que fosse conveniente ao empresário. A defesa do agente não havia sido localizada em outubro, quando o caso veio a público.\n\n## O processo principal\n\nEm 21 de outubro, o MPSP apresentou as alegações finais, última manifestação antes da sentença, na 3ª Vara Criminal de Diadema. Pediu a condenação de Cariani, Fábio Spinola Mota e Rodrigo Gomes Pereira por associação para o tráfico, tráfico equiparado e lavagem de dinheiro, e a absolvição de duas acusadas por falta de provas.\n\nA acusação aponta 59 operações com notas falsas e o desvio de cerca de 12 toneladas de insumos entre 2014 e 2020. As empresas citadas nos documentos negaram ter feito as compras. Cariani responde ao processo em liberdade.\n\n## O que vem agora\n\nPor envolver um deputado federal, que tem foro em instância superior, o MPSP enviou ofícios à Procuradoria-Geral da República (PGR) e ao Supremo Tribunal Federal (STF) para que o caso seja examinado. A sentença do processo de Diadema não tem data.\n\n## O que ainda não está confirmado\n\nNão há decisão judicial sobre a conduta do deputado nem notícia de investigação formalmente aberta contra ele. A atuação descrita é uma acusação da Promotoria.\n\nNUMS 2023|ano em que o inquérito foi arquivado;59|operações com notas falsas apontadas;12 toneladas|insumos que teriam sido desviados;3|réus com pedido de condenação",
+  "fontes": [
+   [
+    "Metrópoles (atuação do deputado)",
+    "https://www.metropoles.com/sao-paulo/deputado-atuou-para-arquivar-inquerito-por-trafico-contra-cariani-diz-mpsp"
+   ],
+   [
+    "Urgente News (mensagens e respostas)",
+    "https://urgentenews.org/sao-paulo/2026/12/13/mpsp-aponta-articulacao-entre-cariani-e-deputado-para-arquivar-inquerito-sobre-fraude.html"
+   ],
+   [
+    "TV Sim Brasil (cronologia)",
+    "https://tvsimbrasil.com.br/sp/sao-paulo/politica/noticia/2026/12/13/bruno-lima-ajudou-arquivar-inquerito-trafico-cariani"
+   ],
+   [
+    "Band (pedido de condenação)",
+    "https://www.band.com.br/nacional/brasil/mp-pede-condenacao-de-renato-cariani-por-trafico-e-lavagem-de-dinheiro"
+   ],
+   [
+    "A Crítica (policial citado)",
+    "https://acritica.net/justica/mp-sp-policial-civil-amigo-renato-cariani-favoreceu-investigacao/"
+   ]
+  ]
+ }
+}

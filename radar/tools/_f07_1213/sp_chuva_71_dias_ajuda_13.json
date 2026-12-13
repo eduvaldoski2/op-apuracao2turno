@@ -1,0 +1,36 @@
+{
+ "id": "sp_chuva_71_dias_ajuda_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Chuvas",
+  "hora": "12/12",
+  "t": "SP tem alerta de temporais neste domingo após 71 dias seguidos de chuva na capital",
+  "sub": "Governo estadual enviou 16,8 mil itens de ajuda a 16 municípios atingidos; dez estão em situação de emergência.",
+  "dado": {
+   "n": "71",
+   "l": "dias consecutivos com chuva na capital até quinta (10)"
+  },
+  "resumo": "A Defesa Civil paulista mantém alerta de temporais para este domingo (13), com raios, ventania e possível granizo. O governo estadual enviou 16,8 mil itens de ajuda humanitária a 16 municípios, e dez estão em situação de emergência. A capital teve chuva em 71 dias seguidos, de 1º de outubro a 10 de dezembro.",
+  "fundo": "A Defesa Civil de São Paulo mantém o alerta de temporais para este domingo (13), com raios, ventania e possibilidade de granizo, num estado que já envia ajuda a 16 municípios atingidos pelas chuvas. Na capital, chove há mais de dois meses seguidos, segundo o órgão, que coordena a resposta a desastres.\n\nA previsão é de acumulados entre 40 e 60 milímetros na capital, na região metropolitana, na Baixada Santista e nas regiões de Araçatuba, Presidente Prudente, Barretos, Franca, Ribeirão Preto, Araraquara, Sorocaba e São José dos Campos. Cada milímetro equivale a um litro de água por metro quadrado.\n\nNa região de Campinas, a orientação é redobrar a atenção. Com o solo encharcado pela sequência de temporais, há risco de elevação de rios, transbordamentos e deslizamentos de terra.\n\n## Ajuda a 16 cidades\n\nO governo estadual informou no sábado (12) ter enviado cerca de 16,8 mil itens de ajuda humanitária a 16 municípios ao longo da semana. A operação foi coordenada pela Defesa Civil, com o Fundo Social, braço de assistência do governo paulista, e a Polícia Militar.\n\nOs lotes incluem água mineral, colchões, travesseiros, cobertores, cestas básicas, kits de higiene e de limpeza, lonas, balsas infláveis e utensílios domésticos. O destino principal é a região de Campinas, onde as famílias desalojadas e desabrigadas concentram os pedidos feitos ao estado.\n\nA situação de emergência foi decretada pelo governo em dez municípios: Americana, Capivari, Corumbataí, Mombuca, Monte Mor, Nova Odessa, Piracicaba, Rafard, Santa Bárbara d'Oeste e Sumaré. O reconhecimento abre caminho para medidas excepcionais de resposta e de recuperação das áreas atingidas.\n\n## Recorde de dias com chuva na capital\n\nA cidade de São Paulo registrou chuva em 71 dias consecutivos, de 1º de outubro a 10 de dezembro, pelo balanço da Defesa Civil. Em 50 deles, pelo menos uma estação da capital marcou 10 milímetros ou mais.\n\nA chuva não foi contínua nem igual em todos os bairros. O Centro teve registro em todos os 71 dias, enquanto pontos como Capão Redondo e Perus ficaram sem acumulados relevantes pelo critério adotado. O órgão analisou mais de 129 mil leituras de sua rede de pluviômetros.\n\nO fenômeno El Niño, aquecimento das águas do Oceano Pacífico que altera o regime de chuvas, está em curso. O Centro de Gerenciamento de Emergências Climáticas da prefeitura prevê que ele continue, com intensidade muito forte em dezembro, e a maioria dos modelos indica volume acima da média histórica do mês, de 184 milímetros.\n\n## O que vem agora\n\nO alerta vale até o fim deste domingo. Em áreas de encosta e perto de rios, a recomendação é observar sinais de instabilidade e acionar a Defesa Civil pelo telefone 199 ou os bombeiros pelo 193.\n\nNUMS 71|dias seguidos com chuva na capital;16,8 mil|itens de ajuda enviados;16|municípios atendidos;40 a 60 mm|chuva prevista em várias regiões",
+  "fontes": [
+   [
+    "Agência Brasil (alerta de temporais)",
+    "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-no-estado-de-sp-ate-domingo"
+   ],
+   [
+    "Agência SP (ajuda humanitária)",
+    "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-envia-quase-17-mil-itens-de-ajuda-humanitaria-a-16-municipios-atingidos-pelas-chuvas/"
+   ],
+   [
+    "Metrópoles (ajuda às cidades)",
+    "https://www.metropoles.com/sao-paulo/chuvas-estado-envia-17-mil-itens-de-ajuda-humanitaria-a-16-cidades"
+   ],
+   [
+    "SBT News (71 dias de chuva)",
+    "https://sbtnews.sbt.com.br/noticia/policia/sao-paulo-registra-chuva-todos-os-dias-ha-mais-de-dois-meses"
+   ]
+  ]
+ }
+}

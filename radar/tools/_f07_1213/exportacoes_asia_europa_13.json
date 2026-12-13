@@ -1,0 +1,35 @@
+{
+ "id": "exportacoes_asia_europa_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Comércio exterior",
+  "hora": "12/12",
+  "t": "Ásia e Europa ganham peso nas exportações do Brasil, e EUA e Mercosul perdem espaço",
+  "sub": "Fatia americana caiu para 10% até novembro; tarifas brasileiras seguem no centro da disputa com Washington.",
+  "dado": {
+   "n": "43,8%",
+   "l": "das exportações de janeiro a novembro foram para a Ásia"
+  },
+  "resumo": "Entre janeiro e novembro, a Ásia passou a responder por 43,8% das exportações brasileiras, e a União Europeia, por 15,6%. Os Estados Unidos recuaram para 10%, e o Mercosul, para 6,1%. O país exportou US$ 356,75 bilhões no período, alta de 12,3% sobre um ano antes, e acumulou superávit de US$ 78,47 bilhões.",
+  "fundo": "A Ásia e a União Europeia ganharam peso nas exportações brasileiras entre janeiro e novembro de 2026, enquanto os Estados Unidos e o Mercosul, bloco que reúne o Brasil e vizinhos sul-americanos, perderam participação. Os dados são do Ministério do Desenvolvimento, Indústria, Comércio e Serviços.\n\nA fatia asiática passou de 43,3% para 43,8% das vendas externas, na comparação com o mesmo período de 2025. A da União Europeia subiu de 14,3% para 15,6%. A dos Estados Unidos caiu de 10,8% para 10%, e a do Mercosul, de 7,5% para 6,1%.\n\n## Recorde de vendas e novembro forte\n\nNo acumulado até novembro, o país exportou US$ 356,75 bilhões, alta de 12,3%, e importou US$ 278,27 bilhões, avanço de 7,5%. O superávit, diferença entre o que se vende e o que se compra, chegou a US$ 78,47 bilhões, o segundo maior da série para o período, atrás apenas do de 2023.\n\nSó em novembro, as exportações somaram US$ 35,04 bilhões, 24,4% acima do mesmo mês de 2025. As vendas para a Ásia cresceram 18,5%, e as para a Europa, 37,3%. A China comprou US$ 8,95 bilhões, mas em ritmo menor de crescimento, com o fim da cota para carnes brasileiras.\n\nPara os Estados Unidos, o mês também foi de alta, de 45,5%, com US$ 3,77 bilhões. No ano, porém, o avanço é de apenas 3,8%, abaixo do ritmo do total exportado, o que explica a perda de participação. O petróleo bruto puxou o resultado de novembro, com vendas 126,9% maiores que um ano antes.\n\nEntre os grandes grupos de produtos, a agropecuária vendeu US$ 6,68 bilhões em novembro, 19,1% a mais que um ano antes, com destaque para o milho, em alta de 52,8%. A indústria extrativa, que reúne petróleo e minérios, somou US$ 18,11 bilhões, avanço de 13,7%.\n\n## O peso das tarifas\n\nA relação com Washington segue marcada pela disputa sobre impostos de importação. O governo do presidente americano Donald Trump, do Partido Republicano, de direita, usa as tarifas brasileiras como argumento central para sobretaxar produtos do país.\n\nO Brasil cobra em média 12,4% sobre produtos não agrícolas importados de parceiros sem acordo preferencial, segundo dados de 2025, quase o mesmo nível de 2024, de 12,5%. A média fica acima da praticada pelos principais membros da Organização Mundial do Comércio (OMC). Já o teto que o país se comprometeu a não ultrapassar na organização é de 30,7%.\n\n## O que vem agora\n\nO resultado fechado de 2026 depende de dezembro. O comércio com os americanos e a evolução das compras chinesas são os pontos a observar na virada do ano.\n\nNUMS 43,8%|participação da Ásia nas exportações até novembro;10%|participação dos Estados Unidos no período;US$ 78,47 bi|superávit comercial de janeiro a novembro",
+  "fontes": [
+   [
+    "Estadão (destinos das vendas)",
+    "https://www.estadao.com.br/economia/mudanca-participacao-exportacoes-brasileiras/"
+   ],
+   [
+    "InfoMoney (balança de novembro)",
+    "https://infomoney.com.br/economia/balanca-comercial-registra-superavit-de-us-77-bilhoes-em-novembro"
+   ],
+   [
+    "Acessa (dados do ministério)",
+    "https://www.acessa.com/economia/2026/12/345553-balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro.html"
+   ],
+   [
+    "Poder360 (tarifas)",
+    "https://www.poder360.com.br/poder-economia/brasil-critica-tarifas-de-trump-mas-segue-mais-protecionista-que-os-eua/"
+   ]
+  ]
+ }
+}

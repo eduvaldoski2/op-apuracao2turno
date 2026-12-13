@@ -1,0 +1,39 @@
+{
+ "id": "escala_5x2_acordos_setores_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "12/12",
+  "t": "A três dias da escala 5x2, comércio tem acordos e outros setores ainda negociam",
+  "sub": "São Paulo e Porto Alegre já definiram regras; no Rio Grande do Sul, indústria, escolas e supermercados seguem em conversas.",
+  "dado": {
+   "n": "42 horas",
+   "l": "de jornada semanal máxima a partir de quarta-feira (16)"
+  },
+  "resumo": "A redução da jornada para 42 horas, com duas folgas semanais, começa na quarta-feira (16). O comércio de São Paulo e de Porto Alegre já fechou acordos, inclusive com regras para o Natal. Outros setores ainda negociam, e no Espírito Santo a Justiça do Trabalho fixou a escala para motoristas. O Supremo começa a julgar o tema na segunda (14).",
+  "fundo": "O comércio de São Paulo e o de Porto Alegre chegam à estreia da escala 5x2, na quarta-feira (16), com acordos fechados, mas outros setores ainda negociam como cumprir a nova regra. No Rio Grande do Sul, indústria, escolas, supermercados e alimentação fora de casa seguiam em conversas, segundo levantamento publicado nesta semana.\n\nA partir de quarta, a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado e sem redução de salário, o que encerra o modelo de seis dias de trabalho para um de folga, a escala 6x1. Em dezembro de 2027, o limite passa a 40 horas.\n\n## O que foi acertado no comércio\n\nEm São Paulo, o acordo entre o sindicato dos comerciários e representantes patronais vale a partir do dia 16 e alcança supermercados, atacadistas, açougues, lojas de calçados e concessionárias de veículos, entre outros. O texto admite a semana de cinco dias, a de quatro e o banco de horas compensatório, e proíbe a 6x1 tradicional.\n\nEm Porto Alegre, o entendimento envolve cerca de 100 mil trabalhadores e 30 mil estabelecimentos. Como dezembro concentra as vendas de Natal, o acordo criou regras próprias para as semanas de pico, iniciadas nos dias 14, 21 e 28, com duas folgas pagas: uma precisa ser tirada na própria semana, e a outra pode ficar para outro dia do mês. A partir de 2027, a loja poderá usar uma semana de seis dias, desde que garanta oito folgas no mês.\n\n\"Só precisa garantir que o trabalhador tenha as 8 folgas durante o mês\", disse o presidente do sindicato de Porto Alegre, Nilton Neco Souza da Silva.\n\n## Onde ainda há impasse\n\nNo Pará, entidades de trabalhadores, lojistas e supermercados vinham discutindo a adaptação desde novembro. Os lojistas sustentam que não há solução única, porque lojas de rua, shoppings e operações que funcionam 24 horas exigem escalas diferentes. A convenção coletiva atual termina no fim de fevereiro.\n\nNo Espírito Santo, a questão foi parar na Justiça do Trabalho. Ao encerrar na sexta-feira (11) uma greve de cinco dias dos rodoviários do sistema Transcol, o tribunal regional fixou jornada de oito horas e escala 5x2 para os motoristas a partir de quarta, além de reajuste de 5,49%. O sindicato disse que vai recorrer de parte da decisão.\n\n## O que vem agora\n\nO Supremo Tribunal Federal (STF) julga em plenário virtual, de segunda (14) a terça (15), ações de entidades patronais que pedem o adiamento ou contestam regras da transição. A Procuradoria-Geral da República defende mais prazo, e o governo pede a manutenção da data.\n\nNUMS 42 horas|jornada semanal máxima a partir de quarta (16);100 mil|trabalhadores abrangidos pelo acordo de Porto Alegre;30 mil|estabelecimentos cobertos na capital gaúcha",
+  "fontes": [
+   [
+    "Jornal do Comércio (setores no RS)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1273717-setores-gauchos-ainda-enfrentam-impasses-para-adequacao-da-escala-5x2.html"
+   ],
+   [
+    "Diário do Grande ABC (acordos)",
+    "https://www.dgabc.com.br/Noticia/4368241/comerciarios-de-sp-e-rs-fecham-acordo-para-reduzir-a-escala-6x1-para-5x2"
+   ],
+   [
+    "O Liberal (comércio no Pará)",
+    "https://www.oliberal.com/economia/comercio-e-servicos-no-para-se-articulam-para-implementar-escala-5x2-em-dezembro-1.1195145"
+   ],
+   [
+    "g1 (rodoviários no ES)",
+    "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/jornada-de-8h-escala-5x2-e-reajuste-entenda-ponto-a-ponto-a-decisao-que-encerrou-a-greve-dos-rodoviarios-no-es.ghtml"
+   ],
+   [
+    "Correio Braziliense (STF)",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7553602-governo-vai-ao-stf-contra-adiamento-da-escala-5x2.html"
+   ]
+  ]
+ }
+}

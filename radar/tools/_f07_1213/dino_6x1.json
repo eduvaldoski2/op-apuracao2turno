@@ -1,0 +1,48 @@
+{
+ "id": "dino_6x1",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "12/12",
+  "t": "Lula rejeita adiar a escala 5x2 e governo pede ao STF que mantenha início na quarta (16)",
+  "sub": "Plenário virtual retoma o julgamento na segunda (14) e tem até terça (15) para decidir; procurador-geral defende mais prazo.",
+  "dado": {
+   "n": "16/12",
+   "l": "data prevista para a jornada cair a 42 horas, com duas folgas semanais"
+  },
+  "resumo": "O governo pediu no sábado (12) ao Supremo que rejeite as ações de entidades patronais contra a escala 5x2, prevista para começar na quarta-feira (16). Lula disse que não há necessidade de atrasar e contou ter ligado ao procurador-geral, que defende mais prazo. O plenário virtual analisa o caso de segunda (14) a terça (15).",
+  "fundo": "O presidente Lula, do PT, partido de esquerda, e a Advocacia-Geral da União (AGU), órgão que defende o governo na Justiça, pediram ao Supremo Tribunal Federal (STF) que não adie o início da escala de cinco dias de trabalho por dois de descanso. As manifestações foram enviadas no sábado (12), quatro dias antes da entrada em vigor, marcada para quarta-feira (16).\n\nA posição do governo foi levada ao relator, o ministro Flávio Dino, em resposta a ações de entidades patronais. Entre elas está a ação direta de inconstitucionalidade 8.051, da Confederação Nacional da Indústria (CNI), contra as regras de aplicação da nova jornada. A Confederação Nacional dos Estabelecimentos de Ensino (Confenen) também contesta o cronograma, e há pedidos de adiamento de entidades do comércio e dos transportes.\n\nNo mesmo dia, em transmissão ao vivo no Palácio da Alvorada ao lado do deputado André Janones (Rede-MG), Lula criticou a tentativa de empurrar a mudança. “Não tem necessidade nenhuma de atrasar”, afirmou. Segundo o presidente, a regra já cumpriu os trâmites constitucionais, foi debatida com movimentos sociais, aprovada pelo Congresso e sancionada, e eventuais impasses de setores produtivos devem ser resolvidos por diálogo.\n\nLula também chamou o pedido dos empresários de “bobagem” que o Supremo deveria arquivar e contou ter telefonado para o procurador-geral da República, Paulo Gonet, para discordar do parecer dele. Gonet, chefe do Ministério Público Federal, havia se manifestado a favor de mais prazo.\n\n## O que o governo sustenta\n\nA tese central da AGU é que a redução da jornada e a ampliação do descanso semanal vêm diretamente da Emenda Constitucional 141, promulgada pelo Congresso em 16 de outubro. Pela defesa, o Decreto 13.173, de 19 de novembro, e as portarias do Ministério do Trabalho apenas detalham como aplicar o que a emenda já determina. A CNI, por sua vez, questiona pontos do decreto e de uma portaria, entre eles regras de remuneração e de regimes especiais.\n\nO parecer de Gonet segue outro caminho. O procurador-geral considera curto o período de adaptação e vê dificuldade concreta para reorganizar escalas, sobretudo quando a mudança depende de negociação coletiva. Ele pediu que a Corte fixe um prazo comum para a entrada em vigor, sem propor uma data.\n\n## Como será o julgamento\n\nO presidente do STF, ministro Edson Fachin, marcou a retomada da análise para segunda-feira (14), a partir das 9h, no plenário virtual, sistema em que os ministros depositam os votos pela internet. Eles têm até as 23h55 de terça (15) para concluir, na véspera do início da regra.\n\nA votação estava parada desde novembro, quando o ministro Luiz Fux pediu destaque, recurso que leva o caso ao plenário presencial. Fux retirou o pedido, o que permitiu a retomada. Antes da interrupção, o placar estava em 4 a 0 para confirmar a liminar (decisão provisória) de Dino, que definiu regras para a transição.\n\nPela emenda, o limite semanal cai de 44 para 42 horas na quarta, com dois dias de repouso remunerado e sem redução de salário. A segunda etapa, em 16 de dezembro de 2027, baixa o teto para 40 horas.\n\n## Preparação das empresas\n\nNa sexta-feira (11), o Ministério do Trabalho, comandado por Luiz Marinho, do PT, publicou a Portaria 2.184, que fixa garantias para quem é pago por hora, dia, tarefa ou peça e amplia a compensação de folgas por acordo coletivo. A adaptação é desigual: no Rio Grande do Sul, o comércio de Porto Alegre já fechou acordo, enquanto indústria, educação, supermercados e alimentação fora de casa ainda negociam. No Espírito Santo, a Justiça do Trabalho fixou a escala 5x2 para motoristas de ônibus a partir de quarta, ao julgar a greve da categoria.\n\n## O que vem agora\n\nOs ministros votam na segunda e na terça. Se a liminar for confirmada e nada mais mudar, a primeira etapa começa na quarta-feira.\n\n## O que ainda não está confirmado\n\nNão se sabe como votarão os demais ministros nem se o Supremo acolherá o prazo comum sugerido pela PGR. Há também dúvida sobre como ficará a aplicação da regra se o julgamento não terminar antes de quarta.\n\nNUMS 16/12|início da escala 5x2;42h|novo limite semanal na primeira etapa;4 a 0|placar quando o julgamento parou",
+  "fontes": [
+   [
+    "Agência Brasil (manifestação do governo)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+   ],
+   [
+    "Agência Brasil (fala de Lula)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
+   ],
+   [
+    "Agência Brasil (calendário no STF)",
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2"
+   ],
+   [
+    "Veja (ligação a Gonet)",
+    "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/"
+   ],
+   [
+    "Correio Braziliense (argumentos da AGU)",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7553602-governo-vai-ao-stf-contra-adiamento-da-escala-5x2.html"
+   ],
+   [
+    "Agência Brasil (portaria)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
+   ],
+   [
+    "Jornal do Comércio (RS)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1273717-setores-gauchos-ainda-enfrentam-impasses-para-adequacao-da-escala-5x2.html"
+   ]
+  ],
+  "upd": "O governo levou ao STF, no sábado (12), a defesa da data de 16 de dezembro, e Lula rejeitou o adiamento. O julgamento virtual será retomado na segunda (14) e vai até terça (15)."
+ }
+}

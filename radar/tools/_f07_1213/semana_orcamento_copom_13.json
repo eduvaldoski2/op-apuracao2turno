@@ -1,0 +1,39 @@
+{
+ "id": "semana_orcamento_copom_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Agenda",
+  "hora": "13/12",
+  "t": "Ata do Copom, Focus e diretrizes do Orçamento concentram a semana na economia",
+  "sub": "Congresso marcou para terça a votação da lei de diretrizes; o Orçamento de 2027 vem em seguida.",
+  "dado": {
+   "n": "R$ 73,22 bi",
+   "l": "meta de superávit primário prevista para 2027"
+  },
+  "resumo": "Na segunda (14), o Banco Central publica o boletim Focus com as previsões do mercado para inflação e crescimento. Na terça (15), a ata do Copom deve explicar a manutenção da Selic em 13,75% ao ano, e o Congresso tem sessão marcada para votar as diretrizes do Orçamento de 2027, etapa anterior à votação do próprio Orçamento.",
+  "fundo": "A ata que explica por que os juros pararam em 13,75% ao ano é o principal compromisso da economia na semana que começa na segunda-feira (14). Antes dela sai o boletim Focus, com as novas previsões do mercado, e, na terça (15), o Congresso tem marcada a votação das diretrizes do Orçamento de 2027.\n\nNa segunda, o Banco Central publica o boletim Focus, pesquisa semanal com economistas do mercado, o primeiro desde a decisão sobre os juros. No levantamento de 7 de dezembro, a previsão de inflação era de 5,18% em 2026 e de 5,32% em 2027, acima do teto de 4,5% da meta, e a de crescimento da economia no próximo ano havia caído para 0,71%.\n\n## Juros e diretrizes na terça\n\nA ata do Comitê de Política Monetária (Copom), colegiado do Banco Central que define a taxa básica de juros, costuma sair na terça-feira da semana seguinte à reunião. O documento deve detalhar por que a Selic ficou em 13,75% ao ano na quarta-feira (9), pela segunda vez seguida. O mercado procura sinais sobre quando os cortes podem voltar.\n\nNo mesmo dia, às 10h, deputados e senadores se reúnem para votar o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que define as prioridades e a meta das contas públicas, além de 28 vetos presidenciais. A sessão estava marcada para quinta (10) e foi cancelada pelo presidente do Senado, Davi Alcolumbre (União-AP), de direita.\n\nA Comissão Mista de Orçamento, formada por deputados e senadores, aprovou o texto na quarta (9). A meta é um superávit primário de R$ 73,22 bilhões, ou 0,5% do Produto Interno Bruto (PIB), resultado obtido antes do pagamento dos juros da dívida e com a exclusão de algumas despesas.\n\n## O Orçamento vem em seguida\n\nDepois da LDO, falta a Lei Orçamentária Anual, que distribui o dinheiro de 2027. O cronograma divulgado em novembro previa a votação do relatório geral do senador Eduardo Braga, do MDB, partido de centro, na comissão na quarta (16), e no plenário do Congresso na quinta (17). O calendário depende de a LDO passar antes.\n\nO relatório preliminar, aprovado em 26 de novembro, cortou R$ 2,09 bilhões em despesas não obrigatórias do Executivo e reservou até R$ 57,5 bilhões para emendas parlamentares. As despesas primárias somam cerca de R$ 3,4 trilhões, das quais 91,7% são obrigatórias. O governo também pediu a inclusão de R$ 26,7 bilhões para bancar promessas de campanha.\n\n## O que vem agora\n\nNa terça sai a ata do Copom e o Congresso tenta aprovar a LDO. Se a sessão for adiada de novo, a votação do Orçamento e o início do recesso ficam mais apertados.\n\nNUMS 13,75%|Selic que a ata do Copom deve explicar;R$ 73,22 bi|meta de superávit primário de 2027;22/12|fim da sessão legislativa",
+  "fontes": [
+   [
+    "A Crítica (sessão da LDO)",
+    "https://acritica.net/nacional/congresso-adia-sessao-ldo-2027-vetos-15-dezembro/"
+   ],
+   [
+    "Tribuna do Sertão (calendário)",
+    "https://www.tribunadosertao.com.br/politica/2026/11/04/1013663-congresso-preve-votar-orcamento-de-2027-ate-17-de-dezembro"
+   ],
+   [
+    "Forbes (Copom e Focus)",
+    "https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/"
+   ],
+   [
+    "Congresso em Foco (LDO na comissão)",
+    "https://congressoemfoco.com.br/noticia/132332/comissao-aprova-texto-base-do-orcamento-com-superavit-de-r-73-2-bi"
+   ],
+   [
+    "A Crítica (relatório preliminar)",
+    "https://acritica.net/economia/cmo-aprova-relatorio-do-orcamento-de-2027-com-corte-de-r-209-bilhoes/"
+   ]
+  ]
+ }
+}

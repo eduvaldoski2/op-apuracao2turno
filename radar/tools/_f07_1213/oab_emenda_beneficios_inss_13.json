@@ -1,0 +1,39 @@
+{
+ "id": "oab_emenda_beneficios_inss_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · INSS",
+  "hora": "12/12",
+  "t": "OAB vai ao STF contra regras da emenda fiscal para benefícios do INSS e precatórios",
+  "sub": "Texto promulgado na sexta barra pagamento retroativo de benefícios e restringe deduções no cálculo de renda para o BPC.",
+  "dado": {
+   "n": "22,6%",
+   "l": "dos novos BPCs de 2026, até novembro, saíram por decisão judicial"
+  },
+  "resumo": "A Ordem dos Advogados do Brasil entrou no sábado (12) no Supremo contra trechos da emenda do ajuste fiscal que mudam o pagamento de precatórios e o julgamento de benefícios do INSS. A entidade diz que as regras atrasam decisões judiciais e dificultam o acesso a aposentadorias e ao BPC. O governo afirma querer reduzir a judicialização.",
+  "fundo": "A Ordem dos Advogados do Brasil (OAB), entidade que representa a advocacia, entrou no sábado (12) com ação no Supremo Tribunal Federal (STF) contra trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira (11). O pedido atinge regras sobre precatórios, que são dívidas do poder público reconhecidas pela Justiça, e sobre o julgamento de benefícios do INSS.\n\nPara a entidade, as mudanças atrasam o cumprimento de decisões judiciais e dificultam o acesso a benefícios essenciais, como aposentadorias e o Benefício de Prestação Continuada (BPC). O BPC é pago a idosos e a pessoas com deficiência de baixa renda. Caberá ao Supremo examinar os pontos questionados.\n\n## O que a emenda muda para quem pede benefício\n\nA Emenda Constitucional 143 integra a segunda etapa do pacote fiscal do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda. No caso do BPC, o texto determina que só as rendas e despesas listadas em lei poderão ser abatidas no cálculo da renda exigida para ter o benefício. A intenção é impedir que a Justiça aceite deduções não previstas na legislação.\n\nA emenda também proíbe o pagamento retroativo de benefícios assistenciais e previdenciários, que passam a valer a partir da data do requerimento administrativo. A regra busca evitar que o segurado recorra diretamente à Justiça sem antes apresentar o pedido ao INSS, o Instituto Nacional do Seguro Social.\n\nNos processos judiciais, as perícias médicas e as avaliações biopsicossociais, que consideram também as condições sociais do requerente, terão de usar os mesmos instrumentos adotados na análise administrativa. O governo propôs unificar os critérios do Executivo e do Judiciário para reduzir a quantidade de ações.\n\n## O peso das decisões judiciais\n\nOs dados do Ministério do Desenvolvimento e Assistência Social mostram que 22,6% dos novos BPCs concedidos nos 11 primeiros meses de 2026 saíram por ordem da Justiça. Em 2025, a fatia foi de 35,5%. Apesar da queda, o governo ainda considera alto o volume de benefícios obtidos pela via judicial.\n\nA equipe econômica apresentou as mudanças na segunda-feira (7), e o Congresso as aprovou na mesma semana, junto com o restante do pacote. A emenda também limita o crescimento de despesas quando a dívida pública sobe em relação ao Produto Interno Bruto (PIB), a soma dos bens e serviços produzidos no país, e corta emendas parlamentares. O relator na Câmara, deputado Mauro Benevides Filho (União-CE), de direita, disse que o impacto pode chegar a R$ 1 trilhão em dez anos.\n\n## A disputa sobre os precatórios\n\nA OAB já havia atacado a proposta antes da promulgação. Em nota pública, a entidade afirmou que o texto reabria a possibilidade de calote e enfraquecia a coisa julgada, o princípio pelo qual uma decisão definitiva da Justiça não volta a ser discutida. Um dos alvos era a permissão para o Executivo fixar critérios que autorizam contestar um precatório no Conselho Nacional de Justiça (CNJ), com o pagamento suspenso até a conclusão da análise.\n\nA nota também criticava a conciliação obrigatória para precatórios federais de valor elevado, com desconto mínimo que alcançaria créditos alimentares, como os ligados a salários e aposentadorias. Sem acordo até 30 de junho, o credor deixaria de receber no ano seguinte, segundo a descrição da entidade sobre a versão então em discussão.\n\n## O que vem agora\n\nA ação segue para análise no Supremo. Enquanto não houver decisão em contrário, a emenda promulgada continua em vigor.\n\nNUMS 22,6%|novos BPCs concedidos pela Justiça em 2026, até novembro;35,5%|fatia das concessões judiciais em 2025;R$ 1 trilhão|impacto estimado da emenda em dez anos",
+  "fontes": [
+   [
+    "g1 (ação da OAB)",
+    "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
+   ],
+   [
+    "g1 (benefícios pela Justiça)",
+    "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml"
+   ],
+   [
+    "Agência Câmara (BPC)",
+    "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia"
+   ],
+   [
+    "Agência Brasil (pacote fiscal)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+   ],
+   [
+    "OAB (nota sobre a proposta)",
+    "https://www.oab.org.br/noticia/64952/nota-publica-a-pec-26-2026-reabre-a-porta-ao-calote-dos-precatorios-e-fragiliza-a-coisa-julgada"
+   ]
+  ]
+ }
+}

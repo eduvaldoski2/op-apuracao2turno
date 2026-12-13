@@ -1,0 +1,36 @@
+{
+ "id": "eua_shutdown_prazo_senado_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Estados Unidos",
+  "hora": "12/12",
+  "t": "Trump sanciona verba provisória e afasta paralisação do governo dos EUA até março",
+  "sub": "Lei mantém agências federais até 19 de março, quando os democratas já controlarão as duas Casas do Congresso.",
+  "dado": {
+   "n": "19/3",
+   "l": "novo prazo para aprovar o orçamento"
+  },
+  "resumo": "Donald Trump sancionou no sábado (12) a lei que financia o governo federal dos Estados Unidos até 19 de março de 2027, evitando uma paralisação. O texto havia passado no Senado por 82 a 14 e na Câmara por 344 a 74. No próximo prazo, a oposição democrata controlará as duas Casas.",
+  "fundo": "O presidente dos Estados Unidos, Donald Trump, do Partido Republicano, de direita, sancionou no sábado (12) a lei que mantém o governo federal financiado até 19 de março de 2027 e evita uma paralisação antes do Natal. \"Assinei o acordo\", disse a jornalistas, quando seguia para o tradicional jogo de futebol americano entre Exército e Marinha.\n\nA verba anterior havia vencido na sexta-feira (11). O Senado aprovou o projeto na noite daquele dia por 82 votos a 14, depois de a Câmara dos Representantes tê-lo aprovado na quarta-feira (9) por 344 a 74. As margens amplas nas duas Casas mostram apoio de republicanos e democratas, o principal partido de oposição.\n\n## O que a lei faz\n\nO texto é uma resolução de continuidade, nome dado à lei provisória usada quando o Congresso não aprova os orçamentos anuais a tempo. Ela mantém a maior parte das agências federais funcionando, em linhas gerais, nos níveis atuais de gasto. Há verba adicional para a construção de navios da Marinha e para programas militares de segurança cibernética e inteligência artificial.\n\nAlgumas áreas ficam resolvidas por mais tempo. Obras militares, assuntos de veteranos e o próprio Legislativo têm recursos para todo o ano fiscal, que termina em 30 de setembro de 2027. A lei também facilita o atendimento remoto no programa de nutrição para gestantes, mães e crianças, o WIC, e proíbe que se negue um transplante a alguém apenas por causa de deficiência.\n\nOutro trecho transfere para o presidente, com confirmação do Senado, o poder de nomear o chefe do escritório de direitos autorais, hoje escolhido pelo diretor da Biblioteca do Congresso. A mudança pode beneficiar empresas de inteligência artificial.\n\n## O impasse de última hora\n\nA votação no Senado atrasou porque o senador republicano Rick Scott tentou, sem sucesso, incluir no projeto a adoção permanente do horário de verão. Trump apoiou a ideia em sua rede social, mas avisou que ela não deveria pôr em risco o financiamento do governo.\n\nA presidente da Comissão de Orçamento do Senado, a republicana Susan Collins, afirmou que a lei garante o pagamento dos servidores federais e amplia o acesso à saúde de veteranos em áreas rurais. Desde que Trump voltou à Casa Branca, em janeiro de 2025, o país já passou por três paralisações, motivadas por disputas sobre imigração, cortes de gastos sem aval do Congresso e custos de saúde.\n\n## O que vem agora\n\nA próxima data-limite é 19 de março, e o cenário será outro: os democratas vão controlar tanto a Câmara quanto o Senado, o que obriga a Casa Branca a negociar com a oposição o restante do orçamento.\n\nNUMS 19/3|novo prazo de financiamento;82 a 14|placar no Senado;344 a 74|placar na Câmara;3|paralisações desde 2025",
+  "fontes": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+   ],
+   [
+    "Benzinga (Reuters)",
+    "https://www.benzinga.com/news/politics/26/12/64104290/trump-signs-funding-bill-to-keep-government-open-therell-be-no-shutdown"
+   ],
+   [
+    "The Hawk (IANS)",
+    "https://thehawk.in/news/world/america/trump-signs-bill-to-fund-us-govt-till-march"
+   ],
+   [
+    "NPR",
+    "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+   ]
+  ],
+  "upd": "Trump sancionou a lei no sábado (12); o financiamento vai até 19 de março de 2027."
+ }
+}

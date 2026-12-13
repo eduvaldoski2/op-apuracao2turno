@@ -1,0 +1,35 @@
+{
+ "id": "consumo_frango_recorde_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Agro",
+  "hora": "13/12",
+  "t": "Consumo de frango deve bater recorde em 2027 enquanto carne bovina encolhe",
+  "sub": "Retenção de fêmeas reduz a oferta de bois, e a produção de carne bovina deve cair pelo segundo ano seguido.",
+  "dado": {
+   "n": "45,7 kg",
+   "l": "de frango por habitante previstos para 2027"
+  },
+  "resumo": "O brasileiro deve consumir 45,7 quilos de frango em 2027, recorde da série, e 29,7 quilos de carne bovina, segundo projeção do Itaú BBA. A retenção de fêmeas nas fazendas reduz a oferta de bois e sustenta os preços. A Conab, estatal de abastecimento, também prevê menos carne bovina e mais frango no mercado interno.",
+  "fundo": "O consumo de carne de frango no Brasil deve chegar a 45,7 quilos por habitante em 2027, o maior volume da série apresentada em relatório da consultoria agropecuária do Itaú BBA, banco de investimento do grupo Itaú. No mesmo período, a carne bovina deve perder espaço no prato dos brasileiros, pressionada pela oferta menor e pelo preço.\n\nPelos cálculos do banco, o consumo de frango passa de 42,8 quilos por pessoa em 2025 para 44,2 quilos em 2026. O de carne bovina cai de 32,2 quilos para 31,4 quilos neste ano e deve recuar para 29,7 quilos no próximo. Em 2027, a diferença entre as duas proteínas chegaria a 16 quilos por habitante.\n\n## Menos bois para abate\n\nA explicação está no ciclo pecuário, a alternância entre fases em que o produtor vende mais fêmeas e fases em que as retém para criar bezerros. Com as vacas mantidas no pasto, sobram menos animais para o frigorífico. O Itaú BBA prevê que a produção brasileira de carne bovina caia 3% em 2027, depois de queda semelhante em 2026, e que o boi gordo siga com preços firmes.\n\nO banco também calcula que as exportações de carne bovina subam 1% no próximo ano, apoiadas na demanda dos Estados Unidos e da China, enquanto o consumo interno recua mais de 5%. Para o pecuarista, o ganho com a arroba mais cara vem acompanhado de um custo maior para repor o rebanho com bezerros.\n\n## O que diz a estimativa oficial\n\nA Companhia Nacional de Abastecimento (Conab), estatal ligada ao governo federal, aponta na mesma direção, com métodos e números próprios. A empresa estima que o rebanho bovino encolha 4,1% em 2027, para 216,9 milhões de cabeças, e que a produção caia 3,6%, para 11,41 milhões de toneladas. O volume disponível no mercado interno diminuiria 7,4%, e o consumo por pessoa passaria de 34,6 para 31,9 quilos.\n\nNo frango, a Conab projeta produção de 16,7 milhões de toneladas em 2027, ante 16,3 milhões em 2026. O consumo interno cresceria 3,2%, para 10,9 milhões de toneladas, e as exportações teriam leve alta de 0,8%, para 5,8 milhões. A produção de carne suína também avançaria, de 5,93 milhões para 6,15 milhões de toneladas.\n\nA diferença entre os números do banco e os da estatal mostra que o tamanho da troca ainda depende do método de cálculo. A direção, porém, é a mesma nas duas projeções: menos carne de boi disponível e mais frango e porco no mercado doméstico.\n\n## O que vem agora\n\nAs estimativas para 2027 ainda podem mudar com o ritmo dos abates, o desempenho das exportações e eventuais barreiras sanitárias, que afetam a quantidade de carne que fica no país.\n\nNUMS 45,7 kg|consumo de frango por habitante previsto para 2027;29,7 kg|consumo de carne bovina previsto para 2027;3%|queda prevista pelo banco na produção de carne bovina",
+  "fontes": [
+   [
+    "g1 (relatório do Itaú BBA)",
+    "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml"
+   ],
+   [
+    "Canal Rural (preço do boi)",
+    "https://www.canalrural.com.br/pecuaria/retencao-de-femeas-deve-sustentar-precos-do-boi-gordo-em-2027-preve-itau-bba/"
+   ],
+   [
+    "Itatiaia (carne bovina, Conab)",
+    "https://www.itatiaia.com.br/agro/ciclo-pecuario-reduz-producao-e-consumo-de-carne-bovina-em-2027-aponta-conab/"
+   ],
+   [
+    "Itatiaia (frango e suínos, Conab)",
+    "https://www.itatiaia.com.br/agro/producao-de-carnes-deve-ultrapassar-34-milhoes-de-toneladas-em-2026-e-2027-aponta-conab/"
+   ]
+  ]
+ }
+}

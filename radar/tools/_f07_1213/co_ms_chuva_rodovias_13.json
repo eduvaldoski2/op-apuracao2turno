@@ -1,0 +1,44 @@
+{
+ "id": "co_ms_chuva_rodovias_13",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso do Sul · Chuvas",
+  "hora": "12/12",
+  "t": "Chuva rompe a MS-386 e bloqueia sete rodovias em Mato Grosso do Sul",
+  "sub": "Havia 11 pontos com interdição total, parcial ou alerta no sábado; 24 municípios em emergência cobram máquinas e recursos do governo estadual.",
+  "dado": {
+   "n": "270 mm",
+   "l": "chuva acumulada em Amambai entre sexta (11) e sábado (12)"
+  },
+  "resumo": "As chuvas fortes em Mato Grosso do Sul romperam um trecho da MS-386, entre Amambai e Ponta Porã, e provocaram no sábado (12) 11 pontos de interdição ou atenção em sete rodovias, uma federal e seis estaduais. Amambai registrou 270 milímetros entre sexta e sábado. Prefeitos de 24 municípios em emergência pedem ao governo do estado máquinas, equipes e dinheiro para recuperar pontes, aterros e estradas rurais.",
+  "fundo": "As chuvas fortes em Mato Grosso do Sul romperam um trecho da rodovia estadual MS-386, entre Amambai e Ponta Porã, no sul do estado, e provocaram no sábado (12) 11 pontos de interdição total, parcial ou de atenção em sete rodovias. Uma delas é federal e seis são estaduais.\n\nNa BR-163, principal ligação rodoviária do estado, havia quatro pontos totalmente interditados, em Juti, Caarapó e Naviraí. No quilômetro 188, em Juti, o córrego Saíju transbordou e formou um congestionamento de cinco quilômetros. Os bloqueios nas estradas estaduais atingiam também a MS-160, a MS-156 e a MS-475.\n\nO volume de água explica os estragos. Amambai acumulou 270 milímetros entre sexta-feira (11) e sábado, e Ponta Porã somava 200 milímetros até sexta. O balanço reúne informações da Agência Estadual de Gestão de Empreendimentos (Agesul), responsável pelas estradas estaduais, e das polícias rodoviárias.\n\n## Porto Murtinho isolado\n\nNo sudoeste, Porto Murtinho voltou a ter acessos bloqueados depois de mais de 150 milímetros entre quinta (10) e sexta. As rodovias MS-185 e MS-267, sem asfalto, foram interditadas sem previsão de liberação.\n\nO município acumula problemas desde 23 de novembro, quando a enxurrada destruiu um trecho da BR-267. O desvio aberto ao lado também foi levado pela água em 2 de dezembro, e as rotas alternativas só permitem veículos de até 10 toneladas, por causa das pontes de madeira.\n\n## Prefeitos pedem socorro\n\nAo menos 24 municípios, entre eles Campo Grande, Ponta Porã e Amambai, estavam em situação de emergência na quarta-feira (9), quando prefeitos se reuniram pela Assomasul, associação que representa as prefeituras. Eles decidiram pedir uma audiência com o governador Eduardo Riedel, do PP, partido de direita, além de máquinas, equipamentos, equipes e recursos para pontes, aterros e estradas rurais.\n\nUma das propostas é um repasse extra do Fundersul, fundo estadual voltado a rodovias, para as cidades atingidas. Em Glória de Dourados, em emergência desde novembro, o prefeito Júlio Buguelo (PSD), de centro, cobrou na sexta que produtores rurais façam curvas de nível para conter a água que escorre das propriedades.\n\n## O que vem agora\n\nA previsão do Centro de Monitoramento do Tempo e do Clima do estado (Cemtec) para o período de 7 a 19 de dezembro indica de 65 a 200 milímetros de chuva em Mato Grosso do Sul, com os maiores volumes no sul, sudoeste, leste e centro-oeste. A reunião dos prefeitos com o governador estava prevista para os próximos dias.\n\nNUMS 11|pontos de interdição ou atenção em sete rodovias;270 mm|chuva em Amambai entre sexta e sábado;24|municípios em emergência na quarta (9)",
+  "fontes": [
+   [
+    "g1 MS (rompimento da MS-386)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/chuva-rompe-trecho-da-ms-386-e-interdita-rodovias-em-cinco-pontos-de-ms-veja-video.ghtml"
+   ],
+   [
+    "Campo Grande News (bloqueios em sete rodovias)",
+    "https://www.campograndenews.com.br/cidades/interior/alagamentos-e-rompimentos-provocam-bloqueios-e-restricoes-em-7-rodovias-de-ms"
+   ],
+   [
+    "Correio do Estado (Porto Murtinho)",
+    "https://correiodoestado.com.br/cidades/2026/12/11/porto-murtinho-volta-a-ter-acessos-interditados-apos-temporal.html"
+   ],
+   [
+    "A Crítica (prefeitos e emergências)",
+    "https://acritica.net/politica/assomasul-24-municipios-emergencia-chuva-prefeitos-riedel-bancada-ajuste-fiscal/"
+   ],
+   [
+    "Campo Grande News (Glória de Dourados)",
+    "https://www.campograndenews.com.br/brasil/cidades/a-chuva-nao-tem-culpa-prefeito-cobra-produtores-por-estragos-em-estradas"
+   ],
+   [
+    "Correio do Estado (previsão de chuva)",
+    "https://correiodoestado.com.br/cidades/2026/12/07/ms-deve-registrar-chuva-de-ate-335-mm-e-enfrentar-risco-de-tempestades-em-dezembro.html"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "rj_praias_revista_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio · Segurança",
+  "hora": "13/12",
+  "t": "Rio inicia revista nas praias sob questionamento do Ministério Público Federal",
+  "sub": "Procuradoria deu cinco dias para a prefeitura explicar abordagens e fiscalização em ônibus; operação dura ao menos 60 dias.",
+  "dado": {
+   "n": "5 dias",
+   "l": "prazo dado pelo MPF para a prefeitura se explicar"
+  },
+  "resumo": "A Prefeitura do Rio começa neste domingo (13) a Operação Tolerância Zero, com controle de acesso e revistas em dez áreas da orla. O Ministério Público Federal vê risco de violação de direitos e possível descumprimento de acordo firmado no STF em 2024, e deu cinco dias para o município se explicar.",
+  "fundo": "A Prefeitura do Rio começa neste domingo (13) a revistar frequentadores nos acessos às praias sob questionamento do Ministério Público Federal (MPF). O órgão vê risco de violação de direitos e deu cinco dias para o município explicar as revistas e as fiscalizações em ônibus.\n\nO despacho, assinado na sexta-feira (11) pelo procurador Julio José Araujo Junior, aponta possível descumprimento de um acordo firmado em 2024 no Supremo Tribunal Federal (STF). O MPF é o órgão encarregado, entre outras funções, de defender direitos coletivos perante a Justiça Federal.\n\nBatizada de Operação Tolerância Zero contra o Crime no Verão em Praias, a ação abrange dez áreas da orla e deve durar pelo menos 60 dias. Segundo o que foi anunciado, as operações ocorrem nos fins de semana, das 7h às 21h, com controle de acesso à areia, gradis e revista de itens proibidos.\n\n## O que muda para o banhista\n\nA estrutura segue o modelo usado em grandes eventos, como carnaval, réveillon e megashows. A Força Municipal reforça o patrulhamento, e o anúncio da prefeitura menciona ainda mais de 2 mil policiais militares e 40 viaturas na orla. Há também ações de ordenamento urbano e fiscalização nas linhas de ônibus que levam à praia, cuja frota pode ter reforço de até 50%.\n\nA prefeitura mapeou 59 pontos de roubos e furtos na Zona Sul. Entre 10 de dezembro de 2025 e 5 de fevereiro de 2026, os dez bairros da orla analisados somaram 2.635 ocorrências.\n\nCopacabana liderou, com 869 registros, dos quais 777 furtos e 92 roubos. Desse total, 154 casos aconteceram na própria praia, o equivalente a 17,7% das ocorrências do bairro.\n\n## A crítica e a resposta\n\nA principal preocupação levantada é a de que as abordagens resultem em discriminação contra pessoas negras e pobres. Questionado sobre esse risco em entrevista à televisão, o prefeito Eduardo Cavaliere afirmou que a democratização das praias é para ele uma \"causa de vida\".\n\nCavaliere disse que a medida tem como foco exclusivo garantir a organização e a segurança de quem frequenta a orla. Ele também ressaltou a origem de boa parte dos banhistas, que chegam de outras regiões da cidade.\n\nO programa Tolerância Zero já havia sido alvo do MPF neste ano. Em julho, o órgão pediu a suspensão das operações voltadas ao ordenamento da orla e cobrou respeito aos direitos de vendedores ambulantes, pedido que o prefeito criticou na ocasião.\n\n## O que vem agora\n\nA prefeitura tem cinco dias para responder ao MPF, enquanto a operação passa pelo primeiro fim de semana. A depender das explicações, o órgão poderá adotar novas medidas.\n\n## O que ainda não está confirmado\n\nNão há balanço de abordagens, apreensões ou prisões da nova fase, e não se conhece a resposta formal do município ao procurador.\n\nNUMS 5 dias|prazo do MPF para explicações;10|áreas da orla com controle;869|roubos e furtos em Copacabana na última temporada;60 dias|duração mínima prevista",
+  "upd": "O MPF questionou a operação, apontou possível descumprimento de acordo no STF e deu cinco dias para a prefeitura responder.",
+  "fontes": [
+   [
+    "g1 Rio (questionamento do MPF)",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/mpf-questiona-operacao-de-seguranca-nas-praias-do-rio.ghtml"
+   ],
+   [
+    "Extra (início e resposta do prefeito)",
+    "https://extra.globo.com/rio/noticia/2026/12/revistas-nos-acessos-as-praias-do-rio-comecam-neste-domingo-em-operacao-que-vai-durar-60-dias.ghtml"
+   ],
+   [
+    "g1 Rio (anúncio)",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/prefeitura-do-rio-anuncia-operacao-de-reforco-da-seguranca-nas-praias-para-o-verao.ghtml"
+   ],
+   [
+    "Diário do Rio (dados da orla)",
+    "https://diariodorio.com/seguranca/2026/12/12/copacabana-lidera-roubos-e-furtos-na-orla-do-rio.html"
+   ],
+   [
+    "MPF (pedido de julho)",
+    "https://www.mpf.mp.br/o-mpf/unidades/pr-rj/noticias/mpf-pede-suspensao-do-programa-tolerancia-zero-e-cobra-respeito-aos-direitos-de-ambulantes-nas-praias-do-rio"
+   ]
+  ]
+ }
+}
