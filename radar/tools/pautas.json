@@ -23,7 +23,7 @@
         "paraguai_alliana_mes_ueno_07"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "13/12: ABC Color revela que o ex-presidente do IPS Jorge Brítez teria recebido G. 1,25 bilhão em CDAs do Ueno após o instituto aplicar G. 250 bilhões no banco; em 12/12 o BCP seguia sem concluir a primeira transferência de ativos.",
       "proximo": "Primeira transferência no início da semana de 14/12; terceira concorrência prevista para quarta (16)."
     },
@@ -169,7 +169,7 @@
         "flavio_valdemar_eua_reuniao_11"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "Em 12/12 Michelle Bolsonaro respondeu a Flávio sobre o apoio a Rogério Marinho para presidir o Senado (matéria michelle_flavio_marinho_13; horário posterior a 19h não confirmado). Sobre voto remoto, nada novo.",
       "proximo": "Resposta de Valdemar ao pedido sobre a fundação do PL; disputa pela presidência do Senado."
     },
@@ -249,7 +249,7 @@
         "pec_ajuste_camara_2turno_11"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "Em 11/12 o Congresso aprovou a PEC do ajuste fiscal: a Câmara retirou o limite a repasses a estados e municípios e o limite de doações de empresas a campanhas; Motta mandou promulgar a liberação das doações sem nova votação no Senado (Estado de Minas, 12/12).",
       "proximo": "Última semana antes do recesso: LDO e Orçamento de 2027, projeto de supersalários e projeto sobre bancos e pessoas politicamente expostas."
     },
@@ -328,7 +328,7 @@
         "escala_6x1_transicao_natal_06b"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "Em 12/12 a AGU e a Presidência pediram ao STF que mantenha o início em 16/12, e Lula criticou os pedidos de adiamento na live (antes do evento da noite).",
       "proximo": "STF retoma o julgamento na segunda (14) em plenário virtual; entrada em vigor prevista para 16/12 segundo o pedido da AGU."
     },
@@ -338,6 +338,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "pente_fino_beneficios_precatorios_19",
         "ibc_br_outubro_12",
         "mercado_fechamento_11_12",
         "bolsa_familia_10_dezembro_03",
@@ -487,7 +488,7 @@
         "eua_censo_imigrantes_13"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "11 e 12/12: o Departamento de Justiça revogou o parecer de 1988 que exigia contar imigrantes sem documento no censo, segundo Agência Brasil e Valor (12/12). A mudança ainda não tem data para valer.",
       "proximo": "Regras do censo de 2030 e eventual contestação judicial.",
       "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
@@ -534,7 +535,7 @@
         "merz_siegmund_ucrania_11"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "13/12: Rússia lançou 105 drones contra a Ucrânia; em 12/12 Trump disse que Putin irá ao G20 por vídeo e a Ucrânia apoiou tréguas de fim de ano.",
       "proximo": "Troca de prisioneiros (15 e 16/12), G20 em Miami (14 e 15/12) e resposta sobre a pausa de Natal."
     },
@@ -544,6 +545,8 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "israel_protesto_netanyahu_19",
+        "ue_israel_relancar_19",
         "israel_eisenkot_coalizao_19",
         "israel_eisenkot_governo_06",
         "israel_governo_prazo_05",
@@ -559,7 +562,7 @@
       ],
       "verificada": "2026-12-13-19h",
       "fato_novo": true,
-      "ultimo_fato": "12/12: apoiadores de Netanyahu bloquearam a rodovia Ayalon, em Tel Aviv, e houve confronto; ato maior celebrou o governo Eisenkot.",
+      "ultimo_fato": "12/12: protesto convocado por Netanyahu contra o governo de Eisenkot termina em confronto em Tel Aviv; 10/12: Parlamento confirma Eisenkot por 58 a 50.",
       "proximo": "Primeiros testes do governo Eisenkot no Parlamento."
     },
     {
@@ -740,7 +743,7 @@
         "lib_hezbollah_greve_08"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "12/12: 12º dia de protestos, com ato na rua Hamra e confrontos noturnos; Salam e Aoun não recuam.",
       "proximo": "Tramitação no Conselho Judicial e novas mobilizações."
     },
@@ -766,7 +769,7 @@
         "rio_bonito_prefeito_morto_09"
       ],
       "verificada": "2026-12-13-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "Em 12/12 Valdemir Macedo, que confessou o crime, ingressou no sistema prisional (matéria rio_bonito_prefeito_morto_09; horário posterior a 19h não confirmado).",
       "proximo": "Identificar o segundo participante e eventual mandante."
     }
@@ -774,63 +777,63 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-13-11h",
-      "achado": "Cuba: NYT (via SBT, 11/12) relata oferta de exílio na Turquia a três a seis autoridades sob ameaça de intervenção; Trump disse, segundo a Folha, que não há ação militar no momento. Sem queda, renúncia ou prisão de chefe de Estado identificada nesta busca."
+      "feita": "2026-12-13-19h",
+      "achado": "Netanyahu perdeu o cargo (Parlamento, 10/12); Eisenkot assumiu. Netanyahu convocou atos contra o novo governo, que terminaram em confronto (sáb. 12)."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-13-07h",
-      "achado": "Paraguai: revelação sobre CDAs do ex-chefe da previdência no caso Ueno (13/12); Venezuela: dívida de 242% do PIB em debate; indultos sem lista."
+      "feita": "2026-12-13-19h",
+      "achado": "Paraguai: ABC Color revela CDAs do IPS no caso Ueno (13/12). Peru: dengue sobe na costa norte, segundo a Opas (Al Jazeera, 10/12)."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-13-07h",
-      "achado": "Rússia lança 105 drones na madrugada de 13/12; Hezbollah no 12º dia de protestos; explosões em fábrica de explosivos na Sérvia sob investigação."
+      "feita": "2026-12-13-19h",
+      "achado": "Israel: protestos e confronto em Tel Aviv (12/12). Alemanha: AfD assume governo da Saxônia-Anhalt, com protestos na semana passada. Ucrânia e Líbano sem fato novo lido nesta passada."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-13-11h",
-      "achado": "G20 em Miami (14 e 15/12) com Trump e Xi; Brasil lidera oposição a propostas de energia e comércio dos EUA (Reuters, 11/12). Censo: DOJ revoga parecer de 1988 sobre contagem de imigrantes sem documento."
+      "feita": "2026-12-13-19h",
+      "achado": "Trump disse no sábado (12) que \"algo vai acontecer\" com Cuba, mas nega ação militar imediata. G20 em Miami (14 e 15/12)."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Canadá e Índia concluem Cepa; UE não fecha reforma do mercado de carbono e adia para 2027.",
-      "feita": "2026-12-13-07h"
+      "achado": "Sem fato novo lido nesta passada.",
+      "feita": "2026-12-13-19h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-13-11h",
-      "achado": "Lula embarca neste domingo (13) para o G20 e adia anúncio de ministros para depois da volta (g1, Estadão)."
+      "feita": "2026-12-13-19h",
+      "achado": "Lula embarca para o G20 em Miami; anúncio de ministros adiado para depois da volta. Posse marcada para 5/1/2027."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-13-07h",
-      "achado": "Nada novo depois da promulgação da EC 143 (11/12); última semana antes do recesso com Orçamento, supersalários e maioridade penal. Placar do PL na PEC do ajuste não localizado."
+      "feita": "2026-12-13-19h",
+      "achado": "Sem fato novo lido nesta passada, além da posse de Lula em 5/1/2027."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-13-07h",
-      "achado": "Gilmar disse em 12/12 que o caso do chefe da PF cabe ao plenário; AGU defendeu no STF o início da escala 5x2 em 16/12; julgamento virtual em 14-15/12."
+      "feita": "2026-12-13-19h",
+      "achado": "Alessandro Vieira (MDB-SE) acusa articulação entre Poderes para evitar punição no caso Master e critica o diretor-geral da PF (13/12)."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-13-07h",
-      "achado": "Michelle respondeu a Flávio sobre a disputa no Senado; aliados de Flávio se queixam e citam avanço do grupo de Nikolas Ferreira (Estadão)."
+      "feita": "2026-12-13-19h",
+      "achado": "Sem fato novo lido nesta passada."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-13-07h",
-      "achado": "Portaria 2.184 e defesa da escala 5x2; tarifa hora certa em três etapas (2028-2031); balanço de bets; alerta de golpes de Natal. Mercados sem pregão no fim de semana."
+      "feita": "2026-12-13-19h",
+      "achado": "Segundo pacote de ajuste (7/12, SBT): pente-fino em benefícios judiciais e precatórios, com R$ 38 bi de alívio em 2027."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-13-07h",
-      "achado": "RJ: Ruas escolhe chefe da Polícia Penal; revista nas praias sob questionamento do MPF; preso confessa morte do prefeito de Rio Bonito. SP: promotoria cita deputado no caso Cariani. MG: chuva fecha BR-381; Cleitinho define secretários. Sul: Marinha apura demora no alerta do naufrágio. NE/Norte/CO: Santarém tem 2ª morte por fumaça; Recife ganha base da Força Nacional do SUS; chuva bloqueia rodovias em MS."
+      "feita": "2026-12-13-19h",
+      "achado": "SP: policial penal morto em assalto na Castello Branco (12/12). NE: duas crianças morrem em incêndio no Recife (12/12). Norte: Santarém, segunda morte por fumaça (12/12). RJ/MG sem fato novo além do já publicado."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-13-07h",
-      "achado": "Fato novo pós-12/12 19h só em transicao-lula (coalizão). Demais pautas sem fato novo confirmado nesse intervalo."
+      "feita": "2026-12-13-19h",
+      "achado": "Fatos novos nesta passada: Israel (governo Eisenkot, protestos), Alemanha (AfD), UE-Israel, posse de Lula em 5/1/2027."
     }
   ]
 }
