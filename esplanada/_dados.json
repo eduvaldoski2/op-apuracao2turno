@@ -1,5 +1,5 @@
 {
-  "atualizado": "12/12/2026",
+  "atualizado": "13/12/2026",
   "edicao": "07h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
@@ -354,8 +354,8 @@
               "nome": "Domingos Neto",
               "status": "rumor",
               "partido": "PSD-CE",
-              "obs": "Convidado para a pasta na reunião de 11/12, segundo a imprensa. Sem anúncio oficial.",
-              "fonte": "Terra (11/12)"
+              "obs": "Escolhido por Lula em reunião com o PSD na noite de 11/12, segundo a imprensa. Sem anúncio oficial do Planalto.",
+              "fonte": "Correio do Povo (12/12), Jornal do Comércio (12/12)"
             },
             {
               "nome": "André de Paula",
@@ -772,6 +772,22 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "13/12",
+      "edicao": "07h",
+      "t": "Lula viaja ao G20 sem anunciar ministros e diz que fecha o governo na volta",
+      "fina": "O presidente afirmou na live de sábado (12) que anunciará os partidos aliados e os ministros do PT depois de voltar dos Estados Unidos.",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "07h",
+      "t": "Domingos Neto é escolhido para a Agricultura, segundo a imprensa",
+      "fina": "O PSD indicou o deputado cearense para o lugar de André de Paula. Não há anúncio oficial do Planalto.",
+      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/lula-escolhe-domingos-neto-como-novo-ministro-da-agricultura-1.1772582",
+      "materia": ""
+    },
     {
       "data": "12/12",
       "edicao": "07h",
