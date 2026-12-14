@@ -1,0 +1,25 @@
+{
+ "id": "mt_trotes_bombeiros_criancas_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso · Emergências",
+  "hora": "13/12",
+  "t": "Crianças fazem 73% dos trotes aos Bombeiros de Mato Grosso em 2026",
+  "sub": "Corporação registrou 593 chamadas falsas ao 193 de janeiro a novembro, com alta nas férias escolares.",
+  "dado": {
+   "n": "432",
+   "l": "trotes feitos por crianças de janeiro a novembro"
+  },
+  "resumo": "O Corpo de Bombeiros de Mato Grosso registrou 593 trotes ao telefone 193 entre janeiro e novembro de 2026, dos quais 432, ou 73%, feitos por crianças. As ligações falsas aumentam nas férias de janeiro e julho, principalmente à tarde. A corporação pede que os pais orientem os filhos, porque as chamadas ocupam a linha e podem atrasar o socorro.",
+  "fundo": "O Corpo de Bombeiros Militar de Mato Grosso recebeu 593 trotes pelo telefone de emergência 193 entre janeiro e novembro de 2026, e 432 deles, o equivalente a 73%, foram feitos por crianças. O levantamento, divulgado no domingo (13), considera os municípios atendidos pelo Centro Integrado de Operações de Segurança Pública (Ciosp), que centraliza as chamadas de urgência.\n\nOs números mostram que as ligações falsas não se distribuem de forma igual ao longo do ano. Elas crescem em janeiro e julho, meses de férias escolares, e se concentram principalmente no período da tarde, quando as crianças passam mais tempo em casa. O dado chega às vésperas de mais um recesso.\n\n## Por que o trote pesa\n\nCada chamada falsa ocupa uma linha que deveria estar livre para quem precisa de socorro. Segundo a corporação, o trote pode atrasar o atendimento de ocorrências verdadeiras e levar ao deslocamento desnecessário de equipes. Na prática, uma viatura enviada para um endereço sem emergência deixa de estar disponível para um incêndio, um acidente ou um resgate.\n\nPor isso, os bombeiros pedem que pais e responsáveis conversem com as crianças sobre os riscos da brincadeira e expliquem que o 193 deve ser usado somente em casos de perigo real.\n\n## O que vem agora\n\nCom o início das férias, a orientação da corporação é reforçar o acompanhamento do uso do telefone em casa.\n\nNUMS 593|trotes de janeiro a novembro;73%|feitos por crianças;193|número de emergência dos bombeiros",
+  "fontes": [
+   [
+    "g1 MT",
+    "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/criancas-sao-responsaveis-por-73percent-dos-trotes-aos-bombeiros-em-mt.ghtml"
+   ]
+  ],
+  "fonteunica": true
+ }
+}
