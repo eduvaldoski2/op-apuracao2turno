@@ -558,6 +558,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "israel_dialogo_brasil_14",
         "israel_lapid_chanceler_19",
         "israel_protesto_netanyahu_19",
         "ue_israel_relancar_19",
@@ -575,10 +576,10 @@
         "israel_eisenkot_posse_11",
         "eisenkot_hamas_comissao_14"
       ],
-      "verificada": "2026-12-14-11h",
+      "verificada": "2026-12-14-15h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: o premiê Gadi Eisenkot criou comissão de inquérito sobre 7 de outubro e prometeu desmantelar o Hamas em 18 meses; o Hamas acusa Israel de violar a trégua.",
-      "proximo": "Designação dos membros da comissão pela Suprema Corte; primeiros testes do governo no Parlamento."
+      "ultimo_fato": "14/12: o chanceler Yair Lapid tomou posse no domingo (13), descartou um Estado palestino e anunciou a retomada de relações com Espanha e Irlanda; no mesmo dia, o governo israelense sinalizou ao Brasil a retomada do diálogo.",
+      "proximo": "Envio de embaixador israelense a Madri; resposta do Itamaraty à sinalização de Israel e situação dos embaixadores."
     },
     {
       "id": "ira-oriente-medio",
@@ -793,8 +794,8 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-14-11h",
-      "achado": "Trump sobre Cuba (12/12, por enquanto); Eisenkot premiê de Israel e comissão (14/12); Reino Unido acusa Rússia (14/12)."
+      "feita": "2026-12-14-15h",
+      "achado": "Eisenkot premiê (posse 10/12) e Lapid chanceler (posse 13/12); Feijóo propõe ao Vox participar da transição na Espanha (14/12); Netanyahu na oposição (14/12)."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
@@ -803,13 +804,13 @@
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-14-11h",
-      "achado": "Ucrânia: tréguas e troca anunciadas (11-12/12); Irã reivindica drones contra base no Kuwait (14/12); Líbano: 14º dia de protestos."
+      "feita": "2026-12-14-15h",
+      "achado": "Israel sinaliza retomar diálogo com o Brasil (14/12); Lapid descarta Estado palestino e anuncia retomada com Espanha e Irlanda (13/12). Ucrânia e Sudão não varridos nesta passada."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-14-11h",
-      "achado": "G20 em Miami (Lula, Xi, Carney e Sheinbaum na agenda); Cuba; mina de carvão na Índia (14/12); Reino Unido."
+      "feita": "2026-12-14-15h",
+      "achado": "Ivanka recusada para a ONU após sugestão de Trump (13–14/12); Lula em Miami para o G20, reunião prevista com Xi (cúpula 14–15/12); eleição espanhola de 29/11 e formação de governo."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
@@ -818,33 +819,33 @@
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-14-11h",
-      "achado": "Lula em Miami com dois ministros confirmados; anúncio após a volta (16/12)."
+      "feita": "2026-12-14-15h",
+      "achado": "Durigan descarta compra do BRB pela Caixa e federalização (14/12); Lula embarcou para o G20 em 13/12."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-14-11h",
-      "achado": "LDO e 34 vetos adiados para terça (15); Orçamento previsto para quinta (17)."
+      "feita": "2026-12-14-15h",
+      "achado": "LDO e 28 vetos na sessão conjunta de terça (15/12, 10h); LOA na CMO quarta (16) e no plenário quinta (17); Motta decide na reunião de líderes de terça sobre a PEC da maioridade."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-14-11h",
-      "achado": "Escala 5x2 com placar 2 a 0; delegados nos gabinetes: vista de Mendonça; Juscelino Filho julga terça (15); mensagens de Vorcaro com Moraes (UOL)."
+      "feita": "2026-12-14-15h",
+      "achado": "Gilmar pede medidas urgentes e aponta milícias nos gabinetes (14/12), com pedido de vista de Mendonça; PF enviou à PGR relatórios sobre quatro ministros (10/12), parecer após fevereiro; TSE: Nunes Marques vota contra recurso de Bolsonaro (14/12)."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-14-11h",
-      "achado": "Pesquisa Ipsos (campo 3 a 7/12): educação e combate à fome são as áreas mais bem avaliadas; Quaest sem data confirmada nesta busca."
+      "feita": "2026-12-14-15h",
+      "achado": "MPE pede desaprovação das contas de Jair Renan e devolução de R$ 558,4 mil (14/12), TRE-SC."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-14-11h",
-      "achado": "Focus: IPCA 2026 em 5,20% (quarta alta seguida); ata do Copom na terça (15); passaporte com gov.br e CEP Digital."
+      "feita": "2026-12-14-15h",
+      "achado": "BNDES informa R$ 403,4 bi aprovados para a indústria desde 2023 (14/12); Receita propõe adiar em um mês o pagamento da CBS, que começa em janeiro."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-14-11h",
-      "achado": "RJ: Rio Bonito e Gávea; BA: BYD em Camaçari; PA: Santarém; RJ: Vinícius Drumond. Demais sub-regiões não varridas nesta passada."
+      "feita": "2026-12-14-15h",
+      "achado": "RJ: mosteiro da Gávea (14/12); MG: greve de ônibus suspensa até 16/12; SP: incêndio na Rua 25 de Março (14/12); NE: Petrolina e Belo Jardim (14/12); Sul: Trensurb fechada por alagamento (14/12); CO: 573 kg de cocaína em Colniza (14/12)."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
