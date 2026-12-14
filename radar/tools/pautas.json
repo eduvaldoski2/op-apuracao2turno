@@ -22,9 +22,9 @@
         "itaipu_diretor_destituido_20",
         "paraguai_alliana_mes_ueno_07"
       ],
-      "verificada": "2026-12-14-07h",
-      "fato_novo": true,
-      "ultimo_fato": "14/12: ABC Color publica que o banco estatal BNF emprestou mais de US$ 19 milhões ao Ueno em oito dias; perícia nos celulares de Peña marcada para as 9h30 desta segunda.",
+      "verificada": "2026-12-14-11h",
+      "fato_novo": false,
+      "ultimo_fato": "14/12: a perícia nos celulares de Peña estava marcada para as 9h30 desta segunda; o resultado não foi localizado nas buscas desta edição. O BNF repassou mais de US$ 19 milhões ao Ueno em oito dias (ABC Color, 14/12).",
       "proximo": "Resultado da perícia; primeira transferência de ativos; terceira concorrência na quarta (16)."
     },
     {
@@ -112,9 +112,9 @@
         "bastidor_lula_presidenciaveis_06",
         "bastidor_pp_mdic_aguinaldo_06"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: Lula está em Miami para o G20; anúncio de ministros fica para depois da volta, na quarta (16); veto a indicado do Republicanos trava Portos e Aeroportos.",
+      "ultimo_fato": "14/12: Lula embarcou para Miami com dois ministros confirmados (Trabuco e Alckmin); o anúncio do restante fica para depois do G20, com volta prevista para quarta (16).",
       "proximo": "Volta de Lula (16/12) e anúncio de ministros; posse em 5/1/2027."
     },
     {
@@ -252,10 +252,10 @@
         "alcolumbre_cactvs_microcredito_06b",
         "pec_ajuste_camara_2turno_11"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: Congresso abre a última semana do ano com Orçamento, projeto de supersalários prometido por Lula e maioridade penal na fila; 20 deputados e 8 senadores do PL votaram a favor do ajuste fiscal.",
-      "proximo": "Reunião de líderes na terça (15); LDO e Orçamento de 2027 antes do recesso."
+      "ultimo_fato": "14/12: a votação da LDO de 2027 e de 34 vetos foi adiada para terça (15); o Orçamento está previsto para quinta (17); Motta ainda decide sobre a maioridade penal.",
+      "proximo": "Reunião de líderes na terça (15); votação do Orçamento na quinta (17), antes do recesso."
     },
     {
       "id": "seguranca-publica",
@@ -325,10 +325,8 @@
         "stf_escala_5x2_19",
         "escala_6x1_20",
         "portaria_5x2_compensacao_folgas_12",
-        "portaria_5x2_compensacao_folgas_12",
         "senado_pec_ajuste_fiscal_10_12",
         "dino_6x1",
-        "escala_6x1_20",
         "decreto_6x1_19",
         "dec_6x1_18",
         "dino_5x2_plenario_presencial_17_11",
@@ -336,10 +334,10 @@
         "hora_extra_divisor_21",
         "escala_6x1_transicao_natal_06b"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "13/12: Dino antecipou voto para manter o início em 16/12; o plenário virtual julga em 14 e 15/12.",
-      "proximo": "Placar no plenário virtual até terça (15); nova jornada na quarta (16)."
+      "ultimo_fato": "14/12: Moraes acompanhou Dino e o STF tem placar de 2 a 0 para manter o início das novas regras na quarta (16); Fux retirou o destaque em 10/12.",
+      "proximo": "Plenário virtual até 23h59 de terça (15); início das regras na quarta (16)."
     },
     {
       "id": "economia-mercado",
@@ -482,13 +480,14 @@
         "dolar_572_08",
         "pacote_fiscal_lula_pec_04_12",
         "ipca_novembro_036_11",
-        "bets_bloqueio_126_mil_11",
-        "tce_mg_terras_raras_11"
+        "tce_mg_terras_raras_11",
+        "dolar_maxima_21_meses_14",
+        "focus_ipca_pib_2027_07"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: bolsas asiáticas fecharam em alta (Nikkei +1,94%, Kospi +1,32%) após o Brent cair 6% em 11/12; agenda da semana tem Focus e ata do Copom.",
-      "proximo": "Focus (14/12) e ata do Copom (15/12).",
+      "ultimo_fato": "14/12: dólar abriu a R$ 5,77 (+0,34%), com DXY em máxima de 21 meses; Focus elevou IPCA de 2026 para 5,20%; Selic em 13,75%.",
+      "proximo": "Ata do Copom (terça, 15/12) e Relatório de Política Monetária (quinta, 17/12).",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
@@ -545,12 +544,13 @@
         "franca_vistos_russos_06",
         "ucrania_paz_europa_07",
         "ucrania_misseis_putin_11",
-        "merz_siegmund_ucrania_11"
+        "merz_siegmund_ucrania_11",
+        "ucrania_treguas_troca_12"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: a Rússia lançou nova onda de drones, que atingiu um trem e matou uma mulher; Putin participa do G20 por vídeo.",
-      "proximo": "G20 (14 e 15/12), troca de prisioneiros (15 e 16/12) e pausa de Natal."
+      "ultimo_fato": "11-12/12: Trump anunciou tréguas de 31/12 a 2/01 e de 6 a 8/01 e troca de 3.404 prisioneiros; Moscou prevê a troca para 15 e 16/12; o Kremlin não emitiu comunicado formal.",
+      "proximo": "Troca de prisioneiros (15 e 16/12); avaliação das pausas de Natal pelos dois lados."
     },
     {
       "id": "israel-governo",
@@ -572,12 +572,13 @@
         "israel_oposicao_acusa_netanyahu_golpe_16_11",
         "israel_coalizao_20",
         "israel_eisenkot_governo_23",
-        "israel_eisenkot_posse_11"
+        "israel_eisenkot_posse_11",
+        "eisenkot_hamas_comissao_14"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "13/12: Yair Lapid fez o primeiro discurso como chanceler, falou em tragédia humana em Gaza e descartou Estado palestino nos próximos anos.",
-      "proximo": "Primeiros testes do governo Eisenkot no Parlamento."
+      "ultimo_fato": "14/12: o premiê Gadi Eisenkot criou comissão de inquérito sobre 7 de outubro e prometeu desmantelar o Hamas em 18 meses; o Hamas acusa Israel de violar a trégua.",
+      "proximo": "Designação dos membros da comissão pela Suprema Corte; primeiros testes do governo no Parlamento."
     },
     {
       "id": "ira-oriente-medio",
@@ -756,10 +757,10 @@
         "libano_hezbollah_protestos_08",
         "lib_hezbollah_greve_08"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "13/12: protestos do Hezbollah chegaram ao 13º dia, com atos menores em Beirute e perto de Tiro.",
-      "proximo": "Tramitação no Conselho Judicial e novas mobilizações."
+      "ultimo_fato": "14/12: protestos do Hezbollah chegaram ao 14º dia, com bloqueios em Beirute e entradas do Banco Central; Naim Qasem diz que os protestos continuam por tempo indeterminado.",
+      "proximo": "Tramitação do caso dos explosivos no Conselho Judicial e novas mobilizações."
     },
     {
       "id": "juscelino-stf",
@@ -767,11 +768,12 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
-        "ma_juscelino_filho_dino_codevasf_21"
+        "ma_juscelino_filho_dino_codevasf_21",
+        "juscelino_filho_stf_15_14"
       ],
-      "verificada": "2026-12-14-07h",
-      "fato_novo": false,
-      "ultimo_fato": "Em 10/12 o STF marcou para 15/12 o julgamento presencial da Primeira Turma sobre a denúncia contra Juscelino Filho. Sem fato novo em 13/12.",
+      "verificada": "2026-12-14-11h",
+      "fato_novo": true,
+      "ultimo_fato": "14/12: a Primeira Turma do STF julga na terça (15), em sessão presencial, a denúncia que pode tornar Juscelino Filho réu; o relator, Flávio Dino, votou para receber a denúncia.",
       "proximo": "Julgamento na terça (15)."
     },
     {
@@ -780,75 +782,74 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
-        "rio_bonito_prefeito_morto_09",
         "rio_bonito_prefeito_morto_09"
       ],
-      "verificada": "2026-12-14-07h",
+      "verificada": "2026-12-14-11h",
       "fato_novo": true,
-      "ultimo_fato": "13/12: o preso confessou o assassinato do prefeito de Rio Bonito e alegou rixa de mais de 20 anos.",
-      "proximo": "Identificação do segundo participante e decisão judicial."
+      "ultimo_fato": "14/12: o suspeito Valdemir Macedo confessou por vingança e teve prisão preventiva decretada no sábado (12); câmeras mostram dois participantes; a polícia procura o segundo.",
+      "proximo": "Identificação do segundo participante e apuração de eventuais mandantes."
     }
   ],
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-14-07h",
-      "achado": "Sem queda, renúncia, golpe ou eleição nacional nova no domingo (13) e na madrugada, em busca não exaustiva; a queda do governo belga (12/12) já estava no Radar."
+      "feita": "2026-12-14-11h",
+      "achado": "Trump sobre Cuba (12/12, por enquanto); Eisenkot premiê de Israel e comissão (14/12); Reino Unido acusa Rússia (14/12)."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-14-07h",
-      "achado": "Paraguai: BNF e Ueno, perícia nos celulares de Peña (ABC Color, 14/12). Colômbia: seis militares mortos em ataque com drones."
+      "feita": "2026-12-14-11h",
+      "achado": "Paraguai: perícia nos celulares de Peña não localizada nas buscas; demais vizinhos não varridos nesta passada."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-14-07h",
-      "achado": "Drones russos atingem trem na Ucrânia (14/12); protestos no Líbano no 13º dia; Lapid fala em Gaza."
+      "feita": "2026-12-14-11h",
+      "achado": "Ucrânia: tréguas e troca anunciadas (11-12/12); Irã reivindica drones contra base no Kuwait (14/12); Líbano: 14º dia de protestos."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-14-07h",
-      "achado": "G20 abre em Miami; terremoto no noroeste da China com 61 mortos; EUA: campanha do ICE; Cuba rejeita concessões."
+      "feita": "2026-12-14-11h",
+      "achado": "G20 em Miami (Lula, Xi, Carney e Sheinbaum na agenda); Cuba; mina de carvão na Índia (14/12); Reino Unido."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Bolsas asiáticas em alta e petróleo estável após queda de 6%.",
-      "feita": "2026-12-14-07h"
+      "achado": "Dólar a R$ 5,77 e DXY em máxima de 21 meses; Fed elevou juros em 0,25 p.p. na semana passada.",
+      "feita": "2026-12-14-11h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-14-07h",
-      "achado": "Lula em Miami; projeto de supersalários prometido para hoje; anúncio de ministros na volta."
+      "feita": "2026-12-14-11h",
+      "achado": "Lula em Miami com dois ministros confirmados; anúncio após a volta (16/12)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-14-07h",
-      "achado": "Última semana do ano no Congresso; votos do PL no ajuste fiscal."
+      "feita": "2026-12-14-11h",
+      "achado": "LDO e 34 vetos adiados para terça (15); Orçamento previsto para quinta (17)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-14-07h",
-      "achado": "STF julga transição da 5x2 e vota delegados em gabinetes; Juscelino na terça (15)."
+      "feita": "2026-12-14-11h",
+      "achado": "Escala 5x2 com placar 2 a 0; delegados nos gabinetes: vista de Mendonça; Juscelino Filho julga terça (15); mensagens de Vorcaro com Moraes (UOL)."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-14-07h",
-      "achado": "Cleitinho com o Missão; veto a indicado do Republicanos para Portos."
+      "feita": "2026-12-14-11h",
+      "achado": "Pesquisa Ipsos (campo 3 a 7/12): educação e combate à fome são as áreas mais bem avaliadas; Quaest sem data confirmada nesta busca."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-14-07h",
-      "achado": "Semana com Focus e ata do Copom; salário mínimo de 2027 em R$ 1.743; 13º até sexta (18)."
+      "feita": "2026-12-14-11h",
+      "achado": "Focus: IPCA 2026 em 5,20% (quarta alta seguida); ata do Copom na terça (15); passaporte com gov.br e CEP Digital."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-14-07h",
-      "achado": "Regiões: naufrágio no RS, incêndio na 25 de Março, greve em BH, BYD na Bahia, Santarém, Roraima, Mato Grosso do Sul e Goiânia."
+      "feita": "2026-12-14-11h",
+      "achado": "RJ: Rio Bonito e Gávea; BA: BYD em Camaçari; PA: Santarém; RJ: Vinícius Drumond. Demais sub-regiões não varridas nesta passada."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-14-07h",
-      "achado": "Fatos novos em escala 5x2, G20/transição, Congresso, segurança, Ucrânia, Israel, Líbano, Paraguai e Rio Bonito."
+      "feita": "2026-12-14-11h",
+      "achado": "Fatos novos verificados em paraguai, transição, Congresso, 5x2, mercado, Ucrânia, Israel, Líbano, Rio Bonito e Juscelino. Sem verificação ainda: segurança pública, TSE, Senado, BRB, leilões e demais P1."
     }
   ]
 }
