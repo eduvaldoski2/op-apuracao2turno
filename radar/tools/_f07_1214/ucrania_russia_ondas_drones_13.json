@@ -1,0 +1,40 @@
+{
+ "id": "ucrania_russia_ondas_drones_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Guerra na Ucrânia",
+  "hora": "14/12",
+  "t": "Drones russos atingem trem na Ucrânia e matam uma mulher em nova onda de ataques",
+  "sub": "Moscou lançou 123 aparelhos contra o país na noite de domingo; Rússia diz ter abatido 248 drones ucranianos no mesmo período.",
+  "dado": {
+   "n": "123",
+   "l": "drones russos lançados na noite de 13 para 14 de dezembro"
+  },
+  "resumo": "Um drone atingiu um trem suburbano na região ucraniana de Dnipropetrovsk e matou uma mulher, em uma onda de 123 aparelhos russos lançados entre a noite de domingo (13) e a manhã desta segunda (14). A Ucrânia diz ter neutralizado 93. A Rússia afirma ter abatido 248 drones ucranianos, enquanto seguem as conversas sobre tréguas de fim de ano.",
+  "fundo": "A Rússia lançou 123 drones contra a Ucrânia entre o início da noite de domingo (13) e a manhã desta segunda-feira (14), e um deles atingiu um trem suburbano na região de Dnipropetrovsk, no centro-leste do país. Uma mulher morreu e outros passageiros ficaram feridos, dois deles em estado grave. A Força Aérea ucraniana informou ter derrubado ou neutralizado 93 aparelhos.\n\nDo total lançado, 99 eram modelos de ataque do tipo Shahed, de propulsão a jato, e o restante incluía aparelhos usados como isca para confundir a defesa antiaérea. Até as 8h30 no horário local, os militares haviam registrado impactos em 21 pontos e queda de destroços em outros sete. Os disparos partiram de áreas na Rússia, na Crimeia ocupada e na parte ocupada de Donetsk.\n\n## Trem e áreas residenciais\n\nA empresa estatal de ferrovias, a Ukrzaliznytsia, informou que o trem foi parado diante da ameaça imediata e que os passageiros receberam ordem de deixar os vagões. Parte deles permaneceu perto da composição, e a vítima estava entre essas pessoas. O número de feridos, inicialmente de dois, subiu para quatro, segundo o governo regional.\n\nEm Uman, na região de Cherkasy, um drone caiu em uma área residencial, destruiu uma casa e feriu dois idosos, que foram hospitalizados. Na região de Dnipropetrovsk, um casal ficou ferido quando um drone atingiu um veículo civil, e instalações industriais, de transporte e agrícolas foram danificadas. Em Chernivtsi, no sudoeste, destroços atingiram uma fábrica de alimentos.\n\n## Ataques dos dois lados\n\nNa mesma noite, o Ministério da Defesa russo afirmou ter abatido 248 drones ucranianos. Autoridades regionais relataram incêndio em uma oficina em Voronezh, fogo em uma instalação industrial na região de Tambov, com uma mulher ferida, e danos a armazéns e a uma fábrica de equipamentos em Taganrog, no sul do país. Os números russos não têm confirmação independente, e Kiev não havia reivindicado os ataques.\n\nNo fim de semana anterior, a Ucrânia já havia feito uma das maiores ofensivas aéreas da guerra: a Rússia disse ter destruído 892 drones em uma única noite, centenas deles a caminho de Moscou. A resposta russa na madrugada de domingo foi de 105 aparelhos, e os ataques deixaram dois mortos e 23 feridos em 24 horas.\n\n## Tréguas e G20\n\nA troca de ataques ocorre enquanto se discute uma pausa nos combates. Segundo o presidente americano, Donald Trump, o presidente russo, Vladimir Putin, aceitou cessar-fogos de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, e uma terceira janela, de 24 a 26 de dezembro, está em análise. Putin deve falar por vídeo nesta segunda à cúpula do G20, grupo das maiores economias, em Miami. O presidente ucraniano, Volodymyr Zelensky, não foi convidado e afirmou que o país não recebe mísseis interceptadores Patriot, de fabricação americana, desde setembro.\n\n## O que vem agora\n\nAs datas acertadas só começam no fim do mês, e a pausa de Natal ainda depende de confirmação. Até lá, os bombardeios continuam, com cortes de energia programados em toda a Ucrânia nesta segunda.\n\nNUMS 123|drones russos lançados na noite de domingo para segunda;93|derrubados ou neutralizados pela Ucrânia;248|drones ucranianos que a Rússia diz ter abatido",
+  "upd": "Na noite de domingo para segunda (14), a Rússia lançou 123 drones contra a Ucrânia, e um ataque a um trem suburbano em Dnipropetrovsk matou uma mulher.",
+  "fontes": [
+   [
+    "Kyiv Post (trem e balanço da noite)",
+    "https://www.kyivpost.com/post/92885"
+   ],
+   [
+    "LB.ua (dados da Força Aérea)",
+    "https://en.lb.ua/news/2026/12/14/54392_air_defences_neutralise_93_123.html"
+   ],
+   [
+    "IntelliNews/Yahoo (ataques na Rússia)",
+    "https://www.yahoo.com/news/world/articles/missile-war-monitor-drone-fires-080620702.html"
+   ],
+   [
+    "Kyiv Independent (noite de 12 para 13)",
+    "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
+   ],
+   [
+    "MLQ.ai (ofensiva contra Moscou)",
+    "https://mlq.ai/news/russia-says-it-downed-892-drones-as-over-600-flew-toward-moscow/"
+   ]
+  ]
+ }
+}

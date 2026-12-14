@@ -1,0 +1,33 @@
+{
+ "id": "havan_sao_luis_acao_05",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Maranhão · São Luís",
+  "hora": "13/12",
+  "t": "Prefeitura de São Luís libera estátua da Havan, mas alvará depende de taxa de cerca de R$ 119 mil",
+  "sub": "Ministério Público segue questionando a instalação na Justiça, com audiência de conciliação marcada para 28 de janeiro.",
+  "dado": {
+   "n": "R$ 119,1 mil",
+   "l": "cálculo das taxas para o alvará da estátua"
+  },
+  "resumo": "A Prefeitura de São Luís aprovou na sexta-feira (11) a permanência da réplica da Estátua da Liberdade instalada pela Havan, mas condicionou o alvará ao pagamento de taxa. O cálculo chega a R$ 119,1 mil, referentes a 2025 e 2026, valor ainda a confirmar em documento oficial. O Ministério Público questiona a instalação na Justiça.",
+  "fundo": "A Prefeitura de São Luís aprovou na sexta-feira (11) o pedido de autorização da réplica da Estátua da Liberdade, de cerca de 30 metros, instalada pela rede de lojas Havan no bairro Cohama. A aprovação veio depois de parecer favorável e unânime de uma comissão técnica, mas o alvará só será emitido após o pagamento da taxa municipal cobrada da empresa.\n\nOs técnicos avaliaram a estrutura na quinta-feira (10) e concluíram que ela não prejudica o trânsito nem a paisagem. O cálculo da cobrança chega a R$ 119,1 mil, considera os quatro lados do monumento, numa área de referência de 978 metros quadrados, e abrange taxas de publicidade de 2025 e 2026. O valor ainda precisa ser confirmado em documento oficial de cobrança.\n\n## Demora na análise\n\nA própria administração aparece nas críticas. Documentos mostram que a prefeitura reconheceu em junho de 2025 que a estátua precisava passar por comissão, mas só pediu a indicação dos integrantes 539 dias depois, em 7 de dezembro deste ano. O processo ficou 313 dias sem andamento, em dois intervalos, e precisou ser reaberto depois que a Secretaria Municipal de Urbanismo e Habitação identificou uma falha interna na tramitação.\n\n## A disputa na Justiça\n\nA decisão municipal não encerra o caso. O Ministério Público do Maranhão pede em ação civil pública a regularização ou a retirada da estrutura, sustenta que ela funciona como peça publicitária sem o licenciamento exigido e cobra pelo menos R$ 500 mil por danos morais coletivos. Uma audiência de conciliação está marcada para 28 de janeiro de 2027.\n\nA Havan afirma que a estátua integra a identidade visual da loja, fica em propriedade privada e tem autorização. O empresário Luciano Hang, dono da rede, chamou a ação de absurda, falou em motivação ideológica e disse que a loja pode fechar se as autorizações forem anuladas.\n\n## O que vem agora\n\nA empresa precisa quitar a taxa para receber o alvará. O juiz deve avaliar o efeito da autorização sobre a ação do Ministério Público, com a audiência de janeiro como próxima etapa.\n\nNUMS 30 m|altura aproximada da estátua;539|dias até o pedido de nomes para a comissão;28/1|audiência de conciliação",
+  "fontes": [
+   [
+    "g1 MA",
+    "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/prefeitura-libera-permanencia-da-estatua-da-havan-em-sao-luis-emissao-de-alvara-depende-de-taxa.ghtml"
+   ],
+   [
+    "Imirante (taxa)",
+    "https://imirante.com/noticias/sao-luis/2026/12/13/ipolitica-havan-pode-pagar-r-119-mil-alvara-estatua"
+   ],
+   [
+    "Imirante (comissão)",
+    "https://imirante.com/noticias/sao-luis/2026/12/11/ipolitica-estatua-havan-prefeitura-demorou-539-dias-agir"
+   ]
+  ],
+  "upd": "Na sexta (11), a prefeitura aprovou a permanência da estátua, condicionando o alvará ao pagamento de taxas calculadas em R$ 119,1 mil."
+ }
+}

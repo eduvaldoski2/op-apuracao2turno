@@ -1,0 +1,32 @@
+{
+ "id": "libano_hezbollah_protestos_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Líbano",
+  "hora": "13/12",
+  "t": "Protestos do Hezbollah entram no 13º dia com atos menores em Beirute e Tiro",
+  "sub": "Grupo mantém a pressão contra o envio à Justiça do caso dos explosivos; governo não dá sinal de recuo.",
+  "dado": {
+   "n": "13º",
+   "l": "dia seguido de protestos contra o governo"
+  },
+  "resumo": "Apoiadores do Hezbollah fizeram atos pequenos em Beirute e perto de Tiro neste domingo (13), no 13º dia de protestos contra o governo libanês, depois de várias centenas se reunirem no sábado. O grupo quer reverter o envio do caso dos explosivos apreendidos ao Conselho Judicial. O primeiro-ministro Nawaf Salam e o presidente Joseph Aoun mantêm a decisão.",
+  "fundo": "Apoiadores do Hezbollah, partido e grupo armado xiita do Líbano, voltaram às ruas neste domingo (13), no 13º dia seguido de protestos contra o governo. Os atos foram pequenos: algumas dezenas de mulheres se reuniram perto da sede do governo, no centro de Beirute, e um comboio de carros percorreu os arredores de Tiro, no sul. O alvo segue sendo o envio à Justiça do caso dos explosivos apreendidos do grupo.\n\nAs mulheres atenderam à convocação de um movimento feminino ligado ao Hezbollah e exibiram bandeiras do partido e do Líbano. Houve palavras de ordem contra Israel, os Estados Unidos e autoridades libanesas, e o primeiro-ministro Nawaf Salam foi chamado de \"sionista\". No sábado (12), várias centenas de pessoas haviam se concentrado na rua Hamra, e apoiadores bloquearam ruas e lançaram fogos contra as forças de segurança.\n\n## A origem da disputa\n\nEm 5 de outubro, forças de segurança pararam em um posto de controle na região de Dahr al-Baidar um veículo carregado com cerca de meia tonelada de explosivos. O Hezbollah admitiu ser o dono da carga e pediu sua devolução, com o argumento de que ela se destinava a combater a ocupação israelense no sul do país. O governo recusou e, em 1º de dezembro, remeteu o caso ao Conselho Judicial, tribunal especial para crimes contra a segurança do Estado, o que pode levar dirigentes do grupo a responder à Justiça.\n\nO secretário-geral do Hezbollah, Naim Qassem, afirma que as autoridades cederam a exigências americanas e israelenses para desarmar a organização e trata a disputa como uma questão de existência. O grupo também quer a revogação da decisão de 2 de março que declarou ilegais suas ações militares.\n\n## O desarmamento em jogo\n\nO governo se comprometeu a impor o monopólio estatal das armas, nos termos de um acordo-quadro assinado com Israel em junho, com apoio dos Estados Unidos. A retirada gradual das tropas israelenses, que ocupam partes do sul libanês, depende da verificação do desarmamento do Hezbollah, que se recusa a entregar o arsenal.\n\nOs 13 dias de manifestações tiveram episódios frequentes de violência e deixaram dezenas de militares e agentes de segurança feridos. Salam e o presidente Joseph Aoun têm mantido a posição de que o governo não voltará atrás. Washington elogiou o envio do caso ao tribunal, enquanto críticos sustentam que Beirute agiu sob forte pressão americana. Analistas avaliam que o processo ameaça o poder do grupo dentro do país.\n\n## O que vem agora\n\nO caso segue no Conselho Judicial, e o Hezbollah já indicou que pretende manter as mobilizações pelo tempo que considerar necessário. Não há mediação anunciada com resultado.\n\nNUMS 13º|dia seguido de protestos;0,5 t|de explosivos apreendidos;1º/12|data do envio do caso ao Conselho Judicial",
+  "upd": "No domingo (13), o 13º dia de protestos teve atos menores, com dezenas de mulheres perto da sede do governo e um comboio de carros em Tiro.",
+  "fontes": [
+   [
+    "Times of Israel/AFP (13º dia)",
+    "https://www.timesofisrael.com/pro-hezbollah-protesters-rally-against-lebanons-government-for-13th-day-straight/"
+   ],
+   [
+    "Asharq Al-Awsat (atos de domingo)",
+    "https://english.aawsat.com/arab-world/5352260-pro-hezbollah-protesters-rally-against-lebanese-govt-13th-day"
+   ],
+   [
+    "Al Jazeera (origem da crise)",
+    "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis"
+   ]
+  ]
+ }
+}

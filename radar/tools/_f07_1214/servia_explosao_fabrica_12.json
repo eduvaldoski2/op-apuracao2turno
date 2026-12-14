@@ -1,0 +1,36 @@
+{
+ "id": "servia_explosao_fabrica_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Sérvia",
+  "hora": "13/12",
+  "t": "Mortos em explosão de fábrica na Sérvia sobem para 14",
+  "sub": "Há 1.727 feridos, entre eles 121 crianças; incêndio e risco de novas detonações limitaram as buscas no domingo.",
+  "dado": {
+   "n": "14",
+   "l": "mortos confirmados"
+  },
+  "resumo": "O balanço das explosões na fábrica estatal de explosivos Prva Iskra, perto de Belgrado, subiu para 14 mortos e 1.727 feridos, entre eles 121 crianças. A Sérvia cumpre três dias de luto e cerca de 6 mil moradores seguem fora de casa. A causa não foi determinada, e sabotagem, acidente ou erro humano continuam sob investigação.",
+  "fundo": "O número de mortos nas explosões da fábrica estatal de explosivos Prva Iskra, em Baric, nos arredores de Belgrado, subiu de 11 para 14 no domingo (13), primeiro dos três dias de luto nacional na Sérvia. O balanço oficial registra também 1.727 feridos, dos quais 121 são crianças, segundo os dados divulgados. A causa do desastre de sábado (12) ainda não foi determinada.\n\nEntre os mortos estão um bombeiro, um policial e uma pessoa que as autoridades suspeitam ser cidadã da Indonésia. A embaixada indonésia informou que cerca de 40 cidadãos do país trabalhavam em fábricas da vizinhança. Cerca de 6 mil moradores foram retirados e orientados a não voltar antes que a área seja considerada segura, nem a beber a água local.\n\n## Buscas limitadas pelo risco\n\nO fogo ainda queimava na tarde de domingo. Pelas regras de segurança, as equipes só podem entrar nas partes mais internas da fábrica 48 horas depois da última detonação, ou seja, não antes desta segunda (14). Até domingo, não havia registro de desaparecidos. Belgrado prepara alojamento de prazo mais longo para os desalojados no parque de exposições da cidade.\n\nA primeira explosão ocorreu por volta das 3h de sábado, no horário local, e desencadeou uma reação em cadeia, com mais de dez detonações em 15 minutos. O serviço sismológico sérvio registrou o impacto como um tremor de magnitude 2,8, e destroços chegaram a até três quilômetros de distância.\n\n## O que se sabe sobre a causa\n\nO diretor da fábrica, Stanoje Biocanin, disse que a explosão começou em um prédio onde explosivos são secados em um processo automatizado. O chefe da segurança militar, Nenad Nesovic, afirmou que ainda não está claro se houve sabotagem, acidente ou erro humano. O presidente interino, Aleksandar Cupic, apoiado pelo movimento de protesto, reuniu o Conselho de Segurança Nacional e pediu que a verdade venha à tona. A promotoria especializada em crime organizado investiga o caso.\n\nA tragédia ocorre em meio a uma transição política: o movimento apoiado por estudantes venceu a eleição de outubro, mas ainda não formou governo. O secretário-geral da Organização das Nações Unidas (ONU), António Guterres, manifestou solidariedade.\n\n## Uma fábrica estratégica\n\nA Prva Iskra produz explosivos militares e civis de alta potência, usados por outras fábricas de armamentos do país, e o Estado sérvio detém mais de 45% da empresa. O complexo de Baric existe desde 1938, foi danificado nos bombardeios da Otan, a aliança militar ocidental, em 1999, e reabriu em 2016. Acidentes semelhantes em instalações militares sérvias mataram 11 pessoas na última década, antes das explosões deste fim de semana.\n\n## O que vem agora\n\nO luto vai até terça-feira (15). A perícia precisa determinar a origem da primeira detonação, confirmar ou afastar a hipótese de sabotagem e avaliar a contaminação da água.\n\nNUMS 14|mortos confirmados;1.727|feridos, entre eles 121 crianças;6 mil|moradores retirados",
+  "upd": "O balanço subiu de 11 para 14 mortos, com 1.727 feridos, entre eles 121 crianças.",
+  "fontes": [
+   [
+    "ABC News (feridos e crianças)",
+    "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+   ],
+   [
+    "The Sun/Malásia (balanço e investigação)",
+    "https://thesun.my/news/world-news/serbia-begins-three-days-of-mourning-as-explosives-factory-blast-death-toll-climbs-to-14/"
+   ],
+   [
+    "IntelliNews",
+    "https://www.intellinews.com/death-toll-from-blasts-at-serbias-prva-iskra-explosives-plant-rises-to-11-more-than-1700-seek-treatment/"
+   ],
+   [
+    "Agência Brasil (luto)",
+    "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica"
+   ]
+  ]
+ }
+}

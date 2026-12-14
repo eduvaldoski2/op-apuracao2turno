@@ -1,0 +1,35 @@
+{
+ "id": "cep_digital_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Serviços",
+  "hora": "10/12",
+  "t": "Governo cria o CEP Digital para localizar endereços com mais precisão, sob comando dos Correios",
+  "sub": "Portaria das Comunicações prevê geolocalização, cruzamento com dados do território e possibilidade de parcerias privadas",
+  "dado": {
+   "n": "10/12",
+   "l": "publicação da portaria que regulamenta o CEP Digital"
+  },
+  "resumo": "O Ministério das Comunicações regulamentou na quinta-feira (10) o CEP Digital, que vai associar o código postal a tecnologias de geolocalização e a informações geográficas, demográficas, socioeconômicas e comerciais. Os Correios vão conduzir a implantação e seguem donos da base de dados. A proposta mira entregas, serviços públicos e áreas sem endereço preciso, como zonas rurais e periferias.",
+  "fundo": "O Ministério das Comunicações regulamentou na quinta-feira (10), por portaria, a criação do CEP Digital, uma nova forma de identificar endereços no Brasil. O sistema vai associar o Código de Endereçamento Postal (CEP) a tecnologias de geolocalização, para indicar com mais exatidão onde ficam casas, propriedades e estabelecimentos. Os Correios, estatal que já administra o código, vão conduzir a implantação.\n\nHoje, o CEP identifica ruas, avenidas, bairros e localidades e orienta o caminho de cartas e encomendas. Em muitos casos, porém, não permite apontar a posição de um imóvel específico. O problema aparece em comunidades sem ruas formalmente nomeadas, em propriedades rurais e em áreas afastadas, onde a entrega depende de referências informais ou de retirada em agência.\n\n## Como vai funcionar\n\nA portaria prevê o uso de Sistemas de Informações Geográficas e de geoprocessamento, técnicas que reúnem e analisam dados ligados a um ponto no mapa. Com elas, cada endereço poderá ser cruzado com informações demográficas, socioeconômicas e comerciais da região em que está.\n\nSegundo o ministério, isso permite usar o sistema para planejar rotas de entrega, organizar a logística e identificar demandas locais. A expectativa é que periferias, áreas rurais e comunidades isoladas, hoje mal cobertas pelo código, tenham acesso mais fácil a encomendas e a serviços públicos.\n\nO ministro das Comunicações, Frederico de Siqueira Filho, apresentou a medida como um ganho de eficiência para a população. \"É mais inteligência, eficiência e inovação a serviço da população\", disse.\n\n## Quem controla a base\n\nA mesma portaria trata da gestão, da manutenção e da exploração do CEP, além de fixar as diretrizes da versão digital. Os Correios poderão desenvolver a ferramenta com parcerias público-privadas ou em cooperação com organizações postais de outros países. A base de dados continua sendo propriedade da estatal, que terá de seguir as diretrizes de universalização do ministério, o conjunto de metas para levar o serviço postal a todo o território.\n\nA possibilidade de exploração interessa a empresas de comércio eletrônico e de transporte, para quem endereço incompleto significa entrega devolvida, rota mais longa e custo maior. Para o poder público, a localização mais precisa pode apoiar o planejamento de políticas em áreas hoje pouco mapeadas.\n\n## O que vem agora\n\nCaberá aos Correios desenvolver o sistema e definir como ele será aplicado. Até lá, o CEP atual continua em uso normal, e moradores não precisam fazer qualquer cadastro novo com base no que foi divulgado.\n\n## O que ainda não está confirmado\n\nOs anúncios divulgados até agora não trazem cronograma de implantação, custo do projeto nem regras de cobrança pelo uso dos dados por empresas.",
+  "fontes": [
+   [
+    "Agência Brasil (o que é o CEP Digital)",
+    "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao"
+   ],
+   [
+    "Convergência Digital (portaria e ministro)",
+    "https://convergenciadigital.com.br/governo/brasil-implanta-cep-digital-sob-gestao-dos-correios/"
+   ],
+   [
+    "Mobile Time (tecnologia e parcerias)",
+    "https://www.mobiletime.com.br/noticias/11/12/2026/mcom-publica-portaria-pa/"
+   ],
+   [
+    "Jornal de Brasília (áreas rurais e periferias)",
+    "https://jornaldebrasilia.com.br/noticias/brasil/brasil-tera-cep-digital-para-ampliar-precisao-na-localizacao-de-enderecos/"
+   ]
+  ]
+ }
+}

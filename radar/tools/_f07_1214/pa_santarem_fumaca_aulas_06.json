@@ -1,0 +1,41 @@
+{
+ "id": "pa_santarem_fumaca_aulas_06",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Pará · Saúde e meio ambiente",
+  "hora": "13/12",
+  "t": "Santarém prorroga suspensão das aulas até dia 18 e recebe mais 34 profissionais contra efeitos da fumaça",
+  "sub": "Força Nacional do SUS passa a ter 44 pessoas na missão; município soma duas mortes e 558 atendimentos ligados às queimadas.",
+  "dado": {
+   "n": "44",
+   "l": "profissionais da Força Nacional do SUS na missão em Santarém"
+  },
+  "resumo": "A Prefeitura de Santarém, no oeste do Pará, prorrogou até 18 de dezembro a suspensão das aulas presenciais na rede municipal por causa da qualidade do ar. Desde sábado (12), o município conta com mais 34 profissionais da Força Nacional do SUS, num total de 44. A fumaça já causou duas mortes por intoxicação confirmadas e 558 atendimentos.",
+  "fundo": "A Prefeitura de Santarém, no oeste do Pará, prorrogou até 18 de dezembro a suspensão das aulas presenciais em todas as escolas da rede municipal, por causa da baixa qualidade do ar provocada pelas queimadas. A medida, formalizada em nota técnica da Secretaria Municipal de Educação, amplia o período em mais sete dias e se apoia em monitoramentos de um laboratório da Universidade Federal do Oeste do Pará (Ufopa).\n\nO atendimento de saúde também ganhou reforço. Desde sábado (12), mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS), equipe federal acionada em emergências, atuam no município. Somados aos dez que já trabalhavam em territórios indígenas, são 44 pessoas. A prioridade é a atenção primária a indígenas, ribeirinhos, quilombolas e comunidades de pescadores, grupos que enfrentam dificuldade para chegar aos serviços. Oito comunidades foram definidas como prioritárias nesta etapa. O Ministério da Saúde também liberou mais de R$ 1 milhão em recursos emergenciais e anunciou o envio de 130 mil máscaras de proteção.\n\n## Mortes e atendimentos\n\nNo sábado, a prefeitura confirmou a segunda morte por intoxicação ligada à fumaça, sem identificar a vítima. Naquele dia, 72 pessoas foram atendidas, entre elas 27 crianças e dez idosos, e o total desde o início da crise chegou a 558. A primeira morte, de uma mulher de 42 anos, havia sido confirmada na quarta-feira (9). O município está em emergência de saúde pública desde o fim de novembro.\n\nHá ainda um caso sem classificação divulgada. Uma mulher de 73 anos morreu na quinta-feira (10) no Hospital Municipal de Santarém, e a declaração de óbito citou problemas cardíacos, agravamento de doença pulmonar crônica e exposição à fumaça. A Secretaria de Saúde do Pará (Sespa) contabilizou 758 casos de intoxicação por fumaça no Estado em 2026.\n\n## Combate ao fogo\n\nEnquanto a saúde é reforçada, o combate às chamas segue. No sábado, um helicóptero do governo do Pará fez 35 lançamentos de água, num total de 13,3 mil litros, sobre um incêndio florestal no bairro Jaderlândia, com bombeiros atuando em solo. Cerca de 30 militares participaram da ação, parte de uma mobilização com aeronaves e equipes especializadas em outros municípios do oeste paraense.\n\nA crise também está na Justiça. No início de dezembro, um juiz federal atendeu a pedido do Ministério Público Federal (MPF) e mandou a Polícia Federal abrir inquérito sobre os incêndios florestais no Pará, além de obrigar o governo estadual a publicar diariamente dados sobre a qualidade do ar em 28 municípios. Segundo o MPF, outubro teve 12.457 focos de calor no Pará, o maior número em um único mês desde o início da série, em 1998. A chuva voltou a Santarém na noite do dia 8, depois de 138 dias de estiagem, mas o alívio foi parcial, e o Instituto Nacional de Meteorologia (Inmet) apontou alta probabilidade de chuva abaixo da média em grande parte do Estado até fevereiro.\n\n## O que vem agora\n\nAs aulas presenciais seguem suspensas até o dia 18, e as equipes federais percorrem as comunidades prioritárias. A prefeitura acompanha os focos, as intoxicações e a qualidade do ar em boletins diários.\n\nNUMS 44|profissionais da Força Nacional do SUS;558|atendimentos ligados à fumaça;13,3 mil|litros de água lançados no sábado",
+  "fontes": [
+   [
+    "Agência Brasil (reforço do SUS)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas"
+   ],
+   [
+    "Diário do Pará (aulas)",
+    "https://dol.com.br/noticias/para/970985/santarem-prorroga-suspensao-das-aulas-presenciais-ate-18-de-dezembro"
+   ],
+   [
+    "Agência Brasil (segunda morte)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas"
+   ],
+   [
+    "Agência Pará",
+    "https://www.agenciapara.com.br/noticia/81091/governo-do-para-lanca-mais-de-13-mil-litros-de-agua-no-combate-a-incendio-florestal-em-santarem"
+   ],
+   [
+    "O Liberal",
+    "https://www.oliberal.com/policia/governo-do-para-lanca-13-3-mil-litros-de-agua-contra-incendio-em-santarem-1.1204105"
+   ]
+  ],
+  "upd": "A suspensão das aulas presenciais foi estendida até o dia 18, e 34 profissionais da Força Nacional do SUS reforçaram o atendimento desde sábado."
+ }
+}

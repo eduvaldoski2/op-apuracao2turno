@@ -1,0 +1,35 @@
+{
+ "id": "decimo_terceiro_segunda_parcela_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Renda",
+  "hora": "14/12",
+  "t": "Segunda parcela do 13º sai até sexta (18), com descontos, e chega ao caixa do varejo antes do Natal",
+  "sub": "Prazo legal de 20 de dezembro cai num domingo; benefício deve somar R$ 399,1 bilhões na economia em 2026",
+  "dado": {
+   "n": "R$ 399,1 bi",
+   "l": "estimativa de quanto o 13º salário movimenta em 2026"
+  },
+  "resumo": "Empregadores têm até sexta-feira (18) para depositar a segunda parcela do 13º salário. O prazo legal, 20 de dezembro, cai num domingo. A cota vem menor que a primeira porque concentra os descontos do INSS e do Imposto de Renda. O dinheiro chega às vésperas do Natal, mas parte deve ser usada para pagar dívidas.",
+  "fundo": "Trabalhadores com carteira assinada e servidores públicos devem receber até sexta-feira (18) a segunda parcela do 13º salário. O prazo previsto em lei é 20 de dezembro, mas a data cai num domingo neste ano, e o pagamento é antecipado para o último dia útil anterior, uma semana antes do Natal.\n\nA segunda cota costuma ser menor que a primeira. Ela é a diferença entre o salário a que o empregado tem direito e o adiantamento já pago, que deveria ter saído até 30 de novembro. Sobre o valor total do 13º incidem a contribuição ao Instituto Nacional do Seguro Social (INSS) e, para quem é obrigado a pagar, o Imposto de Renda, ambos descontados agora.\n\n## Como é feito o cálculo\n\nQuem trabalhou o ano inteiro na empresa recebe o equivalente a um salário. Quem entrou ou saiu ao longo de 2026 recebe o valor proporcional, contando como mês completo aquele com pelo menos 15 dias trabalhados. Comissões e horas extras habituais também entram na conta, e a parte variável pode ser acertada até 10 de janeiro. O atraso sujeita o empregador a multa de R$ 176,03 por empregado, dobrada na reincidência.\n\nAposentados e pensionistas do INSS, em sua maioria, não têm nada a receber agora, porque o 13º foi antecipado para abril e maio. Quem passou a receber o benefício a partir de maio teve uma cota em novembro.\n\n## O peso na economia\n\nO Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) estima que o 13º injete R$ 399,1 bilhões na economia em 2026, o equivalente a 2,9% do Produto Interno Bruto. São 99,7 milhões de beneficiados, com valor médio de R$ 3.720. Os trabalhadores formais, sem contar os domésticos, respondem por R$ 287,4 bilhões. A maior média está no Distrito Federal, de R$ 7.069, e a menor no Maranhão, de R$ 2.883.\n\nPara o comércio, a folha extra representa um custo de R$ 33,5 bilhões nas duas parcelas, pagos a 10,6 milhões de empregados do setor, e ao mesmo tempo o principal combustível das vendas de fim de ano. A Confederação Nacional do Comércio (CNC) projeta R$ 103,7 bilhões em vendas de Natal, alta real, descontada a inflação, de apenas 0,4% sobre 2025. O economista da entidade Fábio Bentes calcula que quase 20% do 13º deve ir para o pagamento de dívidas, acima dos 15% habituais.\n\n## O que vem agora\n\nO depósito precisa cair até sexta. A mesma semana traz para as lojas a redução da jornada para 42 horas, a partir de quarta-feira (16), o que exige ajustar turnos no período de maior movimento.\n\nNUMS 18/12|prazo da segunda parcela;R$ 399,1 bi|13º pago em 2026, segundo o Dieese;R$ 103,7 bi|vendas de Natal projetadas pela CNC",
+  "fontes": [
+   [
+    "Folha (prazo e descontos)",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/segunda-parcela-do-13o-e-antecipada-para-sexta-18-e-tem-descontos-veja-valor-e-quem-recebe.shtml"
+   ],
+   [
+    "Times Brasil (estimativa do Dieese)",
+    "https://timesbrasil.com.br/brasil/13o-salario-deve-injetar-r-399-bilhoes-na-economia-em-2026/"
+   ],
+   [
+    "Central do Varejo (impacto no comércio)",
+    "https://centraldovarejo.com.br/segunda-parcela-do-13o-o-que-pesa-no-caixa-do-varejo/"
+   ],
+   [
+    "BPMoney (cálculo proporcional)",
+    "https://bpmoney.com.br/economia/13-salario-segunda-parcela-antecipada-2026-nova-data/"
+   ]
+  ]
+ }
+}

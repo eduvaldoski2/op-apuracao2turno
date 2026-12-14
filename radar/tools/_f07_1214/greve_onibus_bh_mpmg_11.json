@@ -1,0 +1,37 @@
+{
+ "id": "greve_onibus_bh_mpmg_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas Gerais · Transporte",
+  "hora": "14/12",
+  "t": "Rodoviários suspendem greve geral na Grande BH até audiência de conciliação desta segunda",
+  "sub": "Estações amanheceram com funcionamento normal; categoria avisa que pode voltar a parar se não houver acordo na campanha salarial.",
+  "dado": {
+   "n": "9h",
+   "l": "horário marcado para a audiência de conciliação desta segunda (14)"
+  },
+  "resumo": "Os rodoviários de Belo Horizonte e região suspenderam no domingo (13) a greve geral marcada para começar nesta segunda-feira (14). A decisão sobre a paralisação depende agora de uma audiência de conciliação prevista para as 9h. As principais estações amanheceram em funcionamento normal, e a Justiça do Trabalho determinou ao menos 60% de trabalhadores em atividade.",
+  "fundo": "Os rodoviários de Belo Horizonte e da Região Metropolitana suspenderam no domingo (13) a greve geral que começaria à meia-noite desta segunda-feira (14). A categoria vai decidir se volta a parar depois de uma audiência de conciliação marcada para as 9h desta segunda, na Justiça do Trabalho. Até lá, os ônibus circulam sem nova paralisação geral.\n\nAs principais estações da capital e das cidades vizinhas amanheceram em funcionamento normal, cenário oposto ao de sexta-feira (11). Na estação Diamante, no Barreiro, os coletivos começaram o dia como de costume, mas usuários relataram um número de passageiros bem menor que o habitual.\n\n## Como se chegou aqui\n\nNa sexta-feira (11), uma paralisação sem aviso, chamada de greve de advertência, deixou milhares de trabalhadores sem transporte na capital e nos municípios vizinhos, às vésperas do período de compras de Natal. Os rodoviários haviam então anunciado uma greve geral para esta segunda, caso não houvesse avanço nas negociações. A Justiça do Trabalho determinou que ao menos 60% dos trabalhadores necessários à operação do transporte coletivo permaneçam em atividade, e a prefeitura confirmou a circulação normal no fim de semana.\n\n## O que diz o sindicato\n\nO Sindicato dos Trabalhadores em Transportes Rodoviários de Belo Horizonte e Região (STTRBH) informou que a suspensão foi decidida em conjunto com as demais entidades da categoria na Grande BH. O objetivo, segundo a entidade, é garantir os empregos, manter a organização do movimento e preservar o direito de fazer greve ainda nesta campanha salarial, se for necessário. Na nota, o sindicato afirmou que há indignação entre os motoristas e acusou as empresas de descaso. As reclamações são da entidade e serão discutidas na mesa de conciliação.\n\n## O que vem agora\n\nA audiência desta manhã reúne as partes para tentar um acordo salarial. Se não houver entendimento, a categoria pode retomar a mobilização, e o percentual mínimo de 60% fixado pela Justiça continua a valer como referência para o serviço.\n\nNUMS 60%|mínimo de trabalhadores em atividade determinado pela Justiça;9h|horário da audiência de conciliação",
+  "fontes": [
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/gerais/2026/12/7553803-greve-de-onibus-e-suspensa-em-bh-ate-audiencia-desta-segunda-feira.html"
+   ],
+   [
+    "Itatiaia (suspensão)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/sindicato-suspende-greve-do-transporte-coletivo-da-grande-bh-que-ocorreria-nesta-segunda-14/"
+   ],
+   [
+    "Itatiaia (estações)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-em-bh-suspensa-veja-como-esta-a-movimentacao-nesta-segunda-feira/"
+   ],
+   [
+    "O Tempo",
+    "https://www.otempo.com.br/cidades/2026/12/13/greve-de-motoristas-de-onibus-e-suspensa-em-belo-horizonte"
+   ]
+  ],
+  "upd": "No domingo (13), o sindicato suspendeu a greve geral prevista para esta segunda; a continuidade depende da audiência das 9h."
+ }
+}

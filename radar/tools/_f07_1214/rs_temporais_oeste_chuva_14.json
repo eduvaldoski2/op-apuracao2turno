@@ -1,0 +1,36 @@
+{
+ "id": "rs_temporais_oeste_chuva_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Rio Grande do Sul · Tempo",
+  "hora": "14/12",
+  "t": "Rio Grande do Sul começa a semana com chuva em todo o Estado e risco de temporais no Oeste",
+  "sub": "Acumulado de domingo chegou a 130 mm em Barra do Quaraí; alerta vale também para granizo e vendavais.",
+  "dado": {
+   "n": "130 mm",
+   "l": "chuva em Barra do Quaraí no domingo, até o começo da noite"
+  },
+  "resumo": "O Rio Grande do Sul tem nesta segunda-feira (14) chuva em todas as regiões, por influência de um centro de baixa pressão. O risco de chuva intensa é maior no Oeste, onde o domingo já acumulou 130 milímetros em Barra do Quaraí e 109 em Uruguaiana. Há possibilidade de raios, granizo e vendavais.",
+  "fundo": "O Rio Grande do Sul começa esta segunda-feira (14) com chuva prevista em todas as regiões, por causa de um centro de baixa pressão atmosférica que deixa o tempo instável. A empresa de meteorologia MetSul alerta para chuva por vezes forte a intensa ao longo do dia, com risco particularmente alto no Oeste, onde os volumes podem ser excessivos.\n\nAlém da água, a previsão aponta possibilidade de temporais isolados com muitos raios, queda de granizo e, sobretudo, vendavais. As aberturas de sol, quando ocorrerem, devem ser passageiras e localizadas. A instabilidade tende a continuar até terça-feira (15), somando volumes aos que já caíram.\n\n## O que caiu no domingo\n\nOs números do domingo (13) mostram por que o Oeste preocupa. Até o começo da noite, os acumulados eram de 130 milímetros em Barra do Quaraí, 109 em Uruguaiana, 98 em Santiago, 82 em Manoel Viana e em Horizontina e 81 em Alegrete. Cada milímetro corresponde a um litro de água por metro quadrado. Em Uruguaiana, a chuva forte alagou ruas e motivou alerta de granizo, e o temporal já havia cancelado no sábado (12) a noite final de um evento cultural na cidade.\n\nO Estado não é o único sob aviso. O Instituto Nacional de Meteorologia (Inmet) emitiu três alertas de tempestade para esta segunda, que alcançam cinco Estados, com previsão de chuvas de até 100 milímetros, granizo e alagamentos.\n\n## Cuidados\n\nEm dias de vendaval e raios, a recomendação usual das defesas civis é evitar abrigo sob árvores e estruturas metálicas, não atravessar trechos alagados de carro ou a pé e acompanhar os avisos oficiais. Quem vive em áreas baixas próximas a rios e arroios deve observar o nível da água, já que o solo recebeu muita chuva em pouco tempo no fim de semana.\n\n## O que vem agora\n\nOs volumes de segunda e terça devem indicar se haverá alagamentos e cheias no Oeste gaúcho e se os municípios precisarão pedir apoio ao Estado.\n\nNUMS 130 mm|chuva em Barra do Quaraí no domingo;109 mm|chuva em Uruguaiana;5|Estados sob alerta do Inmet",
+  "fontes": [
+   [
+    "Correio do Povo",
+    "https://www.correiodopovo.com.br/tempo/segunda-feira-deve-ter-chuva-em-todo-o-rs-com-risco-de-temporais-intensos-no-oeste-1.1772775"
+   ],
+   [
+    "GZH (Uruguaiana)",
+    "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/uruguaiana-tem-chuva-forte-ruas-alagadas-e-alerta-de-granizo-neste-fim-de-semana-cmxmguj2w02c8016ieufm10q7.html"
+   ],
+   [
+    "GZH (previsão)",
+    "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/semana-comeca-com-chuva-em-praticamente-todas-as-regioes-do-estado-veja-a-previsao-cmxmg0bfi02c4016i1syzeuqh.html"
+   ],
+   [
+    "NSC Total",
+    "https://www.nsctotal.com.br/tempo/tempestades-com-chuvas-de-ate-100-milimetros-poem-5-estados-em-alerta-para-granizo-e-alagamentos-veja-previsao"
+   ]
+  ]
+ }
+}

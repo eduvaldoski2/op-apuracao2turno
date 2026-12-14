@@ -1,0 +1,36 @@
+{
+ "id": "go_goiania_gameleira_queda_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Goiás · Goiânia",
+  "hora": "13/12",
+  "t": "Gameleira cai sobre padaria e hospital em Goiânia durante retirada; ninguém se fere",
+  "sub": "Dono do comércio diz ter alertado a equipe duas horas antes; prefeitura afirma que laudos apontavam falhas graves no tronco e nas raízes.",
+  "dado": {
+   "n": "4",
+   "l": "árvores em intervenção técnica na região do Setor Oeste"
+  },
+  "resumo": "Uma gameleira caiu no sábado (12), em Goiânia, sobre uma padaria e parte de um hospital, no Setor Oeste, durante o trabalho de remoção da própria árvore. Os imóveis estavam interditados pela Defesa Civil e ninguém ficou ferido. O dono da padaria afirma ter alertado sobre o risco; a prefeitura cita falhas estruturais na planta.",
+  "fundo": "Uma gameleira gigante caiu sobre uma padaria e atingiu parte de um hospital no Setor Oeste, em Goiânia, às 11h18 de sábado (12), enquanto era retirada por equipes a serviço da prefeitura. Ninguém ficou ferido. Os dois estabelecimentos já haviam sido interditados pela Defesa Civil, como medida de segurança, e o dono da padaria fechara o comércio mais cedo.\n\nO proprietário, Marcos Mateus, afirma que avisou a equipe de poda sobre o risco de queda cerca de duas horas antes do acidente. Ele chama o prejuízo de imensurável. Especialistas ouvidos sobre o caso disseram que a árvore sofreu uma poda desigual, o que teria deslocado o peso da copa. A Companhia de Urbanização de Goiânia (Comurg), responsável pelo serviço, informou que os profissionais sabiam do risco por causa da fragilidade da estrutura.\n\nA interdição feita antes pela Defesa Civil explica por que a queda de uma árvore desse porte sobre uma padaria e um hospital, numa manhã de sábado, terminou sem vítimas. O comerciante, porém, sustenta que o isolamento das pessoas não bastava: para ele, o modo de cortar a copa deveria ter sido revisto quando fez o alerta, o que poderia ter poupado o imóvel.\n\n## Por que as árvores seriam retiradas\n\nA operação começou na quarta-feira (9), com previsão de 14 dias, e envolve quatro árvores da região submetidas a intervenção técnica. A prefeitura sustenta que os laudos apontavam falhas estruturais graves nos troncos e nas raízes. A decisão de substituir gameleiras com risco de queda na praça conhecida como Praça da Cirrose já havia sido anunciada antes do acidente, depois de queda de galhos e de faíscas em contato com a fiação elétrica.\n\nO caso expõe o dilema das cidades com árvores antigas de grande porte: elas dão sombra e compõem a paisagem, mas envelhecem, adoecem e podem ameaçar imóveis e pessoas. Em Goiânia, as gameleiras já haviam sido tema de vistorias depois de episódios anteriores de queda de galhos.\n\n## O que vem agora\n\nA retirada das árvores restantes deve continuar. O comerciante pode cobrar da prefeitura a reparação dos danos, e a forma como o corte foi conduzido tende a ser questionada.\n\nNUMS 11h18|horário da queda no sábado;14|dias previstos para a operação;4|árvores em intervenção",
+  "fontes": [
+   [
+    "g1 GO (dono da padaria)",
+    "https://g1.globo.com/go/goias/noticia/2026/12/13/dono-de-padaria-destruida-por-gameleira-diz-que-alertou-sobre-como-poda-era-feita-para-evitar-tragedia-prejuizo-imensuravel.ghtml"
+   ],
+   [
+    "g1 GO (vídeo)",
+    "https://g1.globo.com/go/goias/noticia/2026/12/12/video-mostra-quando-gameleira-gigante-cai-sobre-imoveis-em-goiania.ghtml"
+   ],
+   [
+    "Mais Goiás",
+    "https://www.maisgoias.com.br/cidades/goiania/comurg-comeca-a-substituir-duas-gameleiras-com-risco-de-queda-na-praca-da-cirrose/"
+   ],
+   [
+    "Jornal Opção",
+    "https://www.jornalopcao.com.br/ultimas-noticias/galhos-de-gameleiras-provocam-faiscas-e-chamas-e-comurg-inicia-manejo-na-praca-da-cirrose-881371/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "ba_byd_chineses_telhado_protesto_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Bahia · Trabalho",
+  "hora": "13/12",
+  "t": "Trabalhadores chineses sobem em telhado da fábrica da BYD na Bahia para cobrar salários atrasados",
+  "sub": "Protesto em Camaçari durou oito horas; montadora diz que os operários são empregados de terceirizadas responsáveis por obras.",
+  "dado": {
+   "n": "8h",
+   "l": "tempo que os operários ficaram no telhado"
+  },
+  "resumo": "Trabalhadores chineses subiram no telhado da fábrica da montadora chinesa BYD em Camaçari, na Região Metropolitana de Salvador, para cobrar salários atrasados e melhores condições de trabalho. O protesto ocorreu na sexta-feira (11) e durou cerca de oito horas. A BYD afirmou que eles são funcionários de empresas terceirizadas contratadas para as obras.",
+  "fundo": "Trabalhadores chineses que atuam nas obras da fábrica da BYD em Camaçari, na Região Metropolitana de Salvador, subiram no telhado do complexo na sexta-feira (11) para cobrar salários atrasados e melhores condições de trabalho. O protesto da mão de obra estrangeira, que durou cerca de oito horas, veio a público no fim de semana por meio de vídeos e reportagens.\n\nOs atrasos relatados chegam a três meses. O Sindicato dos Trabalhadores da Construção Civil, Montagem e Manutenção Industrial de Camaçari acompanha o caso. A BYD, montadora chinesa de veículos elétricos, afirmou que os operários são empregados de empresas terceirizadas responsáveis pelas obras da fábrica, e não da própria companhia.\n\n## O que já aconteceu no canteiro\n\nO episódio reabre a discussão sobre as relações de trabalho no empreendimento, um dos maiores investimentos industriais recentes na Bahia, instalado em Camaçari. No fim de 2024, trabalhadores chineses foram resgatados das obras em condições análogas à escravidão, denúncia que a montadora negou na época. A BYD rompeu o contrato com a construtora envolvida, a Jinjiang, e a própria montadora entrou depois na chamada lista suja do trabalho escravo, o cadastro federal de empregadores flagrados submetendo pessoas a essa condição.\n\nA diferença entre a contratante e as terceirizadas é o ponto central da disputa. Ao atribuir o vínculo a outras empresas, a montadora sustenta que o pagamento cabe a elas. Para os operários, que trabalham longe do país de origem, o que está em jogo são meses de salário atrasado e as condições de trabalho no canteiro, reclamações que motivaram a subida ao telhado.\n\n## O que vem agora\n\nA regularização dos pagamentos e a apuração das condições de trabalho devem envolver o sindicato, as empresas contratadas e, se acionados, os órgãos federais de fiscalização do trabalho e o Ministério Público do Trabalho.\n\n## O que ainda não está confirmado\n\nO número exato de trabalhadores envolvidos, o nome das terceirizadas e se os salários foram quitados depois do protesto.\n\nNUMS 3|meses de salários atrasados relatados;8h|duração do protesto no telhado",
+  "fontes": [
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/nacional/nordeste/ba/funcionarios-chineses-sobem-em-telhado-da-byd-para-cobrar-salarios/"
+   ],
+   [
+    "NSC Total",
+    "https://www.nsctotal.com.br/cotidiano/chineses-ficam-oito-horas-em-telhado-de-fabrica-da-byd-na-bahia-em-protesto-contra-salarios-atrasados"
+   ],
+   [
+    "Correio (BA)",
+    "https://www.correio24horas.com.br/bahia/trabalhadores-chineses-sobem-em-telhado-da-byd-durante-protesto-apos-tres-meses-de-salarios-atrasados-1226"
+   ],
+   [
+    "Bahia Notícias",
+    "https://www.bahianoticias.com.br/municipios/noticia/53805-operarios-protestam-no-telhado-da-fabrica-da-byd-em-camacari-por-salarios-atrasados-e-melhores-condicoes-de-trabalho"
+   ],
+   [
+    "Em.com.br (caso de 2024)",
+    "https://www.em.com.br/internacional/2024/12/7020539-gigante-de-veiculos-eletricos-byd-nega-condicoes-analogas-a-escravidao-na-bahia.html"
+   ],
+   [
+    "Bahia Notícias (lista suja)",
+    "https://www.bahianoticias.com.br/noticia/315573-byd-entra-na-lista-suja-do-trabalho-escravo-apos-resgate-de-trabalhadores-em-obra-na-bahia"
+   ],
+   [
+    "Movimento Econômico (rompimento de contrato)",
+    "https://movimentoeconomico.com.br/montadoras/2024/12/27/byd-rompe-contrato-com-jinjiang-construction-por-trabalho-escravo-na-ba/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "bolsas_asia_petroleo_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercados",
+  "hora": "14/12",
+  "t": "Bolsas da Ásia sobem com tecnologia e petróleo estabiliza após tombo de 6%",
+  "sub": "Tóquio avança quase 2% depois de semana de dúvidas sobre o custo da inteligência artificial; Oracle e Micron divulgam balanços",
+  "dado": {
+   "n": "+1,94%",
+   "l": "alta do índice Nikkei, de Tóquio, nesta segunda"
+  },
+  "resumo": "As principais bolsas asiáticas fecharam em alta nesta segunda-feira (14), puxadas pela recuperação das empresas de tecnologia. O petróleo, que caiu 6% na sexta, com o barril do tipo Brent a US$ 84,77, operava perto da estabilidade no início do dia. O alívio nos preços de energia reduziu o receio com a inflação antes de uma semana de decisões de juros.",
+  "fundo": "As bolsas da Ásia abriram a semana em alta nesta segunda-feira (14), com investidores de volta às ações de tecnologia depois das perdas dos últimos dias. O Nikkei, principal índice de Tóquio, subiu 1,94%, aos 58.683 pontos, e o Kospi, da Coreia do Sul, avançou 1,32%. Em Hong Kong, o Hang Seng ganhou 0,47%, e em Xangai o índice composto teve alta de 0,10%. A exceção foi a Austrália, com recuo de 0,10%.\n\nA recuperação foi mais forte entre fabricantes de equipamentos e investidores do setor. No Japão, as ações da Lasertec subiram 6,5%, as do conglomerado SoftBank, 5,9%, e as da fabricante de chips Renesas, 5,5%. Pesou também uma pesquisa trimestral do Banco do Japão que mostrou melhora na confiança das empresas do país.\n\n## A semana que assustou\n\nO movimento vem depois de um período ruim para os mercados globais, dominado por dúvidas sobre como serão financiados os grandes projetos de inteligência artificial, em especial a construção de centros de dados. Na quinta-feira (10), o S&P 500, índice das maiores empresas dos Estados Unidos, caiu 2,9%; na sexta, recuperou só 0,3%.\n\nPor isso, o mercado olha para os balanços desta semana. A Oracle, empresa americana de software e serviços em nuvem, apresenta resultados nesta segunda, e a fabricante de memórias Micron, na quinta. James Ooi, estrategista-chefe da corretora Tiger Brokers, avaliou que a capacidade da Oracle de financiar sua expansão será decisiva para o humor dos investidores.\n\n## Petróleo e política\n\nNa sexta-feira (11), o Brent, referência internacional do petróleo, fechou em queda de 6%, a US$ 84,77 por barril, o menor nível desde o fim de agosto. O barril americano, o WTI, perdeu 5,75%, a US$ 77,20. Pesaram a posse de um novo governo em Israel, chefiado por Gadi Eisenkot no lugar de Benjamin Netanyahu, e a aprovação, pela Câmara dos Representantes americana, de uma resolução para barrar ações militares contra o Irã sem aval do Congresso. O mercado passou a apostar em menor risco de interrupção no fornecimento, ao mesmo tempo em que já projetava sobra de óleo no ano que vem.\n\nPara o Brasil, o barril tem efeito direto sobre a Petrobras, de grande peso na bolsa local, e sobre a pressão nos combustíveis. Na sexta, a queda do petróleo derrubou as ações da estatal.\n\n## O que vem agora\n\nAlém dos balanços, a semana tem decisões de juros. O Banco Central Europeu e o Banco da Inglaterra se reúnem na quinta-feira, e o Banco do Japão, na sexta, todos com expectativa de alta. No Brasil, o Banco Central publica na terça (15) a ata da reunião que manteve a Selic em 13,75% ao ano.\n\nNUMS US$ 84,77|fechamento do Brent na sexta;-6%|queda do barril no dia;+1,32%|alta do Kospi nesta segunda",
+  "fontes": [
+   [
+    "O Povo (fechamento na Ásia)",
+    "https://www.opovo.com.br/noticias/economia/2026/12/14/bolsas-da-asia-fecham-em-alta-com-recuperacao-das-acoes-de-tecnologia.html"
+   ],
+   [
+    "AP via ClickOrlando (Ásia e Wall Street)",
+    "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+   ],
+   [
+    "IOL (petróleo e juros da semana)",
+    "https://iol.co.za/business/economy/2026-12-14-oil-prices-ease-as-asian-stocks-rally-with-technology-shares-leading-regional-gains/"
+   ],
+   [
+    "Jornal do Comércio (petróleo na sexta)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1273827-petroleo-fecha-em-queda-de-6-com-novo-governo-em-israel-e-desdobramentos-dos-eua-contra-guerra.html"
+   ],
+   [
+    "Saxo (agenda de balanços)",
+    "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+   ]
+  ]
+ }
+}

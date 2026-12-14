@@ -1,0 +1,36 @@
+{
+ "id": "mg_uba_ribeirao_cota_perigo_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas · Chuvas",
+  "hora": "13/12",
+  "t": "Ribeirão Ubá sobe a 2,93 m, passa a cota de perigo e põe moradores em alerta na Zona da Mata",
+  "sub": "Defesa Civil enviou aviso por celular no domingo à noite; cidade ainda se recupera das chuvas letais do último período chuvoso.",
+  "dado": {
+   "n": "2,93 m",
+   "l": "nível do Ribeirão Ubá durante o temporal de domingo (13)"
+  },
+  "resumo": "O Ribeirão Ubá subiu rapidamente no temporal de domingo (13), em Ubá, na Zona da Mata mineira, e chegou a 2,93 metros, acima da cota de perigo, segundo a Defesa Civil municipal. Moradores receberam alerta pelo celular às 20h05 sobre o risco de transbordamento, e a região da Estação Miragaia ficou em atenção.",
+  "fundo": "O Ribeirão Ubá subiu rapidamente durante o temporal de domingo (13), em Ubá, na Zona da Mata de Minas Gerais, e alcançou 2,93 metros, nível que, de acordo com a Defesa Civil do município, ultrapassa a cota de perigo. O órgão apontou risco de inundação até as 21h30 e colocou em atenção a região da Estação Miragaia.\n\nÀs 20h05, moradores receberam um alerta pelo celular sobre a possibilidade de o ribeirão transbordar, com projeção de avanço da água também na região da Ponte da São José. A Defesa Civil municipal explicou que não existe um único valor oficial para o nível considerado normal: o que pesa na avaliação é a velocidade com que a água sobe.\n\n## Memória de fevereiro\n\nO alarme tem motivo. Em fevereiro deste ano, temporais atingiram Ubá e Juiz de Fora, deixaram dezenas de mortos e desaparecidos nas duas cidades e levaram Ubá a decretar estado de calamidade pública depois de cerca de 170 milímetros de chuva. Por isso, cada nova cheia na Zona da Mata é acompanhada de perto por moradores e autoridades.\n\nO episódio ocorre no começo do período chuvoso 2026/2027, que a Defesa Civil estadual conta de 1º de outubro a 31 de março. Até quinta-feira (10), o balanço do órgão registrava cinco mortes no Estado, 263 desabrigados, cerca de 2,8 mil desalojados e 70 decretos de situação de emergência, antes, portanto, dos temporais deste fim de semana.\n\n## O que fazer\n\nEm caso de alerta, a orientação é deixar áreas baixas próximas ao ribeirão, não atravessar ruas alagadas e acionar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo 193. Quem mora em encostas também deve observar trincas e movimentação de terra, já que o solo encharcado aumenta o risco de deslizamentos.\n\n## O que vem agora\n\nO acompanhamento do nível do ribeirão segue com a continuidade da instabilidade. A dimensão de eventuais danos do domingo depende do levantamento da Defesa Civil.\n\nNUMS 2,93 m|nível alcançado pelo Ribeirão Ubá;20h05|horário do alerta por celular;70|decretos de emergência em MG até o dia 10",
+  "fontes": [
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/gerais/2026/12/7553847-chuva-na-zona-da-mata-nivel-do-ribeirao-uba-sobe-e-acende-alerta.html"
+   ],
+   [
+    "Estado de Minas (fevereiro)",
+    "https://www.em.com.br/gerais/2026/02/7361513-sobe-o-numero-de-mortes-apos-temporal-em-uba-na-zona-da-mata.html"
+   ],
+   [
+    "Itatiaia (calamidade em Ubá)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/uba-decreta-calamidade-publica-apos-chuva-de-170mm-causar-mortes-e-destruicao/"
+   ],
+   [
+    "Diário do Grande ABC",
+    "https://www.dgabc.com.br/Noticia/4287272/mortes-em-juiz-de-fora-e-uba-chegam-a-48-e-ha-19-desaparecidos"
+   ]
+  ]
+ }
+}

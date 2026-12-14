@@ -1,0 +1,27 @@
+{
+ "id": "bancos_expediente_fim_ano_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Serviços",
+  "hora": "14/12",
+  "t": "Bancos terão último dia de atendimento em 30 de dezembro e horário reduzido na véspera de Natal",
+  "sub": "Agências não abrem em 25 e 31 de dezembro nem em 1º de janeiro; Pix segue funcionando todos os dias",
+  "dado": {
+   "n": "30/12",
+   "l": "último dia de atendimento presencial nos bancos em 2026"
+  },
+  "resumo": "As agências bancárias vão atender em horário reduzido em 24 de dezembro e terão em 30 de dezembro o último dia de atendimento ao público em 2026. Não haverá expediente em 25 e 31 de dezembro nem em 1º de janeiro. O Pix funciona normalmente, e contas de consumo vencidas nos feriados podem ser pagas no dia útil seguinte.",
+  "fundo": "Os bancos vão mudar o atendimento nas agências nas festas de fim de ano, segundo o calendário informado pela Federação Brasileira de Bancos (Febraban), entidade que representa o setor. Na quinta-feira, 24 de dezembro, o expediente será reduzido, e a quarta-feira, dia 30, será a última data de atendimento presencial ao público em 2026, com operações normais.\n\nNa véspera de Natal, o horário varia conforme o fuso. Nos Estados com uma ou duas horas de diferença em relação a Brasília, as agências abrem das 8h às 10h, pelo horário local. Nos demais, o atendimento vai das 9h às 11h. Em 25 de dezembro, em 31 de dezembro e em 1º de janeiro, as agências ficam fechadas. O retorno após a virada será na segunda-feira, 4 de janeiro.\n\n## O que funciona e o que para\n\nNos dias sem expediente, não há compensação bancária. Isso inclui a TED, a transferência eletrônica tradicional entre instituições, que não será processada. Quem precisar movimentar dinheiro poderá usar o Pix, sistema de pagamentos instantâneos do Banco Central, que opera 24 horas por dia, também aos domingos e feriados.\n\nOs caixas eletrônicos e as salas de autoatendimento podem ficar disponíveis nos fins de semana, a critério de cada instituição. Os aplicativos e o internet banking são a alternativa para consultas e pagamentos sem ir à agência.\n\n## Contas que vencem no feriado\n\nFaturas de água, energia, telefone e outras contas de consumo com vencimento em 25 ou 31 de dezembro ou em 1º de janeiro podem ser pagas no primeiro dia útil seguinte, sem acréscimo.\n\nCom impostos, a regra é outra. Tributos precisam ser quitados antes do vencimento quando a data não tiver sido ajustada ao feriado, para evitar a cobrança de juros e multa. Vale conferir a data impressa em cada guia antes de deixar o pagamento para a última hora.\n\n## O que isso muda na prática\n\nO calendário pesa principalmente sobre quem depende do atendimento no balcão, como para resolver problemas com cartão ou senha ou fazer operações que o banco não libera por aplicativo. Quem tem dificuldade com os canais digitais deve se organizar para ir à agência antes do recesso de fim de ano. Para esses casos, o prazo prático termina no dia 30. A mesma semana de Natal concentra compras e pagamentos, o que tende a aumentar a procura pelas agências antes do recesso.\n\n## O que vem agora\n\nAntes do Natal, trabalhadores com carteira assinada recebem a segunda parcela do 13º salário, que precisa ser depositada até sexta-feira (18).\n\nNUMS 30/12|último dia de atendimento presencial;8h às 10h|horário local em 24/12 nos Estados com outro fuso;4/1|volta do atendimento",
+  "fontes": [
+   [
+    "O Imparcial (calendário da Febraban)",
+    "https://oimparcial.com.br/noticias/2026/12/bancos-terao-expediente-especial-de-atendimento-ao-publico-no-final-de-ano/"
+   ],
+   [
+    "A Crítica (horários e contas)",
+    "https://acritica.net/economia/horario-bancos-natal-ano-novo-2026-mato-grosso-do-sul/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rr_retotalizacao_alerr_aurelina_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Roraima · Eleições",
+  "hora": "13/12",
+  "t": "TRE-RR refaz contagem de votos nesta terça após TSE barrar deputada estadual eleita",
+  "sub": "Cláudio Cirurgião deve ficar com a vaga de Aurelina Medeiros; federação pede que os votos dela fiquem na legenda.",
+  "dado": {
+   "n": "15/12",
+   "l": "data da retotalização de votos para deputado estadual"
+  },
+  "resumo": "O Tribunal Regional Eleitoral de Roraima (TRE-RR) fará nesta terça-feira (15) uma nova contagem dos votos para deputado estadual, depois de o Tribunal Superior Eleitoral (TSE) indeferir o registro da candidatura de Aurelina Medeiros, eleita em 2026. Cláudio Cirurgião deve ficar com a vaga. A federação de Aurelina quer manter os votos na legenda.",
+  "fundo": "O Tribunal Regional Eleitoral de Roraima (TRE-RR) marcou para terça-feira (15) a retotalização dos votos para deputado estadual, procedimento que refaz a distribuição das cadeiras da Assembleia Legislativa. A medida decorre da decisão do Tribunal Superior Eleitoral (TSE) que indeferiu o registro da candidatura de Aurelina Medeiros, reeleita para o cargo em outubro. Com a mudança, Cláudio Cirurgião deve ficar com a vaga.\n\nO TSE decidiu em outubro contra o registro da deputada, depois de acolher recurso apresentado pelo Ministério Público Eleitoral. O registro é o ato pelo qual a Justiça reconhece que um candidato cumpre as condições para disputar; quando ele é negado, os votos recebidos podem deixar de valer, o que altera o resultado de partidos e federações.\n\n## A disputa pelos votos\n\nÉ justamente o destino desses votos que está em jogo. A Federação União Progressista, à qual pertence Aurelina, pediu ao TSE o cumprimento imediato da decisão, com a preservação dos votos dela na contagem da legenda, e que Chico Mozart seja diplomado. Se os votos forem mantidos para a federação, o cálculo das vagas pode favorecer outro nome do mesmo grupo; se forem anulados, a distribuição muda entre as siglas.\n\nA diferença explica o interesse das bancadas. Nas eleições proporcionais, como as de deputado, as cadeiras são repartidas primeiro entre partidos e federações, conforme a soma dos votos, e só depois preenchidas pelos mais votados de cada lista. Uma única candidatura indeferida pode, por isso, trocar o ocupante de uma vaga.\n\nA contagem também interessa ao equilíbrio político da Assembleia, onde cada cadeira pesa na formação de maiorias para votar o orçamento e os projetos do governo estadual na próxima legislatura. Por isso, o pedido da federação foi levado diretamente ao TSE antes do procedimento no tribunal de Roraima.\n\n## O que vem agora\n\nA retotalização de terça deve indicar quem será diplomado. O resultado ainda pode ser contestado em recursos à própria Justiça Eleitoral.\n\n## O que ainda não está confirmado\n\nSe os votos de Aurelina serão contados para a federação e qual será a composição final da bancada.",
+  "fontes": [
+   [
+    "Roraima em Tempo (retotalização)",
+    "https://roraimaemtempo.com.br/politica/tre-rr-faz-retotalizacao-de-votos-para-deputado-estadual-nesta-terca-feira-15/"
+   ],
+   [
+    "Roraima em Tempo (federação)",
+    "https://roraimaemtempo.com.br/politica/federacao-pede-ao-tse-que-votos-de-aurelina-medeiros-sejam-contabilizados-e-chico-mozart-seja-diplomado/"
+   ],
+   [
+    "TSE",
+    "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/tse-indefere-registro-de-candidatura-de-deputada-estadual-reeleita-por-roraima"
+   ],
+   [
+    "MPF",
+    "https://www.mpf.mp.br/o-mpf/unidades/pr-rr/noticias/tse-aceita-recurso-do-mp-eleitoral-e-cassa-registro-de-deputada-estadual-reeleita-em-roraima"
+   ]
+  ]
+ }
+}

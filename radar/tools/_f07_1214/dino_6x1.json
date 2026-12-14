@@ -1,0 +1,52 @@
+{
+ "id": "dino_6x1",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "13/12",
+  "t": "Dino antecipa voto para manter escala 5x2 na quarta (16), e STF começa a julgar nesta segunda",
+  "sub": "Plenário virtual vai até terça (15); procurador-geral pediu mais prazo, e o governo defende o cronograma.",
+  "dado": {
+   "n": "16/12",
+   "l": "data prevista para a jornada cair a 42 horas, com duas folgas semanais"
+  },
+  "resumo": "O ministro Flávio Dino votou no domingo (13) contra o adiamento da escala 5x2 e manteve a redução para 42 horas semanais a partir de quarta (16), com jornadas de até 8h24 sem hora extra na transição. O plenário virtual do STF julga o caso nesta segunda (14) e terça (15). A Procuradoria-Geral pediu mais prazo.",
+  "fundo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou neste domingo (13) o voto contra o adiamento da escala de cinco dias de trabalho por dois de descanso. O plenário virtual começa a julgar o caso nesta segunda-feira (14), e a regra tem início marcado para quarta-feira (16).\n\nDino é o relator de quatro ações movidas por entidades empresariais, que contestam pontos da regulamentação e pedem mais prazo. Em um voto de mais de 60 páginas, ele defendeu que a Corte já julgue o mérito dos processos e mantenha o cronograma aprovado pelo Congresso. Escreveu que não considera admissível adiar pela via judicial, depois de amplo debate legislativo, uma reforma constitucional que, na sua avaliação, já chega tarde.\n\nO voto preserva a saída que o ministro havia criado em liminar (decisão provisória) de 12 de novembro. Na primeira etapa, as 42 horas semanais podem ser distribuídas de forma desigual entre os cinco dias. Com negociação coletiva, os minutos acima da oitava hora não contam como extras. Sem acordo, a empresa pode adotar jornadas de até 8 horas e 24 minutos, sem pagar adicional pelos 24 minutos excedentes, regra restrita à fase de transição.\n\n## Como o julgamento chegou à véspera\n\nA análise estava parada desde novembro, quando o ministro Luiz Fux pediu destaque, recurso que transfere o caso para o plenário presencial. Fux depois retirou o pedido. Até a interrupção, os ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes haviam acompanhado Dino, o que deixava o placar em 4 a 0. Os votos podem ser alterados até o fim do julgamento, e os demais integrantes da Corte, hoje com dez ministros, ainda não haviam se manifestado.\n\nO presidente do STF, ministro Edson Fachin, marcou uma sessão virtual extraordinária, na qual os votos são depositados pela internet. A votação começa nesta segunda e termina na noite de terça-feira (15), poucas horas antes de a nova jornada passar a valer. O prazo pode não se cumprir caso o julgamento volte a ser suspenso.\n\n## O que cada lado defende\n\nA Advocacia-Geral da União (AGU), órgão que representa o governo na Justiça, pediu no sábado (12) a rejeição das ações. A tese é que a redução da jornada e o descanso ampliado decorrem da própria emenda constitucional, e que o decreto e as portarias do Ministério do Trabalho apenas detalham a aplicação. A Confederação Nacional da Indústria (CNI), autora de uma das ações, questiona regras de remuneração e de regimes especiais.\n\nO procurador-geral da República, Paulo Gonet, chefe do Ministério Público Federal, seguiu outro caminho. Ele considerou curto o período de adaptação, apontou dificuldade para reorganizar escalas que dependem de negociação coletiva e pediu que o Supremo fixe um prazo comum para a entrada em vigor, sem sugerir data.\n\nO presidente Lula, do PT, partido de esquerda, rejeitou qualquer atraso em transmissão no sábado. Disse que a mudança foi aprovada pelo Congresso e sancionada, que impasses setoriais podem ser resolvidos em mesa de negociação e contou ter telefonado a Gonet para discordar do parecer.\n\n## O que muda na quarta\n\nA Emenda Constitucional 141, promulgada em outubro, reduz o limite semanal de 44 para 42 horas a partir de 16 de dezembro, com dois dias de repouso remunerado e sem corte de salário. Um ano depois, em dezembro de 2027, o teto cai para 40 horas.\n\nA adaptação é desigual entre os setores. No Rio Grande do Sul, o comércio de Porto Alegre já fechou acordo, enquanto indústria, educação, supermercados e alimentação fora de casa ainda negociavam. Na sexta-feira (11), o Ministério do Trabalho publicou portaria que amplia a compensação de folgas por acordo coletivo e fixa garantias para quem recebe por hora, dia, tarefa ou peça.\n\n## O que vem agora\n\nOs ministros votam nesta segunda e na terça. Se a maioria acompanhar o relator, a primeira etapa começa na quarta-feira, com a alternativa das jornadas de 8 horas e 24 minutos.\n\n## O que ainda não está confirmado\n\nNão se sabe como votarão os ministros que ainda não se manifestaram, se algum deles acolherá o prazo comum sugerido pela PGR (Procuradoria-Geral da República) ou se haverá novo pedido de suspensão.\n\nNUMS 16/12|início da escala 5x2;42h|limite semanal na primeira etapa;4 a 0|placar quando o julgamento parou",
+  "upd": "Dino publicou no domingo (13) um voto de mais de 60 páginas, antes da abertura da sessão virtual, para julgar o mérito e manter o início da nova jornada na quarta (16).",
+  "fontes": [
+   [
+    "g1 (voto de Dino)",
+    "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml"
+   ],
+   [
+    "Valor Econômico (voto antecipado)",
+    "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml"
+   ],
+   [
+    "CartaCapital (trechos do voto)",
+    "https://www.cartacapital.com.br/justica/leia-o-voto-de-dino-contra-pedido-para-adiar-o-fim-da-escala-6x1/"
+   ],
+   [
+    "Correio do Povo (regras de transição)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro-1.1772753"
+   ],
+   [
+    "Valor Econômico (placar e calendário)",
+    "https://valor.globo.com/legislacao/noticia/2026/12/11/stf-vai-retomar-na-segunda-feira-julgamento-sobre-fim-da-escala-6x1.ghtml"
+   ],
+   [
+    "Correio Braziliense (AGU e PGR)",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7553626-disputa-sobre-prazo-para-adocao-da-escala-5x2.html"
+   ],
+   [
+    "Agência Brasil (manifestação do governo)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+   ],
+   [
+    "Jornal do Comércio (RS)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1273717-setores-gauchos-ainda-enfrentam-impasses-para-adequacao-da-escala-5x2.html"
+   ]
+  ]
+ }
+}

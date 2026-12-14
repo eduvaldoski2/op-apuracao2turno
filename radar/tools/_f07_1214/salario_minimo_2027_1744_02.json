@@ -1,0 +1,36 @@
+{
+ "id": "salario_minimo_2027_1744_02",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Renda",
+  "hora": "14/12",
+  "t": "Com inflação de novembro fechada, conta do salário mínimo de 2027 dá R$ 1.743",
+  "sub": "Valor supera em R$ 2 o previsto no projeto de Orçamento e ainda depende de decreto para valer em janeiro",
+  "dado": {
+   "n": "R$ 1.743",
+   "l": "salário mínimo de 2027 pela fórmula legal, ante R$ 1.621 hoje"
+  },
+  "resumo": "O INPC acumulado em 12 meses até novembro ficou em 4,89%, e a fórmula em lei leva o salário mínimo de R$ 1.621 para R$ 1.743 em 2027, alta de R$ 122. O piso mexe com aposentadorias do INSS, BPC, abono, seguro-desemprego e a contribuição do microempreendedor. O valor precisa ser fixado por decreto.",
+  "upd": "Saiu o INPC de novembro, de 4,89% em 12 meses, e a conta passou de R$ 1.744, da simulação anterior, para R$ 1.743.",
+  "fundo": "O salário mínimo de 2027 deve ser de R$ 1.743, pela fórmula prevista em lei, agora que o último dado de inflação usado no cálculo é conhecido. O Índice Nacional de Preços ao Consumidor (INPC), medido pelo IBGE, acumulou 4,89% nos 12 meses até novembro, depois de subir 0,41% no mês. Sobre o piso atual, de R$ 1.621, o reajuste é de R$ 122, ou cerca de 7,5%.\n\nA conta tem duas etapas. Primeiro, o valor de hoje é corrigido pela inflação, o que leva a R$ 1.700,27. Depois, entra o ganho real, igual ao crescimento do Produto Interno Bruto (PIB) de dois anos antes. O PIB de 2025, revisado de 2,3% para 2,5%, coincide com o teto de ganho permitido pelas regras fiscais. O resultado, R$ 1.742,77, é arredondado para cima.\n\n## Por que mudou\n\nA simulação que circulava até a semana passada apontava R$ 1.744, porque usava uma previsão de inflação de 4,93%, um pouco acima do índice que de fato saiu. Já a proposta de Orçamento enviada ao Congresso em agosto trabalha com R$ 1.741, calculados antes da revisão do PIB. Em abril, o governo estimava R$ 1.717.\n\nA diferença pequena importa para as contas públicas porque o mínimo serve de base para uma série de despesas. Como o número calculado agora supera o do projeto orçamentário, o Congresso discute o Orçamento com um piso abaixo do que a fórmula indica.\n\n## Quem sente o efeito\n\nAposentadorias e pensões do INSS no valor do piso passam a R$ 1.743, assim como o Benefício de Prestação Continuada (BPC), pago a idosos e pessoas com deficiência de baixa renda, o abono salarial e a parcela mínima do seguro-desemprego. Para um aposentado que recebe o piso, o ganho em 2027, contado o 13º, é de R$ 1.586.\n\nO microempreendedor individual também paga mais, porque sua contribuição previdenciária equivale a 5% do mínimo: a parcela sobe de R$ 81,05 para R$ 87,15 por mês. Já quem recebe do INSS acima do piso não tem o ganho real. Esses benefícios são corrigidos apenas pelo INPC fechado de 2026, que o IBGE divulga em 12 de janeiro.\n\n## O que vem agora\n\nO governo precisa publicar o decreto com o novo valor, o que costuma ocorrer no fim de dezembro. O piso passa a valer em 1º de janeiro, com pagamento a partir do fim daquele mês para os segurados do INSS e no início de fevereiro para a maioria dos assalariados.\n\nNUMS R$ 1.743|mínimo de 2027 pela fórmula;4,89%|INPC em 12 meses até novembro;R$ 1.741|valor no projeto de Orçamento",
+  "fontes": [
+   [
+    "Sou Brasília (cálculo com o INPC)",
+    "https://soubrasilia.com/salario-minimo-2027-r-1743-inpc-novembro/"
+   ],
+   [
+    "A Crítica (benefícios e MEI)",
+    "https://acritica.net/economia/salario-minimo-2027-calculo-inpc-novembro-aposentados-inss/"
+   ],
+   [
+    "Campo Grande News (ganho do aposentado)",
+    "https://www.campograndenews.com.br/economia/minimo-de-r-1-743-deve-render-r-1-586-a-mais-por-ano-a-aposentados"
+   ],
+   [
+    "Exame (decreto)",
+    "https://exame.com/brasil/salario-minimo-em-2027-veja-quanto-sera-o-aumento-e-quando-entra-em-vigor/"
+   ]
+  ]
+ }
+}

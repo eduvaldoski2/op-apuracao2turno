@@ -1,0 +1,40 @@
+{
+ "id": "paraguai_ueno_leilao_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Paraguai · Caso Ueno",
+  "hora": "14/12",
+  "t": "Celulares de Peña vão à perícia no caso Ueno, e banco estatal revela empréstimos ao Ueno",
+  "sub": "Banco Nacional de Fomento repassou mais de US$ 19 milhões à instituição em oito dias, pouco antes da liquidação.",
+  "dado": {
+   "n": "US$ 19 milhões",
+   "l": "emprestados pelo banco estatal ao Ueno em oito dias"
+  },
+  "resumo": "Os três celulares do ex-presidente paraguaio Santiago Peña tinham perícia marcada para esta segunda-feira (14), para recuperar mensagens, chamadas e carteiras de criptoativos. Também nesta segunda, veio à tona que o banco estatal BNF emprestou mais de US$ 19 milhões ao Ueno Bank em oito dias, semanas antes da liquidação. Clientes ainda aguardam a transferência dos depósitos.",
+  "fundo": "A perícia nos três celulares apreendidos do ex-presidente do Paraguai Santiago Peña estava marcada para as 9h30 desta segunda-feira (14), com equipamentos da Polícia Nacional, na investigação sobre o Ueno Bank. No mesmo dia, veio à tona que o Banco Nacional de Fomento (BNF), banco estatal paraguaio, emprestou mais de US$ 19 milhões ao Ueno em apenas oito dias, semanas antes de o Banco Central liquidar a instituição.\n\nO juiz Osmar Legal, especializado em crime organizado, autorizou a extração dos dados, que estava prevista para sexta-feira (11) e foi adiada por problemas técnicos atribuídos ao temporal que atingiu o país. Os aparelhos, todos iPhones, foram recolhidos em novembro em um regimento da escolta presidencial e na casa de Peña em Cordillera. Um perito da polícia e outro indicado pela defesa farão o trabalho em conjunto.\n\n## O que os peritos vão procurar\n\nA análise tem 12 pontos e inclui mensagens e chamadas de janeiro de 2023 a novembro de 2026, aplicativos e carteiras de criptoativos e dados apagados. Se encontrarem senhas ou chaves de carteiras digitais, os peritos devem comunicá-las ao Ministério Público, sem usá-las. Peña está em prisão preventiva, e a crise levou o vice, Pedro Alliana, à Presidência há pouco mais de um mês.\n\n## Os empréstimos do banco estatal\n\nSegundo dados do BNF, o banco concedeu ao Ueno, em 30 de setembro, 50 bilhões de guaranis e US$ 8 milhões e, em 8 de outubro, mais 20 bilhões de guaranis. O Ueno foi submetido à resolução, o processo de encerramento conduzido pelo Banco Central, em 3 de novembro, com empréstimos do banco estatal ainda em aberto. O BNF apresentou denúncia criminal em 4 de dezembro e acionou uma seguradora. A instituição sustenta que empréstimos entre bancos são uma operação habitual.\n\n## Certificados sob suspeita\n\nA apuração alcança também o Instituto de Previsão Social (IPS), a previdência social do país. Seu ex-presidente Jorge Magno Brítez teria recebido 1,25 bilhão de guaranis em certificados de depósito do Ueno 13 dias depois de o órgão comprar 250 bilhões em títulos do banco, segundo a imagem de um recibo entregue aos promotores por Julio Rey, ex-segundo vice-presidente da instituição. Brítez não foi denunciado, e seu advogado disse que as aplicações passaram por licitação.\n\n## Clientes ainda esperam\n\nO Banco Central não concluiu a primeira transferência de ativos e depósitos do Ueno a outras instituições dentro da semana prevista e passou a estimá-la para o início desta. A autoridade atribuiu o atraso a quedas de energia e internet provocadas pelo temporal. O plano cobre depósitos de até 250 milhões de guaranis por pessoa. As propostas da segunda concorrência, encerrada na sexta, devem ser avaliadas nos próximos dias.\n\n## O que vem agora\n\nUma terceira concorrência está prevista, em princípio, para quarta-feira (16). A extração dos dados dos celulares deve alimentar a investigação da Promotoria.\n\nNUMS US$ 19 milhões|valor aproximado emprestado pelo BNF ao Ueno em oito dias;3|celulares de Peña a serem periciados;G. 250 bi|títulos do Ueno comprados pela previdência",
+  "upd": "A perícia nos celulares de Peña foi marcada para esta segunda (14), e o banco estatal BNF informou ter emprestado mais de US$ 19 milhões ao Ueno em oito dias.",
+  "fontes": [
+   [
+    "ABC Color (empréstimos do BNF)",
+    "https://www.abc.com.py/politica/2026/12/14/el-bnf-dice-que-presto-mas-de-us-19-millones-a-ueno-en-solo-ocho-dias/"
+   ],
+   [
+    "ABC Color (perícia nos celulares)",
+    "https://www.abc.com.py/nacionales/2026/12/13/ueno-bank-celulares-de-santiago-pena-seran-peritados-con-equipos-de-la-policia/"
+   ],
+   [
+    "ABC Color (certificados de Brítez)",
+    "https://www.abc.com.py/politica/2026/12/13/britez-recibio-cda-del-grupo-vazquez-tras-colocar-g-250000-millones-en-ueno/"
+   ],
+   [
+    "Diario HOY (atraso do Banco Central)",
+    "https://www.hoy.com.py/nacionales/2026/12/12/bcp-sigue-con-atrasos-y-estima-para-la-proxima-semana-primer-traspaso-a-bancos"
+   ],
+   [
+    "La Nación (PY)",
+    "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/12/concretarian-transferencias-de-activos-y-pasivos-de-ueno/"
+   ]
+  ]
+ }
+}

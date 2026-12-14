@@ -1,0 +1,32 @@
+{
+ "id": "rj_mosteiro_gavea_assalto_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio · Segurança",
+  "hora": "13/12",
+  "t": "Três homens são presos após invadir mosteiro na Gávea e render 20 monges por duas horas",
+  "sub": "Criminosos exigiram transferências por Pix e ameaçaram religiosos com facão; ligação aberta por acaso levou ao chamado da polícia.",
+  "dado": {
+   "n": "20",
+   "l": "monges rendidos no Mosteiro de São Bento da Gávea"
+  },
+  "resumo": "Três homens invadiram o Mosteiro de São Bento da Gávea, na Zona Sul do Rio, no fim da tarde de domingo (13), e mantiveram 20 monges e uma freira em cárcere privado por cerca de duas horas. Os criminosos recolheram objetos de valor e exigiram Pix. A Polícia Militar prendeu os três.",
+  "fundo": "Três homens invadiram o Mosteiro de São Bento da Gávea, na Zona Sul do Rio, no fim da tarde de domingo (13), e renderam 20 monges e uma freira por cerca de duas horas. A Polícia Militar prendeu os três suspeitos no local. Os invasores entraram pelos fundos do imóvel, recolheram objetos de valor e tentaram obrigar os religiosos a fazer transferências bancárias por Pix.\n\nOs relatos dos monges indicam que a ação foi violenta. Um deles contou que um dos homens encostou um facão perto do seu pescoço. Um dos assaltantes acabou ferido na própria mão por um disparo de arma de fogo. Os criminosos disseram morar na Rocinha, conhecer chefes locais e vigiar o mosteiro havia cerca de três anos.\n\n## Como a polícia foi avisada\n\nO desfecho veio de um detalhe: ligações telefônicas de monges continuaram abertas durante a ação, e pessoas do lado de fora perceberam o que acontecia e acionaram o telefone 190. A ocorrência foi encaminhada à sala de operações da Unidade de Polícia Pacificadora (UPP) da Rocinha, e os agentes chegaram cerca de dez minutos depois do chamado.\n\nO mosteiro fica perto da Escola Americana, a cerca de 800 metros da Rocinha, comunidade onde, segundo a polícia, os três homens vivem. A proximidade entre um conjunto religioso, escolas e uma das maiores favelas da cidade coloca o episódio no centro da rotina de segurança da região, que tem a UPP como base policial mais próxima.\n\n## Divergência sobre o dinheiro\n\nHá um ponto em aberto sobre o prejuízo. A polícia informou que R$ 9 mil foram movimentados, enquanto os monges negaram que qualquer transação tenha sido concluída. A diferença deve ser esclarecida com os extratos das contas e os registros da ocorrência.\n\nVinte monges e uma freira sob ameaça, em um espaço de clausura, deram à ocorrência um alcance que passa do roubo comum. O relato de que os invasores diziam observar o local havia anos, se confirmado, indica planejamento e conhecimento da rotina da casa, ponto que a investigação precisará checar antes de concluir como o trio escolheu o dia e a forma de entrar pelos fundos.\n\n## O que vem agora\n\nOs três presos respondem pelo caso na Polícia Civil, que deve ouvir os religiosos, conferir os objetos levados e verificar se houve a movimentação de dinheiro e se outras pessoas participaram do planejamento.\n\nNUMS 20|monges rendidos;2h|duração aproximada da ação;800 m|distância do mosteiro até a Rocinha",
+  "fontes": [
+   [
+    "g1 RJ",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/monges-rendidos-por-ladroes-em-mosteiro-na-gavea-relatam-momentos-de-terror.ghtml"
+   ],
+   [
+    "Diário do Rio",
+    "https://diariodorio.com/seguranca/2026/12/13/tres-homens-sao-presos-apos-renderem-20-monges-por-duas-horas-na-gavea.html"
+   ],
+   [
+    "Folha",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/trio-e-preso-apos-invadir-mosteiro-e-render-monges-no-rj.shtml"
+   ]
+  ]
+ }
+}

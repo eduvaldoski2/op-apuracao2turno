@@ -1,0 +1,37 @@
+{
+ "id": "co_ms_chuva_rodovias_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso do Sul · Chuvas",
+  "hora": "13/12",
+  "t": "Chuva isola Naviraí, e avião transfere pacientes à espera de UTI em Mato Grosso do Sul",
+  "sub": "Domingo terminou a manhã com 12 trechos de rodovias bloqueados; ponte sobre o rio Iguatemi foi interditada.",
+  "dado": {
+   "n": "12",
+   "l": "trechos de rodovias interditados no domingo (13)"
+  },
+  "resumo": "O governo de Mato Grosso do Sul usou um avião no domingo (13) para transferir dois pacientes de Naviraí, no sul do Estado, onde os principais acessos rodoviários estavam totalmente interditados pelas chuvas. O Estado somava 12 trechos bloqueados em rodovias estaduais e federais, e a ponte da MS-180 sobre o rio Iguatemi foi fechada.",
+  "fundo": "O governo de Mato Grosso do Sul precisou de um avião para retirar dois pacientes de Naviraí, no sul do Estado, no domingo (13). Os dois aguardavam vaga em unidade de terapia intensiva (UTI) e precisavam de tratamento não disponível na cidade, mas os principais acessos, pela BR-163 e pela MS-141, estavam totalmente interditados por causa dos estragos das chuvas.\n\nO bloqueio não se limita ao entorno de Naviraí. No domingo, havia 12 trechos de rodovias estaduais e federais interditados, total ou parcialmente, atingindo vias como MS-386, MS-160, MS-475, MS-141, MS-145 e BR-163, além de cinco pontos monitorados pela Polícia Militar Rodoviária por risco de desabamento ou acúmulo de água. O acesso ao município de Novo Horizonte do Sul permanecia restrito, e as rotas alternativas abertas ofereciam riscos aos motoristas.\n\n## Ponte comprometida\n\nEntre Iguatemi e Japorã, a cabeceira da ponte sobre o rio Iguatemi, na MS-180, começou a ceder depois de dias de chuva e da elevação do nível do rio. A Defesa Civil de Iguatemi e a Agência Estadual de Gestão de Empreendimentos (Agesul), responsável pelas estradas estaduais, interditaram a passagem nos dois sentidos, sem previsão de liberação.\n\nA sequência de temporais já havia rompido um trecho da MS-386, entre Amambai e Ponta Porã. Amambai acumulou 270 milímetros entre sexta (11) e sábado (12). No sudoeste, Porto Murtinho voltou a ficar com acessos bloqueados, num município que acumula problemas desde 23 de novembro, quando a enxurrada destruiu um trecho da BR-267.\n\n## Pressão sobre o Estado\n\nNa semana passada, ao menos 24 municípios estavam em situação de emergência, e prefeitos pediam máquinas, equipes e dinheiro para recuperar pontes, aterros e estradas rurais. O quadro segue instável: o Instituto Nacional de Meteorologia (Inmet) mantém nesta segunda-feira (14) alerta amarelo de tempestade para 36 cidades sul-mato-grossenses.\n\n## O que vem agora\n\nOs reparos dependem da baixa da água. Até lá, motoristas devem consultar os pontos interditados antes de viajar pelo sul do Estado.\n\nNUMS 12|trechos de rodovias bloqueados no domingo;270 mm|chuva em Amambai em dois dias;36|cidades sob alerta nesta segunda",
+  "fontes": [
+   [
+    "g1 MS (pacientes)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml"
+   ],
+   [
+    "g1 MS (rodovias)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuvas-interditam-seis-trechos-de-rodovias-em-ms-veja-os-pontos-bloqueados-e-as-rotas-alternativas.ghtml"
+   ],
+   [
+    "g1 MS (ponte)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/ponte-sobre-o-rio-iguatemi-e-interditada-apos-cabeceira-comecar-a-ceder-na-ms-180.ghtml"
+   ],
+   [
+    "Correio do Estado",
+    "https://correiodoestado.com.br/cidades/2026/12/14/alerta-de-tempestade-e-maxima-de-35c-em-campo-grande-nesta-segunda.html"
+   ]
+  ],
+  "upd": "No domingo, o isolamento de Naviraí obrigou a transferência aérea de pacientes, os bloqueios chegaram a 12 trechos e a ponte da MS-180 foi interditada."
+ }
+}

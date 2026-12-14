@@ -1,0 +1,35 @@
+{
+ "id": "china_terremoto_gansu_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · China",
+  "hora": "14/12",
+  "t": "Terremoto no noroeste da China deixa pelo menos 61 mortos",
+  "sub": "Tremor na província de Gansu danificou mais de 6,3 mil casas; frio abaixo de zero dificulta a busca por soterrados.",
+  "dado": {
+   "n": "61",
+   "l": "mortos no balanço preliminar"
+  },
+  "resumo": "Um terremoto de magnitude entre 5,4 e 5,8 atingiu a província chinesa de Gansu na madrugada desta segunda-feira (14), pelo horário local, e deixou pelo menos 61 mortos e 121 feridos. Mais de 6,3 mil casas foram danificadas. O presidente Xi Jinping pediu esforços totais no resgate, dificultado pelo frio e pela neve.",
+  "fundo": "Um terremoto atingiu a província de Gansu, no noroeste da China, na madrugada desta segunda-feira (14), pelo horário local, e deixou pelo menos 61 mortos e 121 feridos, segundo a agência estatal Xinhua. O tremor derrubou casas em áreas rurais e montanhosas e prendeu moradores sob os escombros. Equipes de resgate trabalhavam sob neve e temperaturas abaixo de zero.\n\nO abalo ocorreu às 5h13 na China, início da noite de domingo (13) em Brasília, quando parte dos moradores dormia. A rede sismológica chinesa mediu magnitude 5,8 e localizou o epicentro no condado de Huining, que pertence à cidade de Baiyin. O Serviço Geológico dos Estados Unidos (USGS), agência que monitora tremores no mundo, estimou a magnitude em 5,4. A profundidade foi de 10 quilômetros, considerada rasa, o que tende a ampliar os danos na superfície.\n\n## Vítimas em duas regiões\n\nA maior parte das mortes se concentrou em Gansu, onde o balanço divulgado pela imprensa estatal registrava 59 vítimas. Outras duas pessoas morreram na vizinha Ningxia, região autônoma que também sentiu o abalo. No mesmo levantamento, 41 pessoas continuavam soterradas, número que mantinha aberta a possibilidade de o total de mortos subir nas horas seguintes.\n\nMais de 6,3 mil casas foram danificadas ou desabaram, de acordo com os dados das autoridades locais reproduzidos pela mídia oficial. Imagens da emissora estatal CCTV mostraram feridos enrolados em cobertores sendo retirados de prédios atingidos em macas, enquanto socorristas removiam entulho à procura de desaparecidos.\n\n## Corrida contra o frio\n\nO presidente chinês, Xi Jinping, que também comanda o Partido Comunista, pediu esforços totais para resgatar as vítimas. Ele orientou as autoridades locais a adotar medidas para manter a população aquecida e evitar uma segunda tragédia. O frio é o principal obstáculo da operação: quem ficou preso nos escombros ou perdeu a casa está exposto a temperaturas negativas, o que reduz o tempo disponível para encontrar sobreviventes.\n\nO pedido chega no momento em que Xi é esperado em Miami para a cúpula do G20, grupo das maiores economias do mundo, que começa nesta segunda.\n\n## Histórico recente na província\n\nGansu já havia sofrido um desastre semelhante há três anos. Em dezembro de 2023, um terremoto de magnitude 6,2 na província, perto da divisa com Qinghai, matou mais de 120 pessoas e foi descrito à época como o mais letal no país em nove anos. Naquela ocasião, o frio intenso também dificultou o socorro aos desalojados.\n\n## O que ainda não está confirmado\n\nO número de mortos e de soterrados é preliminar e pode mudar com o avanço das buscas. A magnitude varia conforme o órgão que fez a medição, entre 5,4 e 5,8.\n\nNUMS 61|mortos no balanço preliminar;121|feridos;6,3 mil|casas danificadas ou destruídas",
+  "fontes": [
+   [
+    "CNN Brasil (resgate e frio)",
+    "https://www.cnnbrasil.com.br/internacional/terremoto-deixa-mortos-na-china-e-frio-dificulta-operacao-de-resgate/"
+   ],
+   [
+    "g1 (epicentro e magnitude)",
+    "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml"
+   ],
+   [
+    "Metrópoles (balanço)",
+    "https://www.metropoles.com/mundo/terremoto-de-58-graus-deixa-mortos-no-noroeste-da-china"
+   ],
+   [
+    "PBS NewsHour (terremoto de 2023)",
+    "https://www.pbs.org/newshour/world/an-earthquake-in-northwestern-china-kills-at-least-127-people-and-is-the-deadliest-in-9-years"
+   ]
+  ]
+ }
+}

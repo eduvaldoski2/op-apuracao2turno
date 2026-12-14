@@ -1,0 +1,44 @@
+{
+ "id": "portaria_5x2_compensacao_folgas_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "14/12",
+  "t": "A dois dias da jornada de 42 horas, comércio reorganiza turnos para o Natal e portaria abre saída para folgas",
+  "sub": "Relator no Supremo votou para manter a data de quarta (16); regime especial de compensação exige acordo com sindicato",
+  "dado": {
+   "n": "16/12",
+   "l": "início da jornada máxima de 42 horas semanais"
+  },
+  "resumo": "Empresas entram na semana da mudança de escala sem adiamento e em plena temporada de Natal. A partir de quarta-feira (16), a jornada máxima cai de 44 para 42 horas, com dois dias de descanso e sem corte de salário. São Paulo e Porto Alegre fecharam acordos no comércio, enquanto lojistas de Belo Horizonte e do Distrito Federal apontam dificuldade para reorganizar turnos.",
+  "upd": "O relator no STF, Flávio Dino, antecipou no domingo (13) voto para manter o início na quarta (16); o julgamento começa nesta segunda.",
+  "fundo": "Comércio, serviços e indústria começam nesta segunda-feira (14) a última semana antes da nova escala sem o adiamento que entidades patronais pediam. No domingo (13), o ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou o voto para manter o calendário: na quarta-feira (16), a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado e sem redução de salário. O plenário virtual começa a julgar o caso nesta segunda.\n\nPara as empresas, o voto conserva uma margem de adaptação. Sem acordo coletivo, o empregador pode dividir as 42 horas em cinco jornadas de até 8 horas e 24 minutos, sem pagar adicional pelos 24 minutos que passam da oitava hora. A regra vale só na fase de transição, que termina em 16 de dezembro de 2027, quando o limite passa a 40 horas.\n\n## O que o comércio negociou\n\nA mudança chega no pico das vendas, com demanda mais forte esperada entre os dias 21 e 24. Em São Paulo, o sindicato dos comerciários e os representantes das empresas fecharam um aditivo à convenção coletiva que aplica as 42 horas em cinco dias a partir do dia 16, em setores como supermercados, atacado, açougues e lojas de calçados. Em Porto Alegre, o acordo do comércio traz regras próprias para compensar folgas no mês mais movimentado.\n\nEm Belo Horizonte, a Câmara de Dirigentes Lojistas (CDL) tentou, sem sucesso, levar a estreia para janeiro de 2027. A entidade teme o efeito sobre micro e pequenos negócios, que têm menos gente para cobrir turnos, e sugere revisar horários de funcionamento e contratar temporários. No Distrito Federal, pesquisa da Federação do Comércio (Fecomércio-DF) feita em setembro com 122 empresas indicou que 47,54% pretendiam contratar para o fim de ano, num total estimado de 4,5 mil vagas, ante 3,8 mil no ano anterior.\n\n## O que diz a portaria\n\nPara os casos em que as duas folgas na mesma semana não são possíveis, o Ministério do Trabalho publicou na sexta-feira (11) a Portaria 2.184. Ela permite um regime especial de compensação por 180 dias, desde que haja impedimento técnico ou operacional temporário e convenção ou acordo negociado com o sindicato. A empresa não pode impor o modelo sozinha. O acordo precisa assegurar média de dois descansos a cada sete dias e registrar as folgas concedidas e as pendentes.\n\nPara o trabalhador pago por hora, dia, tarefa ou peça, o valor de cada unidade deve ser reajustado para que a renda mensal não caia. Os avulsos, contratados por intermédio de sindicato ou órgão gestor, passam a receber adicional de descanso de 19,05% no primeiro ano e de 20% depois. O governo calcula que a redução da jornada alcança diretamente cerca de 14,8 milhões de pessoas.\n\n## Quem ainda pede prazo\n\nA Confederação Nacional do Comércio (CNC) e a Confederação Nacional da Indústria (CNI) levaram o caso ao Supremo, e a Procuradoria-Geral da República defendeu dar mais tempo para a adaptação. O governo pediu que a data seja mantida. O presidente Luiz Inácio Lula da Silva (PT, partido de esquerda) disse no sábado (12) que não há necessidade de atraso e que eventuais problemas podem ser resolvidos em negociação.\n\n## O que vem agora\n\nA votação no plenário virtual vai até terça-feira (15). Se o tribunal não decidir de outra forma, empresas sem acordo terão de aplicar a escala de cinco dias já na quarta.\n\nNUMS 42 horas|jornada semanal máxima a partir de 16/12;180 dias|prazo do regime especial de compensação;14,8 milhões|trabalhadores alcançados, segundo o governo",
+  "fontes": [
+   [
+    "Correio Braziliense (voto de Dino)",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7553764-dino-antecipa-voto-para-manter-escala-5x2-a-partir-de-quarta-feira-e-rejeita-adiamento.html"
+   ],
+   [
+    "g1 (julgamento no STF)",
+    "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml"
+   ],
+   [
+    "Diário do Comércio (lojistas de BH)",
+    "https://diariodocomercio.com.br/economia/fim-escala-6x1-comercio-bh-vendas-natal/"
+   ],
+   [
+    "Jornal de Brasília (comércio no DF)",
+    "https://jornaldebrasilia.com.br/brasilia/fim-da-6x1-muda-rotina-do-comercio-do-df-para-o-natal/"
+   ],
+   [
+    "Forbes (acordos em SP e Porto Alegre)",
+    "https://forbes.com.br/forbes-money/2026/11/comercio-sp-porto-alegre-escala-5x2-fim-6x1/"
+   ],
+   [
+    "Gazeta do Povo (portaria)",
+    "https://www.gazetadopovo.com.br/economia/governo-altera-novamente-regras-5x2-manter-salarios-compensar-folgas/"
+   ]
+  ]
+ }
+}

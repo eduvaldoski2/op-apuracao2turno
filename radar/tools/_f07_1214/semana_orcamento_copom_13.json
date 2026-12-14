@@ -1,0 +1,56 @@
+{
+ "id": "semana_orcamento_copom_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Agenda",
+  "hora": "14/12",
+  "t": "Semana abre com Focus, alta na Ásia e espera pela ata do Copom; Congresso tenta votar diretrizes na terça",
+  "sub": "Ata deve explicar a Selic parada em 13,75%; Orçamento de 2027 depende da aprovação prévia da LDO",
+  "dado": {
+   "n": "13,75%",
+   "l": "Selic que a ata do Copom, na terça, deve explicar"
+  },
+  "resumo": "O Banco Central divulga nesta segunda-feira (14) o boletim Focus, primeiro depois da decisão que manteve a Selic em 13,75% ao ano. A ata sai na terça (15), dia em que o Congresso tem sessão para votar as diretrizes do Orçamento de 2027. Lá fora, as bolsas asiáticas abriram a semana em alta, e os balanços de Oracle e Micron estão no radar.",
+  "upd": "As bolsas asiáticas fecharam em alta nesta segunda, após o recuo do petróleo e dos juros dos títulos americanos na sexta; Focus e Pesquisa Firmus saem hoje.",
+  "fundo": "O Banco Central abre nesta segunda-feira (14) uma semana decisiva para juros e contas públicas com a divulgação do boletim Focus, pesquisa semanal de previsões do mercado, e da Pesquisa Firmus, que ouve empresas. Na terça (15) saem a ata da última reunião do ano do Comitê de Política Monetária (Copom) e, no Congresso, está marcada a votação das diretrizes do Orçamento de 2027.\n\nO ambiente externo amanheceu mais favorável. As bolsas asiáticas fecharam em alta nesta segunda, com a recuperação das ações de tecnologia depois das perdas da semana passada, motivadas por dúvidas sobre o financiamento de projetos de inteligência artificial. O recuo do petróleo e dos juros dos títulos do Tesouro americano na sexta-feira aliviou o temor de inflação. Os investidores esperam agora os resultados das empresas de tecnologia Oracle e Micron. Os Estados Unidos também divulgam nesta semana o índice de preços ao produtor, outro termômetro da inflação. O próprio Copom citou os juros mais altos nas economias avançadas entre os riscos, depois de o Federal Reserve (Fed), o banco central americano, elevar sua taxa para a faixa de 4% a 4,25%.\n\n## O que o Focus vai medir\n\nO levantamento de hoje é o primeiro desde a decisão sobre os juros. Na edição de 7 de dezembro, a mediana das previsões para o IPCA, índice oficial de inflação, era de 5,18% em 2026 e de 5,32% em 2027, nos dois casos acima do teto da meta, de 4,5%. A estimativa para o crescimento do Produto Interno Bruto (PIB) no próximo ano havia caído de 0,9% para 0,71%. O mercado previa Selic de 13% no fim de 2027 e dólar a R$ 5,50.\n\n## Por que a ata importa\n\nNa quarta-feira (9), o Copom, colegiado do Banco Central que define a taxa básica de juros, manteve a Selic em 13,75% pela segunda vez seguida. O comunicado apontou um ambiente externo adverso, com conflitos no Oriente Médio pressionando o petróleo, e reconheceu que a atividade no país desacelera e que o mercado de trabalho dá sinais de esfriamento. A inflação, porém, voltou a ficar acima do teto.\n\nEssa combinação é o centro da dúvida. O IPCA subiu 0,36% em novembro e acumulou 4,82% em 12 meses. O IBC-Br, índice do Banco Central que antecipa o comportamento do PIB, avançou só 0,1% em outubro. Os investidores procuram na ata alguma indicação sobre quando os cortes podem voltar.\n\n## Depois de uma semana ruim\n\nNo mercado local, o dólar fechou a sexta-feira (11) a R$ 5,7503, queda de 0,54% no dia, mas com alta de 0,74% na semana e de 3,28% em dezembro. O Ibovespa, principal índice da bolsa brasileira, recuou 0,24% no dia, aos 165.174 pontos, e perdeu cerca de 3% em cinco pregões. A queda de 6% do barril de petróleo Brent na sexta pesou sobre as ações da Petrobras.\n\n## Diretrizes e Orçamento\n\nNa terça, às 10h, deputados e senadores se reúnem para votar o projeto da Lei de Diretrizes Orçamentárias (LDO), que fixa a meta das contas públicas e as prioridades do ano seguinte, além de 28 vetos presidenciais. A sessão prevista para a semana passada foi cancelada pelo presidente do Senado, Davi Alcolumbre (União Brasil-AP, direita).\n\nO texto aprovado na Comissão Mista de Orçamento prevê superávit primário de R$ 73,22 bilhões em 2027, ou 0,5% do PIB, saldo calculado antes do pagamento de juros e com exclusão de algumas despesas. Falta ainda a Lei Orçamentária Anual, que distribui o dinheiro. O cronograma divulgado em novembro previa o relatório do senador Eduardo Braga (MDB, centro) na comissão na quarta (16) e no plenário na quinta (17).\n\n## O que vem agora\n\nA agenda tem ainda, a partir desta segunda, o julgamento no Supremo sobre a transição para a escala de cinco dias de trabalho, que começa a valer na quarta. Se a LDO for adiada outra vez, o prazo para votar o Orçamento antes do recesso fica mais apertado.\n\nNUMS 13,75%|taxa Selic mantida pelo Copom;R$ 73,22 bi|meta de superávit primário de 2027;5,32%|previsão do Focus para a inflação de 2027 em 7/12",
+  "fontes": [
+   [
+    "InfoMoney (agenda desta segunda)",
+    "https://www.infomoney.com.br/mercados/focus-pesquisa-firmus-balanco-oracle-agenda-14122026/"
+   ],
+   [
+    "Diário do Grande ABC (bolsas da Ásia)",
+    "https://www.dgabc.com.br/Noticia/4374117/bolsas-da-asia-fecham-em-alta-com-recuperacao-das-acoes-de-tecnologia"
+   ],
+   [
+    "Sou Brasília (Focus de 7/12)",
+    "https://soubrasilia.com/focus-7-dezembro-2026-ipca-5-18-selic-13-75-pib-2027-0-71/"
+   ],
+   [
+    "O Povo (decisão do Copom)",
+    "https://mais.opovo.com.br/jornal/economia/2026/12/10/copom-mantem-selic-em-1375-e-juros-caem-menos-que-o-esperado-em-2026.html"
+   ],
+   [
+    "Agência Brasil (dólar e Bolsa na sexta)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
+   ],
+   [
+    "InfoMoney (IBC-Br de outubro)",
+    "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-outubro-2026/"
+   ],
+   [
+    "A Crítica (sessão da LDO)",
+    "https://acritica.net/nacional/congresso-adia-sessao-ldo-2027-vetos-15-dezembro/"
+   ],
+   [
+    "Congresso em Foco (LDO na comissão)",
+    "https://congressoemfoco.com.br/noticia/132332/comissao-aprova-texto-base-do-orcamento-com-superavit-de-r-73-2-bi"
+   ],
+   [
+    "Tribuna do Sertão (calendário do Orçamento)",
+    "https://www.tribunadosertao.com.br/politica/2026/11/04/1013663-congresso-preve-votar-orcamento-de-2027-ate-17-de-dezembro"
+   ]
+  ]
+ }
+}
