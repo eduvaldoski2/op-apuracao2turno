@@ -1,0 +1,36 @@
+{
+ "id": "am_fcecon_repasses_justica_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Amazonas",
+  "hora": "13/12",
+  "t": "Justiça Federal dá cinco dias para o Amazonas pagar R$ 3 milhões à fundação que trata câncer",
+  "sub": "Decisão aponta risco para o estoque de quimioterápicos e prevê bloqueio de verbas e multa diária de R$ 20 mil",
+  "dado": {
+   "n": "R$ 3,09 milhões",
+   "l": "saldo pendente com a FCecon apontado em inspeção"
+  },
+  "resumo": "A Justiça Federal determinou que o governo do Amazonas repasse R$ 3,09 milhões à FCecon, fundação pública referência no tratamento do câncer, em cinco dias. O estado também terá de comprovar pagamentos à Fundação de Medicina Tropical e apresentar um plano para evitar falta de remédios na virada do ano. Há previsão de multa e bloqueio.",
+  "fundo": "A Justiça Federal deu cinco dias para o governo do Amazonas pagar mais de R$ 3 milhões à Fundação Centro de Controle de Oncologia do Estado (FCecon), referência pública no tratamento do câncer em Manaus. A decisão, assinada em 30 de novembro pela juíza federal Jaiza Maria Pinto Fraxe, busca evitar que a falta de pagamento a fornecedores interrompa o fornecimento de medicamentos.\n\nO valor exato, de R$ 3.089.601,77, foi identificado em uma inspeção feita em 13 de novembro pelo Ministério Público. Os inspetores apontaram atrasos com fornecedores e risco para os estoques de quimioterápicos. O pedido partiu do Ministério Público Federal (MPF) e do Ministério Público do Amazonas (MPAM), que divulgaram a decisão na sexta-feira (11).\n\n## Um acordo de 2006\n\nA cobrança se baseia em um termo de ajustamento de conduta, compromisso firmado com o Ministério Público, em que o Estado se obrigou em 2006 a manter o abastecimento regular das duas fundações. Alegando descumprimento, os órgãos foram à Justiça em agosto de 2024, quando as pendências somavam cerca de R$ 14,4 milhões.\n\nAlém do pagamento à FCecon, o governo precisa comprovar a regularização dos repasses à Fundação de Medicina Tropical Doutor Heitor Vieira Dourado. Terá ainda de apresentar um plano de contingência, com estoques, previsão de consumo e compras programadas, para que não faltem remédios nas festas de fim de ano e no começo de 2027.\n\n## A defesa do Estado\n\nO governo alegou que o acordo estava prescrito, que o termo não fixava valores e que a cobrança feria a separação dos poderes. Informou ter feito pagamentos parciais, de cerca de R$ 5,86 milhões à FCecon e R$ 5,24 milhões à outra fundação, e propôs parcelar o restante. A juíza rejeitou os argumentos e considerou que o pagamento parcial não encerra a obrigação.\n\nEm caso de descumprimento sem justificativa comprovada, a Justiça pode bloquear recursos estaduais até o limite da dívida e aplicar multa de R$ 20 mil por dia. Os secretários de Saúde e da Fazenda devem ser intimados pessoalmente.\n\n## O que ainda não está confirmado\n\nNão há registro público de que o governo tenha quitado o valor, nem número de pacientes afetados ou confirmação de que sessões de quimioterapia tenham sido suspensas.\n\nNUMS R$ 3,09 mi|saldo pendente com a FCecon;5 dias|prazo para pagar;R$ 20 mil|multa diária por descumprimento",
+  "fontes": [
+   [
+    "g1 AM (decisão)",
+    "https://g1.globo.com/am/amazonas/noticia/2026/12/13/atrasos-nos-repasses-ameacam-tratamento-de-cancer-no-am-justica-ordena-pagamento-urgente-de-r-3-milhoes.ghtml"
+   ],
+   [
+    "NC News (histórico e defesa)",
+    "https://ncnews.com.br/2026/12/13/pacientes-cancer-amazonas-tratamento/"
+   ],
+   [
+    "Portal O Fato",
+    "https://portalofato.com.br/2026/12/02/justica-da-5-dias-para-governo-roberto-cidade-quitar-divida-de-r-3-milhoes-com-a-fcecon-e-regularizar-repasses-a-fmt/"
+   ],
+   [
+    "Rios de Notícias",
+    "https://www.riosdenoticias.com.br/justica-manda-governo-do-amazonas-repassar-mais-de-r-3-milhoes-a-fcecon-em-cinco-dias/"
+   ]
+  ]
+ }
+}

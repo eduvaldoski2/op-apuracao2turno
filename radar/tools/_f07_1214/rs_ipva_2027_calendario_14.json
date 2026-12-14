@@ -1,0 +1,40 @@
+{
+ "id": "rs_ipva_2027_calendario_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Rio Grande do Sul",
+  "hora": "14/12",
+  "t": "IPVA 2027 começa a ser pago nesta quarta no RS, com descontos que podem chegar a 26,21%",
+  "sub": "Consulta aos valores abre nesta segunda, e a taxa de licenciamento volta a ser cobrada por decisão liminar da Justiça",
+  "dado": {
+   "n": "26,21%",
+   "l": "desconto máximo estimado na soma dos benefícios"
+  },
+  "resumo": "Os donos de veículos do Rio Grande do Sul podem começar a pagar o IPVA de 2027 nesta quarta-feira (16). A consulta aos valores abre nesta segunda (14), quando o governo estadual detalha as condições em entrevista coletiva. O imposto terá aumento médio de 2%, e a taxa de licenciamento, suspensa por lei em agosto, volta a ser cobrada.",
+  "fundo": "O pagamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) de 2027 começa nesta quarta-feira (16) no Rio Grande do Sul. A consulta ao valor de cada veículo será liberada nesta segunda-feira (14) no portal da Receita Estadual e no aplicativo IPVA RS, mesmo dia em que o governo do Estado apresenta, às 11h, em Porto Alegre, as condições de pagamento.\n\nO imposto terá aumento médio de 2% em relação a este ano. As alíquotas, aplicadas sobre o valor de mercado do veículo medido pela tabela Fipe, são de 3% para automóveis e utilitários, 2% para motos e 1% para caminhões e ônibus.\n\n## Descontos e prazos\n\nA redução mais alta, de até 26,21%, vale para quem soma a antecipação aos dois programas de bônus do Estado. O Bom Motorista premia quem não teve infrações de trânsito, com 5% a 15% conforme o número de anos sem multa. O Bom Cidadão dá de 1% a 5% a quem pediu a inclusão do CPF nas notas fiscais.\n\nQuem quitar o imposto de uma vez até 30 de dezembro tem 3% de desconto e escapa da atualização da UPF, a unidade fiscal do Estado, em 2027. Depois, o abatimento pelo pagamento em cota única cai para 3% até 29 de janeiro, 2% até 26 de fevereiro e 1% até 31 de março. O vencimento final, para todas as placas, é 30 de abril.\n\nHá também a opção de parcelar em até seis vezes, com adesão a partir de 31 de dezembro. A primeira parcela vence até 29 de janeiro e a última, em 30 de junho. Quem atrasa perde benefícios e paga multa e juros.\n\n## A volta da taxa\n\nAlém do imposto, os gaúchos terão de pagar a taxa de licenciamento, que custou R$ 114,09 em 2026. A Assembleia Legislativa havia aprovado a extinção da cobrança, e a lei foi promulgada em agosto, depois que os deputados derrubaram o veto do governador Eduardo Leite (PSD, de centro). Em 4 de dezembro, uma liminar, decisão provisória, do Tribunal de Justiça do Estado suspendeu os efeitos da lei. O Departamento Estadual de Trânsito (DetranRS) prevê manter o mesmo valor.\n\nPagar o IPVA não renova sozinho o documento do carro. O certificado de registro e licenciamento de 2026 vale até 31 de julho de 2027.\n\n## O que vem agora\n\nA Secretaria da Fazenda detalha o calendário e os valores na coletiva desta manhã, transmitida pela internet, e os pagamentos podem ser feitos a partir de quarta-feira.\n\nNUMS 26,21%|desconto máximo estimado;2%|aumento médio do imposto;R$ 114,09|taxa de licenciamento de 2026",
+  "fontes": [
+   [
+    "GZH (calendário e taxa)",
+    "https://gauchazh.clicrbs.com.br/transito/noticia/2026/12/ipva-2027-comeca-a-ser-pago-nesta-semana-no-rs-veja-calendario-descontos-e-mudancas-cmxlyk0pj0263016id6zoalqy.html"
+   ],
+   [
+    "Governo do RS (coletiva)",
+    "https://estado.rs.gov.br/governo-do-estado-divulga-calendario-do-ipva-2027-na-segunda-feira-14"
+   ],
+   [
+    "Real News (prazos e descontos)",
+    "https://realnews.com.br/ipva-2027-rs-calendario-descontos-parcelamento/"
+   ],
+   [
+    "Jornal do Comércio (liminar)",
+    "https://www.jornaldocomercio.com/politica/2026/12/1273034-liminar-restabelece-cobranca-da-taxa-de-licenciamento-de-veiculos-no-rio-grande-do-sul.html"
+   ],
+   [
+    "Sem Parar (alíquotas)",
+    "https://blog.semparar.com.br/ipva-2027-rio-grande-do-sul-rs/"
+   ]
+  ]
+ }
+}

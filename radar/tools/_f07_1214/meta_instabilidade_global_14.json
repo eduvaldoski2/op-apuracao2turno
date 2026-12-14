@@ -1,0 +1,35 @@
+{
+ "id": "meta_instabilidade_global_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Tecnologia",
+  "hora": "14/12",
+  "t": "Instagram, WhatsApp e Facebook voltam a funcionar após pane global na madrugada desta segunda",
+  "sub": "Falha começou na noite de domingo nos Estados Unidos e atingiu usuários em vários países; empresa pediu desculpas, mas não informou a causa",
+  "dado": {
+   "n": "32,9 mil",
+   "l": "queixas sobre o Instagram nos EUA no pico registrado pelo Downdetector"
+  },
+  "resumo": "Os aplicativos da Meta, entre eles Instagram, WhatsApp e Facebook, ficaram instáveis em várias partes do mundo entre a noite de domingo (13) e a madrugada desta segunda-feira (14). Os serviços começaram a se recuperar horas depois. A empresa reconheceu o problema, pediu desculpas e não divulgou a causa da falha.",
+  "fundo": "Instagram, WhatsApp e Facebook, aplicativos da americana Meta, ficaram instáveis para milhares de usuários em várias partes do mundo entre a noite de domingo (13) e a madrugada desta segunda-feira (14). Os serviços começaram a voltar horas depois, segundo relatos de usuários e o painel de status da própria empresa, que não informou o que provocou a falha.\n\nAs reclamações dispararam por volta das 23h de domingo no horário da costa leste dos Estados Unidos, começo da madrugada em Brasília. O Downdetector, site que reúne queixas de usuários sobre serviços na internet, registrava mais de 32,9 mil relatos sobre o Instagram no país às 23h36, hora local, quando o nível habitual fica na casa de poucas dezenas.\n\n## O que deixou de funcionar\n\nO Instagram foi o mais atingido: o feed travava ou exibia mensagem de erro. No WhatsApp, muitos ainda conseguiam mandar textos, mas fotos, vídeos e áudios falhavam. No Facebook, houve dificuldade para publicar e reproduzir vídeos, e o Messenger teve problemas de conexão. O Muse, agente de inteligência artificial da Meta, também foi afetado.\n\nFerramentas usadas por empresas entraram na lista. O painel da companhia apontou interrupções graves em partes da plataforma comercial do WhatsApp, usada para mensagens de marketing, e no gerenciador de anúncios do Facebook. Depois, passou a indicar os problemas como resolvidos.\n\nFora dos Estados Unidos, houve queixas na Índia, onde o Downdetector somou mais de 26 mil relatos sobre o Instagram no meio da manhã local, além de Reino Unido, Espanha, Austrália, Quênia e Malásia.\n\n## O que diz a empresa\n\nA Meta afirmou à emissora americana CNBC que sabia que algumas pessoas estavam com dificuldade para acessar suas plataformas, pediu desculpas e disse que engenheiros trabalhavam para restabelecer os serviços. Nas primeiras horas, a companhia não havia respondido a pedidos de comentário feitos fora do horário comercial.\n\nA empresa já teve outras panes de grande alcance. Em dezembro de 2024, os serviços ficaram fora por cerca de cinco horas, e em outubro de 2021, por cerca de seis horas. Houve ainda um episódio em junho deste ano, cuja causa não foi explicada.\n\n## O que ainda não está confirmado\n\nA causa da pane não foi divulgada, e não há um balanço oficial de quantas pessoas ficaram sem acesso nem horário confirmado para a normalização completa em todos os países.\n\nNUMS 32,9 mil|queixas sobre o Instagram nos EUA às 23h36 de domingo;26 mil|relatos sobre o Instagram na Índia;6 horas|duração da pane de outubro de 2021",
+  "fontes": [
+   [
+    "The Next Web (alcance da falha)",
+    "https://thenextweb.com/news/meta-outage-down-worldwide"
+   ],
+   [
+    "TimesLIVE/Reuters (recuperação)",
+    "https://www.timeslive.co.za/news/sci-tech/2026-12-14-metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users/"
+   ],
+   [
+    "Malay Mail (resposta da Meta)",
+    "https://www.malaymail.com/news/tech-gadgets/2026/12/14/whatsapp-instagram-and-facebook-recovering-after-outage-that-also-hit-malaysia-meta-yet-to-explain/247170"
+   ],
+   [
+    "Folha (instabilidade global)",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/meta-enfrenta-instabilidade-global-que-afeta-instagram-e-whatsapp.shtml"
+   ]
+  ]
+ }
+}

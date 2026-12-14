@@ -1,0 +1,39 @@
+{
+ "id": "cade_meta_processo_ia_whatsapp_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Concorrência",
+  "hora": "13/12",
+  "t": "Cade abre processo contra a Meta por restringir assistentes de IA rivais no WhatsApp",
+  "sub": "Área técnica do órgão antitruste também autuou a empresa por suposto descumprimento de ordem que mandava liberar os concorrentes",
+  "dado": {
+   "n": "R$ 250 mil",
+   "l": "multa diária mantida pelo Cade em abril e depois suspensa pela Justiça"
+  },
+  "resumo": "A Superintendência-Geral do Cade, órgão de defesa da concorrência, instaurou processo administrativo contra o WhatsApp e o Facebook, da Meta, para apurar se as regras do WhatsApp Business barraram assistentes de inteligência artificial de outras empresas e favoreceram a Meta AI. A empresa será notificada para se defender. A abertura não significa condenação.",
+  "fundo": "O Conselho Administrativo de Defesa Econômica (Cade), órgão federal que fiscaliza a concorrência, abriu na sexta-feira (11) um processo administrativo contra o WhatsApp e o Facebook, empresas do grupo americano Meta. A suspeita é de abuso de posição dominante: mudanças nas regras do WhatsApp Business teriam restringido assistentes de inteligência artificial (IA) concorrentes, enquanto a Meta AI, da própria companhia, seguia disponível no aplicativo.\n\nA apuração começou em dezembro de 2025, a partir de reclamações das empresas Luzia e Zapia, que oferecem assistentes virtuais. Elas afirmaram que os novos termos, anunciados em outubro daquele ano, proibiam o uso da plataforma por fornecedores que têm a IA como atividade principal. A regra passou a valer em 15 de janeiro de 2026 na maior parte do mundo.\n\n## A disputa sobre a cobrança\n\nO Cade determinou uma medida preventiva para suspender as restrições, referendada por unanimidade pelo tribunal do órgão. A Meta então passou a cobrar dos provedores de IA pelo uso da interface que liga empresas ao aplicativo, cerca de US$ 0,0625 por mensagem. Para a autarquia, a tarifa produzia o mesmo efeito de uma proibição.\n\nEm abril, o tribunal do Cade manteve uma multa diária de R$ 250 mil pelo descumprimento. Dias depois, a Justiça Federal de São Paulo suspendeu a cobrança da multa, em processo que corre em segredo. Agora, junto com a instauração do processo, a Superintendência-Geral lavrou um auto de infração contra a empresa pelo mesmo motivo.\n\n## O que diz a Meta\n\nA companhia sustenta que não há razão para a intervenção e que o WhatsApp não é um canal de distribuição de chatbots, serviços que deveriam ser oferecidos nas lojas de aplicativos. Sobre a cobrança, afirmou em abril que o Cade ia além de suas atribuições ao exigir acesso gratuito a um serviço pago e que pequenas empresas acabariam subsidiando grandes companhias de IA.\n\nO caso não é isolado. A Comissão Europeia, braço executivo da União Europeia, impôs medidas preventivas em junho para restabelecer o acesso dos rivais, decisão que a Meta contesta na Justiça. Há investigações também na Itália, na Turquia e no Reino Unido.\n\n## O que vem agora\n\nAs empresas serão notificadas para apresentar defesa e indicar provas. Depois, a Superintendência-Geral recomendará a condenação ou o arquivamento, e a decisão final caberá ao tribunal do Cade. Uma condenação pode resultar em multa e na ordem de interromper a prática, como prevê a lei de defesa da concorrência, de 2011.\n\nNUMS R$ 250 mil|multa diária mantida em abril e suspensa pela Justiça;US$ 0,0625|cobrança por mensagem de chatbot;dezembro de 2025|início da apuração no Cade",
+  "fontes": [
+   [
+    "DOL (abertura do processo)",
+    "https://dol.com.br/carajas/noticias/tecnologia/970886/cade-investiga-meta-por-restricoes-de-ia-no-whatsapp"
+   ],
+   [
+    "TMC (etapas e sanções)",
+    "https://tmc.com.br/tecnologia/cade-processo-meta-whatsapp-restricao-ia-concorrentes/"
+   ],
+   [
+    "Painel Político (posição da Meta)",
+    "https://painelpolitico.com/whatsapp-fecha-para-ias-rivais-menos-no-brasil"
+   ],
+   [
+    "Tecnoblog (multa em abril)",
+    "https://tecnoblog.net/noticias/cade-mantem-multa-diaria-de-r-250-mil-contra-meta/"
+   ],
+   [
+    "Olhar Digital (liminar)",
+    "https://olhardigital.com.br/2026/04/30/pro/reviravolta-liminar-barra-multa-diaria-do-cade-ao-whatsapp/"
+   ]
+  ]
+ }
+}

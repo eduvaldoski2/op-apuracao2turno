@@ -1,0 +1,32 @@
+{
+ "id": "to_palmas_postos_noturno_14",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Tocantins",
+  "hora": "14/12",
+  "t": "Palmas encerra a partir desta segunda o atendimento noturno em dez postos de saúde",
+  "sub": "Prefeitura vai remanejar profissionais para as duas unidades de pronto atendimento e cita baixa procura à noite",
+  "dado": {
+   "n": "10",
+   "l": "unidades de saúde que deixam o horário estendido"
+  },
+  "resumo": "Dez Unidades de Saúde da Família de Palmas passam a funcionar apenas das 7h às 19h a partir desta segunda-feira (14). Só a unidade do Taquari mantém o horário estendido. A Secretaria Municipal de Saúde diz que vai remanejar profissionais para as UPAs Norte e Sul e que a procura noturna era baixa.",
+  "fundo": "Dez Unidades de Saúde da Família (USFs) de Palmas deixam de atender à noite a partir desta segunda-feira (14). Os postos faziam parte do programa Postinhos Corujinhas, que mantinha um terceiro turno, e passam a funcionar das 7h às 19h. Segundo a Secretaria Municipal de Saúde (Semus), a atenção básica continua sem interrupção durante o dia.\n\nApenas a USF Taquari continuará com o horário estendido. Entre abril e outubro, ela registrou 6.239 atendimentos médicos, o maior volume entre as unidades avaliadas, o que, segundo a secretaria, justifica a exceção.\n\n## Por que mudou\n\nA prefeitura precisa de profissionais para as Unidades de Pronto Atendimento (UPAs) Norte e Sul, voltadas a casos de urgência. O município reassumiu as duas em 1º de dezembro, depois de determinação da Justiça, com o encerramento de um contrato de R$ 139 milhões, e agora remaneja servidores da própria rede para mantê-las funcionando.\n\nA secretaria também aponta a baixa procura. Um levantamento da área de atenção primária contou 28.950 atendimentos médicos no horário estendido entre abril e outubro, com uso médio de 54,63% da capacidade instalada. A demanda se concentrava entre 18h e 19h e caía de forma expressiva nas horas seguintes.\n\n## Onde o turno acaba\n\nDeixam de abrir à noite as unidades Arno 44, Arno 61 (Sarah Leylane da Silva Sousa), Arne 64, Arse 13 (Deise de Fátima Araújo de Paula), Arso 41 (Francisco Júnior), Arse 131 (Héder de Oliveira Silva), Arso 111 (Satilo Alves de Sousa), Jardim Aureny III (Laurides Lima Milhomem), Setor Sul (José Hermes Rodrigues Damaso) e Buritirana (Mariazinha Rodrigues da Silva).\n\nA secretaria informou que os servidores lotados nos serviços em ajuste poderão ser transferidos para outras funções na rede municipal. Também disse ter levado em conta, além das decisões judiciais, os questionamentos sobre o modelo de gestão das UPAs ao reorganizar as equipes. Os dez postos seguem abertos durante o dia, com o atendimento regular da atenção primária, a porta de entrada do Sistema Único de Saúde (SUS) para consultas e acompanhamento.\n\n## O que vem agora\n\nA mudança vale a partir desta segunda, quando os profissionais dos postos começam a ser remanejados para as UPAs Norte e Sul.\n\nNUMS 10|postos sem atendimento noturno;54,63%|uso médio da capacidade no turno;R$ 139 milhões|contrato encerrado das UPAs",
+  "fontes": [
+   [
+    "g1 TO (mudança e contrato)",
+    "https://g1.globo.com/to/tocantins/noticia/2026/12/12/unidades-de-saude-de-palmas-vao-deixar-de-atender-a-noite-a-partir-de-segunda-feira-14.ghtml"
+   ],
+   [
+    "Surgiu (unidades e números)",
+    "https://surgiu.com.br/2026/12/11/palmas-corujinhas-fim-horario-estendido/"
+   ],
+   [
+    "Jornal Primeira Página",
+    "https://jornalprimeirapaginato.com/prefeitura-de-palmas-encerra-atendimento-noturno-em-dez-unidades-de-saude-para-remanejar-servidores-as-upas/"
+   ]
+  ]
+ }
+}

@@ -2,13 +2,13 @@
 const fs=require('fs');const dir='radar/tools/_f07_1214/';
 const by={};fs.readdirSync(dir).filter(f=>f.endsWith('.json')).forEach(f=>{const a=JSON.parse(fs.readFileSync(dir+f,'utf8'));by[a.id]=a});
 const arts=Object.values(by);
-const lead={politica:['dino_6x1','lula_g20_19','congresso_ultima_semana_13','stf_delegados_gabinetes_14','alckmin_seguranca_estrutura_14','portos_republicanos_pomini_14','pl_votos_ajuste_14','cleitinho_missao_14','posse_lula_5_jan_19'],
-economia:['semana_orcamento_copom_13','portaria_5x2_compensacao_folgas_12','bolsas_asia_petroleo_14','salario_minimo_2027_1744_02','china_frigorificos_habilitacao_14','decimo_terceiro_segunda_parcela_14'],
+const lead={politica:['dino_6x1','lula_g20_19','congresso_ultima_semana_13','supersalarios_projeto_teto_14','stf_delegados_gabinetes_14','alckmin_seguranca_estrutura_14','portos_republicanos_pomini_14','pl_votos_ajuste_14','cleitinho_missao_14','posse_lula_5_jan_19'],
+economia:['semana_orcamento_copom_13','portaria_5x2_compensacao_folgas_12','bolsas_asia_petroleo_14','meta_instabilidade_global_14','cade_meta_processo_ia_whatsapp_14','salario_minimo_2027_1744_02','china_frigorificos_habilitacao_14','decimo_terceiro_segunda_parcela_14'],
 mundo:['eua_china_jantar_g20_13','china_terremoto_gansu_14','ucrania_russia_ondas_drones_13','paraguai_ueno_leilao_09','colombia_drones_militares_14','israel_lapid_chanceler_19','eua_cuba_exilio_invasao_13'],
 regioes:['sul_naufragio_pesqueiro_tramandai_12','sp_incendio_25_de_marco_14','rio_bonito_prefeito_morto_09','greve_onibus_bh_mpmg_11','ba_byd_chineses_telhado_protesto_14','pa_santarem_fumaca_aulas_06','co_ms_chuva_rodovias_13']};
 const extras=fs.existsSync(dir+'_velhas.txt')?JSON.parse(fs.readFileSync(dir+'_velhas.txt','utf8')):[];
 let out='\n/* ===== PASSADA EDITORIAL 2026-12-14 07h ===== */\nEDICAO = {hora:\'07h\', data:\'Segunda, 14 de dezembro de 2026\'};\nAMANHA = [];\n';
-arts.forEach(a=>{const o=Object.assign({},a.o);if(a.tipo!=='upd'||o.ampliada)delete o.upd;out+='_UO('+JSON.stringify(a.id)+', '+JSON.stringify(o)+');\n'});
+arts.forEach(a=>{const o=Object.assign({},a.o);if(a.tipo!=='upd'||o.ampliada)delete o.upd;if(a.tipo==='upd'&&!o.ampliada)o.ampliada=false;out+='_UO('+JSON.stringify(a.id)+', '+JSON.stringify(o)+');\n'});
 extras.forEach(([i,m])=>{out+='if(S['+JSON.stringify(i)+']){S['+JSON.stringify(i)+'].velha=true;S['+JSON.stringify(i)+'].velhaMotivo='+JSON.stringify(m)+';}\n'});
 const ord={};arts.filter(a=>!a.o.ampliada).forEach(a=>{(ord[a.o.ed]=ord[a.o.ed]||[]).push(a.id)});
 for(const ed of Object.keys(ord)){const l=(lead[ed]||[]).filter(i=>ord[ed].includes(i));const rest=ord[ed].filter(i=>!l.includes(i));

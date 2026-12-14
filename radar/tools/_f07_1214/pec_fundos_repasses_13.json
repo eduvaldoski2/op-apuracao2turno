@@ -1,0 +1,44 @@
+{
+ "id": "pec_fundos_repasses_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Ajuste fiscal",
+  "hora": "13/12",
+  "t": "Lula defende emenda do ajuste, que libera doações de empresas e poupa repasses a estados",
+  "sub": "Presidente nega corte em programas sociais; PSOL anuncia ação no Supremo contra a retirada dos limites ao dinheiro empresarial",
+  "dado": {
+   "n": "R$ 78 bi",
+   "l": "de economia anual estimada a partir de 2027"
+  },
+  "resumo": "Lula defendeu no sábado (12) a emenda do ajuste fiscal e negou redução de verbas para programas sociais. O texto promulgado limita o crescimento das despesas, corta o fundo eleitoral, permite doações de empresas a campanhas e deixou de fora a trava nos repasses a estados e municípios. A emenda já está promulgada.",
+  "upd": "Com a emenda já promulgada, Lula a defendeu em transmissão no sábado (12) e negou corte em programas sociais; o PSOL prepara contestação às doações no STF.",
+  "fundo": "O presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, saiu em defesa da emenda do ajuste fiscal no sábado (12), um dia depois de o Congresso promulgá-la com a volta das doações de empresas a campanhas e sem a trava que o Senado havia posto nos repasses a estados e municípios. Em transmissão ao vivo com o deputado André Janones, ele negou redução de verbas para programas sociais.\n\nLula argumentou que o dinheiro que sobra para investimento encolheu em relação ao Produto Interno Bruto (PIB), a soma de tudo o que o país produz: eram 21% no seu primeiro governo e são 16% hoje. Sem o ajuste, disse, o governo não conseguirá criar empregos de qualidade nem atrair capital privado.\n\n## O que entrou e o que saiu\n\nA Emenda Constitucional 143 nasceu da Proposta de Emenda à Constituição (PEC) 26/2026. Ela limita a 1,8% ao ano o crescimento real das despesas quando os gatilhos fiscais forem acionados, prevê corte de 30% no custeio administrativo e de 10% nas emendas parlamentares e reduz em 30% o Fundo Eleitoral. O governo estima economia de ao menos R$ 78 bilhões por ano a partir de 2027.\n\nNa sexta-feira (11), a Câmara dos Deputados retirou, por 446 votos a 10, o trecho que fixaria até 2030 os repasses dos fundos de participação de estados e municípios e a complementação da União ao Fundeb, fundo da educação básica. Também saiu a submissão de decisões judiciais definitivas sobre precatórios, dívidas cobradas do poder público na Justiça, a uma câmara de conciliação. O texto passou em segundo turno por 362 votos a 121.\n\n## As doações sem teto global\n\nO Senado havia limitado o dinheiro de empresas a cerca de R$ 1,5 bilhão, o equivalente ao corte no fundo público. O limite teve 212 votos a 174 na Câmara, mas precisava de 308 e caiu. A emenda passou a admitir o financiamento por empresas nos termos de uma lei que ainda não existe.\n\nAntes da votação final, o relator no Senado, Camilo Santana (PT-CE), tratou a mudança como compensação pelo corte do fundo, e não como liberação geral, com o limite de 30% que os deputados depois derrubaram. O líder da Maioria, Silvio Costa Filho (Republicanos-PE), partido de direita, afirmou que o financiamento privado existe na maioria dos países. A bancada do PT se posicionou contra a medida.\n\nO PSOL, partido de esquerda, anunciou que vai ao Supremo Tribunal Federal (STF) contestar o rito pelo qual os limites foram retirados. A Corte proibiu as doações empresariais em 2015.\n\n## O que vem agora\n\nFalta o Congresso aprovar a lei que dirá como as empresas poderão doar, e o efeito da emenda sobre o Orçamento de 2027 ainda será medido. A contestação no STF pode reabrir a discussão sobre o financiamento privado.\n\nNUMS R$ 78 bi|economia anual estimada a partir de 2027;446 a 10|votos para retirar a trava nos repasses;30%|corte no Fundo Eleitoral",
+  "fontes": [
+   [
+    "Agência Brasil (Lula)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
+   ],
+   [
+    "Band (promulgação)",
+    "https://www.band.com.br/economia/pec-do-ajuste-fiscal-e-promulgada-pelo-congresso-em-sessao-conjunta"
+   ],
+   [
+    "Agência Câmara (doações)",
+    "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+   ],
+   [
+    "Correio do Estado (relator)",
+    "https://correiodoestado.com.br/politica/2026/12/11/relator-da-pec-do-ajuste-fiscal-nao-teme-nova-derrota-no-stf-com-volta-de-doacoes-empresariais.html"
+   ],
+   [
+    "Agência Brasil (via Sul21)",
+    "https://sul21.com.br/noticias/politica/2026/12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal/"
+   ],
+   [
+    "Itatiaia",
+    "https://www.itatiaia.com.br/politica/ajuste-fiscal-camara-retira-teto-de-doacao-de-empresas-para-campanhas/"
+   ]
+  ]
+ }
+}

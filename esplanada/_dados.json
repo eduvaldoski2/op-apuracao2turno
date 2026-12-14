@@ -1,5 +1,5 @@
 {
-  "atualizado": "13/12/2026",
+  "atualizado": "14/12/2026",
   "edicao": "07h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
@@ -267,8 +267,8 @@
               "status": "rumor",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "Indicado pelo Republicanos, que também disputa a Pesca e Aquicultura.",
-              "fonte": "Metrópoles (09/12)"
+              "obs": "Indicado pelo Republicanos, enfrenta veto de aliados de Lula; a definição ficou para depois da volta do presidente.",
+              "fonte": "Tribuna do Sertão (11/12)"
             }
           ]
         },
@@ -772,6 +772,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "14/12",
+      "edicao": "07h",
+      "t": "Veto a indicado do Republicanos trava Portos e Aeroportos",
+      "fina": "Aliados de Lula rejeitam Anderson Pomini, presidente do Porto de Santos, e a escolha fica para depois da volta do presidente.",
+      "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/11/1042953-aliados-de-lula-sinalizam-veto-a-pomini-indicado-pelo-republicanos-ao-ministerio-de-portos",
+      "materia": ""
+    },
     {
       "data": "13/12",
       "edicao": "07h",

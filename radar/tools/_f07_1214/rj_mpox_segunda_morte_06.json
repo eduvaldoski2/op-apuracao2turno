@@ -1,0 +1,41 @@
+{
+ "id": "rj_mpox_segunda_morte_06",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio de Janeiro",
+  "hora": "13/12",
+  "t": "Estado do Rio confirma terceira morte por mpox em 2026, de morador de Magé, e chega a 769 casos",
+  "sub": "Homem de cerca de 27 anos estava internado na Fiocruz; no começo do mês, o estado somava 634 casos confirmados",
+  "dado": {
+   "n": "3",
+   "l": "mortes por mpox no estado do Rio em 2026"
+  },
+  "resumo": "A Prefeitura de Magé, na Baixada Fluminense, confirmou a terceira morte por mpox no estado do Rio em 2026. O homem, de cerca de 27 anos, morreu no sábado (12) e estava internado na Fiocruz. O estado acumula 769 casos confirmados entre 2.787 notificações, contra 118 infecções registradas em todo o ano de 2025.",
+  "upd": "Prefeitura de Magé confirmou neste domingo (13) a terceira morte por mpox no estado, de um homem de cerca de 27 anos; o total de casos confirmados passou de 634 para 769.",
+  "fundo": "A Prefeitura de Magé, na Baixada Fluminense, confirmou neste domingo (13) a terceira morte por mpox no estado do Rio de Janeiro em 2026. A vítima é um homem de cerca de 27 anos, morador do município, que morreu no sábado (12) enquanto recebia tratamento na Fundação Oswaldo Cruz (Fiocruz), na capital.\n\nA morte também foi informada pelo Instituto Nacional de Infectologia Evandro Chagas, unidade da Fiocruz. A Secretaria Municipal de Saúde disse que o paciente era acompanhado pelas equipes de Vigilância Epidemiológica. A identidade dele não foi divulgada. Magé tem cinco moradores com casos confirmados neste ano e, em nota, afirmou que todos receberam assistência e orientação conforme os protocolos do Ministério da Saúde.\n\n## O avanço dos casos\n\nO estado acumula 2.787 notificações, com 769 casos confirmados, dos quais 726 em homens e 43 em mulheres. Em todo o ano de 2025 haviam sido registradas 118 infecções. No balanço do começo de dezembro, os confirmados eram 634, número que já representava alta de 66% sobre os 382 de 13 de novembro.\n\nA primeira morte do ano foi confirmada em 14 de novembro, na capital: um homem de 48 anos com doença que afetava o sistema imunológico. A segunda, divulgada no início deste mês, foi de um homem de 20 a 39 anos, também com imunossupressão grave, ou seja, com as defesas do organismo muito reduzidas.\n\nPesquisadores do instituto analisaram amostras de 62 pacientes em setembro e outubro e identificaram duas linhagens do vírus em circulação: 43 casos eram do clado Ib e 19 do clado IIb. Clado é o nome dado a cada grande ramo genético do vírus.\n\n## Transmissão e vacina\n\nA mpox passa principalmente pelo contato direto com lesões na pele ou nas mucosas e com secreções, e também por objetos contaminados, como toalhas e roupa de cama. Os sintomas incluem febre, dor de cabeça e no corpo, ínguas e lesões na pele, que em geral aparecem de 3 a 16 dias depois da exposição.\n\nA vacina não é aplicada em massa. Ela é indicada a grupos específicos, como parte das pessoas que vivem com HIV, usuários de profilaxia pré-exposição (PrEP, remédio tomado para evitar a infecção pelo HIV), profissionais de laboratório que manipulam o vírus e pessoas que tiveram contato de risco com casos suspeitos ou confirmados, após avaliação da vigilância. Quem tiver sintomas deve procurar atendimento.\n\nNUMS 3|mortes no estado em 2026;769|casos confirmados;2.787|notificações;118|infecções registradas em 2025",
+  "fontes": [
+   [
+    "g1 RJ (terceira morte e balanço)",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/morte-por-mpox-no-rj.ghtml"
+   ],
+   [
+    "Meio Norte (nota de Magé)",
+    "https://www.meionews.com/noticias/rio-de-janeiro-registra-terceira-morte-por-mpox-em-2026-vitima-estava-internada-na-fiocruz-583787"
+   ],
+   [
+    "Diário do Pará (confirmação)",
+    "https://dol.com.br/noticias/brasil/970982/rio-de-janeiro-confirma-terceira-morte-por-mpox-em-2026"
+   ],
+   [
+    "Diário do Rio (segunda morte)",
+    "https://diariodorio.com/saude/2026/12/04/rio-registra-segunda-morte-por-mpox-em-2026-casos-confirmados-chegam-a-634.html"
+   ],
+   [
+    "Correio da Manhã",
+    "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/amp/340859-estado-do-rio-tem-segunda-morte-por-mpox-casos-passam-de-600-em-2026.html"
+   ]
+  ]
+ }
+}
