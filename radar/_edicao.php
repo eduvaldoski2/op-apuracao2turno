@@ -76810,7 +76810,7 @@ _UO("milei_cristina_posse_14", {"ed":"mundo","k":"Mundo · Argentina","hora":"14
 
 ## A exclusão de Milei
 
-A decisão de deixar Milei de fora não é nova. Em novembro, o governo brasileiro já tinha informado que o presidente argentino não seria convidado para a cerimônia. O assessor Celso Amorim chegou a dizer que o Brasil buscava um representante argentino alternativo para a posse, segundo reportagens publicadas na época pelo Opovo.
+A decisão de deixar Milei de fora não é nova. Em 26 de novembro, o Opovo informou que Milei não seria convidado para a posse. Segundo o mesmo jornal, o assessor Celso Amorim disse que o Brasil buscava um representante argentino alternativo para a cerimônia.
 
 Milei, por sua vez, disse que não queria o convite. Em outra ocasião, afirmou que Lula seria "muito bem-vindo" se decidisse ir à sua posse, na Argentina, o que indica o distanciamento entre os dois governos.
 
