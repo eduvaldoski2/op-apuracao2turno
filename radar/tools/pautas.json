@@ -254,9 +254,9 @@
         "pec_ajuste_camara_2turno_11",
         "congresso_ldo_remarcada_15"
       ],
-      "verificada": "2026-12-15-07h",
+      "verificada": "2026-12-15-15h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: a sessão conjunta sobre a LDO 2027 e 28 vetos foi remarcada para terça (15), às 10h de Brasília, depois do cancelamento de Alcolumbre para quinta (10). A CMO aprovou a LDO na quarta (9), com superávit de R$ 73,22 bi.",
+      "ultimo_fato": "Sessão da LDO 2027 e de 34 vetos transferida para quinta (17/12); LOA 2027 também na pauta; recesso só após a LDO.",
       "proximo": "Votação da LDO e dos vetos na terça (15); LOA no plenário na quinta (17); sessão legislativa até 22/12."
     },
     {
@@ -550,9 +550,9 @@
         "merz_siegmund_ucrania_11",
         "ucrania_treguas_troca_12"
       ],
-      "verificada": "2026-12-15-07h",
+      "verificada": "2026-12-15-15h",
       "fato_novo": true,
-      "ultimo_fato": "14/12: Putin discursou por vídeo no G20 e negou a invasão; Zelensky não foi convidado. A busca desta passada não achou troca de prisioneiros marcada para 15 e 16/12.",
+      "ultimo_fato": "Troca de 3.404 prisioneiros começou em Belarus (terça 15/12) e termina quarta (16/12), mediada pelos EUA após conversa Trump-Putin.",
       "proximo": "Troca de prisioneiros (15 e 16/12); avaliação das pausas de Natal pelos dois lados."
     },
     {
@@ -646,10 +646,10 @@
         "venezuela_indultos_delcy_06",
         "venezuela_indultos_delcy_11"
       ],
-      "ultimo_fato": "Em 1º/12 Delcy Rodríguez anunciou indultos para dezembro, sem lista. Sem fato novo verificado em 12-13/12.",
+      "ultimo_fato": "Delcy Rodríguez anunciou indulto a cerca de 1.200 pessoas, com mais de 300 presas, em 14/12; lista e critérios não divulgados.",
       "proximo": "Decreto e lista de beneficiados.",
       "aberta": true,
-      "verificada": "2026-12-15-07h",
+      "verificada": "2026-12-15-15h",
       "fato_novo": true
     },
     {
@@ -775,9 +775,9 @@
         "ma_juscelino_filho_dino_codevasf_21",
         "juscelino_filho_stf_15_14"
       ],
-      "verificada": "2026-12-15-07h",
-      "fato_novo": false,
-      "ultimo_fato": "10/12: o STF marcou para terça (15) o julgamento da denúncia da PGR contra Juscelino Filho, que pode torná-lo réu por organização criminosa, fraude licitatória e peculato.",
+      "verificada": "2026-12-15-15h",
+      "fato_novo": true,
+      "ultimo_fato": "Julgamento na Primeira Turma retirado da pauta de terça (15/12); Zanin pediu sessão presencial; sem nova data.",
       "proximo": "Julgamento da Primeira Turma na terça (15)."
     },
     {
@@ -788,7 +788,7 @@
       "materias": [
         "rio_bonito_prefeito_morto_09"
       ],
-      "verificada": "2026-12-15-07h",
+      "verificada": "2026-12-15-15h",
       "fato_novo": false,
       "ultimo_fato": "11/12: a polícia prendeu Valdemir Macedo na Avenida Brasil; a polícia acredita que duas pessoas participaram do crime, mas o mandante e o segundo participante não foram identificados.",
       "proximo": "Identificação do segundo participante e do mandante."
@@ -797,63 +797,63 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-15-07h",
-      "achado": "Putin discursou no G20 por videoconferência; Lula e Trump na cúpula; Lapid e Eisenkot já na função (14/12)."
+      "feita": "2026-12-15-15h",
+      "achado": "Colômbia rompe com Cuba e Nicarágua (De la Espriella, 14/12); sem queda ou impeachment de chefe de Estado."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-15-07h",
-      "achado": "Argentina: Lula convida Cristina Kirchner e ex-presidentes para a posse de 5/1, sem Milei (14/12). Paraguai: perícia dos celulares de Peña sem resultado localizado."
+      "feita": "2026-12-15-15h",
+      "achado": "Colômbia rompe com Cuba e Nicarágua; Venezuela anuncia indulto a cerca de 1.200 pessoas (Delcy Rodríguez, 14/12)."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-15-07h",
-      "achado": "Putin nega invasão da Ucrânia no G20 (14/12); Hezbollah convoca greve geral no Líbano (8/12)."
+      "feita": "2026-12-15-15h",
+      "achado": "Troca de 3.404 prisioneiros entre Rússia e Ucrânia em Belarus (15/12 a 16/12); G20 em Miami com críticas europeias a Putin."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-15-07h",
-      "achado": "Cúpula do G20 em Miami: Lula critica tarifas e desregulamentação; Trump abre como pacificador (14/12)."
+      "feita": "2026-12-15-15h",
+      "achado": "Colisão de caudas de aviões no JFK (Nova York, 15/12); G20 em Miami, Trump responde aos europeus. Demais pontos não varridos nesta passada."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Copom mantém Selic em 13,75% (9/12); Fed sobe juros em 0,25 ponto (semana passada).",
-      "feita": "2026-12-15-07h"
+      "achado": "Não varrido nesta passada 2 (pendente).",
+      "feita": "2026-12-15-15h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-15-07h",
-      "achado": "Lula adia anúncio de ministros para depois do G20; Trabuco e Alckmin confirmados (12/12)."
+      "feita": "2026-12-15-15h",
+      "achado": "Não varrido nesta passada 2 (pendente)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-15-07h",
-      "achado": "LDO 2027 e 28 vetos remarcados para terça (15) às 10h; CMO aprovou a LDO na quarta (9)."
+      "feita": "2026-12-15-15h",
+      "achado": "LDO 2027 e 34 vetos transferidos para quinta (17/12); PEC do ajuste promulgada na sexta (11/12)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-15-07h",
-      "achado": "STF marca julgamento de Juscelino Filho para terça (15); estudo mostra alta de salários de juízes em 23 de 40 tribunais (14/12); quatro ministros votam pela escala 5x2."
+      "feita": "2026-12-15-15h",
+      "achado": "STF forma maioria contra delegados em gabinetes, com vista de Mendonça; Ibaneis alvo da PF (12ª fase Compliance Zero); Juscelino Filho sai da pauta da Primeira Turma."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-15-07h",
-      "achado": "Jaques Wagner acusado em delação de receber propina do Master ligada ao Credcesta; senador nega (14/12)."
+      "feita": "2026-12-15-15h",
+      "achado": "Não varrido nesta passada 2 (pendente)."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-15-07h",
-      "achado": "Copom manteve a Selic em 13,75% (9/12); ata a ser divulgada."
+      "feita": "2026-12-15-15h",
+      "achado": "IBGE prevê safra de 348,9 mi t em 2027 (-2%); Operação Blefe bloqueia R$ 228 mi; Camex cria GT de retaliação ao tarifaço dos EUA."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-15-07h",
-      "achado": "RJ: PF prende dez pessoas no caso de compra de fuzis para facções (9/12); Rio Bonito: suspeito preso (11/12). Demais sub-regiões não varridas nesta passada."
+      "feita": "2026-12-15-15h",
+      "achado": "SP: incêndio na 25 de Março. RJ: Candelária (reconhecimento) e socorrista de Copacabana. BA: Palácio Rio Branco. RS: Tramandaí. DF/GO: ginecologista com registro cassado. Norte, Nordeste (exceto BA) e Centro-Oeste (exceto DF) não varridos."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-15-07h",
-      "achado": "Fatos novos verificados em paraguai, transição, Congresso, 5x2, mercado, Ucrânia, Israel, Líbano, Rio Bonito e Juscelino. Sem verificação ainda: segurança pública, TSE, Senado, BRB, leilões e demais P1."
+      "feita": "2026-12-15-15h",
+      "achado": "Verificadas nesta passada: congresso-novo, juscelino-stf, indultos-venezuela, ucrania-paz. As demais P0/P1 seguem pendentes."
     }
   ]
 }
