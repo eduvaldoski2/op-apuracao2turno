@@ -1,0 +1,41 @@
+universo: 104 códigos
+códigos com CNPJ: 104; sem: -
+DFP 2019: 98 entregas
+DFP 2020: 101 entregas
+DFP 2021: 102 entregas
+DFP 2022: 102 entregas
+DFP 2023: 103 entregas
+DFP 2024: 102 entregas
+DFP 2025: 102 entregas
+DFP 2026: 2 entregas
+ITR 2023: 306 entregas
+ITR 2024: 306 entregas
+ITR 2025: 306 entregas
+ITR 2026: 304 entregas
+empresas com fundamentos: 104
+sem nota de saúde: -
+sem 12 meses de receita: BBSE3 BRAP4 CXSE3
+12 meses de receita muito fora do último ano: PRIO3:1.68
+CNPJ fixo: BPAC11=BCO BTG PACTUAL S.A. / 2026-09-30; CMIN3=CSN MINERAÇÃO S.A. / 2026-09-30; CSNA3=CIA SIDERURGICA NACIONAL / 2026-09-30; MBRF3=MARFRIG GLOBAL FOODS S.A. / 2026-09-30
+ações x lucro por ação (razão fora de 0,7-1,4): FLRY3:1.68
+dívida zerada ou ausente (com EBIT): BRAP4 PSSA3
+anos zerados: -
+sem valor em 12 meses, por conta: {'receita': 3, 'bruto': 6, 'ebit': 8, 'da': 8, 'lucro': 0, 'lucro_ctrl': 0, 'fco': 0}
+sem patrimônio: -
+sem número de ações: -
+ações ajustadas por escala: ABEV3x1000 ASAI3x1000 AURE3x1000 AXIA3x1000 BRAP4x1000 CMIG4x1000 CSMG3x1000 CXSE3x1000 CYRE3x1000 ECOR3x1000 EMBJ3x1000 ENEV3x1000 HBSA3x1000 ITSA4x1000 ITUB4x1000 LOGG3x1000 LREN3x1000 MRVE3x1000 NATU3x1000 PCAR3x1000 RAPT4x1000 SANB11x1000 TAEE11x1000 TEND3x1000 TUPY3x1000 VALE3x1000 VBBR3x1000 YDUQ3x1000
+PETR4 ref 2026-09-30 receita12m 589.94bi lucro12m 140.42bi ebit 201.60bi da 88.22bi pl 505.63bi divida 362.50bi caixa 62.64bi acoes 12.89bi
+VALE3 ref 2026-09-30 receita12m 215.83bi lucro12m 2.19bi ebit 25.20bi da 18.44bi pl 199.72bi divida 93.94bi caixa 26.09bi acoes 4.07bi
+ITUB4 ref 2026-09-30 receita12m 398.87bi lucro12m 47.75bi ebit - da - pl 239.26bi divida - caixa - acoes 11.02bi
+BBAS3 ref 2026-09-30 receita12m 328.11bi lucro12m 11.02bi ebit - da - pl 191.90bi divida - caixa 26.43bi acoes 5.71bi
+WEGE3 ref 2026-09-30 receita12m 40.72bi lucro12m 6.27bi ebit 7.88bi da 1.07bi pl 21.37bi divida 3.75bi caixa 6.34bi acoes 4.20bi
+TIMS3 ref 2026-09-30 receita12m 27.76bi lucro12m 4.11bi ebit 6.64bi da 7.17bi pl 25.24bi divida 1.98bi caixa 5.18bi acoes 2.38bi
+EGIE3 ref 2026-09-30 receita12m 14.01bi lucro12m 3.94bi ebit 6.63bi da 1.61bi pl 22.45bi divida 29.84bi caixa 4.50bi acoes 1.42bi
+RADL3 ref 2026-09-30 receita12m 47.36bi lucro12m 1.30bi ebit 2.94bi da 2.15bi pl 7.55bi divida 3.51bi caixa 0.63bi acoes 1.75bi
+CYRE3 ref 2026-09-30 receita12m 10.12bi lucro12m 1.91bi ebit 2.15bi da 0.20bi pl 12.77bi divida 9.31bi caixa 4.33bi acoes 0.43bi
+ALOS3 ref 2026-09-30 receita12m 2.95bi lucro12m 1.10bi ebit 1.71bi da 0.60bi pl 12.83bi divida 6.81bi caixa 2.81bi acoes 0.50bi
+LOGG3 ref 2026-09-30 receita12m 0.25bi lucro12m 0.38bi ebit 0.59bi da 0.01bi pl 3.65bi divida 2.16bi caixa 0.04bi acoes 0.09bi
+BBSE3 ref 2026-09-30 receita12m - lucro12m 9.19bi ebit - da - pl 13.48bi divida - caixa 4.57bi acoes 1.94bi
+BBDC4 ref 2026-09-30 receita12m 308.04bi lucro12m 26.15bi ebit - da - pl 196.59bi divida - caixa 13.71bi acoes 10.57bi
+RENT3 ref 2026-09-30 receita12m 47.90bi lucro12m 4.29bi ebit 9.97bi da 5.66bi pl 27.56bi divida 45.32bi caixa 11.37bi acoes 1.10bi
+sem novidade desde a última geração
