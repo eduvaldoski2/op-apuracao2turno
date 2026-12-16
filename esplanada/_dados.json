@@ -1,5 +1,5 @@
 {
-  "atualizado": "14/12/2026",
+  "atualizado": "16/12/2026",
   "edicao": "07h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
@@ -267,8 +267,8 @@
               "status": "rumor",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "Indicado pelo Republicanos, enfrenta veto de aliados de Lula; a definição ficou para depois da volta do presidente.",
-              "fonte": "Tribuna do Sertão (11/12)"
+              "obs": "Indicado pelo Republicanos, enfrenta veto de aliados de Lula; a definição ficou para depois da volta do presidente. Em 15/12, o presidente do Republicanos, Marcos Pereira, descartou ser ele o ministro; o Planalto negocia Portos e Pesca com o partido.",
+              "fonte": "Poder360 (15/12)"
             }
           ]
         },
@@ -390,8 +390,8 @@
               "status": "rumor",
               "nome": "Murilo Galdino",
               "partido": "Republicanos-PB",
-              "obs": "Indicado pelo Republicanos na disputa pela pasta.",
-              "fonte": "Metrópoles (09/12)"
+              "obs": "Aparece como o mais cotado na negociação do Planalto com o Republicanos, ainda sem anúncio.",
+              "fonte": "Poder360 (15/12)"
             }
           ]
         },
@@ -772,6 +772,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "15/12",
+      "edicao": "07h",
+      "t": "Planalto negocia Portos e Pesca com o Republicanos",
+      "fina": "Marcos Pereira descarta assumir ministério, Tarcísio é contra a adesão e a conversa decisiva é esperada para quinta (17).",
+      "url": "https://www.poder360.com.br/poder-governo/lula-negocia-portos-e-pesca-com-o-republicanos-para-2027/",
+      "materia": ""
+    },
     {
       "data": "14/12",
       "edicao": "07h",

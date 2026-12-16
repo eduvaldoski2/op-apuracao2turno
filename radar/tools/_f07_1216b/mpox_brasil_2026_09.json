@@ -1,0 +1,44 @@
+{
+ "id": "mpox_brasil_2026_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Saúde",
+  "hora": "15/12",
+  "t": "Brasil chega a 2.932 casos de mpox em 2026, quase o triplo de todo o ano passado",
+  "sub": "Com 97 registros prováveis, total pode passar de 3 mil; país soma quatro mortes, três delas no Rio de Janeiro e uma em São Paulo.",
+  "dado": {
+   "n": "2.932",
+   "l": "casos confirmados de mpox no Brasil em 2026"
+  },
+  "resumo": "O Brasil chegou a 2.932 casos confirmados de mpox em 2026, o maior número desde 2022 e quase o triplo dos 1.081 de 2025. Há mais 97 casos prováveis e 2.534 em investigação. Quatro pessoas morreram, três no Rio de Janeiro e uma em São Paulo. A vacina é dirigida a grupos prioritários.",
+  "fundo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel epidemiológico do Ministério da Saúde. Com outros 97 registros classificados como prováveis, o total pode já ter passado de 3 mil. Há ainda 2.534 casos em investigação, e quatro pessoas morreram pela doença no país neste ano.\n\nO número de confirmações é o mais alto desde 2022, quando a mpox chegou ao Brasil e somou mais de 10 mil ocorrências. Na comparação com 2025, que terminou com 1.081 casos confirmados, o volume de 2026 é quase três vezes maior. As mortes também superaram as do ano passado, quando foram registradas duas vítimas. A mpox é uma infecção viral transmitida principalmente por contato próximo.\n\n## Onde estão os casos\n\nSão Paulo lidera os registros, com 954 casos confirmados e prováveis. O Rio de Janeiro vem em seguida, com 861, e concentra três das quatro mortes do país. A mais recente delas foi confirmada no domingo (13), em Magé, na Região Metropolitana do Rio. A Secretaria de Saúde paulista informa, por sua vez, 920 casos confirmados no estado.\n\nA quarta morte é a primeira de 2026 em São Paulo. A vítima é um homem de 30 anos, morador da capital, com histórico de viagem ao exterior. Ele deu entrada no Instituto de Infectologia Emílio Ribas em 24 de novembro e morreu em 11 de dezembro. O Instituto Adolfo Lutz, laboratório de referência do estado, identificou o subclado Ib do vírus. A secretaria não informou se ele tinha outras doenças ou imunossupressão.\n\nA circulação também aparece em estados com poucos registros. Mato Grosso confirmou dois casos, de moradores de Cuiabá e Várzea Grande, e chegou a sete no ano, sem mortes. Cinco desses pacientes já se curaram, e 16 suspeitas seguem sob investigação no estado.\n\n## Quem pode se vacinar\n\nA vacina não é oferecida à população em geral. O Programa Nacional de Imunizações, do Ministério da Saúde, dirige as doses a grupos definidos pelo risco de exposição e de agravamento. Entre eles estão pessoas vivendo com HIV ou aids, usuários da profilaxia pré-exposição ao HIV (PrEP, medicamento tomado para evitar a infecção), profissionais de laboratório que manipulam o vírus e quem teve contato de médio ou alto risco com casos suspeitos ou confirmados.\n\nO ministério recebeu 25 mil doses para o SUS, com possibilidade de até cinco aplicações por frasco, e São Paulo ficou com 4.530, já distribuídas aos municípios. Para reduzir o risco, a orientação é higienizar as mãos, evitar contato físico com quem tenha lesões suspeitas e procurar atendimento ao notar feridas na pele, febre, dor de cabeça, dores no corpo, cansaço ou ínguas.\n\n## O que vem agora\n\nOs 2.534 casos em investigação ainda podem mudar o balanço, conforme forem confirmados ou descartados, e o painel do ministério deve registrar essas revisões.\n\nNUMS 2.932|casos confirmados de mpox no Brasil em 2026;1.081|casos confirmados em 2025;4|mortes pela doença em 2026",
+  "fontes": [
+   [
+    "Brasil de Fato (balanço nacional)",
+    "https://www.brasildefato.com.br/2026/12/15/brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026/"
+   ],
+   [
+    "O Imparcial (comparação anual)",
+    "https://oimparcial.com.br/brasil/2026/12/brasil-registra-quase-3-mil-casos-de-mpox-em-2026/"
+   ],
+   [
+    "BBC News Brasil (morte em São Paulo)",
+    "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Agência SP (vacinação)",
+    "https://www.agenciasp.sp.gov.br/saude/quem-pode-se-vacinar-contra-mpox-governo-de-sp-mantem-monitoramento-continuo-da-doenca/"
+   ],
+   [
+    "Agência Brasil (primeira morte em SP)",
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026"
+   ],
+   [
+    "g1 MT (casos em Mato Grosso)",
+    "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/mt-confirma-dois-novos-casos-de-mpox-e-chega-a-sete-registros-em-2026.ghtml"
+   ]
+  ],
+  "upd": "Balanço do Ministério da Saúde mostra 2.932 casos confirmados até terça (15), ante 2.604 no número anterior, e o total com prováveis passa de 3 mil."
+ }
+}

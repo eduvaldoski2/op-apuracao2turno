@@ -1,0 +1,36 @@
+{
+ "id": "bigtechs_camara_aprovado_04_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Senado",
+  "hora": "16/12",
+  "t": "Senado põe na pauta desta quarta a regulação econômica das big techs aprovada pela Câmara",
+  "sub": "Projeto do governo dá ao Cade poder para impor obrigações a grandes plataformas; Câmara o aprovou por 311 votos a 160.",
+  "dado": {
+   "n": "311 a 160",
+   "l": "votos pela aprovação do projeto na Câmara"
+  },
+  "resumo": "O plenário do Senado tem na pauta desta quarta-feira (16) o projeto que regula a concorrência nos mercados digitais. O texto permite ao Cade impor obrigações a grupos com faturamento acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no mundo. A Câmara o aprovou em 3 de dezembro, com oposição do PL e do Novo.",
+  "fundo": "O Senado tem na pauta do plenário desta quarta-feira (16), em Brasília, o projeto de lei que regula a concorrência nos mercados digitais, setor controlado em grande parte pelas big techs, as gigantes de tecnologia. O texto, de autoria do governo do presidente Lula (PT, partido de esquerda), foi aprovado pela Câmara em 3 de dezembro, por 311 votos a 160 e duas abstenções.\n\nA votação chega na última semana antes do recesso parlamentar, que começa no dia 23, e há possibilidade de sessão até sexta-feira (18). Na Câmara, a redação final do PL 4675/2025 passou depois que o plenário rejeitou todos os destaques, como são chamados os pedidos para votar trechos em separado. O relator, deputado Aliel Machado (PV-PR), havia alterado o substitutivo três vezes em busca de consenso.\n\n## O que o projeto muda\n\nA proposta dá ao Conselho Administrativo de Defesa Econômica (Cade), autarquia que cuida da concorrência, o poder de designar empresas como “agentes de relevância sistêmica”. Podem ser enquadrados grupos que faturem mais de R$ 5 bilhões por ano no Brasil ou R$ 50 bilhões no mundo, desde que atendam também a critérios como poder de mercado substancial e acesso a grande volume de dados. A designação vale por até seis anos. O texto não cita nomes; Google, Amazon, Apple, Meta e Microsoft aparecem como possíveis alvos, mas a classificação depende de análise do órgão.\n\nAs obrigações são fixadas depois, caso a caso. Entre elas estão explicar como são ordenados os resultados de busca, permitir aplicativos de terceiros e a troca de configurações padrão, liberar a transferência gratuita de dados do usuário e não favorecer os próprios produtos. Uma superintendência especial dentro do Cade instrui os processos, e a decisão continua com o tribunal do órgão. No caminho, caiu a exigência de submeter previamente fusões e aquisições: as plataformas passam a apenas informar essas operações.\n\n## Argumentos e críticas\n\nO relatório aprovado na Câmara afirma que um único buscador concentra cerca de 94% das pesquisas feitas no Brasil e que as investigações do Cade levam anos, até que o dano se torne irreversível. O presidente interino do órgão, Diogo Thomson, defendeu a regulação preventiva para que o Cade não chegue “atrasado”.\n\nDeputados do PL e do Novo, partidos de direita, tentaram adiar a votação e mudar o texto-base, sem sucesso. A deputada Bia Kicis (PL-DF) chamou o projeto de “censura velada”. O relator respondeu que a proposta não trata de moderação de conteúdo e proíbe o Cade de impor obrigações que violem a liberdade de expressão. Ex-diretores do órgão, por sua vez, avaliam que ele ganha poderes demais ou já podia agir nesses casos.\n\n## O que vem agora\n\nSe os senadores aprovarem o texto sem alterações de mérito, ele segue para sanção presidencial. Caso mudem o conteúdo, a proposta volta à Câmara.\n\nNUMS 311 a 160|votos pela aprovação na Câmara;R$ 5 bi|faturamento mínimo no Brasil;6 anos|validade máxima da designação",
+  "fontes": [
+   [
+    "CNN Brasil, via Sim Notícias (pauta do Senado)",
+    "https://simnoticias.com.br/cnn-brasil/senado-analisa-hoje-projetos-sobre-big-techs-e-quarentena-para-agencias/"
+   ],
+   [
+    "JC (votação na Câmara)",
+    "https://jc.uol.com.br/politica/2026/12/03/camara-aprova-projeto-que-regula-concorrencia-de-big-techs-nos-mercados-digitais-texto-segue-ao-senado.html"
+   ],
+   [
+    "CNN Brasil (conteúdo e críticas)",
+    "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-cria-regras-para-big-techs/"
+   ],
+   [
+    "NeoFeed (Cade e críticos)",
+    "https://neofeed.com.br/poder/camara-envia-mensagem-no-grupo-o-controverso-projeto-de-lei-das-big-techs-foi-para-o-senado"
+   ]
+  ],
+  "upd": "O projeto, parado sem data desde a votação na Câmara, entrou na pauta do plenário do Senado desta quarta (16)."
+ }
+}

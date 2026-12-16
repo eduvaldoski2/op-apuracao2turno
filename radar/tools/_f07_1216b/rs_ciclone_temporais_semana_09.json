@@ -1,0 +1,33 @@
+{
+ "id": "rs_ciclone_temporais_semana_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Sul · Rio Grande do Sul",
+  "hora": "16/12",
+  "t": "Rio Grande do Sul tem trégua na chuva e ar frio nesta quarta após temporais atingirem 70 cidades",
+  "sub": "Norte, Noroeste e Serra ainda podem ter mais de 30 mm; balanço preliminar soma 75,5 mil afetados desde sexta.",
+  "dado": {
+   "n": "70",
+   "l": "municípios gaúchos com danos desde sexta (11)"
+  },
+  "resumo": "A passagem de uma frente fria abre espaço para uma massa de ar polar no Rio Grande do Sul nesta quarta-feira (16), com tempo mais firme na maior parte do estado e queda nas temperaturas. Norte, Noroeste e Serra ainda podem ter chuva forte. Os temporais desde sexta atingiram 70 municípios e 75,5 mil pessoas.",
+  "fundo": "O Rio Grande do Sul tem nesta quarta-feira (16) uma trégua na chuva em boa parte do território, com a chegada de uma massa de ar polar depois da passagem de uma frente fria. A instabilidade ainda persiste no Noroeste, no Norte e em áreas da Serra, onde pode chover mais de 30 milímetros e não está descartado o risco de temporais.\n\nNas demais regiões, o tempo fica mais firme, com possibilidade de pancadas fracas e isoladas. A tendência é que a chuva perca força ao longo do dia. A entrada do ar mais frio derruba as temperaturas, e algumas áreas podem ter mínimas abaixo dos 20°C, deixando o começo da manhã mais ameno do que nos dias anteriores.\n\n## O saldo dos últimos dias\n\nA melhora chega depois de uma sequência de chuva intensa e vendavais iniciada na sexta-feira (11). Balanço preliminar da Defesa Civil estadual aponta 70 municípios com danos humanos ou materiais e 75.503 pessoas afetadas. Três pessoas ficaram feridas, duas em Canela e uma em Erechim, e não há registro de mortes ou desaparecidos.\n\nOs danos incluem 394 casas destelhadas, 152 residências alagadas, 139 casas danificadas e uma destruída. O número de desabrigados era de 35, e o de desalojados, 141. Santo Ângelo, nas Missões, concentrava o maior número de atingidos, com 50 mil registros e 180 casas destelhadas pelo vendaval.\n\n## Vento e alagamentos\n\nNa virada de domingo (13) para segunda-feira (14), Cruz Alta registrou ventos de 93 km/h, mais de 200 casas destelhadas e dezenas de árvores derrubadas. Em Porto Alegre, pontos como a Lomba do Sabão passaram de 60 milímetros de chuva, e a Estação Rodoviária da Trensurb, a linha de trens metropolitanos, alagou e foi fechada. A empresa municipal de transporte contou 19 pontos com acúmulo de água na capital.\n\nA previsão anterior já indicava a mudança de padrão no começo da semana passada, quando uma frente fria e um ciclone extratropical entre a Argentina e o Uruguai levaram o Instituto Nacional de Meteorologia (Inmet) a emitir alertas para todo o estado. Os temporais voltaram a ganhar força no fim de semana e entraram pela segunda-feira.\n\nO risco para quem mora em áreas já atingidas não termina de imediato com a melhora do tempo. A nova chuva prevista no Norte e no Noroeste cai sobre regiões que acumularam água desde o fim de semana, e Santo Ângelo, o município mais afetado no balanço, fica justamente nas Missões, no Noroeste gaúcho.\n\n## O que vem agora\n\nOs moradores do Noroeste, do Norte e da Serra devem acompanhar os avisos ao longo desta quarta. O balanço da Defesa Civil é preliminar e pode mudar com novas informações das prefeituras.\n\nNUMS 70|municípios com danos desde sexta (11);75.503|pessoas afetadas;394|casas destelhadas;30 mm|chuva ainda possível no Norte e Noroeste",
+  "upd": "A chuva dá trégua em boa parte do estado nesta quarta, com ar polar; o balanço dos temporais chegou a 70 municípios e 75.503 pessoas afetadas.",
+  "fontes": [
+   [
+    "GZH (previsão desta quarta)",
+    "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/quarta-feira-sera-de-tregua-na-chuva-em-boa-parte-do-rs-veja-previsao-do-tempo-cmxp2dech00ob0189zl0kymil.html"
+   ],
+   [
+    "Correio do Povo (balanço da Defesa Civil)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/sobe-para-70-o-numero-de-municipios-afetados-pelas-chuvas-no-rs-diz-defesa-civil-1.1773264"
+   ],
+   [
+    "Sul21 (estragos do fim de semana)",
+    "https://sul21.com.br/noticias/geral/2026/12/rs-amanhece-com-estragos-apos-noite-de-chuva-intensa-e-vendaval/"
+   ]
+  ]
+ }
+}

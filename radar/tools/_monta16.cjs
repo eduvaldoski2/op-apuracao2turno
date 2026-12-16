@@ -1,6 +1,6 @@
 // Monta o bloco da edição das 07h de 16/12 a partir de radar/tools/_f07_1216/*.json (idempotente).
 const fs=require('fs');const dir='radar/tools/_f07_1216/';
-const by={};fs.readdirSync(dir).filter(f=>f.endsWith('.json')).forEach(f=>{const a=JSON.parse(fs.readFileSync(dir+f,'utf8'));by[a.id]=a});
+const by={};[dir,'radar/tools/_f07_1216b/'].forEach(dd=>fs.readdirSync(dd).filter(f=>f.endsWith('.json')).forEach(f=>{const a=JSON.parse(fs.readFileSync(dd+f,'utf8'));by[a.id]=a}));
 const arts=Object.values(by);
 const lead={politica:['dino_6x1','stf_dosimetria_conclusao_15','lula_g20_19','senado_quarentena_agencias_29','pec_fim_reeleicao_senado_16','vorcaro_ibaneis_propina_19','uczai_mendonca_stf_16','fachin_hospital_16','esplanada_nomes_03_12','lobista_lulinha_viagem_16','raoni_morte_14'],
 economia:['escala_5x2_acordos_setores_13','orcamento_2027_cortes_17_9_16','camara_desenrola3_mp_16','senado_reciprocidade_sancao_16','dolar_semana_05','agenda_economica_sexta_11'],
@@ -14,7 +14,7 @@ const ord={};arts.filter(a=>!a.o.ampliada).forEach(a=>{(ord[a.o.ed]=ord[a.o.ed]|
 for(const ed of Object.keys(ord)){const l=(lead[ed]||[]).filter(i=>ord[ed].includes(i));const rest=ord[ed].filter(i=>!l.includes(i));
  out+='ORDER.'+ed+' = _top((ORDER.'+ed+'||[]), '+JSON.stringify(l.concat(rest))+');\n';}
 out+='HOME_LEAD = "dino_6x1";\nHOME_ROW = ["stf_dosimetria_conclusao_15","lula_g20_19"];\n';
-const gids=['dino_6x1','stf_dosimetria_conclusao_15','lula_g20_19','senado_quarentena_agencias_29','zelensky_renuncia_guerra_16','orcamento_2027_cortes_17_9_16','camara_desenrola3_mp_16','pec_fim_reeleicao_senado_16','uczai_mendonca_stf_16','eua_cuba_exilio_invasao_13','rj_stf_adpf_1362_governador_15','dolar_semana_05','fachin_hospital_16','sp_temporal_capital_duas_mortes_16','senado_reciprocidade_sancao_16','mpox_brasil_2026_09','esplanada_nomes_03_12'];
+const gids=['dino_6x1','stf_dosimetria_conclusao_15','lula_g20_19','senado_quarentena_agencias_29','zelensky_renuncia_guerra_16','orcamento_2027_cortes_17_9_16','camara_desenrola3_mp_16','pec_fim_reeleicao_senado_16','uczai_mendonca_stf_16','eua_cuba_exilio_invasao_13','rj_stf_adpf_1362_governador_15','dolar_semana_05','fachin_hospital_16','mpox_brasil_2026_09','rr_sefaz_secretario_pf_16','sp_temporal_capital_duas_mortes_16','senado_reciprocidade_sancao_16','mpox_brasil_2026_09','esplanada_nomes_03_12'];
 const g=gids.map(i=>by[i]).filter(Boolean).map(a=>{const f=a.o.fontes[0];const r=a.o.resumo.split(/(?<=\.)\s+(?=[A-ZÀ-Ú])/)[0];const t=a.o.t.length>90?a.o.t.slice(0,87).replace(/\s\S*$/,'')+'…':a.o.t;return [t,r,f[0].replace(/\s*\(.*$/,''),f[1],a.o.sub,a.id]});
 out+='GIRO = '+JSON.stringify(g)+'.concat(GIRO.filter(function(x){return '+JSON.stringify(g.map(x=>x[0]))+'.indexOf(x[0])<0;})).slice(0,20);\n';
 const f='radar/_edicao.php';let src=fs.readFileSync(f,'utf8');const tag='\n/* ===== PASSADA EDITORIAL 2026-12-16 07h';const s0=src.indexOf(tag);
