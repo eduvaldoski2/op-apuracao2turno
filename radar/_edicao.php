@@ -79227,3 +79227,28 @@ ORDER.regioes = _top((ORDER.regioes||[]), ['mt_orcamento_2027_16']);
 (function(){ var o = JSON.parse(JSON.stringify(S.saxonia_afd_governo_08)); _UO("alemanha_saxonia_anhalt_extrema_direita_12", o); if (S.saxonia_afd_governo_08) { S.saxonia_afd_governo_08.velha = true; S.saxonia_afd_governo_08.velhaMotivo = 'superada por alemanha_saxonia_anhalt_extrema_direita_12'; } })();
 ORDER.mundo = _top((ORDER.mundo||[]).filter(function(i){return i!=='saxonia_afd_governo_08';}), ['alemanha_saxonia_anhalt_extrema_direita_12']);
 /* ===== FIM DOS DADOS 16/12 19h (passada 5) ===== */
+/* ===== 19h 16/12 (passada 6: IA aprofundada) ===== */
+_UO("ia_urgencia_camara_16", {"ed":"politica","k":"Política · Congresso","hora":"16/12","t":"Câmara aprova urgência para o marco legal da IA, mas relator ainda não apresentou o parecer","sub":"Requerimento teve 298 votos a favor e 154 contra; o texto do Senado prevê multas de até R$ 50 milhões e órgão regulador.","resumo":"A Câmara aprovou nesta quarta (16) a urgência do PL 2338/2023, o marco legal da inteligência artificial, por 298 votos a 154. A urgência leva o texto direto ao plenário, sem passar pela comissão especial. O relator, Aguinaldo Ribeiro (PP-PB), ainda não apresentou o parecer, e a votação é esperada para quinta (17).","upd":"A urgência foi aprovada por 298 votos a 154; o relator ainda não protocolou o parecer, e a votação de mérito depende de acordo entre os partidos.","fundo":`A Câmara dos Deputados aprovou nesta quarta-feira (16) o requerimento de urgência do PL 2338 de 2023, conhecido como marco legal da inteligência artificial. Foram 298 votos a favor, 154 contra e duas abstenções, segundo o Congresso em Foco. O requerimento é de autoria do deputado Rodrigo Gambale (Podemos-SP). Com a urgência, o projeto vai direto ao plenário, sem passar pela comissão especial. O mérito ainda não foi votado.
+
+## O que o governo queria e o que Motta condicionou
+
+O marco da IA está entre as prioridades do Executivo antes do recesso parlamentar. O tema foi apresentado pelo presidente em exercício, Geraldo Alckmin (PSB), em reunião com líderes na segunda-feira (14). O presidente da Câmara, Hugo Motta (Republicanos-PB), condicionou a votação da urgência a um acordo entre os partidos. Ele afirmou que, havendo concordância, a urgência seria aprovada e o projeto levado direto ao plenário.
+
+## O relatório ainda não existe no papel
+
+O relator, Aguinaldo Ribeiro (PP-PB), apresentou as linhas gerais do parecer aos líderes, mas ainda não protocolou o documento. O Poder360 informa que ele continua discutindo detalhes técnicos com o governo. A expectativa é que o relatório seja apresentado logo, para viabilizar a votação na quinta-feira (17), último dia do esforço concentrado da Casa.
+
+## O que prevê o texto
+
+O PL 2338 é um substitutivo do Senado, de autoria do senador Rodrigo Pacheco (PSB-MG), ex-presidente da Casa. Ele foi aprovado pelo Senado em dezembro de 2024 e, se a Câmara alterar o texto, volta ao Senado. Pelo texto, a Autoridade Nacional de Proteção de Dados (ANPD) terá atribuições regulatórias e fiscalizatórias. Os titulares de obras terão remuneração pelo uso comercial delas no treinamento de sistemas. Sistemas de alto risco, como os usados em diagnósticos médicos, seleção de trabalhadores e administração da Justiça, terão exigências extras de segurança e transparência. Aplicações de risco excessivo, como armas autônomas e classificação social que restrinja acesso a bens e serviços, são proibidas.
+
+O texto também garante direito à explicação e à revisão humana de decisões automatizadas com efeitos jurídicos relevantes, e prevê identificação de conteúdo sintético. As sanções incluem multas de até R$ 50 milhões por infração e suspensão parcial ou total das atividades.
+
+## Comissão especial e o caminho até aqui
+
+Uma comissão especial da Câmara, presidida por Luisa Canziani (União-PR), foi instalada em maio de 2025. Com a urgência, o projeto deixa a tramitação nas comissões. A reportagem não traz as posições detalhadas de governo e oposição sobre o conteúdo do texto.
+
+## O que vem agora
+
+A votação do mérito depende do parecer de Aguinaldo Ribeiro e de acordo entre os partidos. Se não houver votação até o recesso, o tema fica para a próxima legislatura, que começa em 2027. O que ainda não está confirmado: o placar final e se o texto sai da Câmara sem alterações significativas.`,"fontes":[["Congresso em Foco","https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia"],["Poder360","https://www.poder360.com.br/poder-congresso/camara-aprova-regime-de-urgencia-para-marco-legal-da-ia/"],["Valor Econômico","https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml"]]});
+/* ===== FIM DOS DADOS 16/12 19h (passada 6) ===== */
