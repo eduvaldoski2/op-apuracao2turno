@@ -1,0 +1,48 @@
+{
+ "id": "escala_5x2_acordos_setores_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "16/12",
+  "t": "Escala 5x2 começa a valer com quase metade dos acordos coletivos ainda sem adaptação",
+  "sub": "Construção civil e parte do comércio fecharam acordos a tempo; farmacêuticas e aviação corriam na véspera, e o varejo prevê custo maior no Natal.",
+  "dado": {
+   "n": "46,76%",
+   "l": "acordos coletivos vigentes ainda não adaptados à jornada de 42 horas"
+  },
+  "resumo": "A jornada máxima de 42 horas semanais, com dois dias de descanso e sem corte de salário, começou a valer nesta quarta-feira (16). Quase metade dos acordos coletivos, 46,76%, ainda não foi adaptada. Alguns setores fecharam entendimentos com sindicatos, enquanto o comércio reorganiza escalas em pleno período de festas e prevê aumento de custos.",
+  "fundo": "A jornada máxima de 42 horas semanais, com dois dias de descanso, começou a valer nesta quarta-feira (16) em todo o país para os trabalhadores contratados pela Consolidação das Leis do Trabalho (CLT). A mudança chegou às vésperas do Natal com quase metade dos acordos coletivos ainda sem adaptação e depois de o Supremo Tribunal Federal (STF) decidir, por maioria, na noite de terça (15), não adiar o início da regra.\n\nO Ministério do Trabalho e Emprego contava 36.878 acordos e convenções coletivas em vigor, dos quais 17.244, ou 46,76%, não haviam se ajustado à Emenda Constitucional 141. Entre 7 e 11 de dezembro, 60,2% das negociações registradas já tratavam da nova jornada, sinal de que a corrida se acelerou nas últimas semanas, mas não o bastante para cobrir todas as categorias. Cerca de 15 milhões de pessoas passam do regime de seis dias de trabalho para o de cinco.\n\n## Quem se antecipou e quem corre atrás\n\nConstrução civil e indústria de máquinas e equipamentos estão entre os segmentos que fecharam entendimentos com os sindicatos antes do prazo. O Sindicato dos Comerciários de São Paulo assinou acordo com dez entidades patronais, enquanto a indústria farmacêutica e a aviação civil ainda tentavam uma conciliação na véspera. Na estatal Empresa Brasil de Comunicação, uma portaria publicada na terça garantiu os dois dias de folga desde o primeiro dia, em caráter provisório, até que haja acordo coletivo.\n\nNo comércio, parte das soluções veio em novembro. O acordo paulistano alcança mais de 150 mil empregados de supermercados, atacadistas de alimentos, lojas de calçados, açougues e redes varejistas, com jornada de 42 horas e oito folgas por mês. Em Porto Alegre, a convenção vale desde 1º de dezembro para cerca de 100 mil trabalhadores e permite que, entre 14 e 28 de dezembro, a loja conceda só uma folga na semana e compense a segunda até o fim do mês.\n\n## O custo da hora\n\nComo o salário não pode ser reduzido, cada hora trabalhada passa a custar mais, o que encarece também a hora extra. Para cumprir 42 horas em cinco dias, a jornada pode chegar a 8 horas e 24 minutos. A folga não precisa cair em fins de semana nem ser consecutiva, e o domingo segue como dia preferencial. As lojas podem abrir todos os dias, desde que revezem as equipes.\n\nEntidades do varejo apontam aumento de despesa. Em Campinas (SP), o sindicato patronal do comércio calculou que, na etapa de 40 horas, o setor pode precisar de até 5,3 mil empregados a mais, ao custo adicional de R$ 200 milhões por ano, com possível pressão sobre preços. Já o sindicato dos comerciários local avaliou que o movimento das festas dificulta montar as escalas e defendeu acordos entre empresas e funcionários. Há comerciantes que reorganizaram turnos e outros que decidiram fechar aos sábados.\n\nO efeito aparece nas vagas de fim de ano. A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), que foi ao STF contra o cronograma, estimou 103,3 mil contratações temporárias, ante 104,8 mil em 2025, e calculou que só 3,2% devem ser efetivadas, o menor índice em sete anos. A entidade atribuiu o quadro ao custo da nova escala e à estreia da reforma tributária, em janeiro.\n\n## Regras da transição\n\nA emenda foi promulgada pelo Congresso em 16 de outubro e deu 60 dias para a adaptação. Entidades da indústria e do comércio pediram mais prazo, e o presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, contestou o adiamento no sábado (12). No julgamento, prevaleceu o voto do relator, ministro Flávio Dino, que manteve a data e flexibilizou pontos da transição: sem acordo até 15 de dezembro, as 42 horas podem ser distribuídas em jornadas de até 8h24, sem que os 24 minutos contem como hora extra, e as convenções vigentes ganharam 90 dias para revisão.\n\nPara especialistas em direito do trabalho, a redação da emenda deixou dúvidas e o prazo de negociação foi curto. A recomendação às empresas é reorganizar as escalas e buscar acordo com os sindicatos.\n\n## O que vem agora\n\nO primeiro teste será o movimento de Natal no comércio. A jornada volta a cair em dezembro de 2027, quando o limite passa a 40 horas semanais.\n\nNUMS 42 horas|jornada semanal máxima a partir de 16/12;46,76%|acordos coletivos ainda sem adaptação;15 milhões|trabalhadores que passam à escala 5x2",
+  "fontes": [
+   [
+    "g1 (acordos coletivos)",
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/faltando-menos-de-um-dia-para-mudanca-na-escala-6x1-quase-metade-dos-acordos-coletivos-ainda-nao-foi-adaptada.ghtml"
+   ],
+   [
+    "Valor Econômico (acordos por setor)",
+    "https://valor.globo.com/empresas/noticia/2026/12/15/acordo-com-sindicato-ajuda-setores-a-lidar-com-fim-da-escala-6x1.ghtml"
+   ],
+   [
+    "A Tarde (Natal e temporários)",
+    "https://atarde.com.br/economia/natal-sera-o-primeiro-teste-da-nova-escala-5x2-no-comercio-entenda-1412532"
+   ],
+   [
+    "ACidade ON (comércio de Campinas)",
+    "https://www.acidadeon.com/campinas/economia/escala-5x2-muda-rotina-do-comercio-a-partir-desta-quarta/"
+   ],
+   [
+    "Revista Oeste (acordos de SP e RS)",
+    "https://revistaoeste.com/economia/comerciarios-de-sp-e-rs-fecham-acordos-para-escala-5x2/"
+   ],
+   [
+    "Agência Brasil (EBC)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados"
+   ],
+   [
+    "Folha (o que muda)",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
+   ]
+  ],
+  "upd": "A nova jornada entrou em vigor nesta quarta (16), depois de o STF encerrar na noite de terça o julgamento que negou o adiamento. Acordos por setor e estimativas de custo passaram a detalhar o primeiro dia."
+ }
+}

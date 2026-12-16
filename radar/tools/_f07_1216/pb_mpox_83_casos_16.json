@@ -1,0 +1,36 @@
+{
+ "id": "pb_mpox_83_casos_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Nordeste · Saúde",
+  "hora": "15/12",
+  "t": "Paraíba chega a 83 casos confirmados de mpox, e João Pessoa concentra quase três quartos",
+  "sub": "Total praticamente dobrou em relação aos 42 registros de 3 de dezembro; no país, são 2.932 confirmações no ano.",
+  "dado": {
+   "n": "83",
+   "l": "casos confirmados de mpox na Paraíba em 2026"
+  },
+  "resumo": "A Paraíba chegou a 83 casos confirmados de mpox em 2026, com quase 75% deles em João Pessoa. No começo de dezembro, eram 42. O avanço ocorre em um ano em que o Brasil já soma 2.932 confirmações e quatro mortes, quase o triplo dos casos de 2025. A vacina é dirigida a grupos prioritários e pessoas expostas.",
+  "fundo": "A Paraíba chegou a 83 casos confirmados de mpox em 2026, e João Pessoa concentra quase 75% das infecções. O número, divulgado nesta semana, é praticamente o dobro dos 42 registros que o estado contabilizava em 3 de dezembro, há menos de duas semanas. A doença é causada por um vírus transmitido principalmente por contato próximo.\n\nA curva subiu depressa desde o fim de novembro. Até o dia 26 daquele mês, o boletim da Secretaria de Estado da Saúde apontava 22 confirmações, de um total de 78 notificações. O número passou a 37 no dia 30 e a 42 em 3 de dezembro. A elevação não significa necessariamente que todas as infecções tenham ocorrido nesse intervalo, porque resultados de exames e notificações anteriores também entram na conta.\n\nA concentração na capital já aparecia nos levantamentos anteriores. Quando o estado tinha 37 casos, 29 eram de João Pessoa e três de Cabedelo, cidade vizinha. Bayeux somava dois, e Campina Grande, Conceição e Cajazeiras, um cada.\n\n## Vacina para grupos definidos\n\nA vacinação não é aberta a toda a população. O esquema tem duas doses, com intervalo de 28 dias, e prioriza pessoas que vivem com HIV e têm comprometimento importante da imunidade, além de quem teve contato com casos confirmados. Outros grupos podem ser incluídos em etapas.\n\nQuem apresentar sintomas suspeitos deve procurar uma Unidade Básica de Saúde (UBS) ou uma Unidade de Pronto Atendimento (UPA). As amostras são enviadas ao Laboratório Central de Saúde Pública da Paraíba, e os casos graves são encaminhados a hospitais. No começo do mês, a área de infecções sexualmente transmissíveis da secretaria estadual afirmou que identificar os sintomas cedo é essencial para interromper a transmissão e informou que os casos confirmados eram acompanhados diariamente.\n\n## O quadro no país\n\nO avanço paraibano acompanha o cenário nacional. O Brasil tinha, até terça-feira (15), 2.932 casos confirmados de mpox em 2026, além de 97 classificados como prováveis e 2.534 em investigação, segundo o painel do Ministério da Saúde. É o maior volume desde 2022, quando a doença chegou ao país e passou de 10 mil ocorrências, e quase o triplo das 1.081 confirmações de 2025.\n\nO ano também já registra quatro mortes, o dobro de 2025. Três ocorreram no estado do Rio de Janeiro, a mais recente confirmada em Magé, e a quarta foi a primeira de São Paulo em 2026, a de um homem de 30 anos morador da capital. São Paulo lidera em número de casos, com 954 entre confirmados e prováveis, seguido pelo Rio, com 861.\n\n## O que vem agora\n\nA Secretaria de Saúde da Paraíba segue investigando as notificações, e o total pode mudar à medida que os resultados de laboratório forem liberados.\nNUMS 83|casos confirmados na Paraíba;42|casos no estado em 3/12;2.932|casos confirmados no Brasil em 2026",
+  "fontes": [
+   [
+    "Jornal da Paraíba (83 casos no estado)",
+    "https://jornaldaparaiba.com.br/saude/paraiba-chega-a-83-casos-confirmados-de-mpox-joao-pessoa-concentra-quase-75-das-infeccoes"
+   ],
+   [
+    "NC News (evolução dos casos e vacina)",
+    "https://ncnews.com.br/2026/12/03/mpox-paraiba-42-casos-joao-pessoa/"
+   ],
+   [
+    "Brasil de Fato (balanço nacional)",
+    "https://www.brasildefato.com.br/2026/12/15/brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026/"
+   ],
+   [
+    "BBC News Brasil (primeira morte em SP)",
+    "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss"
+   ]
+  ]
+ }
+}

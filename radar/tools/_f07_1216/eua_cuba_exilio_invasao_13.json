@@ -1,0 +1,48 @@
+{
+ "id": "eua_cuba_exilio_invasao_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Cuba",
+  "hora": "15/12",
+  "t": "Sob pressão dos EUA, Cuba anuncia perdão a 709 presos após conversas com o papa",
+  "sub": "Lista e datas não foram divulgadas; Trump disse no sábado que ainda não pensa em ação militar, mas que algo deve acontecer com a ilha.",
+  "dado": {
+   "n": "709",
+   "l": "presos incluídos no indulto de Natal"
+  },
+  "resumo": "Cuba anunciou na terça-feira (15) o perdão a 709 presos para o Natal, depois de conversas com o papa Leão XIV. O governo não divulgou nomes nem disse se há presos políticos na lista. É a terceira libertação antecipada do ano, em meio à restrição americana ao combustível e à declaração de Trump de que ainda não pensa em ação militar contra a ilha.",
+  "fundo": "O governo de Cuba anunciou na terça-feira (15), em Havana, que vai conceder perdão a 709 presos por ocasião do Natal, depois de conversas com o papa Leão XIV. O anúncio saiu três dias depois de o presidente dos Estados Unidos, Donald Trump, afirmar que ainda não pensa em ação militar contra a ilha, mas que algo deve acontecer com o país em um futuro não muito distante.\n\nAs autoridades cubanas não divulgaram a lista dos beneficiados, não marcaram data para as solturas e não informaram se há presos políticos entre os contemplados. Segundo o comunicado, a seleção levou em conta o tipo de crime, o comportamento na prisão, o tempo de pena já cumprido e as condições de saúde. O governo informou a decisão ao Vaticano, mediador histórico entre Havana e Washington.\n\n## Terceira rodada no ano\n\nÉ a terceira libertação antecipada de presos em Cuba em 2026, sempre sob pressão americana. Em março, o governo anunciou a soltura de 51 pessoas, cerca de duas semanas depois de o chanceler Bruno Rodríguez ser recebido pelo papa. Em abril, na Semana Santa, foi a vez de um indulto a 2.010 detentos. Pelas contas oficiais, mais de 11 mil pessoas receberam benefícios desse tipo desde 2011.\n\nO ponto em disputa é quem sai. O regime, comandado pelo Partido Comunista, nega ter presos políticos. A organização Prisoners Defenders, que acompanha os casos, contava 1.214 presos por motivos políticos em fevereiro. No indulto de abril, condenados por crimes contra a autoridade, enquadramento usado com frequência contra opositores, ficaram de fora. Negociações anteriores intermediadas pela Igreja levaram à saída de mais de 500 presos, entre eles o dissidente José Daniel Ferrer, que depois deixou o país rumo aos Estados Unidos.\n\n## Pressão de Washington\n\nO indulto chega no momento mais tenso da relação entre os dois países neste ano. Desde janeiro, uma ordem executiva de Trump restringe o acesso cubano a petróleo importado e permite tarifar países que forneçam combustível à ilha, medida que especialistas em direitos humanos da ONU (Organização das Nações Unidas) classificaram como coerção econômica unilateral, com risco para eletricidade, água, saúde e alimentação.\n\nNo sábado (12), Trump disse que o país atravessa uma situação muito grave. A declaração respondia a reportagens da imprensa americana segundo as quais planos militares para derrubar a cúpula cubana antes do fim do ano aguardavam aprovação do presidente e do secretário de Estado, Marco Rubio. O jornal The New York Times informou ainda que Washington ofereceu exílio na Turquia a um grupo de três a seis dirigentes, entre eles o presidente Miguel Díaz-Canel e o ex-presidente Raúl Castro.\n\n## O que diz Havana\n\nDíaz-Canel chamou a reportagem sobre o exílio de mentirosa em reunião da cúpula do partido. Disse que as ameaças de agressão são reais e crescentes, que o país se prepara para se defender e que não haverá capitulação. Ao mesmo tempo, reafirmou a disposição de dialogar com Washington, sem concessões sobre a soberania. Pelo relato do jornal americano, agências de inteligência dos Estados Unidos avaliam que os dirigentes cubanos não acreditam que a Casa Branca tenha apoio político nem disposição para uma campanha militar.\n\nEspecialistas ouvidos pelo serviço mundial da emissora britânica BBC afirmaram que as próximas três semanas formam um período particularmente perigoso para Havana, justamente pela indefinição sobre o que o governo americano pretende fazer até a virada do ano.\n\n## O que vem agora\n\nA próxima etapa é a execução do indulto, ainda sem calendário. A divulgação dos nomes permitirá a famílias e entidades de direitos humanos verificar se opositores foram incluídos.\n\n## O que ainda não está confirmado\n\nNão há anúncio do governo americano sobre ação militar, prazo ou alvo, nem indicação oficial de que o perdão faça parte de uma negociação com Washington.\nNUMS 709|presos incluídos no indulto de Natal;2.010|indultados em abril;1.214|presos políticos contados pela Prisoners Defenders em fevereiro",
+  "fontes": [
+   [
+    "g1 (indulto de 709 presos)",
+    "https://g1.globo.com/mundo/noticia/2026/12/15/cuba-anuncia-perdao-a-mais-de-700-presos-apos-conversas-com-o-papa-leao-xiv.ghtml"
+   ],
+   [
+    "Metrópoles (critérios do perdão)",
+    "https://www.metropoles.com/mundo/cuba-anuncia-perdao-presidencial-a-709-presos-apos-dialogo-com-leao-xiv"
+   ],
+   [
+    "Folha de S.Paulo (acordo com o Vaticano)",
+    "https://www1.folha.uol.com.br/mundo/2026/12/cuba-anuncia-indulto-de-natal-a-709-presos-presos-em-acordo-com-vaticano.shtml"
+   ],
+   [
+    "BBC News Brasil (alerta de Trump)",
+    "https://www.bbc.com/portuguese/articles/cw0k60xk6dnmo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "AP/Yahoo News (libertações de março)",
+    "https://www.yahoo.com/news/articles/cuba-set-release-dozens-prisoners-074736174.html"
+   ],
+   [
+    "JURIST (indulto de abril e bloqueio de combustível)",
+    "https://www.jurist.org/news/2026/04/cuba-announces-release-of-over-2000-prisoners-amid-us-pressure/"
+   ],
+   [
+    "Jornal do Comércio/Estadão (resposta de Díaz-Canel)",
+    "https://www.jornaldocomercio.com/internacional/2026/12/1273882-trump-diz-que-nao-preve-acao-militar-contra-cuba-por-enquanto.html"
+   ]
+  ],
+  "upd": "Cuba anunciou na noite de terça o perdão a 709 presos, acertado em conversas com o Vaticano, sem divulgar quem será solto."
+ }
+}

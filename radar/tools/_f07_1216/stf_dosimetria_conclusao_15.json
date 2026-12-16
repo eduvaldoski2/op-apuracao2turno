@@ -1,0 +1,44 @@
+{
+ "id": "stf_dosimetria_conclusao_15",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "15/12",
+  "t": "STF valida Lei da Dosimetria por 8 a 2 e abre caminho para reduzir pena de Bolsonaro",
+  "sub": "Redução não é automática: defesas terão de pedir a revisão, e cada caso será analisado; Fachin e Fux divergiram em parte.",
+  "dado": {
+   "n": "8 a 2",
+   "l": "placar no STF pela validade da Lei da Dosimetria"
+  },
+  "resumo": "O Supremo Tribunal Federal validou por 8 votos a 2 a Lei da Dosimetria, que muda o cálculo e o cumprimento das penas por crimes contra a democracia. Bolsonaro, condenado a 27 anos e 3 meses, e outros 454 condenados pelo 8 de janeiro podem ser beneficiados. A redução depende de pedido das defesas e de análise individual.",
+  "upd": "O julgamento terminou na noite de terça com 8 votos a 2; Cármen Lúcia e Mendonça acompanharam o relator e Fachin e Fux divergiram em parte.",
+  "fundo": "O Supremo Tribunal Federal (STF) validou, por 8 votos a 2, a Lei da Dosimetria, que muda o cálculo e o cumprimento das penas por crimes contra a democracia e pode reduzir a do ex-presidente Jair Bolsonaro (PL), de direita. O julgamento, no plenário virtual, terminou na noite de terça-feira (15), em Brasília, e a redução depende agora de análise caso a caso.\n\n## O placar\n\nVotaram com o relator, Alexandre de Moraes, os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Kassio Nunes Marques e Cármen Lúcia, além de Flávio Dino e André Mendonça, que fizeram ressalvas. O presidente do tribunal, Edson Fachin, e Luiz Fux apresentaram divergências parciais. A maioria estava formada desde o dia 6, e o voto de Mendonça, no fim da noite de terça, encerrou a contagem.\n\nFachin votou para derrubar o trecho que facilita a progressão de regime, a passagem para um regime de prisão menos rigoroso, apontou problemas na tramitação da proposta no Congresso e manteria parte do veto presidencial. Fux considerou a lei válida, mas defendeu uma leitura mais favorável aos condenados.\n\n## As ressalvas sobre a aplicação\n\nAs diferenças entre os votos aparecem na forma de aplicar o texto. Um dos pontos centrais é a relação entre os crimes de golpe de Estado e de abolição violenta do Estado Democrático de Direito. Para Moraes, as penas continuam a ser somadas quando os crimes resultam de condutas distintas. Se vierem de uma única ação, no mesmo contexto, vale a pena mais grave, aumentada de um sexto até a metade.\n\nMendonça defendeu que um crime pode absorver o outro quando a conduta é única, para evitar punição dobrada. Ele também rejeitou a interpretação de que a lei proibiria, de forma implícita, anistia, graça ou indulto para crimes políticos, e afirmou que a redução prevista para crimes cometidos em multidão só deve valer quando se comprovar a influência do grupo sobre o ato do réu. Cármen Lúcia sustentou que as circunstâncias de cada condenado precisam ser examinadas, inclusive se houve intenções autônomas.\n\n## Como a lei chegou ao tribunal\n\nO Congresso Nacional aprovou o texto em dezembro de 2025. O presidente Luiz Inácio Lula da Silva (PT), de esquerda, vetou a proposta por inteiro, e os parlamentares derrubaram o veto, o que levou à promulgação em maio. A norma, Lei 15.402/2026, altera o Código Penal e a Lei de Execução Penal.\n\nAs ações foram apresentadas pelas federações PSOL-Rede e PT-PV-PCdoB, pelo PDT, de esquerda, e pela Associação Brasileira de Imprensa (ABI). Os autores sustentavam que houve falhas na tramitação, que a lei feria o princípio da proporcionalidade e que a aplicação retroativa funcionaria como uma anistia indireta. A maioria rejeitou os pedidos de inconstitucionalidade.\n\n## O efeito para Bolsonaro e demais condenados\n\nBolsonaro foi condenado a 27 anos e 3 meses de prisão pela trama golpista. Além dele, 454 condenados pelos atos de 8 de janeiro de 2023, quando as sedes dos Três Poderes foram invadidas e depredadas, podem ser beneficiados.\n\nA decisão não reduz nenhuma pena automaticamente. As defesas podem pedir a revisão do cálculo e a antecipação da progressão de regime, e o STF vai examinar cada situação, considerando a participação do condenado nos crimes e o tempo de prisão já cumprido. Em alguns casos, a aplicação das novas regras pode levar à saída do regime fechado. No caso do ex-presidente, o acórdão da condenação reconheceu condutas distintas, ponto que Moraes usou para defender a soma das penas e que pode limitar o tamanho da redução.\n\n## O que vem agora\n\nCom o fim do julgamento, o passo seguinte cabe às defesas, que podem apresentar os pedidos de revisão ao Supremo. As decisões serão individuais.\n\n## O que ainda não está confirmado\n\nNão há cálculo oficial de quanto a pena de Bolsonaro ou dos demais condenados pode diminuir, nem data para as primeiras decisões.\n\nNUMS 8 a 2|votos pela validade da lei;454|condenados pelo 8 de janeiro que podem ser beneficiados, além de Bolsonaro;27 anos e 3 meses|pena imposta a Bolsonaro",
+  "fontes": [
+   [
+    "BBC News Brasil",
+    "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "GZH",
+    "https://gauchazh.clicrbs.com.br/politica/noticia/2026/12/stf-lei-da-dosimetria-cmxot1pmk00jg0189wgfdl4cb.html"
+   ],
+   [
+    "CNN Brasil (o que muda nas penas)",
+    "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/"
+   ],
+   [
+    "Money Times",
+    "https://www.moneytimes.com.br/stf-valida-lei-da-dosimetria-e-condenados-pelo-8-de-janeiro-podem-ter-penas-reduzidas-fets/"
+   ],
+   [
+    "Gazeta Brasil (ressalvas)",
+    "https://gazetabrasil.com.br/politica/2026/12/16/stf-valida-lei-da-dosimetria-e-abre-caminho-para-revisao-das-penas-de-bolsonaro-e-outros-reus/"
+   ],
+   [
+    "Congresso em Foco (voto do relator)",
+    "https://www.congressoemfoco.com.br/noticia/132210/stf-forma-maioria-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro"
+   ]
+  ]
+ }
+}

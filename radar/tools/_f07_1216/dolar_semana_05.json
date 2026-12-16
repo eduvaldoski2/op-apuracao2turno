@@ -1,0 +1,40 @@
+{
+ "id": "dolar_semana_05",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Câmbio e Bolsa",
+  "hora": "15/12",
+  "t": "Bolsa cai pelo quarto dia, ao menor nível desde janeiro, e dólar fecha estável a R$ 5,77",
+  "sub": "Petróleo no menor patamar em quatro meses derrubou as petroleiras, e a ata do Banco Central indicou juros altos por mais tempo.",
+  "dado": {
+   "n": "162.465",
+   "l": "pontos do Ibovespa no fechamento de 15/12, queda de 0,66%"
+  },
+  "resumo": "O Ibovespa recuou 0,66% nesta terça-feira (15), para 162.465,66 pontos, o menor fechamento desde 13 de janeiro, pressionado por petroleiras, bancos e pela queda em Wall Street. O dólar comercial chegou a superar R$ 5,80, mas terminou praticamente estável, a R$ 5,7724. Em dezembro, a Bolsa perde cerca de 8,9%.",
+  "fundo": "O Ibovespa, principal índice da Bolsa brasileira, caiu 0,66% nesta terça-feira (15) e fechou aos 162.465,66 pontos, o menor nível desde 13 de janeiro. Foi a quarta queda seguida. O dólar comercial terminou o dia praticamente estável, a R$ 5,7724, depois de passar de R$ 5,80 pela manhã, em sessão marcada pelo tombo do petróleo e pela ata do Banco Central.\n\nO índice chegou a 164.703 pontos na máxima, mas devolveu o ganho. O peso veio das petroleiras e dos bancos, que têm grande participação na carteira. A ação preferencial da Petrobras recuou 1,29%, a R$ 39,04, a do Itaú Unibanco caiu 1,90% e a da PRIO, 2,46%. A maior baixa entre os destaques foi a da siderúrgica CSN, de 5,93%. Na direção oposta subiram Yduqs, Magazine Luiza e Assaí.\n\n## Petróleo e Wall Street\n\nO barril do Brent, referência internacional, caiu cerca de 1,9%, para US$ 83,17, e o do WTI, referência nos Estados Unidos, foi a US$ 76,08, os menores fechamentos em quatro meses. Pesaram a expectativa de excesso de oferta mundial em 2027 e o temor de desaceleração econômica, que se sobrepuseram aos riscos para navios perto do Estreito de Ormuz.\n\nEm Nova York, o índice Dow Jones perdeu 1,62%, o S&P 500, 1,30%, e o Nasdaq, 0,87%. O índice de preços ao produtor americano caiu 0,1% em novembro, mas a medida que exclui itens mais voláteis subiu 0,4%, o que reforçou a expectativa de novas altas de juros pelo Federal Reserve (Fed), o banco central dos Estados Unidos.\n\n## Ata do Copom\n\nNo Brasil, o mercado digeriu a ata do Comitê de Política Monetária (Copom). O texto viu sinais mais claros de perda de força da atividade, mas afirmou que as expectativas de inflação acima da meta exigem juros altos por mais tempo, sem indicar quando a taxa básica, a Selic, hoje em 13,75% ao ano, voltará a cair. Os juros futuros terminaram estáveis ou em leve baixa na maior parte dos vencimentos, depois de terem subido na abertura. A desconfiança com as contas públicas também segurou os compradores.\n\nNo câmbio, a alta da manhã foi associada à procura de empresas por dólares para remessas de fim de ano, movimento que perdeu força ao longo do dia. A moeda oscilou entre R$ 5,765 e R$ 5,809 e acumula valorização pouco acima de 5% em 2026.\n\nCom o resultado, o Ibovespa passou a cair perto de 8,9% em dezembro e conserva ganho de apenas 0,83% no ano. Na segunda-feira (14), o índice já havia recuado 0,98%, puxado pela mineradora Vale, e o dólar subira 0,40%, para R$ 5,7733. Para analistas técnicos, o próximo apoio relevante do índice está na casa dos 160 mil pontos.\n\n## O que vem agora\n\nO Banco Central publica na quinta-feira (17) o Relatório de Política Monetária, com novas projeções para inflação e crescimento, mesmo dia das decisões de juros na zona do euro e no Reino Unido.\n\nNUMS 162.465|pontos do Ibovespa no fechamento de 15/12;R$ 5,7724|dólar comercial no fim do dia;8,9%|queda da Bolsa em dezembro",
+  "fontes": [
+   [
+    "Investing.com Brasil (fechamento de 15/12)",
+    "https://br.investing.com/news/stock-market-news/ibovespa-hoje-cai-ao-menor-nivel-desde-janeiro-com-petr4-dolar-fica-em-r-577-2154749"
+   ],
+   [
+    "Campo Grande News (câmbio)",
+    "https://www.campograndenews.com.br/economia/dolar-fecha-a-r-5-77-em-dia-de-cautela-com-juros-no-brasil-e-nos-eua"
+   ],
+   [
+    "Imirante",
+    "https://imirante.com/noticias/brasil/2026/12/15/bolsa-valores-cai-fecha-menor-nivel-desde-janeiro"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro"
+   ],
+   [
+    "Forbes Brasil (pregão de 14/12)",
+    "https://forbes.com.br/forbes-money/2026/12/ibovespa-cai-quase-1-e-renova-minima-desde-janeiro-dolar-sobe-a-r-577/"
+   ]
+  ],
+  "upd": "O pregão de terça terminou com a Bolsa aos 162.465 pontos, nova mínima desde janeiro, e o dólar estável a R$ 5,77."
+ }
+}

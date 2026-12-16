@@ -1,0 +1,36 @@
+{
+ "id": "paraguai_ueno_15",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Paraguai",
+  "hora": "15/12",
+  "t": "Dados dos celulares de Peña são extraídos e ficam com o juiz do caso Ueno",
+  "sub": "Banco Central já dividiu US$ 213 milhões em ativos e depósitos entre dez instituições e prepara nova rodada de ofertas.",
+  "dado": {
+   "n": "US$ 213 milhões",
+   "l": "ativos e passivos do Ueno transferidos na primeira operação"
+  },
+  "resumo": "Os dados dos três celulares do ex-presidente paraguaio Santiago Peña foram extraídos na segunda (14) e entregues ao juiz Osmar Legal, sem que os peritos vissem o conteúdo. O Banco Central transferiu US$ 213 milhões em ativos e passivos do Ueno Bank a dez instituições e prepara um terceiro chamado de ofertas.",
+  "fundo": "Os dados dos três celulares apreendidos do ex-presidente do Paraguai Santiago Peña foram extraídos na segunda-feira (14) e agora estão nas mãos do juiz Osmar Legal, que conduz o caso do colapso do Ueno Bank. Enquanto isso, o Banco Central do Paraguai (BCP) avança na divisão da carteira do banco, com um terceiro chamado de ofertas previsto para esta semana.\n\nA extração foi feita diante do juizado, de forma automatizada, segundo o perito em informática da Polícia Nacional, Carlos Adalberto Insfrán Valdez. Nem ele nem o perito indicado pela defesa viram o conteúdo: o material bruto foi gravado em um disco externo entregue ao magistrado. O juiz ainda terá de marcar nova data para definir quais dados serão analisados pelos dois lados. Caberá a ele decidir também se as empresas Meta e Apple serão procuradas para recuperar arquivos apagados.\n\n## A investigação\n\nOs aparelhos, três iPhones, foram recolhidos em novembro em um regimento da escolta presidencial e durante uma busca na casa de Peña em Cordillera. A Justiça investiga o ex-presidente por suposta quebra de confiança e outros crimes ligados ao banco, e ele está preso preventivamente. A crise levou o vice, Pedro Alliana, ao comando do país.\n\n## A carteira do Ueno\n\nO banco está sob resolução, procedimento de encerramento conduzido pelo BCP, desde 3 de novembro. Na segunda, a autoridade monetária transferiu a dez bancos e financeiras ativos e passivos de cerca de 1,3 trilhão de guaranis, o equivalente a US$ 213 milhões. Desde terça (15), os clientes podem consultar em uma plataforma para qual instituição foi o dinheiro. Depósitos à vista ficam disponíveis de imediato, e os certificados de depósito serão reemitidos com os prazos originais.\n\nAs parcelas de empréstimos que vencem em novembro e dezembro vão para o fim do contrato, sem juros adicionais, e os pagamentos regulares voltam em janeiro de 2027. A segunda transferência deve ser concluída ainda nesta semana.\n\nO terceiro chamado de ofertas pelos ativos restantes tem datas divergentes na imprensa local: foi anunciado para abrir na terça, com adjudicação até o fim da semana, e também noticiado para esta quarta (16), sujeito a novo adiamento.\n\n## Protestos\n\nA demora alimenta a pressão dos poupadores. Eles protestaram no domingo (13) à noite diante da residência presidencial e marcaram novo ato para segunda em frente ao Congresso, com a queixa de que nem o primeiro grupo havia recebido o dinheiro naquele momento. O cronograma já tinha sido adiado antes, e o BCP atribuiu parte do atraso a quedas de energia e de internet provocadas pelo temporal que atingiu o país.\n\n## O que vem agora\n\nO juiz deve marcar a análise dos dados, e o BCP precisa concluir a segunda transferência e adjudicar os ativos do terceiro chamado.\nNUMS 3|iPhones de Peña com dados extraídos;US$ 213 milhões|valor da primeira transferência;10|bancos e financeiras receptores",
+  "fontes": [
+   [
+    "ABC Color (dados extraídos dos celulares)",
+    "https://www.abc.com.py/nacionales/2026/12/14/datos-extraidos-de-los-celulares-de-santiago-pena-ya-estan-a-cargo-del-juzgado/"
+   ],
+   [
+    "La Nación PY (segunda rodada)",
+    "https://www.lanacion.com.py/negocios/2026/12/15/bcp-anuncia-habilitacion-de-plataforma-para-segunda-tanda-de-devolucion-de-dinero/"
+   ],
+   [
+    "Diario HOY (protestos e terceira licitação)",
+    "https://www.hoy.com.py/nacionales/2026/12/14/ahorristas-de-ueno-se-movilizan-hoy-el-primer-grupo-sigue-sin-cobrar-y-bcp-pone-fecha-a-tercera-licitacion"
+   ],
+   [
+    "ABC Color (consulta dos depósitos)",
+    "https://www.abc.com.py/economia/2026/12/15/caso-ueno-bcp-transfiere-us-213-millones-en-activos-y-desde-hoy-ahorristas-podran-consultar-donde-esta-su-dinero/"
+   ]
+  ],
+  "upd": "A extração dos dados dos celulares de Peña foi concluída e o material está com o juiz, que ainda marcará a análise."
+ }
+}

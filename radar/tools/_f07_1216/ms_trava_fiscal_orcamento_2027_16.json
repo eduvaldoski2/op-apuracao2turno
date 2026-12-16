@@ -1,0 +1,36 @@
+{
+ "id": "ms_trava_fiscal_orcamento_2027_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Centro-Oeste · Mato Grosso do Sul",
+  "hora": "15/12",
+  "t": "Assembleia de Mato Grosso do Sul aprova teto de despesas e orçamento de R$ 27,99 bilhões para 2027",
+  "sub": "Regra proposta pelo governo Riedel limita o gasto à inflação e só admite aumento real com receita em alta e contas no azul.",
+  "dado": {
+   "n": "R$ 27,99 bi",
+   "l": "orçamento estadual de 2027"
+  },
+  "resumo": "A Assembleia Legislativa de Mato Grosso do Sul aprovou nesta terça-feira (15) a chamada trava fiscal e o orçamento de R$ 27,99 bilhões para 2027. O teto, proposto pelo governador Eduardo Riedel (PP), corrige a despesa pela inflação entre 2027 e 2030 e prevê medidas de contenção quando o limite for descumprido.",
+  "fundo": "A Assembleia Legislativa de Mato Grosso do Sul (Alems) aprovou nesta terça-feira (15), em Campo Grande, a chamada trava fiscal e o orçamento de R$ 27,99 bilhões para 2027. As duas matérias foram enviadas pelo governador Eduardo Riedel, do PP (direita), e passam a orientar os gastos do estado a partir do próximo ano.\n\nA trava é um teto de despesas com vigência de 2027 a 2030. Pela proposta enviada pelo Executivo em novembro, o gasto primário, aquele que não inclui a dívida, fica limitado ao do ano anterior corrigido pelo IPCA, o índice oficial de inflação. Aumento acima disso só é admitido se a receita também crescer em termos reais, se o estado tiver fechado o ano anterior no azul e se cumprir as metas de caixa.\n\nFicam fora do limite os gastos obrigatórios com saúde e educação, os repasses a municípios, a previdência e verbas vinculadas da União. O texto também fixa um piso de investimento, que começa em 8% da receita corrente líquida em 2027 e chega a 12% em 2030.\n\n## Alertas por cores\n\nUm comitê estadual deverá acompanhar as contas a cada dois meses, com bandeiras. A verde vale enquanto a despesa estiver abaixo de 97% do teto, a amarela, entre 97% e 100%, e a laranja, quando o limite for ultrapassado. O descumprimento em dois anos seguidos leva ao regime mais severo, que proíbe reajustes, criação de cargos e novos incentivos.\n\nO pano de fundo é o aperto nas contas. O estado não registra superávit primário desde 2023, e o saldo estava negativo em R$ 810 milhões até agosto.\n\n## Orçamento enxuto\n\nO orçamento cresce 2,95% em termos nominais sobre o de 2026. Pessoal e encargos somam R$ 13,49 bilhões, e os investimentos, R$ 2,45 bilhões. A reserva para emendas individuais dos 24 deputados é de R$ 96 milhões.\n\nNa primeira votação, em 25 de novembro, o texto passou por unanimidade, mas recebeu ressalvas. O deputado Paulo Duarte (PSDB) questionou o crescimento abaixo da inflação, e Gleice Jane, do PT, partido de esquerda, votou a favor e cobrou mais detalhamento. O presidente da Alems, Gerson Claro (PP), já havia descrito a peça como conservadora, por ter sido calculada sobre uma base de receita fraca em 2025, com queda de 23,8% no imposto sobre o gás natural, e afirmou que não se tratava de aumentar tributos.\n\n## O que vem agora\n\nOs textos aprovados seguem para o governador, e tanto o orçamento quanto o teto foram desenhados para valer a partir de 1º de janeiro de 2027.\nNUMS R$ 27,99 bi|orçamento de 2027;2,95%|alta nominal sobre 2026;R$ 2,45 bi|investimentos previstos",
+  "fontes": [
+   [
+    "Correio do Estado (aprovação em 15/12)",
+    "https://correiodoestado.com.br/politica/2026/12/15/assembleia-aprova-trava-fiscal-e-orcamento-de-r-2799-bi-para-2027.html"
+   ],
+   [
+    "Correio do Estado (regras do teto)",
+    "https://correiodoestado.com.br/politica/2026/11/18/riedel-trava-crescimento-do-gasto-publico-e-cria-teto-de-despesas-inedito-em-ms.html"
+   ],
+   [
+    "A Crítica (1ª votação do orçamento)",
+    "https://acritica.net/economia/orcamento-ms-2027-27-99-bilhoes-aprovado-primeira-discussao-alems/"
+   ],
+   [
+    "A Crítica (avaliação do presidente da Alems)",
+    "https://acritica.net/politica/gerson-claro-detalha-orcamento-2027-loa-projetos-governo-refis-ipva-ibs/"
+   ]
+  ]
+ }
+}

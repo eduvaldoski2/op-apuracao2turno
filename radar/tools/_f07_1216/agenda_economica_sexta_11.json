@@ -1,0 +1,40 @@
+{
+ "id": "agenda_economica_sexta_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Agenda",
+  "hora": "16/12",
+  "t": "Varejo dos EUA abre quarta de indicadores, na véspera de relatório do BC e decisões de juros na Europa",
+  "sub": "Banco Central brasileiro, BCE e Banco da Inglaterra concentram a quinta-feira; o Japão encerra a rodada na sexta, com expectativa de alta nos três bancos estrangeiros.",
+  "dado": {
+   "n": "10h30",
+   "l": "horário de Brasília das vendas no varejo dos EUA nesta quarta"
+  },
+  "resumo": "Esta quarta-feira (16) traz o Questionário Pré-Copom, o IPC-S, o fluxo cambial e, nos Estados Unidos, vendas no varejo e produção industrial de novembro. Na quinta saem o Relatório de Política Monetária do Banco Central e as decisões de juros do Banco Central Europeu e do Banco da Inglaterra. O Japão decide na virada para sexta.",
+  "fundo": "A agenda desta quarta-feira (16) concentra os números de consumo e produção dos Estados Unidos e, no Brasil, o resultado do Questionário Pré-Copom, enquanto a quinta-feira (17) reúne o Relatório de Política Monetária do Banco Central, o Conselho Monetário Nacional (CMN) e as decisões de juros do Banco Central Europeu (BCE) e do Banco da Inglaterra. Não há reunião sobre juros hoje nos Estados Unidos nem no Brasil: ambos decidiram na semana passada.\n\nPela manhã saem, às 8h, o IPC-S, índice de preços da Fundação Getulio Vargas, e, às 9h, o questionário em que o Banco Central recolhe as expectativas de economistas antes da próxima reunião do Comitê de Política Monetária (Copom), em janeiro. Às 10h30 o governo americano divulga as vendas no varejo de novembro, seguidas pela produção industrial, às 11h15, e pelas prévias dos índices de gerentes de compras, às 11h45. O fluxo cambial semanal brasileiro está previsto para as 14h30.\n\n## O que o mercado espera dos EUA\n\nAs projeções para o varejo americano vão da estabilidade a uma alta de 0,1% em novembro, depois de avanço de 0,2% em outubro. A queda do preço da gasolina, de mais de 11% no mês, tende a segurar a receita dos postos, e por isso analistas olham também o chamado grupo de controle, que exclui itens voláteis e pode ter subido 0,4%. Os números ajudam a medir o fôlego da maior economia do mundo depois de o Federal Reserve, o banco central americano, elevar os juros para a faixa de 4% a 4,25% e indicar novas altas em 2027.\n\n## Ata do Copom e relatório do BC\n\nA véspera trouxe a ata do Copom, com a taxa básica, a Selic, em 13,75% ao ano. O comitê apontou sinais mais claros de desaceleração da atividade, mas disse que as expectativas de inflação acima da meta pedem juros altos por mais tempo, sem fixar quando os cortes voltam. O relatório de quinta, às 8h, atualiza as projeções do Banco Central para preços e crescimento, e é nele que investidores vão procurar pistas sobre 2027. O CMN, que reúne o comando da área econômica e do BC, encontra-se às 9h.\n\n## Bancos centrais lá fora\n\nO Banco da Inglaterra decide na quinta às 9h de Brasília, e a expectativa é de alta da taxa de 4% para 4,25%. O BCE anuncia às 10h15, com previsão de elevação de 2,65% para 2,90%, novas projeções e entrevista da presidente Christine Lagarde. O Banco do Japão fecha a rodada na virada para sexta (18), quando o mercado espera aumento de 1,25% para 1,50%. No mesmo dia o Banco Central brasileiro publica as contas externas de novembro.\n\n## O que vem agora\n\nA sequência de decisões pode mexer no dólar e nos juros futuros, num momento em que a Bolsa brasileira está no menor nível desde janeiro e a moeda americana gira em torno de R$ 5,77.\n\nNUMS 10h30|vendas no varejo dos EUA, nesta quarta;13,75%|Selic ao ano;17/12|relatório do BC e decisões do BCE e da Inglaterra",
+  "fontes": [
+   [
+    "BP Money (agenda da semana)",
+    "https://bpmoney.com.br/economia/agenda-da-semana-ata-do-copom-e-decisoes-de-juros-globais-ficam-no-radar/"
+   ],
+   [
+    "InvestingLive (expectativas para os bancos centrais)",
+    "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+   ],
+   [
+    "RBC Economics (varejo dos EUA)",
+    "https://www.rbc.com/en/economics/us-week-ahead/retail-momentum-to-continue-with-help-from-lower-gas-prices/"
+   ],
+   [
+    "BrazilEconomy (ata e relatório)",
+    "https://brazileconomy.com.br/economia/2026/12/mercado-busca-pistas-sobre-juros-em-2027-na-ultima-ata-do-copom-do-ano/"
+   ],
+   [
+    "Campo Grande News (ata)",
+    "https://www.campograndenews.com.br/economia/dolar-fecha-a-r-5-77-em-dia-de-cautela-com-juros-no-brasil-e-nos-eua"
+   ]
+  ],
+  "upd": "Com a ata do Copom divulgada na terça, o foco passa aos indicadores americanos desta quarta e às decisões de juros de quinta e sexta, agora com as expectativas para cada banco central."
+ }
+}

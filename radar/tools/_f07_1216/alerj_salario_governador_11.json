@@ -1,0 +1,37 @@
+{
+ "id": "alerj_salario_governador_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Regiões · Rio de Janeiro",
+  "hora": "16/12",
+  "t": "Alerj tem na pauta desta quarta aumento de 64,6% para o salário do governador do Rio",
+  "sub": "Pacote também reajusta vice e secretários; Douglas Ruas diz que continuará recebendo como policial civil.",
+  "dado": {
+   "n": "R$ 36 mil",
+   "l": "salário proposto para o governador"
+  },
+  "resumo": "A Assembleia Legislativa do Rio tem na pauta desta quarta (16) o projeto que eleva o salário do governador de R$ 21.868,14 para R$ 36 mil. Vice e secretários também teriam aumento. A votação havia sido adiada no dia 10 por causa de emendas. Deputados do PSOL e do PDT contestam a proposta.",
+  "fundo": "A Assembleia Legislativa do Rio de Janeiro (Alerj) tem na pauta desta quarta-feira (16) a votação do projeto que eleva o salário do governador de R$ 21.868,14 para R$ 36 mil, alta de 64,6%. O texto também reajusta os vencimentos do vice, dos secretários e dos subsecretários e, se aprovado e sancionado, alcançará o governo que toma posse em janeiro.\n\n## O que muda nos salários\n\nA proposta foi elaborada pela Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle da Alerj. O vice-governador passaria de R$ 18.421,99 para R$ 34 mil, aumento de 84,5%, o maior do pacote. Os secretários estaduais iriam do mesmo valor atual para R$ 30 mil, e os subsecretários chegariam a R$ 26 mil.\n\nO argumento para a mudança é que os valores não são corrigidos desde 2015. A inflação medida pelo IPCA, o índice oficial, somou 89,56% no período. Mesmo com o reajuste, o governador fluminense receberia menos que o de Minas Gerais, com R$ 41.845,49, e um pouco menos que o de São Paulo, com R$ 36.301,53.\n\n## Adiamento e emendas\n\nA votação estava prevista para 10 de dezembro, em sessão extraordinária, mas foi retirada de pauta depois que o projeto recebeu emendas. O plenário tem 70 deputados.\n\nO governador eleito Douglas Ruas (PL, direita), que hoje preside a Alerj, afirmou que não pretende receber o subsídio do cargo e que continuará com a remuneração de policial civil, sua carreira de origem. Ele anunciou uma emenda para permitir que governadores que sejam servidores efetivos façam essa opção.\n\n## Críticas e disputa na Justiça\n\nO deputado Flávio Serafini (PSOL, esquerda) criticou o reajuste diante dos salários pagos aos demais servidores. O deputado Vitor Junior (PDT, esquerda) recorreu ao Tribunal de Justiça do Rio para tentar suspender a votação.\n\nA comparação com o funcionalismo pesa no debate: a remuneração média dos servidores estaduais é de cerca de R$ 10 mil, e o teto de um professor da rede estadual fica em torno de R$ 7,3 mil. A discussão ocorre ainda com previsão de déficit bilionário nas contas do estado para 2027. A estimativa de custo anual apresentada quando o projeto chegou à Casa era de R$ 16,36 milhões. Em 2022, uma proposta semelhante foi discutida e não passou pelo plenário.\n\n## O que vem agora\n\nSe passar pelo plenário, o projeto segue para sanção. Os novos valores valeriam a partir do primeiro dia do mês seguinte à publicação.\n\nNUMS R$ 36 mil|salário proposto para o governador;64,6%|reajuste do governador;89,56%|inflação desde 2015",
+  "fontes": [
+   [
+    "g1 RJ",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-vota-nesta-quarta-aumento-no-salario-do-governador-do-rj.ghtml"
+   ],
+   [
+    "Diário do Rio",
+    "https://diariodorio.com/politica/2026/12/10/douglas-ruas-diz-que-mantera-salario-de-policial-enquanto-alerj-vota-aumento-para-governador-e-secretarios-do-rio.html"
+   ],
+   [
+    "Correio da Manhã",
+    "https://www.correiodamanha.com.br/estado-do-rio/2026/12/342555-alerj-adia-votacao-de-reajuste-de-65-no-salario-do-governador-do-rio.html"
+   ],
+   [
+    "NSC Total",
+    "https://www.nsctotal.com.br/politica/governador-eleito-do-rio-douglas-ruas-pode-ganhar-aumento-de-64-no-salario-saiba-qual-sera-o-valor"
+   ]
+  ],
+  "upd": "Depois de sair de pauta no dia 10 para análise de emendas, o projeto volta ao plenário nesta quarta."
+ }
+}

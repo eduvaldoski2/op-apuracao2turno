@@ -1,0 +1,37 @@
+{
+ "id": "rj_stf_adpf_1362_governador_15",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Regiões · Rio de Janeiro",
+  "hora": "15/12",
+  "t": "STF encerra ação por segundo turno no Rio por 7 a 3 e mantém vitória de Ruas",
+  "sub": "Maioria entendeu que a ação do PSD não era a via adequada; diplomação de Douglas Ruas está marcada para sexta-feira (18).",
+  "dado": {
+   "n": "7 a 3",
+   "l": "placar no STF pela extinção da ação do PSD"
+  },
+  "resumo": "O Supremo Tribunal Federal extinguiu por 7 votos a 3 a ação do PSD que pedia segundo turno para o governo do Rio de Janeiro entre Eduardo Paes e Douglas Ruas. A maioria seguiu o relator, Cristiano Zanin, e não examinou o mérito. Gilmar Mendes, Flávio Dino e Edson Fachin divergiram. A diplomação de Ruas está marcada para sexta-feira (18).",
+  "upd": "O julgamento terminou na noite de terça com 7 a 3 pela extinção da ação; Dino e Fachin se somaram a Gilmar na divergência.",
+  "fundo": "O Supremo Tribunal Federal (STF) extinguiu, por 7 votos a 3, a ação em que o Partido Social Democrático (PSD), de centro, pedia segundo turno na eleição para o governo do Rio de Janeiro. O julgamento virtual terminou na noite de terça-feira (15), sem exame do mérito, e mantém a vitória de Douglas Ruas (PL), de direita, sobre Eduardo Paes (PSD).\n\n## O placar\n\nPrevaleceu o voto do relator, Cristiano Zanin, para quem a ação escolhida pelo partido não era a via adequada para contestar o resultado. Acompanharam esse entendimento Alexandre de Moraes, Dias Toffoli, Cármen Lúcia, Kassio Nunes Marques, André Mendonça e Luiz Fux, o último a se manifestar. Gilmar Mendes, Flávio Dino e o presidente do tribunal, Edson Fachin, divergiram para que o processo fosse analisado.\n\nA ação era uma Arguição de Descumprimento de Preceito Fundamental (ADPF), a de número 1362, instrumento usado para alegar que um ato do poder público fere princípios da Constituição. Para Zanin, ela não pode substituir os recursos da Justiça Eleitoral, que ainda estão pendentes no caso.\n\n## A disputa sobre os votos\n\nA controvérsia nasceu com os 274.411 votos dados em 4 de outubro a Anthony Garotinho (Republicanos), de direita, ex-governador que teve a candidatura negada. Quatro dias depois, o Tribunal Superior Eleitoral (TSE) confirmou o indeferimento e, por 5 votos a 2, retirou esses votos do cálculo da maioria absoluta.\n\nCom a exclusão, Ruas passou de 49,27% para 50,88% dos votos válidos, o suficiente para vencer no primeiro turno. Paes ficou com 42,76%. O PSD contestou a retirada e pediu ao Supremo que determinasse uma nova rodada de votação. Em novembro, Zanin negou o pedido de decisão provisória feito pelo partido.\n\n## O que disse a divergência\n\nGilmar Mendes argumentou que o caso ultrapassa a disputa fluminense e permitiria ao STF fixar uma regra sobre a contagem de votos de candidatos cujo registro ainda não é definitivo. Ele também sustentou que a existência de recursos eleitorais não deveria impedir de antemão o uso desse tipo de ação, e que o PSD questiona um dispositivo do Código Eleitoral de 1965 à luz da Constituição de 1988. A divergência tratava de admitir o processo, e Gilmar não defendeu, em seu voto, a realização de um novo turno.\n\n## O que vem agora\n\nA diplomação de Ruas, ato em que a Justiça Eleitoral formaliza a vitória, está marcada para sexta-feira (18). A decisão do Supremo encerra a ação sem dizer se a exclusão dos votos de Garotinho foi correta, discussão que segue no âmbito da Justiça Eleitoral.\n\nNUMS 7 a 3|placar pela extinção da ação;50,88%|votos válidos de Ruas após a exclusão dos votos de Garotinho;274.411|votos de Garotinho retirados do cálculo",
+  "fontes": [
+   [
+    "O Dia (placar final)",
+    "https://odia.ig.com.br/rio-de-janeiro/2026/12/7331946-por-maioria-stf-rejeita-acao-que-pede-segundo-turno-na-eleicao-do-rj.html"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/15/votacao-stf-acao-2o-turno-no-rj.ghtml"
+   ],
+   [
+    "Diário do Rio",
+    "https://diariodorio.com/politica/2026/12/15/stf-forma-maioria-contra-segundo-turno-entre-eduardo-paes-e-douglas-ruas-no-rio.html"
+   ],
+   [
+    "Congresso em Foco (votos e antecedentes)",
+    "https://congressoemfoco.com.br/noticia/132247/gilmar-diverge-de-zanin-e-moraes-e-vota-para-analisar-2-turno-no-rj"
+   ]
+  ]
+ }
+}

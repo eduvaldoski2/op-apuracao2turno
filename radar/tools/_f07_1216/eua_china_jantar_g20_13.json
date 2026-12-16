@@ -1,0 +1,32 @@
+{
+ "id": "eua_china_jantar_g20_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Estados Unidos e China",
+  "hora": "15/12",
+  "t": "Trump diz a Xi que aceita vender mais chips à China, segundo relato de Pequim",
+  "sub": "Jantar a portas fechadas em Miami não teve comunicado da Casa Branca; versão chinesa omite a trégua comercial que vence em janeiro.",
+  "dado": {
+   "n": "10/1",
+   "l": "data em que expira a trégua comercial"
+  },
+  "resumo": "Donald Trump disse a Xi Jinping que os Estados Unidos aceitam exportar mais semicondutores à China, segundo o relato chinês do jantar de terça (15), em Miami. Trump teria afirmado que a política para Taiwan não mudou. A Casa Branca não divulgou comunicado, e a trégua comercial, que vence em janeiro, ficou fora.",
+  "fundo": "O presidente dos Estados Unidos, Donald Trump, disse ao presidente da China, Xi Jinping, que o país está disposto a exportar mais semicondutores aos chineses, segundo o relato de Pequim sobre o jantar dos dois em Miami, na terça-feira (15). Foi o quarto encontro entre eles no ano, ao fim da cúpula do G20, grupo das maiores economias do mundo.\n\nO jantar durou pouco mais de duas horas e meia no resort Trump National Doral, a portas fechadas, sem imprensa nem declarações. A Casa Branca não havia divulgado comunicado próprio, e Trump seguiu depois para Palm Beach. Por isso, o que se conhece da conversa vem da versão chinesa.\n\n## Chips e Taiwan\n\nDe acordo com o relato, os dois lados se comprometeram com uma cooperação mutuamente benéfica em semicondutores, sem detalhar o que será liberado. Hoje os Estados Unidos usam controles de exportação para impedir a China de comprar os chips mais potentes, e o governo americano havia apertado recentemente as regras para os modelos avançados.\n\nSobre Taiwan, ilha autogovernada que Pequim considera parte de seu território, Trump teria dito que a política americana não mudou e que Washington não apoia as ideias e ações do líder taiwanês. O governo chinês afirmou que a independência da ilha e a paz são inconciliáveis. A conversa passou também pela península coreana e pelo Japão. Xi chamou 2026 de ano histórico para a relação bilateral.\n\n## Pendências no comércio\n\nA versão chinesa não mencionou a trégua comercial, prorrogada em setembro até 10 de janeiro de 2027, nem as salvaguardas para inteligência artificial. Um porta-voz se recusou a responder sobre os dois temas. Cortes de tarifas sobre US$ 30 bilhões em produtos não sensíveis de cada lado foram anunciados, mas sem prazo definido.\n\nO cumprimento das promessas é irregular. A China parece atender à meta de compra de soja, de ao menos 25 milhões de toneladas por ano entre 2026 e 2028, mas o compromisso separado de adquirir pelo menos US$ 17 bilhões anuais em outros produtos agrícolas não se materializou. Persistem atrasos nas licenças para terras raras, minerais usados na indústria de alta tecnologia. Trump disse esperar uma encomenda de 250 aviões Boeing adicionais, sem confirmação chinesa.\n\n## A avaliação\n\nAnalistas receberam o encontro com cautela. Orville Schell, da Asia Society, afirmou que nenhum grande tema foi resolvido ou sequer discutido a fundo nas três cúpulas entre os dois que acompanhou. Scott Kennedy, do centro de estudos CSIS, classificou as reuniões como historicamente impressionantes e historicamente modestas no que foi acertado.\n\n## O que vem agora\n\nO próximo prazo é 10 de janeiro, quando expira a trégua comercial. Falta saber se o governo americano confirmará a oferta sobre os chips e quais modelos ela alcançaria.\nNUMS 4º|encontro entre Trump e Xi em 2026;10/1|fim da trégua comercial;US$ 30 bilhões|em produtos com corte de tarifas anunciado de cada lado",
+  "fontes": [
+   [
+    "ABC News Australia (relato do jantar e comércio)",
+    "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+   ],
+   [
+    "SBS News (temas do encontro)",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008896331"
+   ],
+   [
+    "South China Morning Post (contexto do encontro)",
+    "https://scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy"
+   ]
+  ],
+  "upd": "O jantar aconteceu na noite de terça, e Pequim informou que Trump aceita exportar mais chips e reafirmou a posição sobre Taiwan."
+ }
+}

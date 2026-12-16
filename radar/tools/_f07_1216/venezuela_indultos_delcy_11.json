@@ -1,0 +1,36 @@
+{
+ "id": "venezuela_indultos_delcy_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Venezuela",
+  "hora": "15/12",
+  "t": "Venezuela já soltou ao menos 202 presos após indulto, entre eles militares acusados de rebelião",
+  "sub": "Governo anunciou o benefício para cerca de 1.200 pessoas, mas não publicou a lista; um dos libertados relatou tortura.",
+  "dado": {
+   "n": "202",
+   "l": "libertações confirmadas pelo Foro Penal até a tarde de 15/12"
+  },
+  "resumo": "A ONG Foro Penal confirmou 202 libertações na Venezuela até a tarde de terça (15), um dia depois de Delcy Rodríguez anunciar indulto para cerca de 1.200 pessoas. Militares detidos há anos e um assessor jurídico de María Corina Machado estão entre os beneficiados. O governo não divulgou a lista completa.",
+  "fundo": "A organização venezuelana Foro Penal havia confirmado 202 libertações até o fim da tarde de terça-feira (15), um dia depois de a presidente interina, Delcy Rodríguez, anunciar em Caracas um indulto para cerca de 1.200 pessoas. Militares presos há anos por acusações de rebelião e conspiração estão entre os primeiros soltos.\n\nO número de libertados cresceu ao longo do dia: pela manhã, a entidade, que presta assistência jurídica a presos políticos, contava 141. O total ainda fica abaixo dos mais de 300 detidos que o governo disse que sairiam da cadeia. Os demais beneficiados cumprem medidas cautelares ou regimes alternativos e devem ter as restrições encerradas.\n\n## Quem saiu\n\nEntre os primeiros libertados estão o capitão reformado Juan Carlos Caguaripano, o tenente-coronel Igbert Marín Chaparro e Josnars Baduel, filho do ex-ministro da Defesa Raúl Isaías Baduel. Também foi beneficiado Perkins Rocha, assessor jurídico da líder opositora María Corina Machado, que teve a tornozeleira eletrônica retirada. A lista inclui venezuelanos com dupla nacionalidade e estrangeiros, como colombianos, cubanos e espanhóis.\n\nUm dos soltos, o militar Alberto Salazar Cabañas, disse ter perdido a visão do olho esquerdo por causa de torturas sofridas na prisão. Alfredo Romero, diretor do Foro Penal, afirmou que os militares formam o maior grupo de presos políticos e que ainda há vários deles atrás das grades. A equipe da ONG continuava checando caso a caso.\n\n## O que diz o governo\n\nRodríguez, que comanda o país desde a captura de Nicolás Maduro por tropas dos Estados Unidos, em janeiro, admitiu falhas no sistema judicial. Disse que a Justiça não agiu por anos com a mesma balança para todos e que confundiu pobreza com delito. Ela não anunciou mecanismos para responsabilizar quem cometeu abusos.\n\nO decreto alcança casos ligados a conflito político, à criminalização da pobreza e a problemas graves de saúde. Ficam de fora acusados ou condenados por tráfico de drogas, violência contra a mulher, extorsão e homicídio consumado, segundo o procurador-geral, Larry Devoe.\n\n## O que falta\n\nO governo não publicou a lista nominal dos beneficiados. Antes do indulto, o Foro Penal contava 319 presos políticos no país, e outras organizações falavam em cerca de 400. Em fevereiro, uma lei de anistia aprovada pela Assembleia Nacional já havia encerrado, segundo o governo, quase 9.000 processos, mas opositores e ONGs criticaram a lentidão e as recusas de pedidos.\n\n## O que vem agora\n\nAs libertações devem continuar nos próximos dias. O Ministério Público informou que vai apresentar à Justiça 200 pedidos humanitários de pessoas que não se enquadram nos critérios do decreto.\nNUMS 202|libertações confirmadas pelo Foro Penal até a tarde de terça;1.200|beneficiados pelo indulto, segundo o governo;319|presos políticos contados antes do indulto",
+  "fontes": [
+   [
+    "El Nacional (202 libertações)",
+    "https://www.elnacional.com/2026/12/foro-penal-confirma-178-excarcelaciones-tras-anuncio-de-indultos/"
+   ],
+   [
+    "El Diario (critérios e pendências)",
+    "https://eldiario.com/2026/12/15/indulto-venezuela-2/"
+   ],
+   [
+    "Bloomberg Línea (militares libertados)",
+    "https://www.bloomberglinea.com/latinoamerica/venezuela/militares-estan-entre-los-primeros-liberados-por-indulto-de-delcy-rodriguez-que-reconoce-fallas-en-el-sistema-judicial/"
+   ],
+   [
+    "SBT News (anúncio do indulto)",
+    "https://sbtnews.sbt.com.br/noticia/mundo/venezuela-concede-anistia-a-1-200-pessoas-incluindo-presos-politicos"
+   ]
+  ],
+  "upd": "As libertações verificadas chegaram a 202 na tarde de terça, incluindo militares, e Delcy Rodríguez admitiu falhas na Justiça."
+ }
+}

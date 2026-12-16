@@ -1,0 +1,36 @@
+{
+ "id": "rj_isp_homicidios_novembro_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Regiões · Rio de Janeiro",
+  "hora": "15/12",
+  "t": "Homicídios no estado do Rio sobem 21% em novembro, enquanto roubos de carga e veículos caem",
+  "sub": "Mortes violentas cresceram 14,9% no mês, mas ainda acumulam queda de 8,8% no ano.",
+  "dado": {
+   "n": "21,4%",
+   "l": "alta dos homicídios dolosos em novembro"
+  },
+  "resumo": "O estado do Rio teve 250 vítimas de homicídio doloso em novembro, 21,4% a mais que um ano antes, segundo o Instituto de Segurança Pública. A letalidade violenta subiu 14,9%, para 317 mortes. Roubos de veículos e de carga caíram mais da metade, e o acumulado do ano ainda mostra queda das mortes.",
+  "fundo": "O estado do Rio de Janeiro registrou 250 vítimas de homicídio doloso, aquele em que há intenção de matar, em novembro, alta de 21,4% sobre as 206 do mesmo mês de 2025. Os dados foram divulgados na terça-feira (15) pelo Instituto de Segurança Pública (ISP), órgão do governo estadual responsável pelas estatísticas criminais, que também apontou queda superior a 50% nos roubos de veículos e de carga.\n\n## Mortes violentas sobem no mês\n\nO avanço dos homicídios puxou o indicador de letalidade violenta, que reúne homicídios dolosos, feminicídios, latrocínios (roubos seguidos de morte), lesões corporais seguidas de morte e mortes por intervenção de agentes do estado. Foram 317 vítimas em novembro, aumento de 14,9% na comparação anual.\n\nNo acumulado de janeiro a novembro, porém, os indicadores de violência letal seguem em queda. O estado contabilizou 2.440 vítimas de homicídio doloso no período, menos que no ano anterior, e a letalidade violenta recuou 8,8%.\n\n## Roubos em queda\n\nOs crimes contra o patrimônio foram na direção contrária à das mortes. Os roubos de veículos e de carga caíram mais da metade em novembro na comparação com o mesmo mês de 2025, segundo o balanço.\n\nO resultado contrasta com o quadro que o próprio instituto mostrava para outubro, quando os roubos de veículos ainda acumulavam alta de 2,4% no ano, com 19.387 registros. Os roubos de carga somavam 2.260 casos até outubro, queda de 3,5%.\n\n## A virada em relação a outubro\n\nA alta de novembro interrompe o sinal do mês anterior. Em outubro, o estado havia registrado 274 mortes violentas, queda de 36,4% sobre outubro de 2025, e 219 vítimas de homicídio doloso, redução de 7,2%. As mortes em ações policiais tinham recuado 79%, para 37.\n\nEntre janeiro e outubro, a letalidade violenta caía 10,8%. Com o resultado de novembro, a redução acumulada ficou menor, em 8,8%.\n\nSetembro também havia sido de retração: a letalidade violenta somou 250 vítimas no mês, 25,4% menos que um ano antes, e os roubos de carga caíram 47%. Naquele momento, o acumulado de nove meses mostrava queda de 6,9% nas mortes violentas e de 19,5% nos roubos de rua, com alta de 3,6% nos roubos de veículos e de 12,7% na apreensão de fuzis.\n\n## O que vem agora\n\nO balanço fechado de 2026, com os dados de dezembro, permitirá confirmar se a queda das mortes violentas no ano se mantém.\n\nNUMS 250|vítimas de homicídio doloso em novembro;317|mortes violentas no mês;8,8%|queda da letalidade violenta no ano",
+  "fontes": [
+   [
+    "g1 RJ",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/isp-homicidios-no-rj-sobem-em-novembro-e-roubos-de-veiculos-e-carga-caem.ghtml"
+   ],
+   [
+    "O Dia",
+    "https://odia.ig.com.br/rio-de-janeiro/2026/12/7331937-estado-do-rio-registra-alta-de-149-nas-mortes-violentas-em-novembro.html"
+   ],
+   [
+    "Diário do Rio (balanço de outubro)",
+    "https://diariodorio.com/seguranca/2026/11/17/mortes-violentas-caem-364-em-outubro-no-rio-mas-roubos-de-veiculos-acumulam-alta-em-2026.html"
+   ],
+   [
+    "Diário do Rio (balanço de setembro)",
+    "https://diariodorio.com/seguranca/2026/10/16/criminalidade-no-rio-mortes-violentas-caem-69-mas-roubos-de-veiculos-crescem-36.html"
+   ]
+  ]
+ }
+}

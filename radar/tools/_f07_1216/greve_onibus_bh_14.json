@@ -1,0 +1,45 @@
+{
+ "id": "greve_onibus_bh_14",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Regiões · Minas Gerais",
+  "hora": "15/12",
+  "t": "Sem acordo, greve de ônibus em BH chega à audiência no TRT com novos atos previstos",
+  "sub": "Grupos independentes falam em parar estações nesta quarta; prefeitura diz que 300 mil ficaram sem atendimento na sexta.",
+  "dado": {
+   "n": "300 mil",
+   "l": "passageiros sem atendimento na greve de sexta (11)"
+  },
+  "resumo": "A greve de ônibus em Belo Horizonte não acabou. Depois de paralisações na terça (15), com coletivos parados na Avenida Afonso Pena e na Pedro II, rodoviários e empresas voltam ao Tribunal Regional do Trabalho às 9h desta quarta (16). Grupos independentes anunciaram novos atos nas estações Pampulha, Venda Nova e Vilarinho.",
+  "fundo": "Motoristas de ônibus de Belo Horizonte chegam a esta quarta-feira (16) sem acordo salarial e com duas frentes abertas: uma audiência de conciliação marcada para as 9h no Tribunal Regional do Trabalho da 3ª Região (TRT-MG) e uma nova mobilização anunciada por grupos independentes da categoria, após um terceiro dia de paralisação na terça (15) que levou ônibus parados à Avenida Afonso Pena, sede da prefeitura.\n\n## O que acontece nesta quarta\n\nO Sindicato dos Trabalhadores em Rodoviários de Belo Horizonte e Região (STTRBH) convocou os motoristas a comparecer à sede do tribunal durante a audiência. A entidade também desmentiu a informação de que teria aceitado o reajuste de 5,6% proposto pelas empresas e disse que grupos infiltrados no movimento tumultuam a negociação.\n\nFora do sindicato, a categoria promete parar o atendimento nas estações Pampulha, Venda Nova e Vilarinho e em avenidas da capital. Representantes dos movimentos independentes se reuniram na tarde de terça com o prefeito Álvaro Damião (União Brasil, direita) e disseram que vão desestimular a greve nos grupos de motoristas, sem garantir que não haverá atos por conta própria.\n\n## A terça de ônibus parados\n\nA paralisação continuou mesmo com a greve geral suspensa por decisão do TRT até esta quarta. Pela manhã, motoristas estacionaram coletivos na Afonso Pena, e a Guarda Municipal avisou que multaria os veículos parados em local proibido. Houve confusão entre trabalhadores e agentes, e o motorista Hélio Alves foi conduzido. Ele assinou um termo circunstanciado (registro de infração de menor gravidade), foi liberado e negou ter tentado agredir um guarda.\n\nÀ tarde, o movimento se estendeu à Avenida Pedro II, na altura do bairro Carlos Prates, na região Noroeste, com bloqueio no sentido Centro. A paralisação também atingiu linhas metropolitanas, com parte da frota sem deixar as garagens.\n\n## Como se chegou aqui\n\nA categoria fez uma greve de advertência na sexta-feira (11). Segundo a prefeitura, só naquele dia cerca de 300 mil passageiros ficaram sem atendimento e aproximadamente 8 mil viagens foram canceladas. O município informou que deixará de repassar R$ 750 mil às empresas.\n\nNa segunda-feira (14), o tribunal suspendeu a greve geral, mas motoristas pararam por conta própria, a começar pela Avenida Amazonas. O STTRBH afirmou que os atos foram espontâneos e alertou que paralisações fora dos trâmites legais podem gerar punições aos trabalhadores. O sindicato das empresas, o SetraBH, repudiou o movimento e acionou o tribunal.\n\n## O que está na mesa\n\nAs empresas ofereceram 5,6% de reajuste salarial e cerca de 15% no tíquete-alimentação, percentuais que o sindicato dos rodoviários considerou insuficientes. A Câmara de Dirigentes Lojistas de Belo Horizonte (CDL-BH) pediu acordo urgente para que a falta de transporte não prejudique as vendas de Natal, estimadas em R$ 2,59 bilhões na cidade.\n\n## O que vem agora\n\nA audiência desta quarta deve indicar se há acordo ou se a greve geral volta a ser uma possibilidade.\n\nNUMS 5,6%|reajuste oferecido pelas empresas;300 mil|passageiros sem atendimento na sexta (11);R$ 750 mil|que a prefeitura não vai repassar",
+  "fontes": [
+   [
+    "O Tempo (audiência)",
+    "https://www.otempo.com.br/cidades/2026/12/15/sindicato-convoca-motoristas-de-bh-a-comparecerem-ao-trt-nesta-quarta-feira-16"
+   ],
+   [
+    "O Tempo (reunião com o prefeito)",
+    "https://www.otempo.com.br/cidades/2026/12/15/apos-reuniao-com-damiao-movimentos-independentes-prometem-desestimular-greve-de-motoristas-em-bh"
+   ],
+   [
+    "O Tempo (balanço da prefeitura)",
+    "https://www.otempo.com.br/cidades/2026/12/15/greve-de-onibus-afeta-300-mil-passageiros-em-um-dia-e-pbh-nao-vai-pagar-r-750-mil-para-empresas"
+   ],
+   [
+    "Estado de Minas (Pedro II)",
+    "https://www.em.com.br/gerais/2026/12/7554814-greve-em-bh-motoristas-ampliam-movimento-e-param-avenida-pedro-ii.html"
+   ],
+   [
+    "Estado de Minas (confronto)",
+    "https://www.em.com.br/gerais/2026/12/7554638-video-motoristas-de-onibus-e-guardas-entram-em-confronto-na-frente-da-pbh.html"
+   ],
+   [
+    "Diário do Comércio",
+    "https://diariodocomercio.com.br/economia/sindicatos-paralisacao-onibus-bh/"
+   ]
+  ],
+  "upd": "Paralisação seguiu na terça, com confusão diante da prefeitura; audiência no TRT é nesta quarta, e grupos independentes anunciam novos atos."
+ }
+}

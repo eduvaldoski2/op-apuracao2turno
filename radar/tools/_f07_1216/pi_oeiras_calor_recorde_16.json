@@ -1,0 +1,44 @@
+{
+ "id": "pi_oeiras_calor_recorde_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Nordeste · Clima",
+  "hora": "15/12",
+  "t": "Oeiras, no Piauí, soma 63 dias a 40°C em 2026, e calor dobra conta de luz de moradores",
+  "sub": "Comércio local viu a procura por climatizadores triplicar; Defesa Civil alertou para onda de calor no estado até esta quarta.",
+  "dado": {
+   "n": "63",
+   "l": "dias com 40°C ou mais em Oeiras em 2026"
+  },
+  "resumo": "Oeiras, no Piauí, chegou a 63 dias com temperaturas de 40°C ou mais em 2026, recorde nacional. Moradores relatam que a conta de luz chega a dobrar com o ar-condicionado ligado e que a procura por climatizadores triplicou no comércio. A Defesa Civil alertou para a onda de calor no estado até o dia 16.",
+  "fundo": "Oeiras, no interior do Piauí, chegou a 63 dias com temperaturas de 40°C ou mais em 2026, um recorde nacional. O calor mudou a rotina e o orçamento das famílias: moradores relatam que a conta de luz chega a dobrar quando o ar-condicionado fica ligado por dez horas, em relato publicado nesta terça-feira (15).\n\nA corrida por alívio apareceu no comércio. No período mais crítico, a procura por ventiladores e aparelhos de ar-condicionado triplicou na cidade, e as vendas do setor cresceram 30% em relação a 2025. Outubro foi o pior mês, com 25 dias de calor extremo.\n\nO fenômeno não se limitou a um município. No ranking nacional de calor, o Piauí ocupou as quatro primeiras posições. O climatologista Werton Costa atribui o quadro de 2026 a uma combinação do El Niño, aquecimento anormal das águas do Pacífico que altera o regime de chuvas, com as mudanças climáticas, a continentalidade, que é a distância do mar, e o crescimento das cidades.\n\n## Dezembro ainda quente\n\nA reta final da primavera trouxe novos avisos. Em 8 de dezembro, seis estações do Instituto Nacional de Meteorologia (Inmet) no Piauí passaram de 40°C. Castelo do Piauí marcou 41,2°C, Oeiras, 41,1°C, e a capital, Teresina, 40,8°C. Campo Maior, Picos e São João do Piauí também superaram a marca.\n\nNo dia seguinte, o Inmet emitiu alerta vermelho de onda de calor, o nível de grande perigo, para áreas de Piauí, Bahia, Goiás, Minas Gerais e Tocantins, com validade até o dia 14. O aviso previa máximas mais de 5°C acima da média por pelo menos cinco dias seguidos e alcançava cerca de 3 milhões de pessoas. No Piauí, o sudoeste estava na área de risco, e a condição foi classificada como de risco à saúde.\n\nNo sábado (12), a previsão para Teresina chegava a 41°C, com mínima de 25°C e pouca chuva no sul do estado. O calor é a continuação de uma estação seca severa: em agosto, Oeiras já havia registrado a maior temperatura do país em um dia, 39,8°C, com umidade do ar de apenas 14%, e mais de 90% do território piauiense esteve sob alertas de baixa umidade.\n\nNa segunda-feira (14), último dia do alerta, a previsão para Teresina ia de 26°C a 39°C, com umidade relativa do ar perto de 30% à tarde. A Defesa Civil estadual classificou o tema como sério e urgente e avisou a população de que a onda de calor seguiria até o dia 16.\n\n## O que vem agora\n\nO verão começa na próxima segunda-feira (21). Atualizações sobre a intensidade e a área dos avisos cabem ao Inmet.\nNUMS 63|dias a 40°C ou mais em Oeiras em 2026;30%|alta nas vendas de ventilação e refrigeração;41,2°C|máxima em Castelo do Piauí em 8/12",
+  "fontes": [
+   [
+    "g1 Piauí (rotina em Oeiras)",
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-cidade.ghtml"
+   ],
+   [
+    "IstoÉ (alerta vermelho do Inmet)",
+    "https://istoe.com.br/onda-de-calor-alerta-vermelho-cinco-estados-dezembro-2026"
+   ],
+   [
+    "Brasil 61 (previsão de 12/12)",
+    "https://brasil61.com/n/previsao-de-calor-e-tempera-chega-a-41-c-no-piaui-neste-sabado-12-ptnd265257"
+   ],
+   [
+    "SBT News (calor e ar seco em agosto)",
+    "https://sbtnews.sbt.com.br/noticia/brasil/piaui-lidera-ranking-de-calor-e-baixa-umidade-no-brasil"
+   ],
+   [
+    "Meio Norte (aviso da Defesa Civil)",
+    "https://www.meionews.com/piaui/tema-serio-e-urgente-diretor-da-defesa-civil-alerta-piauienses-sobre-onda-de-calor-ate-o-dia-16-584018"
+   ],
+   [
+    "Brasil 61 (previsão de 14/12)",
+    "https://brasil61.com/n/previsao-do-tempo-no-nordeste-na-segunda-feira-14-onda-de-calor-mantem-alerta-vermelho-e-teresina-marca-39-c-ptnd265259"
+   ]
+  ]
+ }
+}

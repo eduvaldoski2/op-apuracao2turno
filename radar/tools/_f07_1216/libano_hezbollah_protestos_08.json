@@ -1,0 +1,36 @@
+{
+ "id": "libano_hezbollah_protestos_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Líbano",
+  "hora": "15/12",
+  "t": "Hezbollah cerca tribunal em Beirute, e premiê oferece diálogo sem recuar no caso dos explosivos",
+  "sub": "Protestos chegam ao 15º dia; na véspera, Israel atacou o vale do Bekaa pela primeira vez no governo Eisenkot.",
+  "dado": {
+   "n": "15",
+   "l": "dias seguidos de protestos do Hezbollah"
+  },
+  "resumo": "Apoiadores do Hezbollah cercaram na terça (15) o Palácio de Justiça de Beirute, no 15º dia seguido de protestos contra o envio de um caso de explosivos à corte de segurança. O premiê Nawaf Salam ofereceu diálogo dentro das instituições, sem recuar. Na véspera, Israel bombardeou o vale do Bekaa.",
+  "fundo": "Apoiadores do Hezbollah, partido e grupo armado xiita do Líbano, cercaram na terça-feira (15) o Palácio de Justiça de Beirute, no 15º dia seguido de protestos contra o governo. O primeiro-ministro, Nawaf Salam, disse estar pronto para dialogar dentro das instituições, mas não recuou. Na véspera, aviões de Israel haviam atacado o vale do Bekaa, no leste libanês.\n\nCentenas de manifestantes se concentraram diante do principal tribunal do país, sob forte presença militar, e depois houve concentração também em frente à sede do governo. No bairro de Ouzai, ativistas bloquearam o acesso ao aterro Costa Brava, um dos principais de Beirute, e o lixo se acumulou nas ruas. O ato no tribunal transcorreu de forma pacífica, um dia depois de o alvo ter sido o Banco Central.\n\n## A origem da crise\n\nO caso começou em 5 de outubro, quando forças de segurança apreenderam no posto de Dahr al-Baidar, a 35 quilômetros a leste da capital, um caminhão com mais de meia tonelada de explosivos. Treze integrantes do Hezbollah foram denunciados. O grupo reconheceu que a carga era sua, disse que seria usada contra a ocupação israelense no sul e exige a devolução do material e a libertação dos presos. Em 1º de dezembro, o governo enviou o processo ao Conselho Judicial, corte de segurança nacional cujas decisões não admitem recurso.\n\n## O que cada lado diz\n\nO deputado Ali Fayyad, do Hezbollah, afirmou que os protestos vão continuar até o governo voltar atrás e que as autoridades puseram o país no limiar de uma crise de parceria e estabilidade. Ele pediu desculpas pelos ferimentos em agentes de segurança, que atribuiu a um erro. O movimento também acusa o governo de negociar diretamente com Israel e de não condenar os ataques israelenses.\n\nSalam respondeu que a destruição no sul decorreu da decisão unilateral do Hezbollah de ir à guerra e da agressão de Israel. Disse que cerca de 150 militares e policiais ficaram feridos e pediu que a população evite confrontos. Em março, depois de o grupo disparar foguetes contra Israel e abrir uma nova guerra, o governo proibiu as atividades militares do Hezbollah e exigiu a entrega das armas. O movimento rejeita a exigência enquanto Israel não cessar os ataques e não se retirar.\n\n## Ataques no leste\n\nOs bombardeios de segunda-feira (14) no Bekaa foram os primeiros contra o Líbano desde a posse do governo do primeiro-ministro israelense Gadi Eisenkot. O Exército de Israel disse ter atingido depósitos subterrâneos de armas do Hezbollah. Israel ocupa mais de 5% do sul libanês, e centenas de milhares de moradores seguem deslocados.\n\n## O que vem agora\n\nNão há data para a decisão do Conselho Judicial. O Hezbollah promete manter a mobilização, e o governo condiciona qualquer conversa às instituições do Estado.\nNUMS 15|dias seguidos de protestos;13|integrantes do Hezbollah denunciados;150|militares e policiais feridos, segundo o premiê",
+  "fontes": [
+   [
+    "Al Jazeera (ato no tribunal)",
+    "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse"
+   ],
+   [
+    "Arab News (oferta de diálogo de Salam)",
+    "https://www.arabnews.com/middle-east/lebanons-pm-offers-dialogue-within-constitutional-institutions-as-hezbollah-protests-continue-3016572"
+   ],
+   [
+    "The National (campanha de bloqueios)",
+    "https://www.thenationalnews.com/news/mena/2026/12/15/hezbollah-targets-lebanon-justice-ministry-in-expanded-protest-campaign/"
+   ],
+   [
+    "Democracy Now (ataques no Bekaa)",
+    "https://www.democracynow.org/2026/12/15/headlines/israels_new_government_launches_attacks_on_lebanon_as_hezbollah_supporters_expand_protests"
+   ]
+  ],
+  "upd": "Os protestos chegaram ao 15º dia com cerco ao tribunal, Salam ofereceu diálogo, e Israel atacou o leste do país."
+ }
+}

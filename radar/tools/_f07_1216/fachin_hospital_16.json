@@ -1,0 +1,39 @@
+{
+ "id": "fachin_hospital_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "15/12",
+  "t": "Fachin é internado em Brasília com dor abdominal e passa por exames",
+  "sub": "Hospital informou que o presidente do STF estava clinicamente estável; a corte tem sessões marcadas para quarta e quinta antes do recesso.",
+  "dado": {
+   "n": "68 anos",
+   "l": "idade do presidente do STF, que tem histórico de diverticulite"
+  },
+  "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin, foi levado na terça-feira (15) ao Hospital DF Star, em Brasília, com dor abdominal, depois de passar mal no Conselho Nacional de Justiça. Segundo boletim, estava clinicamente estável e fazia exames. Não havia previsão de alta à noite. Ele tem histórico de diverticulite.",
+  "fundo": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), foi levado na tarde de terça-feira (15) ao Hospital DF Star, em Brasília, com dor abdominal, e a previsão à noite era de que permanecesse internado. Em boletim, o hospital informou que ele estava clinicamente estável e passava por exames para identificar a causa do desconforto.\n\n## Da sessão ao hospital\n\nFachin, de 68 anos, também preside o Conselho Nacional de Justiça (CNJ), órgão que fiscaliza o Judiciário. Na manhã de terça, ele conduziu a última sessão ordinária do ano do conselho e apresentou um balanço das ações de 2026. A indisposição surgiu quando o ministro ainda estava no prédio do CNJ. Ele passou por uma avaliação médica e, por recomendação, seguiu para o hospital.\n\nPor volta das 16h, o ministro ainda fazia exames, e a Secretaria de Comunicação do STF dizia não ter outras informações. A agenda previa para as 18h apenas a posse do procurador-geral de Justiça de Mato Grosso do Sul, na sede da Procuradoria-Geral da República. O boletim divulgado à noite não trouxe resultado de exames, diagnóstico nem previsão de alta.\n\n## Histórico de diverticulite\n\nO ministro tem diverticulite, inflamação de pequenas bolsas que se formam na parede do intestino grosso. No mês passado, uma crise o levou a cancelar a participação na 25ª Conferência Nacional da Advocacia Brasileira, em Salvador. Houve suspeita de que o mal-estar de terça seja um novo episódio do problema, mas a relação não foi confirmada pelos médicos nem pelo tribunal.\n\n## Semana de fechamento no Supremo\n\nA internação ocorre na última semana de trabalho antes do recesso. O STF tem as duas últimas sessões plenárias do ano marcadas para esta quarta (16) e quinta-feira (17). O recesso começa na sexta (18), os prazos processuais ficam suspensos até 31 de janeiro de 2027 e a corte passa a funcionar em regime de plantão para casos urgentes.\n\nNa noite de terça, horas depois da ida ao hospital, terminaram no plenário virtual julgamentos em que o presidente do tribunal já havia votado, entre eles o que validou a Lei da Dosimetria e o que manteve para esta quarta o início da escala 5x2. Nos dois, Fachin apresentou divergência em parte.\n\n## O que ainda não está confirmado\n\nNão há confirmação do diagnóstico, da data de alta nem de como ficará a condução das sessões plenárias desta quarta e quinta caso o ministro siga internado.\n\nNUMS 68 anos|idade do presidente do STF;2|sessões plenárias restantes no ano, em 16 e 17/12;31/1/2027|até quando ficam suspensos os prazos processuais",
+  "fontes": [
+   [
+    "CNN Brasil (boletim)",
+    "https://www.cnnbrasil.com.br/politica/fachin-apresenta-quadro-estavel-apos-sentir-dor-abdominal-diz-boletim/"
+   ],
+   [
+    "g1 DF",
+    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/presidente-do-stf-edson-fachin-e-levado-ao-hospital-apos-indisposicao.ghtml"
+   ],
+   [
+    "Diário do Centro do Mundo",
+    "https://www.diariodocentrodomundo.com.br/fachin-passara-a-noite-no-hospital-apos-ser-internado-por-sentir-dores-abdominais"
+   ],
+   [
+    "Gazeta do Povo (agenda)",
+    "https://www.gazetadopovo.com.br/republica/fachin-tem-mal-estar-e-vai-ao-hospital-para-fazer-exames/"
+   ],
+   [
+    "O Tempo",
+    "https://www.otempo.com.br/politica/judiciario/2026/12/15/fachin-tem-mal-estar-no-cnj-e-e-internado-no-df-star-para-exames-medicos"
+   ]
+  ]
+ }
+}

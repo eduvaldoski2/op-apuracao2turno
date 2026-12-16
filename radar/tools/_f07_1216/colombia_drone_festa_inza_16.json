@@ -1,0 +1,31 @@
+{
+ "id": "colombia_drone_festa_inza_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Colômbia",
+  "hora": "15/12",
+  "t": "Drone com explosivos fere mais de 60 pessoas em festa de cidade no sudoeste da Colômbia",
+  "sub": "Alvo aparente era um posto policial; presidente fala em narcoterroristas, e nenhum grupo assumiu a autoria.",
+  "dado": {
+   "n": "63",
+   "l": "feridos no balanço mais recente, três em estado crítico"
+  },
+  "resumo": "Um ataque com drones explosivos feriu dezenas de pessoas na terça (15) em Inzá, no departamento de Cauca, durante a festa anual da cidade. O balanço mais recente fala em 63 feridos, três em estado crítico. O governo aponta um posto policial como alvo, e nenhum grupo assumiu a ação.",
+  "fundo": "Um ataque com drones carregados de explosivos deixou dezenas de feridos na terça-feira (15) em Inzá, cidade do departamento (estado) de Cauca, no sudoeste da Colômbia, durante a festa anual do município. Os balanços divulgados ao longo do dia passaram de 52 para 63 vítimas, três delas em estado crítico. Nenhum grupo assumiu a autoria.\n\nCerca de 2 mil moradores estavam concentrados na praça central, onde havia um show de fim de ano, quando vieram a explosão e tiros. O prefeito, Delio Trujillo, disse à rádio La FM que alguns feridos corriam risco de morte. O ministro da Defesa, Jorge Mora, afirmou que o alvo aparente era um posto policial próximo à praça.\n\n## A resposta do governo\n\nO presidente Abelardo de la Espriella, de direita, no cargo desde agosto, atribuiu o ataque a “narcoterroristas”, que teriam lançado os explosivos sobre a delegacia e atingido também quem estava na praça. Chamou a ação de imperdoável e disse que as Forças Armadas trabalham para identificar e localizar os responsáveis. As autoridades suspeitam de remanescentes das Farc, as Forças Armadas Revolucionárias da Colômbia, guerrilha que assinou um acordo de paz há dez anos.\n\n## Uma região disputada\n\nInzá fica em uma área montanhosa disputada há muito tempo pelo Exército de Libertação Nacional (ELN), outra guerrilha, e pelo Estado-Maior Central, dissidência formada por ex-integrantes das Farc que não aderiram à paz. Cauca é uma das principais regiões produtoras de coca do país. A violência cresceu no departamento com a ofensiva do governo contra grupos rebeldes e quadrilhas de narcotráfico, que respondem com drones, foguetes artesanais e bombas.\n\nO episódio veio dois dias depois de um massacre no mesmo departamento. Na noite de domingo (13), homens armados mataram ao menos 14 pessoas em uma casa no município de Padilla. No mesmo domingo, ataques com drones contra militares deixaram seis soldados mortos e nove feridos no país, o mais letal deles em Ábrego, perto da fronteira com a Venezuela.\n\n## Pressão sobre o presidente\n\nDe la Espriella prometeu tratar os grupos armados pela força, recusa negociações e tem autorizado bombardeios contra acampamentos. O próprio presidente foi alvo da mesma arma: em 9 de dezembro, um artefato lançado contra o helicóptero em que viajava, em Pasto, errou o alvo, atingiu uma casa e matou dois civis. A sucessão de ataques com aparelhos comerciais adaptados expõe a dificuldade do Estado de proteger povoados e quartéis.\n\n## O que ainda não está confirmado\n\nO número final de feridos ainda pode mudar, e não há indicação oficial de qual organização lançou os explosivos nem de quantos drones foram usados.\nNUMS 63|feridos no balanço mais recente;3|em estado crítico;2 mil|pessoas reunidas na praça",
+  "fontes": [
+   [
+    "ABC News/AP (ataque em Inzá)",
+    "https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423"
+   ],
+   [
+    "SBS News (63 feridos)",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008894748"
+   ],
+   [
+    "AP/ClickOnDetroit (ataques de domingo)",
+    "https://www.clickondetroit.com/news/world/2026/12/13/separate-drone-attacks-in-colombia-kill-6-soldiers-and-wound-9-others/"
+   ]
+  ]
+ }
+}

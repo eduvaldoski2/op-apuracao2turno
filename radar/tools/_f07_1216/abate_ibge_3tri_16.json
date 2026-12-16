@@ -1,0 +1,31 @@
+{
+ "id": "abate_ibge_3tri_16",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Agropecuária",
+  "hora": "15/12",
+  "t": "Abate de bovinos cai 13,4% no terceiro trimestre, enquanto frangos e suínos batem recorde",
+  "sub": "Retenção de animais no pasto e cotas da China reduziram a oferta de boi; o leite pago ao produtor subiu 10,5% em um ano.",
+  "dado": {
+   "n": "-13,4%",
+   "l": "abate de bovinos no 3º trimestre ante o mesmo período de 2025"
+  },
+  "resumo": "O Brasil abateu 9,82 milhões de bovinos no terceiro trimestre, 13,4% menos que um ano antes, segundo dados preliminares do IBGE. Já os abates de frangos, com 1,79 bilhão de aves, e de suínos, com 16,65 milhões de cabeças, foram os maiores da série histórica, apoiados pelas exportações e pela troca da carne bovina por proteínas mais baratas.",
+  "fundo": "O Brasil abateu 9,82 milhões de bovinos no terceiro trimestre de 2026, queda de 13,4% sobre o mesmo período de 2025, segundo os resultados preliminares divulgados nesta terça-feira (15) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Na direção contrária, os abates de suínos e de frangos alcançaram os maiores volumes da série iniciada em 1997, puxados por exportações e pela troca da carne de boi por opções mais baratas.\n\nFoi a primeira vez desde o primeiro trimestre de 2025 que o total de bovinos ficou abaixo de 10 milhões de cabeças. A comparação com o segundo trimestre deste ano também mostra recuo, de 9,1%. Em peso de carcaça, a produção somou 2,62 milhões de toneladas, 12% menos que um ano antes. O abate de fêmeas caiu 17,8% em 12 meses, e 21 das 27 unidades da Federação registraram redução, com as maiores perdas em número de animais no Pará, em Rondônia e em Mato Grosso, que segue líder, com 17,7% do total.\n\n## Por que o boi recuou\n\nO gerente de Pecuária do IBGE, Octávio de Oliveira, associou a queda à decisão dos pecuaristas de reter animais no pasto e às restrições da China, que limitou por cotas as importações de carne. O período seco diminuiu a oferta de gado pronto para o abate, o que elevou o preço da arroba e pressionou as compras dos frigoríficos. A retenção de fêmeas costuma indicar que o criador aposta em aumentar o rebanho, reduzindo a venda no curto prazo.\n\nA oferta menor também apareceu nos curtumes. A compra de couro cru somou 9,98 milhões de peças, queda de 12,5% na comparação anual.\n\n## Recorde em suínos e aves\n\nForam abatidas 16,65 milhões de cabeças de suínos, alta de 5,2% sobre o terceiro trimestre de 2025, com 1,59 milhão de toneladas de carcaças. No caso dos frangos, o total chegou a 1,79 bilhão de aves, 5,8% acima de um ano antes, e 3,86 milhões de toneladas. Santa Catarina concentra 27,4% do abate de porcos, e o Paraná responde por 34,5% do de frangos.\n\nO instituto atribui o avanço ao fortalecimento das vendas externas dessas duas carnes e ao preço inferior ao da bovina, que leva o consumidor a substituir o produto no mercado interno.\n\n## Leite e ovos\n\nA aquisição de leite cru por laticínios sob inspeção somou 7,06 bilhões de litros, praticamente estável, com baixa de 0,4% sobre 2025 e alta de 6,6% sobre o trimestre anterior. O preço médio pago ao produtor foi de R$ 2,84 por litro, 10,5% acima do de um ano antes. A produção de ovos cresceu 3,3%, para 1,28 bilhão de dúzias, com São Paulo na liderança.\n\n## O que vem agora\n\nOs números ainda são preliminares. O mesmo IBGE prevê queda de 2% na safra de grãos de 2027, puxada pelo milho, insumo importante na ração de aves e suínos.\n\nNUMS 9,82 milhões|bovinos abatidos no 3º trimestre, queda de 13,4%;1,79 bilhão|frangos abatidos, recorde;16,65 milhões|suínos abatidos, recorde",
+  "fontes": [
+   [
+    "Correio Braziliense",
+    "https://www.correiobraziliense.com.br/economia/2026/12/7554608-abate-de-bovinos-cai-134-no-3-trimestre-aponta-ibge.html"
+   ],
+   [
+    "Canal Rural (explicação do IBGE)",
+    "https://www.canalrural.com.br/pecuaria/abate-de-bovinos-cai-no-terceiro-trimestre-e-suinos-e-frangos-batem-recorde/"
+   ],
+   [
+    "Folha Agrícola (leite, ovos e couro)",
+    "https://folhaagricola.com.br/2026/12/15/brasil-registra-queda-no-abate-de-bovinos-no-3o-trimestre-e-recorde-no-de-suinos-e-frangos/"
+   ]
+  ]
+ }
+}
