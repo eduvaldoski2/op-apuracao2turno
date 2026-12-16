@@ -113,9 +113,10 @@
         "lula_cirurgia_palpebras_06",
         "bastidor_lula_presidenciaveis_06",
         "bastidor_pp_mdic_aguinaldo_06",
-        "lula_adia_ministros_g20"
+        "lula_adia_ministros_g20",
+        "motta_bloco_15_partidos_16"
       ],
-      "verificada": "2026-12-16-15h",
+      "verificada": "2026-12-16-19h",
       "fato_novo": true,
       "ultimo_fato": "16/12: a Motta forma bloco de 15 partidos pela reeleição na Câmara e promete vice ao PSD; o PL fica fora.",
       "proximo": "Conversa decisiva esperada para quinta (17)."
@@ -205,7 +206,6 @@
         "pacote_fiscal_lula_pec_04_12",
         "pec_violencia_mulher_cargos_05",
         "dino_6x1",
-        "maioridade",
         "senado_quarentena_agencias_29",
         "pec_seguranca_guarda_civil_policias_municipais_23",
         "eunicio_oliveira_morte_30",
@@ -258,12 +258,15 @@
         "pl_biblia_05",
         "alcolumbre_cactvs_microcredito_06b",
         "pec_ajuste_camara_2turno_11",
-        "congresso_ldo_remarcada_15"
+        "congresso_ldo_remarcada_15",
+        "ia_urgencia_camara_16",
+        "maioridade",
+        "motta_bloco_15_partidos_16"
       ],
-      "verificada": "2026-12-16-15h",
+      "verificada": "2026-12-16-19h",
       "fato_novo": true,
-      "ultimo_fato": "16/12: o Senado pode votar nesta quarta a PEC 12/2022, que acaba com a reeleição e fixa mandatos de cinco anos; Alcolumbre apoia o relatório de Marcelo Castro.",
-      "proximo": "Votação da PEC nos dois turnos do Senado e depois na Câmara, antes do recesso de 23/12."
+      "ultimo_fato": "16/12: a Câmara aprovou a urgência do marco legal da IA (298 votos); o Centrão adiou a PEC da maioridade penal para 2027; Motta reuniu 15 partidos (366 deputados) e deixou o PL fora da Mesa.",
+      "proximo": "Votação do marco da IA na quinta (17); disputa pela Mesa da Câmara em fevereiro de 2027."
     },
     {
       "id": "seguranca-publica",
@@ -498,12 +501,14 @@
         "tce_mg_terras_raras_11",
         "dolar_maxima_21_meses_14",
         "focus_ipca_pib_2027_07",
-        "copom_selic_1375_09"
+        "copom_selic_1375_09",
+        "ibov_dolar_16",
+        "brasil_canada_acordo_16"
       ],
-      "verificada": "2026-12-16-15h",
+      "verificada": "2026-12-16-19h",
       "fato_novo": true,
-      "ultimo_fato": "16/12: o STF, pelo ministro Toffoli, negou pedido de confederações para adiar o cronograma da reforma tributária; a CBS segue prevista para 1º/1/2027.",
-      "proximo": "Publicação da lei no Diário Oficial e definição das datas de vigência.",
+      "ultimo_fato": "16/12 (manhã): o Ibovespa subia 0,58%, aos 163.404 pontos, após quatro quedas; o dólar caía para R$ 5,759.",
+      "proximo": "Fechamento da sessão e tramitação do Orçamento de 2027.",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
@@ -564,12 +569,13 @@
         "ucrania_paz_europa_07",
         "ucrania_misseis_putin_11",
         "merz_siegmund_ucrania_11",
-        "ucrania_treguas_troca_12"
+        "ucrania_treguas_troca_12",
+        "zelensky_renuncia_16"
       ],
-      "verificada": "2026-12-16-15h",
+      "verificada": "2026-12-16-19h",
       "fato_novo": true,
-      "ultimo_fato": "16/12: começou a segunda etapa da troca de prisioneiros, com a chegada de um grupo à Bielorrússia; as fontes divergem sobre o total trocado.",
-      "proximo": "Segunda etapa da troca nesta quarta (16)."
+      "ultimo_fato": "16/12: Zelensky disse à Reuters, na terça (15), que renunciaria se a Rússia encerrasse a guerra; os enviados dos EUA Witkoff e Kushner chegaram à Ucrânia na quarta (16), após uma troca de 502 prisioneiros de cada lado.",
+      "proximo": "Nova troca de prisioneiros antes do fim do ano, segundo Moscou e Kiev; resposta de Putin à exigência de governo legítimo."
     },
     {
       "id": "israel-governo",
@@ -662,10 +668,10 @@
         "venezuela_indultos_delcy_06",
         "venezuela_indultos_delcy_11"
       ],
-      "ultimo_fato": "16/12: segunda noite de libertações; o Foro Penal confirma 202 presos libertados desde o indulto de Delcy Rodríguez.",
-      "proximo": "Decreto e lista de beneficiados.",
+      "ultimo_fato": "14/12: Delcy Rodríguez assinou decreto de indulto a mais de mil presos políticos; pelo menos 300 devem deixar a prisão, e a UE adiou a votação sobre sanções.",
+      "proximo": "Publicação do decreto e libertações anunciadas.",
       "aberta": true,
-      "verificada": "2026-12-16-15h",
+      "verificada": "2026-12-16-19h",
       "fato_novo": true
     },
     {
@@ -813,38 +819,38 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-16-15h",
-      "achado": "Sem queda, renúncia ou golpe nas últimas 24h; Zelenski condiciona saída ao fim da guerra."
+      "feita": "2026-12-16-19h",
+      "achado": "Zelensky (15/12) disse que renunciaria se a Rússia encerrasse a guerra; Lula assumiu tom de enfrentamento no G20 (16/12). Sem queda, renúncia ou golpe nas buscas desta passada."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-16-15h",
-      "achado": "Paraguai (Ueno/Peña), Venezuela (indultos), Colômbia (ataque com drone em festa)."
+      "feita": "2026-12-16-19h",
+      "achado": "Venezuela: decreto de indulto a mais de mil presos políticos (14/12). Colômbia rompeu com Cuba e Nicarágua (manchete, 15/12)."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-16-15h",
-      "achado": "Brasileiros presos na Rússia ligados à troca por Cherkasov; mina de carvão na Índia com 18 mortos."
+      "feita": "2026-12-16-19h",
+      "achado": "Ucrânia: troca de 502 prisioneiros e visita de Witkoff e Kushner (16/12). Israel: coalizão aprovada pelo Knesset (10/12, UPI)."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-16-15h",
-      "achado": "Trump e Xi acertam cooperação em chips, segundo Pequim; Brasil é o único país a não assinar a declaração final do G20; controladores de LaGuardia demitidos."
+      "feita": "2026-12-16-19h",
+      "achado": "França: Lecornu usou o 49.3 e quatro moções foram rejeitadas (16/12). Alemanha: AfD anuncia escritório de remigração na Saxônia-Anhalt (15/12)."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Bolsa cai e dólar a R$ 5,77; petróleo no menor nível em quatro meses; sem decisão do Fed nesta semana.",
-      "feita": "2026-12-16-15h"
+      "achado": "Focus de 16/12 não localizado nas buscas. Mercado: Ibovespa e dólar na manhã de 16/12.",
+      "feita": "2026-12-16-19h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-16-15h",
-      "achado": "Lula critica G20 e Trump; ministérios negociados com o Republicanos."
+      "feita": "2026-12-16-19h",
+      "achado": "Lula no G20 (16/12): negociações com México e Canadá, Declaração de Doral não assinada. Anvisa suspende insumos de canetas (16/12)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-16-15h",
-      "achado": "PEC 12/2022 (fim da reeleição) pronta para o plenário do Senado; veto total ao projeto que proibia alterações na Bíblia publicado no DOU em 16/12; MP 1393/26 (Desenrola 3.0) segue ao Senado."
+      "feita": "2026-12-16-19h",
+      "achado": "Câmara aprova urgência do marco da IA, 298 votos (16/12). Centrão adia PEC da maioridade penal para 2027 (16/12)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
@@ -853,18 +859,18 @@
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-16-15h",
-      "achado": "Republicanos dividido sobre ministério; sem pesquisa nova localizada."
+      "feita": "2026-12-16-19h",
+      "achado": "Bloco de 15 partidos, 366 deputados, apoia Motta e deixa o PL fora da Mesa (16/12)."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-16-15h",
-      "achado": "Lei das big techs e dos bancos sancionada sem vetos; JBS aprova Wesley Batista Filho como CEO global para 2027."
+      "feita": "2026-12-16-19h",
+      "achado": "Ibovespa e dólar na manhã de 16/12; repercussão da ata do Copom (Selic 13,75%)."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-16-15h",
-      "achado": "RJ: três chinesas presas com ouro no Galeão. SP: Linha 15-Prata com cinco estações fechadas; incêndio na 25 de Março extinto. MG: greve de ônibus em BH no 4º dia; batida na BR-251 com dez feridos. BA: protesto de trabalhadores chineses na BYD. RS: prefeito de Canoas afastado."
+      "feita": "2026-12-16-19h",
+      "achado": "RJ: reajuste de 64,6% do governador aprovado (Alerj). SP: mpox, temporal e linhas 8/9. MG: orçamento 2027. NE: Esquina (BA) e tarifa do Recife. Sul: reestruturação no RS. Norte: Megaron e Raoni. CO: concurso do DF e orçamento de MT."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
