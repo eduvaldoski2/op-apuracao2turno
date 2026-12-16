@@ -125,6 +125,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "dallagnol_diplomacao_dino_16",
     "tse_diplomacao_lula_alckmin_11",
     "meta_tse_dados_flavio_08",
     "tse_contas_lula_alckmin_04_12",
@@ -139,10 +140,10 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-16-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Em 12/12 foi noticiado que o TSE julga na terça (15) recurso contra o registro da senadora eleita Marina JHC; sem fato novo nas ações contra a chapa Lula-Alckmin.",
-   "proximo": "Julgamento de terça (15) e andamento das ações.",
+   "verificada": "2026-12-16-11h",
+   "fato_novo": true,
+   "ultimo_fato": "16/12: o ministro Flávio Dino suspendeu a diplomação de Deltan Dallagnol como senador pelo Paraná até o plenário do TSE julgar a elegibilidade dele; não há data para o julgamento.",
+   "proximo": "Julgamento no plenário do TSE e análise da Primeira Turma do STF sobre a suspensão.",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -183,6 +184,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "lei_big_techs_sancionada_16",
     "camara_desenrola3_mp_16",
     "pec_fim_reeleicao_senado_16",
     "pl_votos_ajuste_14",
@@ -257,10 +259,10 @@
     "pec_ajuste_camara_2turno_11",
     "congresso_ldo_remarcada_15"
    ],
-   "verificada": "2026-12-16-07h",
+   "verificada": "2026-12-16-11h",
    "fato_novo": true,
-   "ultimo_fato": "15/12: Senado aprova por 42 a 30 projeto sobre bancos e políticos expostos; Câmara aprova MP do Desenrola 3.0; PEC do fim da reeleição pode ser votada nesta quarta.",
-   "proximo": "Votação da PEC da reeleição (16/12) e sessão do Congresso sobre LDO (17/12)."
+   "ultimo_fato": "16/12: o Senado pode votar nesta quarta a PEC 12/2022, que acaba com a reeleição e fixa mandatos de cinco anos; Alcolumbre apoia o relatório de Marcelo Castro.",
+   "proximo": "Votação da PEC nos dois turnos do Senado e depois na Câmara, antes do recesso de 23/12."
   },
   {
    "id": "seguranca-publica",
@@ -351,6 +353,9 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "camara_desenrola3_mp_16",
+    "jbs_wesley_batista_filho_16",
+    "lei_big_techs_sancionada_16",
     "orcamento_2027_cortes_17_9_16",
     "bolsas_asia_petroleo_14",
     "semana_orcamento_copom_13",
@@ -492,10 +497,10 @@
     "focus_ipca_pib_2027_07",
     "copom_selic_1375_09"
    ],
-   "verificada": "2026-12-16-07h",
+   "verificada": "2026-12-16-11h",
    "fato_novo": true,
-   "ultimo_fato": "15/12: Ibovespa cai pelo quarto dia e dólar fecha a R$ 5,77; ata do Copom indica juros altos por mais tempo.",
-   "proximo": "Orçamento de 2027 e decisões de juros na Europa e no Japão.",
+   "ultimo_fato": "16/12: Alckmin sancionou sem vetos a lei que cria a Cide-Digital de 5%, eleva a CSLL dos bancos de 20% para 25% e tributa LCI e LCA; as mudanças começam em 2027.",
+   "proximo": "Publicação da lei no Diário Oficial e definição das datas de vigência.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -814,13 +819,13 @@
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-16-07h",
-   "achado": "Troca de prisioneiros Rússia-Ucrânia; confrontos em Gaza; Líbano."
+   "feita": "2026-12-16-11h",
+   "achado": "Brasileiros presos na Rússia ligados à troca por Cherkasov; mina de carvão na Índia com 18 mortos."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-16-07h",
-   "achado": "G20 de Miami sem assinatura do Brasil; Trump sobre Cuba; parceria Brasil-Canadá-México."
+   "feita": "2026-12-16-11h",
+   "achado": "Trump e Xi acertam cooperação em chips, segundo Pequim; Brasil é o único país a não assinar a declaração final do G20; controladores de LaGuardia demitidos."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
@@ -834,13 +839,13 @@
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-16-07h",
-   "achado": "Senado aprova projeto de bancos e PEPs; Câmara aprova MP do Desenrola; PEC da reeleição na pauta."
+   "feita": "2026-12-16-11h",
+   "achado": "PEC 12/2022 (fim da reeleição) pronta para o plenário do Senado; veto total ao projeto que proibia alterações na Bíblia publicado no DOU em 16/12; MP 1393/26 (Desenrola 3.0) segue ao Senado."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-16-07h",
-   "achado": "STF mantém 5x2 e valida Dosimetria; Fachin internado; Uczai pede avaliação sobre Mendonça."
+   "feita": "2026-12-16-11h",
+   "achado": "Dino suspende diplomação de Dallagnol até o TSE julgar a elegibilidade; Fachin internado com dor abdominal e estável; Lei da Dosimetria validada por 8 a 2."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -849,13 +854,13 @@
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-16-07h",
-   "achado": "Corte de R$ 17,9 bi no Orçamento de 2027; abate do IBGE; Americanas."
+   "feita": "2026-12-16-11h",
+   "achado": "Lei das big techs e dos bancos sancionada sem vetos; JBS aprova Wesley Batista Filho como CEO global para 2027."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-16-07h",
-   "achado": "SP temporal com duas mortes; RJ 2º turno no STF; BH greve; RS naufrágio; PI calor; PA, AM, RO, MS, GO."
+   "feita": "2026-12-16-11h",
+   "achado": "RJ: três chinesas presas com ouro no Galeão. SP: Linha 15-Prata com cinco estações fechadas; incêndio na 25 de Março extinto. MG: greve de ônibus em BH no 4º dia; batida na BR-251 com dez feridos. BA: protesto de trabalhadores chineses na BYD. RS: prefeito de Canoas afastado."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
