@@ -23,9 +23,9 @@
         "itaipu_diretor_destituido_20",
         "paraguai_alliana_mes_ueno_07"
       ],
-      "verificada": "2026-12-17-07h",
-      "fato_novo": true,
-      "ultimo_fato": "16/12: a promotoria não descarta novas acusações contra Peña, e um juiz bloqueou bens do Grupo Vázquez no caso Ueno.",
+      "verificada": "2026-12-17-15h",
+      "fato_novo": false,
+      "ultimo_fato": "Sem fato novo confirmado na busca de 17/12. Último registro localizado: busca na casa de Peña, em Assunção, para rastrear desvio de dinheiro ao exterior (11/11/2026).",
       "proximo": "Análise dos dados dos celulares de Peña e novo chamado de ofertas do Ueno."
     },
     {
@@ -117,9 +117,9 @@
         "lula_adia_ministros_g20",
         "motta_bloco_15_partidos_16"
       ],
-      "verificada": "2026-12-17-07h",
-      "fato_novo": false,
-      "ultimo_fato": "16/12: o impasse sobre Rafael Fonteles no MEC adiava os anúncios de ministros; Fonteles foi diplomado governador do Piauí.",
+      "verificada": "2026-12-17-15h",
+      "fato_novo": true,
+      "ultimo_fato": "17/12: Planalto confirma Márcio Fernando Elias Rosa (MDIC) para a Defesa, a partir de janeiro de 2027, no lugar de José Múcio Monteiro. A troca mexe com a cota do Progressistas no primeiro escalão.",
       "proximo": "Anúncios de ministros depois do G20."
     },
     {
@@ -177,9 +177,9 @@
         "nikolas_eduardo_pl_11",
         "flavio_valdemar_eua_reuniao_11"
       ],
-      "verificada": "2026-12-17-07h",
-      "fato_novo": false,
-      "ultimo_fato": "16/12: PT e MDB anunciaram apoio à reeleição de Alcolumbre; Rogério Marinho (PL) e Tereza Cristina (PP) são os adversários.",
+      "verificada": "2026-12-17-15h",
+      "fato_novo": true,
+      "ultimo_fato": "15/12: TSE multa Flávio Bolsonaro e Nikolas Ferreira em R$ 25 mil cada por vídeo que atribuía a Lula um desvio de dinheiro (relator Marco Aurélio Bellizze).",
       "proximo": "Eleição do Senado em fevereiro de 2027."
     },
     {
@@ -267,9 +267,9 @@
         "maioridade",
         "motta_bloco_15_partidos_16"
       ],
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-15h",
       "fato_novo": true,
-      "ultimo_fato": "16/12: PT e MDB anunciaram apoio a Alcolumbre; o Senado aprovou a regulação concorrencial das big techs e a Câmara a punição a bancos.",
+      "ultimo_fato": "17/12: 15 partidos declaram apoio à reeleição de Hugo Motta (bloco de 366 deputados). Eleição da Mesa em 1º/2/2027, com 257 votos. Câmara aprova reajuste de até 21,5% para servidores, que vai à sanção.",
       "proximo": "Sessão do Congresso desta quinta (17) para LDO, Orçamento e vetos."
     },
     {
@@ -578,9 +578,9 @@
         "ucrania_treguas_troca_12",
         "zelensky_renuncia_16"
       ],
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-15h",
       "fato_novo": true,
-      "ultimo_fato": "17/12: Zelensky vai à cúpula europeia em Bruxelas; o pacote de € 45 bilhões fica para janeiro.",
+      "ultimo_fato": "17/12: UE abre os últimos capítulos da negociação de adesão da Ucrânia e da Moldávia, aprova novas sanções contra a Rússia e anuncia 2,9 bilhões de euros para Kiev. A UE elogia o cessar-fogo e a troca de prisioneiros.",
       "proximo": "Reuniões com Costa, Von der Leyen e na Otan."
     },
     {
@@ -661,10 +661,10 @@
         "chile_bc_rosanna_costa_02",
         "chile_bc_sucessao_costa_06"
       ],
-      "ultimo_fato": "16/12: o presidente Kast indicou Juan Andrés Fontaine ao conselho do Banco Central.",
+      "ultimo_fato": "17/12: Rosanna Costa anuncia renúncia antecipada da presidência do Banco Central do Chile, com saída em fevereiro de 2027. O presidente Kast propõe Juan Andrés Fontaine para o cargo, e o Senado analisa a indicação.",
       "proximo": "Votação no Senado, esperada para 22/12.",
       "aberta": true,
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-15h",
       "fato_novo": true
     },
     {
@@ -778,9 +778,9 @@
         "brb_cldf_projeto_08",
         "brb_bloqueio_bens_05"
       ],
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-15h",
       "fato_novo": true,
-      "ultimo_fato": "16/12: a governadora Celina mandou suspender a ofensiva no STF contra a União enquanto negocia socorro ao BRB.",
+      "ultimo_fato": "17/12: o presidente do Banco Central, Galípolo, diz que a solução para o BRB deve priorizar clientes e credores e que o banco reduziu de tamanho. A CLDF aprovou projeto que autoriza federalizar ou privatizar o banco.",
       "proximo": "Negociação com a União."
     },
     {
@@ -828,63 +828,63 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-17-11h",
-      "achado": "Sem queda ou prisão de chefe de Estado (buscas de 17/12); nada novo."
+      "feita": "2026-12-17-15h",
+      "achado": "Sara Duterte destituída como vice-presidente das Filipinas (17/12), sem queda de chefe de Estado. Maduro foi à audiência em Nova York (17/12). Sem outra queda ou prisão de chefe de Estado nas buscas."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-17-11h",
-      "achado": "Nada novo com data de 16 ou 17/12 nos vizinhos sul-americanos."
+      "feita": "2026-12-17-15h",
+      "achado": "Paraguai: sem fato novo em busca de 17/12 no caso Peña. Argentina e Venezuela: Maduro pede à juíza a retirada das acusações nos EUA."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-17-11h",
-      "achado": "Sem fato novo datado de 16 ou 17/12 em guerras e diplomacia."
+      "feita": "2026-12-17-15h",
+      "achado": "Ucrânia: UE abre últimos capítulos de adesão, aprova sanções contra a Rússia e libera €2,9 bi; cessar-fogo e troca de prisioneiros elogiados."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-17-11h",
-      "achado": "Sem fato novo datado de 16 ou 17/12 em EUA, China, Europa e Ásia."
+      "feita": "2026-12-17-15h",
+      "achado": "EUA: NYT aponta mais de 2 milhões de arquivos de Epstein não divulgados; Trump ameaça novo veto. OMC aceita painel contra o tarifaço dos EUA. Reino Unido: premiê propõe trocar a Câmara dos Lordes por Senado eleito."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Sem fato novo datado; mais recentes são boletins de 09 e 10/12 e a ata do Copom de 09/12.",
-      "feita": "2026-12-17-11h"
+      "achado": "Chile: Rosanna Costa renuncia à presidência do Banco Central, com saída em fevereiro de 2027. Brasil: BC liquida o BK Bank (17/12).",
+      "feita": "2026-12-17-15h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-17-11h",
-      "achado": "Lula adiou anúncio de novos ministros para depois do G20; nada de 16 ou 17/12."
+      "feita": "2026-12-17-15h",
+      "achado": "Planalto anuncia Márcio Elias Rosa para a Defesa (17/12). Lei das big techs e CSLL dos bancos sancionadas sem vetos (16/12)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-17-11h",
-      "achado": "O Liberal (14/12): sessão do Congresso remarcada para quinta (17/12) para LDO 2027, LOA 2027 e vetos; sem resultado de votação ainda."
+      "feita": "2026-12-17-15h",
+      "achado": "Motta com 15 partidos; reajuste de servidores da Câmara e DPU aprovado; Desenrola 3.0 volta à Câmara; PLP 342 (IBS/CBS agro) aprovado no Senado por 48 a 8; CNH aos 16 aprovada pela Câmara."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-17-11h",
-      "achado": "Última fase da PF sobre venda de sentenças no STJ datada de 10/12; nada de 16 ou 17/12."
+      "feita": "2026-12-17-15h",
+      "achado": "Fachin envia à PGR o caso sobre investigar Moraes e Mendonça (15 dias); TSE multa Flávio e Nikolas (15/12)."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-17-11h",
-      "achado": "Nada novo datado de 16 ou 17/12 em partidos, eleições e pesquisas."
+      "feita": "2026-12-17-15h",
+      "achado": "TSE aprova federação PSB-PDT por unanimidade (17/12); 15 partidos apoiam Motta."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-17-11h",
-      "achado": "Sem registro novo datado de 17/12 (última ata do Copom em 09/12)."
+      "feita": "2026-12-17-15h",
+      "achado": "BK Bank liquidado pelo BC (17/12); Aneel define tarifa provisória de Itaipu (US$ 12,76/kW); Cide-Digital sancionada (16/12). Demais indicadores do dia não conferidos nesta passada."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-17-11h",
-      "achado": "Nada novo datado nos estados RJ, SP e MG."
+      "feita": "2026-12-17-15h",
+      "achado": "MG: ex-PM preso por ameaças à ALMG; Cleitinho e o Carnaval de BH. Demais sub-regiões (RJ, SP, NE, Sul, Norte, CO) NÃO conferidas nesta passada: pendência."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-17-11h",
-      "achado": "Nada novo datado em NE, Sul, Norte e CO; leilão de R$ 576 mi para portos do NE (sem dia)."
+      "feita": "2026-12-17-15h",
+      "achado": "Conferidas nesta passada: transicao-lula, congresso-novo, flavio-senado, brb-federalizacao, ucrania-paz, transicao-bc-chile e paraguai-pena. As demais pautas abertas ficaram sem verificação."
     }
   ]
 }
