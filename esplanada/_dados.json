@@ -1,6 +1,6 @@
 {
   "atualizado": "17/12/2026",
-  "edicao": "07h",
+  "edicao": "11h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -17,8 +17,9 @@
               "nome": "Camilo Santana",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Segue como nome dado como certo, e a oficialização é esperada entre 10 e 12/12. Ainda sem anúncio oficial.",
-              "fonte": "Metrópoles (10/12), Correio da Manhã (07/12)"
+              "obs": "Segue como o nome dado como certo. Lula retoma os anúncios em 17/12, mas até a manhã não havia oficialização.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -26,56 +27,63 @@
           "nome": "Secretaria de Relações Institucionais",
           "hoje": "José Guimarães",
           "nova": false,
-          "nota": "",
+          "nota": "O atual ministro José Guimarães deve ficar de fora, segundo o Metrópoles (17/12).",
           "nomes": [
             {
               "nome": "Silvio Costa Filho",
               "status": "rumor",
               "partido": "Republicanos-PE",
-              "obs": "Citado por petistas para entregar a articulação política a um nome do Centrão.",
-              "fonte": "Radar, 10/11"
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Dr. Luizinho",
               "status": "rumor",
               "partido": "PP-RJ",
-              "obs": "Citado na mesma lista de nomes do Centrão para a articulação política.",
-              "fonte": "Radar, 10/11"
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Antônio Brito",
               "status": "rumor",
               "partido": "PSD-BA",
-              "obs": "Citado na mesma lista de nomes do Centrão para a articulação política.",
-              "fonte": "Radar, 10/11"
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "João Paulo Cunha",
               "status": "rumor",
               "partido": "PT-SP",
-              "obs": "Aparece entre os nomes para a pasta.",
-              "fonte": "Revista Oeste"
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Hoje a aposta para ela é o Desenvolvimento Social, não esta pasta.",
-              "fonte": "Metrópoles (10/12)"
+              "obs": "Deixou de ser citada para a SRI. A aposta é o Desenvolvimento Social.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "status": "rumor",
               "nome": "Isnaldo Bulhões",
               "partido": "MDB-AL",
-              "obs": "Lula indicou ao MDB que aceita o nome; os três indicados do partido devem ser recebidos na quarta (16). Sem anúncio oficial.",
-              "fonte": "95 FM (12/12), Terra (11/12)"
+              "obs": "Foi convidado por Lula para chefiar a SRI, e o Metrópoles o chama de principal cotado. Setores do PT ainda resistem.",
+              "fonte": "Metrópoles (17/12), Folha de Pernambuco, SpaceMoney",
+              "tendencia": "alta"
             },
             {
               "nome": "José Guimarães",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Atual titular, tem a permanência defendida pelo PT. A decisão depende da disputa com o MDB.",
-              "fonte": "TVT News (10/12), Blog do Amaury Alencar (10/12)"
+              "obs": "O Metrópoles diz que o atual ministro fica de fora do novo governo. Aparece como cotado para o Banco do Nordeste.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -89,15 +97,17 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Antes citada para a Secom, hoje a aposta é o Desenvolvimento Social.",
-              "fonte": "TVT News (10/12), Metrópoles (10/12)"
+              "obs": "Deixou de ser citada para a Secom.",
+              "fonte": "Muita Informação (12/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Reginaldo Lopes",
               "status": "rumor",
               "partido": "PT-MG",
-              "obs": "Lula estuda levá-lo à Secom; decisão deve sair \"nos próximos dias\", segundo o Metrópoles (10/12). Sem anúncio oficial.",
-              "fonte": "Metrópoles (10/12)"
+              "obs": "Foi convidado por Lula e deve substituir Sidônio Palmeira.",
+              "fonte": "Muita Informação (12/12), SpaceMoney",
+              "tendencia": "alta"
             }
           ]
         },
@@ -111,15 +121,17 @@
               "nome": "Guilherme Boulos",
               "status": "rumor",
               "partido": "Em transição para o PT",
-              "obs": "A permanência no cargo é apontada nas negociações do novo governo. O PSOL confirmou a saída política de Boulos. O PT prepara um ato de filiação em São Paulo, com 18/12 como data provisória.",
-              "fonte": "Metrópoles (01/12), Folha (03/12), SBT News (02/12)"
+              "obs": "Segue na Secretaria-Geral, segundo as apurações de 12 a 17/12.",
+              "fonte": "Muita Informação (12/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Uma das opções citadas para ela.",
-              "fonte": "O Tempo"
+              "obs": "Deixou de ser citada para esta pasta.",
+              "fonte": "Muita Informação (12/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -181,8 +193,8 @@
               "nome": "Miriam Belchior",
               "status": "rumor",
               "partido": "",
-              "obs": "Citada como alternativa em levantamento de meados de novembro.",
-              "fonte": "ND Mais"
+              "obs": "Também é citada para a Secretaria de Investimentos Estratégicos, depois que Fernando Haddad recusou o convite.",
+              "fonte": "Muita Informação (12/12)"
             },
             {
               "nome": "Aloizio Mercadante",
@@ -218,8 +230,9 @@
               "status": "rumor",
               "nome": "Aguinaldo Ribeiro",
               "partido": "PP-PB",
-              "obs": "O PP quer assumir a pasta, e o deputado é o mais cotado.",
-              "fonte": "Metrópoles (09/12)"
+              "obs": "Deve assumir o MDIC, segundo o Metrópoles. Deixou de ser citado para a Saúde.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -245,8 +258,9 @@
               "nome": "Renan Filho",
               "status": "rumor",
               "partido": "MDB-AL",
-              "obs": "É cotado para retornar ao comando da pasta pelo MDB.",
-              "fonte": "TVT News (10/12)"
+              "obs": "Deve ser mantido no ministério, segundo as apurações de 12 a 17/12.",
+              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -260,15 +274,33 @@
               "nome": "Silvio Costa Filho",
               "status": "rumor",
               "partido": "Republicanos-PE",
-              "obs": "O retorno à pasta é uma das possibilidades em discussão no Republicanos.",
-              "fonte": "CNN Brasil (03/12)"
+              "obs": "Não aparece nas listas de 12 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "status": "rumor",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "Indicado pelo Republicanos, enfrenta veto de aliados de Lula; a definição ficou para depois da volta do presidente. Em 15/12, o presidente do Republicanos, Marcos Pereira, descartou ser ele o ministro; o Planalto negocia Portos e Pesca com o partido.",
-              "fonte": "Poder360 (15/12)"
+              "obs": "Perdeu espaço: a lista de 17/12 aponta Marcos Jorge, depois da recusa de Marcos Pereira.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Marcos Pereira",
+              "status": "rumor",
+              "partido": "Republicanos-SP",
+              "obs": "O presidente do Republicanos foi convidado, mas teria recusado.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Marcos Jorge",
+              "status": "rumor",
+              "partido": "Republicanos-RR",
+              "obs": "Deve ser indicado pelo Republicanos, que quer manter a pasta.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -282,8 +314,9 @@
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "Convidado por Lula em 11/12, no Alvorada, e aceitou, segundo a imprensa. Sem anúncio oficial; os aliados devem ser anunciados depois do G20.",
-              "fonte": "Terra/Estadão (11/12), Jornal Opção (11/12)"
+              "obs": "É dado como certo para Cidades, segundo as listas de 12 a 17/12. Falta o anúncio.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -291,14 +324,15 @@
           "nome": "Minas e Energia",
           "hoje": "",
           "nova": false,
-          "nota": "",
+          "nota": "O atual ministro Alexandre Silveira (PSD) deve deixar a pasta, segundo o Metrópoles (17/12).",
           "nomes": [
             {
               "nome": "Rui Costa",
               "status": "rumor",
               "partido": "PT-BA",
-              "obs": "Está entre os petistas que devem ser oficializados entre 10 e 12/12. A permanência de Alexandre Silveira estava em debate.",
-              "fonte": "Metrópoles (10/12), Bahia.ba (08/12)"
+              "obs": "Deve assumir no lugar de Alexandre Silveira, que fica de fora. A oficialização depende dos anúncios de Lula.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -327,15 +361,17 @@
               "nome": "José Priante",
               "status": "rumor",
               "partido": "MDB",
-              "obs": "O MDB menciona o nome para Comunicações.",
-              "fonte": "TVT News (10/12)"
+              "obs": "Perdeu espaço para Jader Filho, apontado como principal cotado.",
+              "fonte": "Muita Informação (12/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Jader Filho",
               "status": "rumor",
               "partido": "MDB",
-              "obs": "O MDB menciona o nome para Comunicações.",
-              "fonte": "TVT News (10/12)"
+              "obs": "É o principal cotado do MDB para Comunicações.",
+              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "tendencia": "alta"
             }
           ]
         }
@@ -354,15 +390,17 @@
               "nome": "Domingos Neto",
               "status": "rumor",
               "partido": "PSD-CE",
-              "obs": "Escolhido por Lula em reunião com o PSD na noite de 11/12, segundo a imprensa. Sem anúncio oficial do Planalto.",
-              "fonte": "Correio do Povo (12/12), Jornal do Comércio (12/12)"
+              "obs": "Deve ficar com a pasta, segundo o Metrópoles. Segue sem anúncio oficial.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "André de Paula",
               "status": "rumor",
               "partido": "PSD-PE",
-              "obs": "Segundo o BP Money, o atual ministro desistiu de permanecer na pasta.",
-              "fonte": "BP Money"
+              "obs": "O BP Money diz que o atual ministro desistiu de ficar, e ele não aparece nas listas recentes.",
+              "fonte": "BP Money, Metrópoles (17/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -383,8 +421,9 @@
               "nome": "André de Paula",
               "status": "rumor",
               "partido": "PSD-PE",
-              "obs": "O atual ministro da Agricultura também é citado para a Pesca na negociação do PSD.",
-              "fonte": "CNN Brasil (03/12)"
+              "obs": "Deixou de ser citado para a Pesca nas listas recentes.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "status": "rumor",
@@ -425,15 +464,17 @@
               "nome": "Alexandre Padilha",
               "status": "rumor",
               "partido": "PT-SP",
-              "obs": "Dado como mantido no cargo, segundo a Band; o Correio Braziliense já apontava a continuidade em 15/11.",
-              "fonte": "Band, Correio Braziliense"
+              "obs": "A permanência foi confirmada para 17/12, na cerimônia da Medalha Oswaldo Cruz.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Aguinaldo Ribeiro",
               "status": "rumor",
               "partido": "PP-PB",
-              "obs": "O PP defende o nome do deputado para a pasta.",
-              "fonte": "Rede Onda Digital"
+              "obs": "Deixou de ser citado para a Saúde. Hoje aparece no MDIC.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -447,36 +488,41 @@
               "nome": "Leonardo Barchini",
               "status": "rumor",
               "partido": "",
-              "obs": "As fontes divergem. O Metrópoles diz que ele vai para a secretaria-executiva da Casa Civil, e a TVT News o vê cotado para ficar no MEC.",
-              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+              "obs": "Deixou de ser citado para permanecer no MEC. O Metrópoles chegou a apontá-lo para a secretaria-executiva da Casa Civil.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Izolda Cela",
               "status": "rumor",
               "partido": "",
-              "obs": "Avaliada para a pasta.",
-              "fonte": "ND Mais"
+              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Cid Gomes",
               "status": "rumor",
               "partido": "",
-              "obs": "Avaliado para a pasta.",
-              "fonte": "ND Mais"
+              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Luizianne Lins",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Avaliada para a pasta.",
-              "fonte": "ND Mais"
+              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Rafael Fonteles",
               "status": "rumor",
               "partido": "PT-PI",
-              "obs": "Cotado, sem anúncio oficial. O Valor (16/12) relata impasse sobre o nome, com atrito no PT e adiamento dos anúncios. Diplomado governador do Piauí em 16/12, teria de renunciar para assumir a pasta.",
-              "fonte": "Valor (16/12), CartaCapital (16/12), Metrópoles (10/12)"
+              "obs": "Entra entre os petistas que devem integrar o governo. A renúncia ao governo do Piauí causou impasse em 16/12.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -490,8 +536,9 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "É dada como cotada, com força crescente, para o Desenvolvimento Social, e deve ser oficializada na leva de nomes do PT.",
-              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+              "obs": "É dada como quase certa no Desenvolvimento Social, no comando do Bolsa Família. Falta o anúncio oficial.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -499,19 +546,23 @@
           "nome": "Previdência Social",
           "hoje": "",
           "nova": false,
-          "nota": "Dois nomes gaúchos em disputa (10/12): Schuch (GZH) e Pimenta (Correio do Povo).",
+          "nota": "O atual ministro Wolney Queiroz fica de fora, segundo o Metrópoles (17/12).",
           "nomes": [
             {
               "nome": "Matheus Schuch",
               "status": "rumor",
               "partido": "",
-              "obs": "GZH publica que Lula o chamou para a Previdência. Correio do Povo não confirma e cita Paulo Pimenta como principal cotado. Sem anúncio oficial."
+              "obs": "Não aparece nas listas de 12 a 17/12, que trazem só Paulo Pimenta para a Previdência.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Paulo Pimenta",
               "status": "rumor",
               "partido": "PT-RS",
-              "obs": "Líder do governo na Câmara; segundo o Correio do Povo, é o principal cotado para a Previdência e se reuniu com Lula no Alvorada em 10/12. Sem anúncio oficial."
+              "obs": "É o nome das listas de 12 a 17/12 para a Previdência, pasta que era do PDT. O atual ministro, Wolney Queiroz, fica de fora.",
+              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -520,7 +571,16 @@
           "hoje": "",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Luiz Marinho",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "Aparece como provável para a pasta no levantamento do Nexo. O Planalto não confirmou.",
+              "fonte": "Nexo (11/12), Ric (13/12)",
+              "tendencia": "alta"
+            }
+          ]
         },
         {
           "nome": "Cultura",
@@ -547,8 +607,9 @@
               "nome": "Cláudio Cajado",
               "status": "rumor",
               "partido": "PP-BA",
-              "obs": "O PP quer manter o Esporte com o deputado. Sem anúncio oficial.",
-              "fonte": "Metrópoles (09/12), Correio da Manhã (07/12)"
+              "obs": "Está encaminhado para o Esporte, segundo as listas de 12 a 17/12.",
+              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -763,8 +824,25 @@
               "nome": "Fernando Haddad",
               "status": "rumor",
               "partido": "PT-SP",
-              "obs": "Disse a Lula que só aceitaria a Casa Civil e que pretende voltar a dar aulas na USP em 2027.",
-              "fonte": "O Globo, Radar"
+              "obs": "Recusou o convite para o governo, segundo o Muita Informação. Em novembro ele já tinha dito a Lula que não assumiria cargo.",
+              "fonte": "Muita Informação (12/12), Folhapress (nov.)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "André Janones",
+              "status": "rumor",
+              "partido": "Rede-MG",
+              "obs": "Lula disse na live de 12/12 que o deputado recusou o convite para a equipe ministerial.",
+              "fonte": "BP Money (12/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "José Guimarães",
+              "status": "rumor",
+              "partido": "PT-CE",
+              "obs": "Cotado para o Banco do Nordeste, que não é ministério. Aguarda definição.",
+              "fonte": "Muita Informação (12/12)",
+              "tendencia": "queda"
             }
           ]
         }
@@ -772,6 +850,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Lula retoma os anúncios nesta quinta com os nomes do PT",
+      "fina": "Padilha fica na Saúde. José Guimarães, Alexandre Silveira e Wolney Queiroz ficam de fora, e Lula quer conversar com eles antes. O PT pediu que seus ministros sejam anunciados de uma vez.",
+      "url": "https://metropoles.com/brasil/com-padilha-lula-retomara-anuncios-com-as-posicoes-do-pt-na-esplanada",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "11h",
+      "t": "Live termina sem anúncio de ministros, e Janones recusa o convite",
+      "fina": "Lula não oficializou nomes na live com André Janones, que disse ter recusado um cargo na equipe. O anúncio ficou para a semana seguinte.",
+      "url": "https://bpmoney.com.br/politica/lula-termina-live-sem-anuncio-ministros-definicao-proxima-semana/",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "11h",
+      "t": "Pimenta na Previdência e Marinho no Trabalho aparecem como prováveis; Haddad recusa convite",
+      "fina": "As listas do Nexo e do Muita Informação citam ainda Isnaldo na SRI, Reginaldo Lopes na Secom e Miriam Belchior numa secretaria de investimentos. O Planalto não confirmou os nomes.",
+      "url": "https://muitainformacao.com.br/politica/lula-amplia-espaco-do-centrao-e-redefine-nucleo-politico-do-governo/",
+      "materia": ""
+    },
     {
       "data": "16/12",
       "edicao": "07h",

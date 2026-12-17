@@ -196,6 +196,7 @@ Nas edições feitas com o Haiku 5.5 as matérias novas saíram com ~100–130 p
 ## Página A nova Esplanada (esplanada/_dados.json)
 A cada edição, se houve rumor, confirmação, anúncio ou desistência sobre ministros do governo Lula 4, atualize `esplanada/_dados.json` no mesmo commit da edição:
 - `atualizado` (data) e `edicao` (hora da edição).
+- Em cada nome, `tendencia`: "alta" (ganhou força segundo as notícias) ou "queda" (perdeu força, foi preterido, recusou ou desistiu); remova o campo se voltar ao neutro. Use só o que as reportagens dizem e explique na `obs`.
 - Pasta/nome afetado: ajuste `status` (só "confirmado" com anúncio oficial do Planalto ou do próprio nome; escolha relatada pela imprensa continua "rumor", e a `obs` diz isso), `obs` e `fonte` com data. Nome que caiu: remova ou diga na `obs`.
 - Acrescente no INÍCIO de `atualizacoes` um item (`data`, `edicao`, `t`, `fina`, `url` de matéria real, `materia` vazio) por fato novo.
 - Ajuste `pastas_hoje`/`pastas_previsto` se a estrutura mudar. Valide com `python3 -c "import json;json.load(open('esplanada/_dados.json'))"`. Sem fato novo, não mexa na página.

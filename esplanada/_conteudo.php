@@ -7,6 +7,7 @@ foreach ($dados['grupos'] as $g) foreach ($g['pastas'] as $p) {
   if ($tem && $g['nome'] !== 'Nomes sem pasta definida') $pastasComNome++;
 }
 $atu = $dados['atualizacoes'] ?? [];
+$tend = fn($t) => $t === 'alta' ? '<span class="chip up">GANHA FORÇA</span>' : ($t === 'queda' ? '<span class="chip dn">PERDE FORÇA</span>' : '');
 $chip = fn($st) => $st === 'confirmado' ? '<span class="chip ok">CONFIRMADO</span>' : '<span class="chip rm">RUMOR</span>';
 ?>
 <!doctype html>
@@ -46,6 +47,7 @@ h1{margin:0;font:400 clamp(38px,6vw,64px)/1.04 'DM Serif Display',Georgia,serif;
 .wrap{max-width:1100px;margin:0 auto;padding:26px 20px 60px}
 .chip{display:inline-block;padding:2px 8px;border-radius:5px;font-size:11px;font-weight:700;letter-spacing:.1em;line-height:1.5;vertical-align:1px;white-space:nowrap}
 .chip.rm{background:var(--laranja);color:#2a1700}.chip.ok{background:var(--verde);color:#fff}
+.chip.up{background:#d9f2e3;color:#0b5a2b}.chip.dn{background:#f6dcdc;color:#8a1c1c}
 .chip.nv{background:var(--lilas);color:var(--roxo-2)}
 .guia{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 20px;padding:12px 16px;border-radius:14px;background:#fff;border:1px solid var(--linha);font-size:14px;color:var(--tx2)}
 [hidden]{display:none!important}
@@ -97,7 +99,7 @@ details.mais summary::-webkit-details-marker{display:none}
 <img src="../img/esplanada.svg" width="240" height="140" alt="Ilustração da Esplanada dos Ministérios, com o Congresso Nacional ao centro">
 </div></section>
 <main class="wrap">
-<p class="guia"><span><span class="chip ok">CONFIRMADO</span> oficializado por Lula, pelo Planalto ou pelo próprio nome</span><span><span class="chip rm">RUMOR</span> publicado pela imprensa, sem confirmação oficial</span></p>
+<p class="guia"><span><span class="chip ok">CONFIRMADO</span> oficializado por Lula, pelo Planalto ou pelo próprio nome</span><span><span class="chip rm">RUMOR</span> publicado pela imprensa, sem confirmação oficial</span><span><span class="chip up">GANHA FORÇA</span> <span class="chip dn">PERDE FORÇA</span> movimento do nome nas últimas apurações</span></p>
 <div class="filtros" role="group" aria-label="Filtrar ministérios">
 <button type="button" data-f="todos" aria-pressed="true">Todos os ministérios</button>
 <button type="button" data-f="nomes" aria-pressed="false">Com nomes ventilados</button>
@@ -112,7 +114,7 @@ details.mais summary::-webkit-details-marker{display:none}
 <h3><?= $e($p['nome']) ?><?php if (!empty($p['nova'])): ?> <span class="chip nv">PASTA NOVA</span><?php endif; ?></h3>
 <?php if (!empty($p['hoje'])): ?><p class="hoje">Hoje: <b><?= $e($p['hoje']) ?></b></p><?php endif; ?>
 <?php if ($tem): ?><ul class="nomes">
-<?php foreach ($p['nomes'] as $n): ?><li><div class="nm"><b><?= $e($n['nome']) ?></b><?php if (!empty($n['partido'])): ?><span class="pt"><?= $e($n['partido']) ?></span><?php endif; ?> <?= $chip($n['status'] ?? 'rumor') ?></div>
+<?php foreach ($p['nomes'] as $n): ?><li><div class="nm"><b><?= $e($n['nome']) ?></b><?php if (!empty($n['partido'])): ?><span class="pt"><?= $e($n['partido']) ?></span><?php endif; ?> <?= $chip($n['status'] ?? 'rumor') ?> <?= $tend($n['tendencia'] ?? '') ?></div>
 <?php if (!empty($n['obs'])): ?><p class="obs"><?= $e($n['obs']) ?></p><?php endif; ?>
 <?php if (!empty($n['fonte'])): ?><span class="fonte">Fonte: <?= $e($n['fonte']) ?></span><?php endif; ?></li>
 <?php endforeach; ?></ul>
