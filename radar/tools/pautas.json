@@ -34,6 +34,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "padilha_saude_confirmado_17",
         "pi_fonteles_diplomacao_17",
         "congresso_ultima_semana_13",
         "alckmin_seguranca_estrutura_14",
@@ -117,10 +118,10 @@
         "lula_adia_ministros_g20",
         "motta_bloco_15_partidos_16"
       ],
-      "verificada": "2026-12-17-15h",
+      "verificada": "2026-12-17-19h",
       "fato_novo": true,
-      "ultimo_fato": "17/12: Planalto confirma Márcio Fernando Elias Rosa (MDIC) para a Defesa, a partir de janeiro de 2027, no lugar de José Múcio Monteiro. A troca mexe com a cota do Progressistas no primeiro escalão.",
-      "proximo": "Anúncios de ministros depois do G20."
+      "ultimo_fato": "17/12: Lula confirma Alexandre Padilha na Saúde no quarto mandato e diz que a equipe está 99% definida; Márcio Elias Rosa vai à Defesa em janeiro de 2027.",
+      "proximo": "Anúncio dos demais ministros, sem data divulgada; posse em 5 de janeiro de 2027."
     },
     {
       "id": "tse-acoes",
@@ -128,6 +129,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "tse_dallagnol_maioria_vista_17",
         "dallagnol_diplomacao_dino_16",
         "tse_diplomacao_lula_alckmin_11",
         "meta_tse_dados_flavio_08",
@@ -143,10 +145,10 @@
         "tse_lula_flavio_mil_acoes_campanha_23",
         "pb_tse_flavio_brasileiro_07"
       ],
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-19h",
       "fato_novo": true,
-      "ultimo_fato": "17/12: o TSE julga nesta quinta a candidatura de Deltan Dallagnol, após Fux suspender a liminar de Dino que barrava a diplomação.",
-      "proximo": "Julgamento no TSE e diplomação no TRE-PR.",
+      "ultimo_fato": "17/12: TSE forma maioria para indeferir o registro de Deltan Dallagnol; Mendonça pede vista e o julgamento só deve ser concluído em 2027. Deltan foi diplomado no mesmo dia.",
+      "proximo": "Voto de Mendonça e retomada do julgamento; posse no Senado em fevereiro de 2027.",
       "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
     },
     {
@@ -337,6 +339,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "greve_onibus_bh_14",
         "marinho_5x2_mediacao_vale_16",
         "escala_5x2_acordos_setores_13",
         "stf_escala_5x2_19",
@@ -351,10 +354,10 @@
         "hora_extra_divisor_21",
         "escala_6x1_transicao_natal_06b"
       ],
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-19h",
       "fato_novo": true,
-      "ultimo_fato": "16-17/12: a escala 5x2 estreou com paralisações de ônibus em BH e Florianópolis e disputa sobre custos.",
-      "proximo": "Acordos coletivos e fiscalização."
+      "ultimo_fato": "17/12: motoristas de ônibus de BH rejeitam por unanimidade proposta de reajuste de 5,6% e mantêm greve; motoristas da garagem São Dimas voltaram ao trabalho.",
+      "proximo": "Nova rodada de negociação entre sindicato e empresas, sem data."
     },
     {
       "id": "economia-mercado",
@@ -362,6 +365,8 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "inframerica_aeroporto_brasilia_17",
+        "teto_simples_durigan_17",
         "receita_stf_reforma_655_10",
         "camara_desenrola3_mp_16",
         "jbs_wesley_batista_filho_16",
@@ -509,10 +514,10 @@
         "ibov_dolar_16",
         "brasil_canada_acordo_16"
       ],
-      "verificada": "2026-12-17-07h",
+      "verificada": "2026-12-17-19h",
       "fato_novo": true,
-      "ultimo_fato": "16/12: o Ibovespa subiu 0,70%, a 163.610 pontos, e o dólar fechou a R$ 5,77.",
-      "proximo": "Relatório de Política Monetária nesta quinta (17) e votação do Orçamento.",
+      "ultimo_fato": "17/12: Durigan estima perda de até R$ 100 bi por ano com a alta do teto do Simples a partir de 2029; Inframerica vence sozinha o leilão de R$ 2,1 bi do Aeroporto de Brasília. Copom volta a se reunir em 26 e 27 de janeiro.",
+      "proximo": "Tramitação do teto do Simples na Câmara; Copom de janeiro.",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
@@ -773,15 +778,16 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "brb_caixa_celina_fazenda_nega_26",
         "df_brb_celina_suspende_stf_17",
         "co_brb_presidente_cldf_09",
         "brb_cldf_projeto_08",
         "brb_bloqueio_bens_05"
       ],
-      "verificada": "2026-12-17-15h",
+      "verificada": "2026-12-17-19h",
       "fato_novo": true,
-      "ultimo_fato": "17/12: o presidente do Banco Central, Galípolo, diz que a solução para o BRB deve priorizar clientes e credores e que o banco reduziu de tamanho. A CLDF aprovou projeto que autoriza federalizar ou privatizar o banco.",
-      "proximo": "Negociação com a União."
+      "ultimo_fato": "17/12: Celina Leão anuncia acordo para o BRB seguir 100% público, após terceira reunião no Ministério da Fazenda; garantia de pagamento de depósitos judiciais.",
+      "proximo": "Formalização do acordo entre o GDF e a Fazenda."
     },
     {
       "id": "libano-hezbollah",
