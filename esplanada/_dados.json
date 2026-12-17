@@ -207,7 +207,7 @@
         },
         {
           "nome": "Gestão e Inovação em Serviços Públicos",
-          "hoje": "",
+          "hoje": "Esther Dweck",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -222,7 +222,7 @@
         },
         {
           "nome": "Desenvolvimento, Indústria, Comércio e Serviços",
-          "hoje": "",
+          "hoje": "Márcio Elias Rosa",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -250,7 +250,7 @@
       "pastas": [
         {
           "nome": "Transportes",
-          "hoje": "",
+          "hoje": "George Santoro",
           "nova": false,
           "nota": "Fusão com Portos e Aeroportos em estudo; o Centrão resiste (O Globo, 19/11).",
           "nomes": [
@@ -322,7 +322,7 @@
         },
         {
           "nome": "Minas e Energia",
-          "hoje": "",
+          "hoje": "Alexandre Silveira",
           "nova": false,
           "nota": "O atual ministro Alexandre Silveira (PSD) deve deixar a pasta, segundo o Metrópoles (17/12).",
           "nomes": [
@@ -406,10 +406,19 @@
         },
         {
           "nome": "Desenvolvimento Agrário e Agricultura Familiar",
-          "hoje": "",
+          "hoje": "Fernanda Machiaveli",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Fernanda Machiaveli",
+              "status": "rumor",
+              "partido": "",
+              "obs": "A permanência da atual ministra está encaminhada, segundo uma liderança governista, com o aval do PT.",
+              "fonte": "O Liberal (14/12)",
+              "tendencia": "alta"
+            }
+          ]
         },
         {
           "nome": "Pesca e Aquicultura",
@@ -436,7 +445,7 @@
         },
         {
           "nome": "Meio Ambiente e Mudança do Clima",
-          "hoje": "Marina Silva",
+          "hoje": "João Paulo Capobianco",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -444,8 +453,39 @@
               "nome": "Marina Silva",
               "status": "rumor",
               "partido": "Rede-SP",
-              "obs": "Deve permanecer.",
-              "fonte": "ND Mais"
+              "obs": "O retorno ao ministério está indefinido. Lula avalia para ela a Autoridade de Segurança Climática ou uma secretaria da emergência climática, e mais de 170 organizações pedem sua volta.",
+              "fonte": "O Liberal (08/12), Tribuna do Sertão (14/12), O Hoje/CNN (15/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Luciana Santos",
+              "status": "rumor",
+              "partido": "PCdoB-PE",
+              "obs": "A atual ministra de Ciência e Tecnologia é a principal cotada, depois que o PCdoB passou a reivindicar a pasta.",
+              "fonte": "Brasil em Folhas (16/12), O Hoje/CNN (15/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Márcio Macêdo",
+              "status": "rumor",
+              "partido": "PT-SE",
+              "obs": "O ex-ministro da Secretaria-Geral foi recomendado pelo PT e tem o apoio de Janja. Ganhou força em 8/12, mas a lista de 16/12 prioriza Luciana Santos.",
+              "fonte": "SBT News (08/12), Tribuna do Sertão (14/12)"
+            },
+            {
+              "nome": "Nilto Tatto",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "O deputado foi recomendado pelo PT, ao lado de Márcio Macêdo, em ofício enviado a Lula.",
+              "fonte": "Tribuna do Sertão (14/12)"
+            },
+            {
+              "nome": "João Paulo Capobianco",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual ministro pode ficar se Marina não voltar, mas a lista de 16/12 o aponta para a secretaria-executiva.",
+              "fonte": "Tribuna do Sertão (14/12), Brasil em Folhas (16/12)",
+              "tendencia": "queda"
             }
           ]
         }
@@ -544,7 +584,7 @@
         },
         {
           "nome": "Previdência Social",
-          "hoje": "",
+          "hoje": "Wolney Queiroz",
           "nova": false,
           "nota": "O atual ministro Wolney Queiroz fica de fora, segundo o Metrópoles (17/12).",
           "nomes": [
@@ -592,8 +632,9 @@
               "nome": "Margareth Menezes",
               "status": "rumor",
               "partido": "",
-              "obs": "Deve seguir no cargo.",
-              "fonte": "ND Mais"
+              "obs": "A tendência é que continue na Cultura, com o apoio de Janja, segundo a Folha.",
+              "fonte": "Agenda do Poder (17/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -637,14 +678,31 @@
         },
         {
           "nome": "Mulheres",
-          "hoje": "",
+          "hoje": "Márcia Lopes",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Luna Zarattini",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "A deputada eleita é a favorita, e a indicação cabe a Janja, segundo a Folha. Ela também é cotada para a Prefeitura de São Paulo em 2028.",
+              "fonte": "Ric (17/12), Agenda do Poder (17/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Luciana Santos",
+              "status": "rumor",
+              "partido": "PCdoB-PE",
+              "obs": "Lula planejava mandar o PCdoB para as Mulheres, mas agora ela é cotada para o Meio Ambiente.",
+              "fonte": "Brasil em Folhas (16/12)",
+              "tendencia": "queda"
+            }
+          ]
         },
         {
           "nome": "Igualdade Racial",
-          "hoje": "",
+          "hoje": "Rachel Barros",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -659,10 +717,39 @@
         },
         {
           "nome": "Povos Indígenas",
-          "hoje": "",
+          "hoje": "Eloy Terena",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Eloy Terena",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O PSOL defende a permanência do atual ministro, que tem o apoio de Sonia Guajajara. Lula ainda não sinalizou a decisão.",
+              "fonte": "CNN Brasil (16/12), Correio do Povo Penedo (02/12)"
+            },
+            {
+              "nome": "Juliana Cardoso",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "Uma ala do PT articula a indicação da deputada, que é de origem Terena. A saída dela abriria vaga na Câmara para Rui Falcão.",
+              "fonte": "CNN Brasil (16/12)"
+            },
+            {
+              "nome": "Célia Xakriabá",
+              "status": "rumor",
+              "partido": "PSOL-MG",
+              "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
+              "fonte": "CNN Brasil (16/12)"
+            },
+            {
+              "nome": "Joenia Wapichana",
+              "status": "rumor",
+              "partido": "",
+              "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
+              "fonte": "CNN Brasil (16/12)"
+            }
+          ]
         },
         {
           "nome": "Direitos Humanos e Cidadania",
@@ -738,14 +825,22 @@
               "nome": "Wellington César Lima e Silva",
               "status": "rumor",
               "partido": "",
-              "obs": "A permanência do atual ministro na Justiça é apontada por interlocutores do Planalto. A confirmação segue pendente.",
-              "fonte": "CNN Brasil (03/12)"
+              "obs": "A tendência é que o atual ministro permaneça em 2027, segundo a Itatiaia. Uma ala do PT defende Marco Aurélio de Carvalho.",
+              "fonte": "Itatiaia",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Marco Aurélio de Carvalho",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Uma ala do PT defende o advogado do grupo Prerrogativas para o ministério.",
+              "fonte": "Itatiaia"
             }
           ]
         },
         {
           "nome": "Defesa",
-          "hoje": "",
+          "hoje": "José Múcio",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -753,8 +848,17 @@
               "nome": "Márcio Elias Rosa",
               "status": "rumor",
               "partido": "",
-              "obs": "Cotado para a pasta.",
-              "fonte": "Transmissão Política"
+              "obs": "Lula optou pelo atual ministro do MDIC, aliado de Alckmin, para substituir José Múcio, segundo as apurações de 3 e 4/12. Segue sem anúncio oficial.",
+              "fonte": "SBT News, Diário do Centro do Mundo (03/12), NC News (04/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Cinara Wagner Fredo",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Múcio a defendia para o cargo, mas ela deve ficar como número 2 da Defesa.",
+              "fonte": "Diário do Centro do Mundo (03/12), NC News (04/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -775,7 +879,7 @@
         },
         {
           "nome": "Ciência, Tecnologia e Inovação",
-          "hoje": "",
+          "hoje": "Luciana Santos",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -783,8 +887,9 @@
               "nome": "João Campos",
               "status": "rumor",
               "partido": "PSB-PE",
-              "obs": "Cotado; o presidente do PSB aparece como nome certo no governo, segundo integrantes do partido.",
-              "fonte": "Transmissão Política, Estadão"
+              "obs": "O presidente do PSB deve assumir a pasta, e o PCdoB deve perdê-la.",
+              "fonte": "O Hoje/CNN (15/12)",
+              "tendencia": "alta"
             }
           ]
         }
@@ -850,6 +955,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Janja deve indicar as ministras da Cultura e das Mulheres",
+      "fina": "Margareth Menezes tende a continuar na Cultura, e Luna Zarattini é a favorita para as Mulheres, segundo a Folha.",
+      "url": "https://agendadopoder.com.br/janja-devera-indicar-duas-ministras-no-novo-governo-lula/",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Disputa no Meio Ambiente envolve Marina, Márcio Macêdo e Luciana Santos",
+      "fina": "O PCdoB reivindica a pasta e indica Luciana Santos, enquanto o PT recomenda Macêdo e Nilto Tatto. Marina é cotada para a Autoridade Climática.",
+      "url": "https://brasilemfolhas.com.br/2026/12/lula-avalia-entregar-meio-ambiente-ao-pc-do-b/",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Povos Indígenas vira disputa entre PT e PSOL",
+      "fina": "O PSOL quer manter Eloy Terena, uma ala do PT defende Juliana Cardoso, e a Apib pede uma mulher indígena.",
+      "url": "https://www.cnnbrasil.com.br/politica/o-ministerio-que-virou-ringue-entre-pt-e-psol-no-lula-4/",
+      "materia": ""
+    },
     {
       "data": "17/12",
       "edicao": "11h",
