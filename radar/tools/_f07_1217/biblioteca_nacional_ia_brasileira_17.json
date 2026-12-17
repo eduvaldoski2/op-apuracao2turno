@@ -1,0 +1,35 @@
+{
+ "id": "biblioteca_nacional_ia_brasileira_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Tecnologia",
+  "hora": "16/12",
+  "t": "Biblioteca Nacional vai ceder acervo para treinar inteligência artificial brasileira",
+  "sub": "Após reação de editores e escritores, fundação afirmou que só usará obras em domínio público; parceria envolve a agência de inteligência e um laboratório federal.",
+  "dado": {
+   "n": "10 milhões",
+   "l": "de itens no acervo da Biblioteca Nacional"
+  },
+  "resumo": "A Fundação Biblioteca Nacional assinou um protocolo de intenções com a Agência Brasileira de Inteligência e o Laboratório Nacional de Computação Científica para treinar modelos de inteligência artificial brasileiros com seu acervo. Há mais de 3 milhões de documentos de livre acesso. Diante do receio de editores e escritores, a fundação disse que usará apenas obras em domínio público.",
+  "fundo": "A Fundação Biblioteca Nacional (FBN) assinou na segunda-feira (14), em Brasília, um protocolo de intenções com a Agência Brasileira de Inteligência (Abin) e o Laboratório Nacional de Computação Científica (LNCC) para usar o acervo da instituição no treinamento de uma inteligência artificial brasileira. O objetivo declarado é fortalecer a soberania digital do país.\n\nA proposta é desenvolver grandes modelos de linguagem, sistemas que aprendem com enormes volumes de texto e sustentam assistentes capazes de responder perguntas e redigir. A Abin, órgão de inteligência do governo federal, e o LNCC, centro público de pesquisa em computação, ficarão responsáveis pelos programas e equipamentos necessários para treiná-los.\n\n## O que há no acervo\n\nA Biblioteca Nacional, vinculada ao Ministério da Cultura, reúne mais de 10 milhões de itens. Mais de 3 milhões são documentos de livre acesso, e entre eles há mais de 8 mil títulos de periódicos digitalizados, o que soma milhões de páginas em português. Para o ministério, a tecnologia deve ajudar a integrar o patrimônio da memória brasileira e ampliar as formas de consulta e acesso.\n\nA ministra da Cultura, Margareth Menezes, afirmou que a parceria amplia o acesso ao patrimônio documental e reforça a soberania digital. O diretor-geral da Abin, Luiz Fernando Corrêa, destacou a cooperação entre órgãos públicos em torno de dados de qualidade, e o presidente da FBN, Marco Lucchesi, classificou o acordo como um marco para a tecnologia em língua portuguesa.\n\n## Direitos autorais\n\nO anúncio despertou preocupação entre editores e escritores com o possível uso de obras protegidas sem autorização nem pagamento. Em resposta, a fundação disse que vai treinar a inteligência artificial apenas com obras em domínio público, aquelas cujo prazo de proteção já acabou e que podem ser usadas livremente. Lucchesi afirmou que o projeto seguirá o princípio da legalidade.\n\n## O que vem agora\n\nO protocolo registra uma intenção e abre o projeto. As três instituições ainda negociam um acordo técnico sobre inteligência artificial, segurança cibernética, comunicações e proteção de conhecimentos sensíveis. Em outra frente, a biblioteca e a Abin discutem o compartilhamento de trabalhos e a preservação do acervo histórico. Não foram divulgados prazos para o primeiro modelo.\n\nNUMS 10 milhões|itens no acervo da Biblioteca Nacional;3 milhões|documentos de livre acesso;8 mil|títulos de periódicos digitalizados",
+  "fontes": [
+   [
+    "Agência Brasil (anúncio)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira"
+   ],
+   [
+    "Mobile Time (protocolo)",
+    "https://www.mobiletime.com.br/noticias/15/12/2026/abin-e-lncc-llms-fbn/"
+   ],
+   [
+    "PublishNews (parceria)",
+    "https://www.publishnews.com.br/materias/2026/12/16/ia-brasileira-fbn/"
+   ],
+   [
+    "Brasil em Folhas (direitos autorais)",
+    "https://brasilemfolhas.com.br/2026/12/biblioteca-nacional-usara-apenas-obras-sem-direitos-autorais-em-ia/"
+   ]
+  ]
+ }
+}

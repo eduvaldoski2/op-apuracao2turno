@@ -1,0 +1,48 @@
+{
+ "id": "mpox_brasil_2026_09",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Saúde",
+  "hora": "17/12",
+  "t": "Governo não tem prazo para comprar mais vacina de mpox, e estoque não chega a todos os postos",
+  "sub": "Com a segunda morte em São Paulo, país passa a somar cinco óbitos em 2026; grupos prioritários relatam dificuldade para se imunizar.",
+  "dado": {
+   "n": "35 mil",
+   "l": "salas de vacinação que o estoque atual não permite abastecer"
+  },
+  "resumo": "O Ministério da Saúde não tem prazo para novas compras da vacina contra a mpox, e o estoque atual não permite abastecer as 35 mil salas de vacinação do país, segundo o diretor de imunização, Eder Gatti. A confirmação da segunda morte em São Paulo elevou para cinco o total de óbitos no ano, com cerca de 3 mil casos, e cresce a cobrança por mais doses.",
+  "upd": "O país chegou à quinta morte, e o ministério disse não ter prazo para novas compras nem estoque para todos os postos.",
+  "fundo": "O Ministério da Saúde não tem prazo para fazer novas compras de vacina contra a mpox, e o estoque disponível não permite abastecer as 35 mil salas de vacinação do país, afirmou o diretor de imunização da pasta, Eder Gatti, em entrevista publicada nesta quinta-feira (17). Segundo ele, o imunizante é comprado em quantidades específicas, sem contrato com cronograma de entregas.\n\nA explicação vem no momento em que o governo federal, chefiado pelo PT, partido de esquerda, é pressionado a ampliar a vacinação. O país soma cinco mortes e cerca de 3 mil casos neste ano, acima de todo o ano de 2025. Em São Paulo, pessoas dos grupos prioritários relatam dificuldade para achar a dose nos serviços de saúde, com queixas de falta do produto e de informação.\n\n## A quinta morte\n\nO óbito mais recente foi confirmado na quarta-feira (16) pela Secretaria de Estado da Saúde de São Paulo. A vítima, um homem de 41 anos de Mogi Guaçu, tinha doença autoimune, não havia viajado ao exterior, foi internada em 5 de dezembro e morreu no dia 12. Foi a segunda morte no estado em 2026, e o Instituto Adolfo Lutz identificou o subclado Ib do vírus nos dois casos paulistas.\n\nAntes dela, o país contava quatro óbitos, três no Rio de Janeiro e um na capital paulista. O balanço do ministério de terça-feira (15) apontava 2.932 casos confirmados, 97 prováveis e 2.534 em investigação, ante 1.081 confirmados em 2025.\n\n## Quem tem direito à dose\n\nA vacina é dirigida a grupos com maior risco, como pessoas que vivem com HIV, usuários da profilaxia pré-exposição ao HIV (PrEP, remédio tomado para evitar a infecção), profissionais de laboratório que manipulam o vírus e contatos de casos. O SUS recebeu 25 mil doses, das quais 4.530 foram para São Paulo.\n\n## O que vem agora\n\nOs casos em investigação ainda podem mudar o balanço. Não há data anunciada para a chegada de um novo lote.\n\nNUMS 5|mortes por mpox em 2026;2.932|casos confirmados até 15/12;25 mil|doses recebidas pelo SUS",
+  "fontes": [
+   [
+    "CNN Brasil (compras sem prazo)",
+    "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-governo-do-brasil-nao-tem-prazo-para-novas-compras/"
+   ],
+   [
+    "CNN Brasil (estoque)",
+    "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-nao-tem-como-estar-em-todos-os-postos-diz-governo/"
+   ],
+   [
+    "Metrópoles (cinco mortes)",
+    "https://www.metropoles.com/brasil/mpox-com-5-mortes-e-3-mil-casos-governo-e-pressionado-por-mais-vacinas"
+   ],
+   [
+    "g1 SP (segunda morte no estado)",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sao-paulo-confirma-segunda-morte-por-mpox-em-2026.ghtml?mrfhud=true"
+   ],
+   [
+    "Folha (grupos prioritários)",
+    "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/grupos-prioritarios-relatam-dificuldades-para-se-vacinar-contra-mpox-em-sp.shtml"
+   ],
+   [
+    "Brasil de Fato (balanço nacional)",
+    "https://www.brasildefato.com.br/2026/12/15/brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026/"
+   ],
+   [
+    "Agência SP (vacinação)",
+    "https://www.agenciasp.sp.gov.br/saude/quem-pode-se-vacinar-contra-mpox-governo-de-sp-mantem-monitoramento-continuo-da-doenca/"
+   ]
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026",
+  "atualizado": "17/12/2026",
   "edicao": "07h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
@@ -441,7 +441,7 @@
           "nome": "Educação",
           "hoje": "Leonardo Barchini",
           "nova": false,
-          "nota": "",
+          "nota": "Entidades enviaram cartas a Lula contra possíveis mudanças no comando do MEC, segundo a Folha.",
           "nomes": [
             {
               "nome": "Leonardo Barchini",
@@ -475,8 +475,8 @@
               "nome": "Rafael Fonteles",
               "status": "rumor",
               "partido": "PT-PI",
-              "obs": "Lula o chamou para conversar sobre a montagem da equipe; o convite é relatado pela imprensa (Metrópoles, 10/12) e ainda não foi confirmado pelo Planalto.",
-              "fonte": "Metrópoles (10/12)"
+              "obs": "Cotado, sem anúncio oficial. O Valor (16/12) relata impasse sobre o nome, com atrito no PT e adiamento dos anúncios. Diplomado governador do Piauí em 16/12, teria de renunciar para assumir a pasta.",
+              "fonte": "Valor (16/12), CartaCapital (16/12), Metrópoles (10/12)"
             }
           ]
         },
@@ -772,6 +772,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "16/12",
+      "edicao": "07h",
+      "t": "Impasse sobre Fonteles no MEC adia anúncios de ministros, segundo a imprensa",
+      "fina": "O nome do governador do Piauí provoca atrito no PT, e entidades escreveram a Lula contra mudanças na pasta. Não há anúncio oficial do Planalto.",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
+      "materia": ""
+    },
     {
       "data": "15/12",
       "edicao": "07h",

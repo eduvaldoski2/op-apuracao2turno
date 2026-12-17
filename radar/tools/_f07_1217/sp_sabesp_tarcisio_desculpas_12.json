@@ -1,0 +1,37 @@
+{
+ "id": "sp_sabesp_tarcisio_desculpas_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo",
+  "hora": "16/12",
+  "t": "Tarcísio defende privatização da Sabesp em balanço de governo, dias após pedir desculpas por falta d’água",
+  "sub": "Governador chamou de extraordinário o resultado no saneamento; tarifa tem reajuste médio de 6,2% autorizado para janeiro.",
+  "dado": {
+   "n": "6,2%",
+   "l": "reajuste médio da tarifa da Sabesp autorizado para janeiro de 2027"
+  },
+  "resumo": "Ao apresentar o balanço de quatro anos de gestão, na quarta-feira (16), o governador Tarcísio de Freitas (Republicanos) dedicou os primeiros minutos a defender a privatização da Sabesp, alvo de críticas nos últimos meses, e classificou o resultado como extraordinário. Dias antes, ele havia pedido desculpas à população da Baixada Santista por falhas no abastecimento.",
+  "upd": "No balanço de quatro anos, na quarta, o governador abriu a apresentação defendendo a privatização da companhia.",
+  "fundo": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), de direita, abriu na quarta-feira (16) o balanço de seus quatro anos de gestão, no Palácio dos Bandeirantes, com uma defesa da privatização da Sabesp, a companhia estadual de saneamento. Alvo de críticas nos últimos meses, a venda é uma das principais bandeiras do governo, e ele chamou o resultado de “extraordinário”.\n\nNo mesmo evento, Tarcísio destacou obras entregues ou retomadas e antecipou compromissos para o segundo mandato, como ampliar o ensino profissionalizante, construir escolas e creches e expandir o atendimento a autistas.\n\n## Desculpas na Baixada Santista\n\nA defesa veio poucos dias depois de o governador pedir desculpas aos moradores da Baixada Santista pelas interrupções no abastecimento e admitir que ainda pode haver transtornos no verão. Na ocasião, o governo elevou de R$ 8,5 bilhões para R$ 11 bilhões o investimento em saneamento na região.\n\nPara o governo, o problema vem de deficiências antigas, como a falta de reservatórios e a degradação dos mananciais, que faz chegar barro e areia às estações de tratamento nas chuvas fortes. O plano prevê 29 reservatórios, dos quais dez já haviam sido entregues, além de uma segunda adutora para o Guarujá. A Justiça determinou que a concessionária apresente um plano de contingência para a temporada.\n\n## A conta de água\n\nOutro ponto de atrito é a tarifa. A agência reguladora estadual, a Arsesp, autorizou reajuste médio de 6,2% para janeiro de 2027, com 1,5% acima da inflação. O governo pretende usar R$ 4 bilhões de um fundo formado com recursos da privatização e dividendos do Estado para amortecer a alta.\n\nEm fórum no dia 7, Tarcísio atribuiu as críticas a uma “turma ideológica” que, segundo ele, quer destruir a reputação da empresa. Ele também reconheceu dificuldades no serviço, que creditou à infraestrutura e à falta de investimentos no passado.\n\n## O que vem agora\n\nO reajuste passa a valer em janeiro, e o abastecimento no litoral será testado na alta temporada.\n\nNUMS 6,2%|reajuste médio em 2027;R$ 4 bi|do fundo para amortecer a tarifa;R$ 11 bi|saneamento na Baixada Santista",
+  "fontes": [
+   [
+    "g1 SP (balanço de governo)",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/tarcisio-defende-privatizacao-da-sabesp-e-destaca-entregas-em-balanco-de-4-anos-de-governo.ghtml"
+   ],
+   [
+    "DGABC (pedido de desculpas)",
+    "https://www.dgabc.com.br/Noticia/4373851/tarcisio-pede-desculpas-por-falhas-e-interrupcoes-no-abastecimento-de-agua-na-baixada-santista"
+   ],
+   [
+    "IstoÉ Dinheiro (reajuste)",
+    "https://istoedinheiro.com.br/tarcisio-sabesp-privatizacao-reajuste-tarifa-2027"
+   ],
+   [
+    "SBT News (críticas)",
+    "https://sbtnews.sbt.com.br/noticia/politica/tarcisio-culpa-turma-ideologica-por-criticas-a-privatizacao-da-sabesp"
+   ]
+  ]
+ }
+}

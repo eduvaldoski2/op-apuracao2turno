@@ -1,0 +1,40 @@
+{
+ "id": "vorcaro_ibaneis_propina_19",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política",
+  "hora": "16/12",
+  "t": "Ibaneis ligou para Vorcaro antes de sancionar lei que autorizou BRB a comprar o Master",
+  "sub": "Telefonema ocorreu 1h20 antes da sanção, em agosto de 2025; defesa do ex-governador nega interferência e repasses.",
+  "dado": {
+   "n": "1h20",
+   "l": "intervalo entre a ligação para Vorcaro e a sanção da lei"
+  },
+  "resumo": "Registros mostram que o ex-governador do Distrito Federal Ibaneis Rocha telefonou para o banqueiro Daniel Vorcaro em 20 de agosto de 2025, 1 hora e 20 minutos antes de sancionar a lei que autorizou o BRB a comprar o Banco Master. Ele foi alvo de busca da Polícia Federal na terça-feira (15). A defesa nega interferência nas decisões do banco e recebimento de dinheiro vivo.",
+  "upd": "Registros revelaram a ligação de Ibaneis a Vorcaro no dia da sanção da lei, e a defesa divulgou nova nota depois de ler a decisão do STF.",
+  "fundo": "O ex-governador do Distrito Federal Ibaneis Rocha (MDB), de centro, telefonou para o banqueiro Daniel Vorcaro, então dono do Banco Master, em 20 de agosto de 2025, cerca de 1 hora e 20 minutos antes de sancionar a lei que permitia ao Banco de Brasília (BRB), estatal do DF, comprar a instituição. Os registros da ligação foram revelados nesta quarta-feira (16).\n\nAs mensagens mostram ainda que o então presidente do BRB, Paulo Henrique Costa, avisava Vorcaro sobre as decisões e relatava movimentações políticas para barrar a votação. O Banco Central rejeitou a compra em setembro de 2025.\n\n## A resposta da defesa\n\nDepois de ter acesso à decisão do Supremo Tribunal Federal (STF) que embasou a operação, os advogados negaram qualquer interferência nas decisões técnicas do banco e repudiaram a suspeita de recebimento de dinheiro vivo. Para a defesa, ser informado sobre operações do BRB era prerrogativa do chefe do Executivo, representante do acionista majoritário, e não há prova de vantagem indevida. O próprio Ibaneis, que passou a negar participação direta, disse que seu erro foi “confiar demais” no banco.\n\n## O que a polícia apura\n\nA Polícia Federal (PF) fez buscas na terça-feira (15), na 12ª fase da Operação Compliance Zero, e apreendeu dois carros, um celular e documentos ligados ao ex-governador, que teve o passaporte retido. A decisão do presidente do STF, ministro Edson Fachin, tem 16 páginas, foi assinada em 24 de novembro e veio a público na terça.\n\nO documento descreve a suspeita de transporte de dinheiro em espécie em voos privados entre São Paulo e Brasília, a movimentação de milhões por uma rede de casas lotéricas e a quitação de financiamentos imobiliários pessoais. A PF também apura interferência em decisões do BRB, como o uso de um patrocínio como moeda de troca no aumento de capital do banco.\n\n## O que vem agora\n\nA PF vai analisar o material recolhido. Não há denúncia apresentada contra o ex-governador.\n\nNUMS 1h20|entre a ligação e a sanção;16|páginas da decisão do STF;2|carros apreendidos",
+  "fontes": [
+   [
+    "g1 DF (ligação antes da sanção)",
+    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/16/ibaneis-ligou-para-vorcaro-momentos-antes-de-sancionar-lei-que-permitia-ao-brb-comprar-o-master.ghtml"
+   ],
+   [
+    "Correio Braziliense (defesa)",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555636-defesa-de-ibaneis-nega-interferencia-no-brb-e-repudia-suspeita-de-repasses-ilicitos.html"
+   ],
+   [
+    "Correio Braziliense (decisão do STF)",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555588-stf-detalha-suspeitas-sobre-ibaneis-e-vorcaro-defesa-nega.html"
+   ],
+   [
+    "Estadão (PF)",
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-diz-que-delator-de-dark-horse-organizava-sistema-de-propinas-pagas-por-vorcaro-a-ibaneis-rocha/"
+   ],
+   [
+    "O Globo (dinheiro em aviões)",
+    "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/propina-para-ibaneis-vinha-de-sao-paulo-em-avioes-operados-por-vorcaro-diz-pf.ghtml"
+   ]
+  ]
+ }
+}

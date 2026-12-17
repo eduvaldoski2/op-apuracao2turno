@@ -1,0 +1,36 @@
+{
+ "id": "anvisa_diretor_insumos_pf_04_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Saúde",
+  "hora": "16/12",
+  "t": "Farmácias de manipulação criticam suspensão de insumos para canetas emagrecedoras decidida pela Anvisa",
+  "sub": "Entidade do setor diz que a medida atinge empresas regulares; bloqueio à importação vale por 270 dias e não alcança as canetas industrializadas.",
+  "dado": {
+   "n": "270 dias",
+   "l": "duração da suspensão da importação dos insumos"
+  },
+  "resumo": "Representantes das farmácias de manipulação criticaram a suspensão, por 270 dias, da importação de insumos usados em canetas emagrecedoras manipuladas, como semaglutida e tirzepatida. A diretoria da Anvisa aprovou a medida na quarta-feira (16) e rejeitou a proposta de novas regras, por considerá-las insuficientes para reduzir os riscos. As canetas industrializadas seguem à venda.",
+  "fundo": "A associação que representa as farmácias de manipulação de preparações estéreis (Anme) criticou a decisão da Agência Nacional de Vigilância Sanitária (Anvisa) de suspender por 270 dias a importação de insumos usados em canetas emagrecedoras manipuladas, aprovada nesta quarta-feira (16). A entidade disse defender o rigor na fiscalização e no controle de qualidade, mas afirmou que a medida penaliza indistintamente empresas regulares.\n\nA suspensão alcança os ingredientes farmacêuticos ativos dos agonistas de GLP-1, classe de remédios que imita um hormônio ligado à saciedade e inclui a semaglutida e a tirzepatida. A maioria dos diretores entendeu que as regras propostas pelo relator não bastavam para reduzir os riscos sanitários, rejeitou o texto e revogou a Nota Técnica 200/2025.\n\n## O alcance do bloqueio\n\nO bloqueio não vale para as canetas industrializadas com registro, que continuam nas farmácias. Os estabelecimentos de manipulação podem usar insumos já liberados em definitivo; os demais, inclusive cargas embarcadas, dependem de resultado satisfatório do Instituto Nacional de Controle de Qualidade em Saúde (INCQS). A manipulação em si não foi proibida. O objetivo declarado é pausar a entrada dos insumos até a revisão dos critérios do mercado.\n\nAté então, a tirzepatida podia ser manipulada como exceção, por exemplo quando o paciente precisava de dose diferente das disponíveis no país ou tinha alergia a um componente do medicamento.\n\n## A apuração da Polícia Federal\n\nA Polícia Federal analisou 341 medicamentos apreendidos neste ano. Entre 59 manipulados comparáveis, oito tinham composição diferente da declarada. Dos 277 industrializados examinados, nenhum tinha registro na Anvisa, e 63 foram classificados como clandestinos.\n\nEntre agosto de 2025 e agosto de 2026, houve 1.904 notificações de eventos adversos, 1.623 graves e 30 fatais. Os diretores Thiago Campos, autor da proposta de suspensão, e Leandro Safatle afirmaram que os registros, sozinhos, não comprovam que os medicamentos causaram os eventos.\n\nUma força-tarefa temporária vai revisar procedimentos, e um grupo de trabalho reavaliará as liberações definitivas já concedidas. A análise de impacto e a proposta de consulta pública ficaram para a terceira reunião pública de 2027.\n\nNUMS 270|dias de suspensão;8 de 59|manipulados com composição diferente;30|notificações fatais em um ano",
+  "fontes": [
+   [
+    "CartaCapital (reação das farmácias)",
+    "https://www.cartacapital.com.br/saude/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/"
+   ],
+   [
+    "Correio do Povo (suspensão)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/sa%C3%BAde/anvisa-suspende-importacao-de-insumos-de-canetas-antiobesidade-para-farmacias-de-manipulacao-1.1773551"
+   ],
+   [
+    "CNN Brasil (decisão e dados)",
+    "https://www.cnnbrasil.com.br/saude/anvisa-rejeita-regras-e-suspende-importacao-para-canetas-manipuladas/"
+   ],
+   [
+    "AgoraRN",
+    "https://agorarn.com.br/saude/anvisa-suspende-importacao-insumos-canetas-emagrecedoras-manipuladas/"
+   ]
+  ],
+  "upd": "A associação das farmácias de manipulação estéril (Anme) reagiu à suspensão, que, segundo ela, atinge também empresas regulares."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "co_ms_chuva_rodovias_13",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso do Sul · Chuvas",
+  "hora": "16/12",
+  "t": "Chuvas interditam 25 trechos de rodovias em Mato Grosso do Sul, mais que o dobro do registrado no domingo",
+  "sub": "Estado decretou situação de emergência por 180 dias, e o acesso a Novo Horizonte do Sul segue exigindo atenção dos motoristas.",
+  "dado": {
+   "n": "25",
+   "l": "trechos de rodovias interditados na quarta (16)"
+  },
+  "resumo": "As chuvas bloqueavam 25 trechos de rodovias em Mato Grosso do Sul na quarta-feira (16), 16 estaduais e nove federais, segundo boletim das 14h da polícia rodoviária estadual e da agência de obras. Há ainda 11 pontos com risco de alagamento ou danos na pista. No domingo, eram 12 interdições.",
+  "fundo": "As chuvas em Mato Grosso do Sul mantinham 25 trechos de rodovias interditados nesta quarta-feira (16), segundo boletim atualizado às 14h pelo Batalhão de Polícia Militar Rodoviária e pela Agência Estadual de Gestão de Empreendimentos (Agesul), responsável pelas estradas do estado. São 16 bloqueios em vias estaduais e nove em federais.\n\nO levantamento aponta outros 11 pontos de atenção, onde há risco de alagamento ou de danos na pista, e seis trechos já liberados. O acesso a Novo Horizonte do Sul exige cuidado por causa do bloqueio da MS-475, e equipes policiais monitoram as vias e orientam os motoristas. No domingo (13), o balanço contava 12 interdições.\n\n## Emergência decretada\n\nDiante dos estragos, o governo estadual decretou situação de emergência por 180 dias e pediu ajuda federal. A medida abrange 22 municípios. O decreto de emergência é o instrumento que permite acelerar contratações para reparos e buscar recursos da União. Na semana passada, prefeitos já pediam máquinas, equipes e dinheiro para recuperar pontes, aterros e estradas rurais.\n\n## Dias de isolamento\n\nNo domingo, o bloqueio dos principais acessos a Naviraí, pela BR-163 e pela MS-141, obrigou o governo a transferir de avião dois pacientes que esperavam vaga em unidade de terapia intensiva. Entre Iguatemi e Japorã, a cabeceira da ponte da MS-180 sobre o rio Iguatemi começou a ceder, e a passagem foi interditada. Antes, um trecho da MS-386, entre Amambai e Ponta Porã, já havia rompido; Amambai acumulou 270 milímetros de chuva entre os dias 11 e 12.\n\n## O que vem agora\n\nO tempo segue instável. Para esta quinta (17), o Instituto Nacional de Meteorologia (Inmet) emitiu alerta amarelo de tempestade para 64 cidades sul-mato-grossenses. O alerta amarelo é o primeiro nível de aviso da escala do instituto. Os reparos dependem da baixa da água, e a orientação é consultar os pontos bloqueados antes de viajar.\n\nNUMS 25|trechos interditados na quarta;22|municípios no decreto de emergência;64|cidades sob alerta de tempestade nesta quinta",
+  "fontes": [
+   [
+    "g1 MS (25 trechos)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/chuvas-deixam-24-trechos-de-rodovias-interditados-em-ms-veja-quais-ja-foram-liberados-e-onde-ha-risco.ghtml"
+   ],
+   [
+    "Correio do Estado (alerta desta quinta)",
+    "https://correiodoestado.com.br/cidades/2026/12/17/alerta-de-tempestade-e-maxima-de-32c-em-campo-grande-nesta-quinta.html"
+   ],
+   [
+    "Correio do Estado (emergência)",
+    "https://correiodoestado.com.br/cidades/2026/12/15/mato-grosso-do-sul-decreta-emergencia-apos-chuvas-prazo-e-de-180-dias.html"
+   ],
+   [
+    "A Crítica (22 municípios)",
+    "https://acritica.net/meio-ambiente/governo-ms-decreto-situacao-emergencia-chuvas-el-nino-22-municipios/"
+   ],
+   [
+    "g1 MS (pacientes)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml"
+   ]
+  ],
+  "upd": "Os bloqueios passaram de 12 para 25 trechos na quarta (16), e o estado está em situação de emergência por 180 dias."
+ }
+}

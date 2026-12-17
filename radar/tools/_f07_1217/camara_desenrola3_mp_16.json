@@ -1,0 +1,36 @@
+{
+ "id": "camara_desenrola3_mp_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Câmara",
+  "hora": "16/12",
+  "t": "Câmara conclui votação do Desenrola 3.0, e programa de renegociação de dívidas vai à sanção de Lula",
+  "sub": "Deputados derrubaram as mudanças feitas pelo Senado; texto inclui microempreendedores individuais e permite à União comprar dívidas de bancos com desconto.",
+  "dado": {
+   "n": "R$ 15 bilhões",
+   "l": "previstos para a compra de débitos em atraso"
+  },
+  "resumo": "A Câmara dos Deputados rejeitou as emendas do Senado e enviou à sanção presidencial a Medida Provisória 1393/26, que cria o Desenrola 3.0. A União poderá comprar com desconto dívidas de pessoas físicas e microempreendedores individuais junto aos bancos e renegociá-las por meio de instituições federais. O programa vai até 30 de junho de 2028.",
+  "fundo": "A Câmara dos Deputados concluiu na quarta-feira (16), em Brasília, a votação da Medida Provisória (MP) 1393/26, que cria o programa Desenrola 3.0, e enviou o texto à sanção do presidente Lula (PT, partido de esquerda). Os deputados rejeitaram as alterações aprovadas pelo Senado no mesmo dia e mantiveram a versão do relator, o senador Cid Gomes (PSB-CE, esquerda).\n\nO programa permite que a União compre diretamente dos bancos, com deságio (desconto sobre o valor original), dívidas em atraso de pessoas físicas e negocie depois com os devedores por meio de bancos federais. A comissão mista que analisou a medida, formada por deputados e senadores, estendeu o alcance aos microempreendedores individuais (MEIs), que não estavam na proposta original do governo.\n\n## O vaivém entre as Casas\n\nA Câmara havia aprovado a MP na terça (15), por 365 votos a 105. No Senado, na quarta, o texto passou com uma mudança que retirou punições mais severas previstas para o setor de combustíveis, o que obrigou a proposta a voltar aos deputados. Com a rejeição dessa alteração, prevaleceu o que a Câmara havia votado.\n\nA MP prevê multas de até R$ 500 milhões por aumento abusivo de preços de combustíveis, e a recusa injustificada de fornecimento também pode ser punida. Segundo o governo, o objetivo é coibir abusos e garantir a oferta. O mesmo texto prorroga até 2031 o Gás do Povo, programa federal de acesso ao botijão de gás.\n\n## Números e prazo\n\nO governo prevê até R$ 15 bilhões para a compra dos débitos, com descontos que podem chegar a 90%. O Desenrola 3.0 tem duração até 30 de junho de 2028, e outras instituições credoras, além dos bancos, poderão participar, conforme critérios fixados no texto para a compra pela União.\n\nPara o relator, a entrada dos microempreendedores amplia o alcance social e econômico da iniciativa. A compra direta das dívidas pelo governo é o principal ponto que diferencia esta edição das anteriores do programa.\n\nMedida provisória é um ato do Executivo com força de lei desde a publicação, mas que só se torna permanente se Câmara e Senado a aprovarem dentro do prazo de vigência. Com a passagem pelas duas Casas e a devolução à Câmara no mesmo dia, o Congresso encerrou a tramitação antes do recesso parlamentar.\n\n## O que vem agora\n\nO texto segue para sanção presidencial, quando Lula pode aprovar integralmente ou vetar trechos. A regulamentação deverá definir como os devedores aderem e quando as renegociações começam.\n\nNUMS R$ 15 bi|previstos para comprar dívidas;90%|desconto máximo;R$ 500 mi|teto da multa sobre combustíveis;2028|ano final do programa",
+  "fontes": [
+   [
+    "Agência Câmara (vai à sanção)",
+    "https://www.camara.leg.br/noticias/1330842-camara-aprova-mp-do-desenrola-brasil-3-0-texto-segue-para-sancao-presidencial"
+   ],
+   [
+    "ND Mais (votação no Senado)",
+    "https://ndmais.com.br/economia/desenrola-3-0-libera-r-15-bilhoes-com-descontos-de-90-e-inclui-meis-mas-mudanca-de-ultima-hora-trava-aprovacao-final/"
+   ],
+   [
+    "Agência Câmara (prazo)",
+    "https://www.camara.leg.br/noticias/1330156-desenrola-3-0-preve-renegociacao-de-dividas-ate-junho-de-2028"
+   ],
+   [
+    "Agência Câmara (combustíveis)",
+    "https://www.camara.leg.br/noticias/1330158-mp-do-desenrola-estabelece-multas-de-ate-r-500-milhoes-por-aumento-abusivo-de-precos-de-combustiveis"
+   ]
+  ],
+  "upd": "O Senado aprovou o texto com mudança nos combustíveis, a Câmara a rejeitou na quarta (16) e a MP foi para sanção."
+ }
+}

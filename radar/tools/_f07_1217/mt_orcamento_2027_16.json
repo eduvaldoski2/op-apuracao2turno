@@ -1,0 +1,37 @@
+{
+ "id": "mt_orcamento_2027_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso · Assembleia",
+  "hora": "16/12",
+  "t": "Assembleia de Mato Grosso deixa para segunda as principais reformas do governo Pivetta",
+  "sub": "Pedido de vista da oposição também adiou para o dia 21 a votação das novas regras de licença sindical de servidores.",
+  "dado": {
+   "n": "21/12",
+   "l": "nova data prevista para as votações"
+  },
+  "resumo": "A Assembleia Legislativa de Mato Grosso adiou para segunda-feira (21) a votação das principais reformas enviadas pelo governador Otaviano Pivetta (Republicanos), após duas reuniões de líderes partidários na quarta (16). No mesmo dia, deputados do PT pediram vista do projeto que limita a licença remunerada de servidores eleitos para entidades sindicais.",
+  "fundo": "A Assembleia Legislativa de Mato Grosso (ALMT) deixou para segunda-feira (21) a votação das principais reformas do governador Otaviano Pivetta, do Republicanos, partido de direita. A decisão veio depois de duas reuniões do colégio de líderes, o grupo que define a pauta com os representantes das bancadas, sem conclusão das negociações na quarta-feira (16).\n\nA sessão também parou em outro projeto. Os deputados Lúdio Cabral e Valdir Barranco, ambos do PT, partido de esquerda, pediram vista, mais tempo para analisar o texto, e impediram a segunda votação da proposta que muda as regras da licença remunerada de servidores eleitos para mandatos em sindicatos e associações.\n\n## O que muda na licença\n\nO projeto altera a Lei Complementar nº 4, de 1990. Pelo texto, o servidor efetivo que assumir cargo de direção em entidade representativa da categoria continuará recebendo a remuneração do cargo, mas sem as parcelas ligadas a índices de produtividade. O afastamento também passa a ter limite de duração. A votação em segundo turno ficou para o dia 21.\n\n## O que estava previsto\n\nA pauta de quarta incluía o orçamento de 2027 e a reforma administrativa, que reorganiza a estrutura do governo e tramita como Projeto de Lei Complementar 61/2026, já aprovado em primeira votação. Para segunda está prevista a apreciação de projetos ligados à reforma administrativa.\n\nOutra proposta avançou na mesma sessão: em segunda votação, os deputados aprovaram a pesca esportiva do tucunaré em outubro e novembro, na modalidade pesque e solte, em cinco reservatórios do estado. O governador evitou dizer se vai sancioná-la e afirmou que ouvirá a equipe técnica.\n\n## O que vem agora\n\nOs deputados voltam ao plenário na segunda-feira, perto do recesso de fim de ano. O que ainda não está confirmado: o conteúdo final das reformas depois das negociações entre líderes e a data de votação do orçamento de 2027.\n\nNUMS 21/12|nova data das votações;2|reuniões de líderes na quarta;5|reservatórios liberados para pesca do tucunaré",
+  "fontes": [
+   [
+    "Olhar Direto (reformas para segunda)",
+    "https://www.olhardireto.com.br/noticias/apos-dois-colegios-de-lideres-almt-deixa-votacao-das-principais-reformas-de-pivetta-para-segunda"
+   ],
+   [
+    "Olhar Direto (pedido de vista)",
+    "https://www.olhardireto.com.br/noticias/oposicao-pede-vista-e-adia-votacao-de-projeto-que-limita-licenca-remunerada-para-servidores-em-mandatos-sindicais"
+   ],
+   [
+    "Olhar Direto (pesca do tucunaré)",
+    "https://www.olhardireto.com.br/noticias/projeto-que-permite-pesca-de-tucunare-durante-a-piracema-passa-na-al-e-aguarda-decisao-de-pivetta"
+   ],
+   [
+    "Midiajur (pauta de quarta)",
+    "https://www.midiajur.com.br/politica/almt-vota-orcamento-de-2027-e-reforma-administrativa-do-governo-nesta-quarta-feira/90315"
+   ]
+  ],
+  "upd": "As votações das principais reformas previstas para quarta (16) ficaram para segunda (21)."
+ }
+}
