@@ -1,6 +1,6 @@
 {
   "atualizado": "17/12/2026",
-  "edicao": "11h",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -502,17 +502,17 @@
           "nomes": [
             {
               "nome": "Alexandre Padilha",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-SP",
-              "obs": "A permanência foi confirmada para 17/12, na cerimônia da Medalha Oswaldo Cruz.",
-              "fonte": "Metrópoles (17/12)",
+              "obs": "Lula confirmou a permanência em cerimônia no Planalto em 17/12, na sanção da lei da Força Nacional do SUS.",
+              "fonte": "TV Sim Brasil, BBC News Brasil (17/12)",
               "tendencia": "alta"
             },
             {
               "nome": "Aguinaldo Ribeiro",
               "status": "rumor",
               "partido": "PP-PB",
-              "obs": "Deixou de ser citado para a Saúde. Hoje aparece no MDIC.",
+              "obs": "Perde espaço com a confirmação de Padilha; segue cotado para o MDIC.",
               "fonte": "Metrópoles (17/12)",
               "tendencia": "queda"
             }
@@ -846,17 +846,17 @@
           "nomes": [
             {
               "nome": "Márcio Elias Rosa",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Lula optou pelo atual ministro do MDIC, aliado de Alckmin, para substituir José Múcio, segundo as apurações de 3 e 4/12. Segue sem anúncio oficial.",
-              "fonte": "SBT News, Diário do Centro do Mundo (03/12), NC News (04/12)",
+              "obs": "Lula anunciou o atual ministro do MDIC, aliado de Alckmin, para a Defesa em 17/12. Substitui José Múcio em janeiro.",
+              "fonte": "BBC News Brasil, TV Prefeito, Edna Soares (17/12)",
               "tendencia": "alta"
             },
             {
               "nome": "Cinara Wagner Fredo",
               "status": "rumor",
               "partido": "",
-              "obs": "Múcio a defendia para o cargo, mas ela deve ficar como número 2 da Defesa.",
+              "obs": "Era a preferida de Múcio, mas fica como secretária-geral, número 2 da Defesa.",
               "fonte": "Diário do Centro do Mundo (03/12), NC News (04/12)",
               "tendencia": "queda"
             }
@@ -955,6 +955,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "17/12",
+      "edicao": "15h",
+      "t": "Lula confirma Padilha na Saúde e Elias Rosa na Defesa",
+      "fina": "São quatro ministros confirmados: Trabuco (Fazenda), Alckmin (Segurança Pública), Elias Rosa (Defesa) e Padilha (Saúde). Lula diz que a composição está 99% pronta.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/17/lula-confirma-padilha-saude-4-ministro-semana",
+      "materia": ""
+    },
     {
       "data": "17/12",
       "edicao": "11h",
