@@ -1,0 +1,40 @@
+{
+ "id": "libano_hezbollah_protestos_08",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Líbano",
+  "hora": "16/12",
+  "t": "Hezbollah fecha avenidas de Beirute no 16º dia de protestos, e lixo se acumula na capital",
+  "sub": "Bloqueio ao principal aterro interrompe a coleta; premiê aceita conversar dentro das instituições, mas não desiste de levar caso de explosivos à corte de segurança.",
+  "dado": {
+   "n": "16",
+   "l": "dias seguidos de protestos do Hezbollah"
+  },
+  "resumo": "Apoiadores do Hezbollah fecharam na noite de quarta duas vias centrais de Beirute, no 16º dia de mobilização contra o envio de um caso de explosivos à corte de segurança. O bloqueio ao aterro Costa Brava deixou lixo nas ruas. O premiê Nawaf Salam mantém a decisão e oferece diálogo institucional. O grupo promete seguir até o governo recuar.",
+  "upd": "Os protestos entraram no 16º dia com o bloqueio das avenidas Salim Salam e Ring e o acúmulo de lixo pela interrupção do aterro.",
+  "fundo": "Apoiadores do Hezbollah, partido e grupo armado xiita do Líbano, bloquearam na noite de quarta-feira, 16 de dezembro, duas das principais vias de Beirute, a avenida Salim Salam e o anel viário conhecido como Ring. Foi o 16º dia de protestos contra o governo do primeiro-ministro Nawaf Salam, enquanto o lixo se acumulava pela cidade por causa do bloqueio ao aterro que recebe os resíduos da capital.\n\nAutoridades locais disseram à agência AFP que manifestantes impediam havia dois dias a chegada dos caminhões de coleta ao aterro Costa Brava, ao sul de Beirute. Na terça (15), o movimento havia cercado o Palácio de Justiça, sob forte presença militar, e se concentrado também diante da sede do governo.\n\n## A origem da crise\n\nO impasse começou em 5 de outubro, quando forças de segurança apreenderam no posto de Dahr al-Baidar, a 35 quilômetros a leste da capital, um caminhão com mais de meia tonelada de explosivos. Treze integrantes do Hezbollah foram denunciados. O grupo reconheceu que a carga era sua, afirmou que seria usada contra a ocupação israelense no sul e exige a devolução do material e a libertação dos presos. Em 1º de dezembro, o governo enviou o processo ao Conselho Judicial, corte de segurança nacional cujas decisões não admitem recurso, e a mobilização começou.\n\n## O que cada lado diz\n\nO deputado Ali Fayyad, do Hezbollah, afirmou que os protestos seguirão até o governo voltar atrás e que as autoridades levaram o país ao limiar de uma crise de parceria e estabilidade. O movimento também acusa o gabinete de negociar diretamente com Israel e de não condenar os ataques israelenses.\n\nSalam disse estar pronto para dialogar dentro das instituições, sem recuar. Para ele, a destruição no sul decorreu da decisão unilateral do Hezbollah de entrar em guerra e da agressão israelense. O premiê informou que cerca de 150 militares e policiais ficaram feridos e pediu que a população evite confrontos. Em março, depois que o grupo disparou foguetes contra Israel e abriu uma nova guerra, o governo proibiu as atividades militares do Hezbollah e exigiu a entrega das armas, o que o movimento rejeita enquanto Israel não cessar os ataques e não se retirar.\n\n## Pressões em outras frentes\n\nA crise ocorre com outras questões abertas. Na segunda (14), Israel bombardeou o vale do Bekaa, no leste libanês, no primeiro ataque ao país desde a posse do primeiro-ministro Gadi Eisenkot, e disse ter atingido depósitos subterrâneos de armas. O mandato operacional da Força Interina da ONU no Líbano termina em 31 de dezembro, sem texto aprovado sobre o que a substituirá. Na Justiça, o juiz Tarek Bitar, que apura a explosão do porto de Beirute, em 2020, convocou para o dia 21 cerca de 30 pessoas, entre elas o ex-premiê Hassan Diab.\n\n## O que vem agora\n\nNão há data para a decisão do Conselho Judicial. O Hezbollah promete manter a mobilização, e o governo condiciona qualquer conversa às instituições do Estado.\n\nNUMS 16|dias seguidos de protestos;13|integrantes do Hezbollah denunciados;150|militares e policiais feridos, segundo o premiê",
+  "fontes": [
+   [
+    "WarHistory (bloqueios de quarta, com Al Jazeera e Naharnet)",
+    "https://warhistory.org/maps/lebanon/2026-12-16/hezbollah-protests-16th-day-supporters-block-beiruts-salim-salam-and-ring-roads-rubbish-piles-up-as-they-keep-the-capitals-garbage-trucks-from-the-costa-brava-landfill"
+   ],
+   [
+    "Al Jazeera (ato no tribunal)",
+    "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse"
+   ],
+   [
+    "Arab News (oferta de diálogo de Salam)",
+    "https://www.arabnews.com/middle-east/lebanons-pm-offers-dialogue-within-constitutional-institutions-as-hezbollah-protests-continue-3016572"
+   ],
+   [
+    "Libnanews (imprensa libanesa)",
+    "https://libnanews.com/revue-de-presse-du-16-decembre-beyrouth-sous-pression/"
+   ],
+   [
+    "Al-Monitor (caso do porto)",
+    "https://www.al-monitor.com/originals/2026/12/lebanon-judge-summons-dozens-port-blast-case-hezbollah-protests-continue"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "ibov_dolar_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercado",
+  "hora": "16/12",
+  "t": "Ibovespa sobe 0,7% e interrompe quatro quedas seguidas; dólar fecha a R$ 5,77",
+  "sub": "Bancos puxaram a recuperação, enquanto o petróleo Brent saltou mais de 3% com a tensão entre Estados Unidos e Irã.",
+  "dado": {
+   "n": "163.610",
+   "l": "pontos do Ibovespa no fechamento de 16/12"
+  },
+  "resumo": "O Ibovespa fechou em alta de 0,70% nesta quarta-feira (16), aos 163.610 pontos, depois de quatro quedas seguidas, com apoio de ações de bancos e das bolsas no exterior. O dólar encerrou praticamente estável, a R$ 5,77. O petróleo Brent subiu a US$ 86,18. Até a véspera, a Bolsa acumulava perda de 8,9% em dezembro.",
+  "fundo": "A Bolsa de São Paulo fechou em alta de 0,70% nesta quarta-feira (16), aos 163.610 pontos, e interrompeu uma sequência de quatro pregões de queda. O dólar terminou praticamente estável, com leve avanço, cotado a R$ 5,77, depois de oscilar entre R$ 5,74 e R$ 5,80 ao longo do dia. A recuperação do Ibovespa, principal índice da B3, foi puxada sobretudo pelas ações de bancos e pela melhora das bolsas internacionais.\n\nO índice chegou a 164.439,08 pontos na máxima e recuou a 162.382,35 pontos na mínima, segundo os dados do pregão. A alta veio depois de um período ruim: até a véspera, o Ibovespa acumulava perda de 8,9% em dezembro. Na terça (15), tinha fechado aos 162.465,66 pontos, em queda de 0,66%, o menor patamar desde janeiro.\n\n## Petróleo em disparada\n\nNo exterior, o destaque foi o petróleo. O barril do tipo Brent, referência internacional, encerrou o dia acima de US$ 86, com alta de 3,62%, a US$ 86,18, em meio à retomada das tensões entre Estados Unidos e Irã e à instabilidade no Estreito de Ormuz, rota de passagem de navios petroleiros no Golfo.\n\nA escalada levou o governo a manter por até 60 dias o imposto de 12% sobre a exportação de petróleo bruto, que terminaria em 31 de dezembro. A valorização da commodity costuma favorecer a Petrobras, empresa de grande peso no índice, mas também eleva a pressão sobre os preços de combustíveis.\n\n## Juros e contas públicas no radar\n\nOs investidores ainda digeriam a ata da última reunião do Comitê de Política Monetária (Copom), o colegiado do Banco Central que define a taxa básica. A Selic foi mantida em 13,75% ao ano pela segunda vez seguida, contrariando quem esperava um corte, e o documento divulgado na terça conservou o tom de firmeza diante da inflação acima da meta.\n\nTambém pesaram as dúvidas sobre as contas públicas e a tramitação do Orçamento de 2027 no Congresso, depois da aprovação do pacote fiscal. Nos Estados Unidos, o Federal Reserve, o banco central americano, elevou neste mês os juros para a faixa de 4% a 4,25% e sinalizou novas altas em 2027, o que tende a atrair recursos para os ativos em dólar e a pressionar moedas de países emergentes, como o real.\n\n## O que vem agora\n\nNesta quinta-feira (17), o mercado acompanha a divulgação de indicadores de política monetária pelo Banco Central e as decisões de juros na zona do euro e no Reino Unido.\n\nNUMS 0,70%|alta do Ibovespa na quarta;R$ 5,77|cotação do dólar no fechamento;163.610|pontos no encerramento do pregão",
+  "upd": "O pregão terminou com o Ibovespa em alta de 0,70%, aos 163.610 pontos, e o dólar praticamente estável, a R$ 5,77, depois da abertura em queda pela manhã.",
+  "fontes": [
+   [
+    "Agência Brasil (fechamento)",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas"
+   ],
+   [
+    "CartaCapital (petróleo)",
+    "https://www.cartacapital.com.br/economia/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-2/"
+   ],
+   [
+    "Poder360 (agenda de quinta)",
+    "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-5a-feira/"
+   ],
+   [
+    "InfoMoney (pregão)",
+    "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
+   ]
+  ]
+ }
+}

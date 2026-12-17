@@ -1,0 +1,25 @@
+{
+ "id": "rr_alerr_comissionados_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Norte · Roraima",
+  "hora": "16/12",
+  "fonteunica": true,
+  "t": "Assembleia de Roraima tem 5.298 comissionados e 99 concursados",
+  "sub": "Média é de 220 cargos de indicação por deputado; o Ministério Público defende cortes já determinados pela Justiça, e a Casa tenta acordo.",
+  "dado": {
+   "n": "R$ 13,8 mi",
+   "l": "gasto mensal com salários de comissionados em setembro"
+  },
+  "resumo": "A Assembleia Legislativa de Roraima mantém 5.298 servidores comissionados, média de 220 por deputado estadual, contra 99 concursados. Os salários desses cargos custaram R$ 13,8 milhões em setembro, sem benefícios. A Casa foi condenada a reduzir as nomeações por indicação, recorreu e agora busca acordo com o Ministério Público, que defende os cortes.",
+  "fundo": "A Assembleia Legislativa de Roraima (Ale-RR) tem 5.298 servidores em cargos comissionados, ocupados por indicação e sem concurso, o equivalente a 220 para cada um dos 24 deputados estaduais. O dado, divulgado na quarta-feira (16), contrasta com os 99 funcionários concursados da Casa: há mais de 50 comissionados para cada efetivo.\n\nSó os salários desses cargos somaram R$ 13,8 milhões em setembro, sem contar benefícios. O valor representa mais da metade da folha salarial da Assembleia.\n\nA Justiça já condenou a Ale-RR a diminuir o número de postos preenchidos por indicação. A Casa recorreu e tenta agora uma conciliação com o Ministério Público, que se posicionou a favor dos cortes. A Assembleia sustenta que o parecer do órgão é apenas opinativo e que o Supremo Tribunal Federal (STF) não fixou uma proporção única entre comissionados e concursados. Não informou, porém, quantos cargos pretende cortar nem o custo total deles.\n\n## Por que a proporção importa\n\nA Constituição prevê o concurso público como regra de ingresso no serviço público. Cargos em comissão são exceção, reservada a funções de direção, chefia e assessoramento, e quem os ocupa pode ser nomeado e exonerado livremente. Quando o número de indicados supera com folga o de efetivos, a distribuição costuma ser questionada na Justiça como forma de contornar o concurso.\n\n## O que vem agora\n\nA disputa depende da tentativa de acordo e do julgamento do recurso apresentado pela Assembleia.\n\nNUMS 5.298|comissionados;99|concursados;R$ 13,8 mi|salários de comissionados em setembro",
+  "fontes": [
+   [
+    "g1 Roraima (quadro de pessoal)",
+    "https://g1.globo.com/rr/roraima/noticia/2026/12/16/assembleia-legislativa-de-roraima-tem-220-comissionados-por-deputado-e-gasta-r-138-milhoes-por-mes-com-esses-cargos.ghtml"
+   ]
+  ]
+ }
+}

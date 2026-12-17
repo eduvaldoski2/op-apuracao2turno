@@ -1,0 +1,37 @@
+{
+ "id": "rj_alerj_reajuste_governador_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Regiões · Rio de Janeiro",
+  "hora": "16/12",
+  "t": "Alerj aprova reajuste de 64,6% no salário do governador do Rio, com PT, PSOL, PDT e PCdoB contra",
+  "sub": "Vice tem alta perto de 85% e secretários chegam a R$ 30 mil; estado prevê déficit de quase R$ 14 bilhões em 2027.",
+  "dado": {
+   "n": "R$ 36 mil",
+   "l": "salário do governador do Rio, com alta de 64,6%"
+  },
+  "resumo": "A Alerj aprovou na quarta (16) reajuste de 64,6% no salário do governador, de R$ 21,8 mil para R$ 36 mil. A vice passa a R$ 34 mil e os secretários, a R$ 30 mil. PT, PSOL, PDT e PCdoB votaram contra. O estado prevê déficit de quase R$ 14 bilhões em 2027.",
+  "ampliada": true,
+  "fundo": "A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou na quarta-feira (16) o projeto que eleva em 64,6% o salário do governador, de R$ 21,8 mil para R$ 36 mil. O texto também reajusta os vencimentos do vice, dos secretários e dos subsecretários. As bancadas do PT, partido de esquerda, e do PSOL, do PDT e do PCdoB, também de esquerda, votaram contra.\n\nO maior percentual é o da vice-governadora, cujo salário passa de cerca de R$ 18,4 mil para R$ 34 mil, alta próxima de 85%. Os secretários estaduais saem do mesmo patamar atual e vão a R$ 30 mil, aumento de 63%. Os subsecretários, que recebem R$ 16,5 mil, passam a R$ 26 mil, cerca de 57% a mais. O impacto anual informado varia entre as estimativas divulgadas, de pouco mais de R$ 14,5 milhões a R$ 16 milhões.\n\n## O argumento da defasagem\n\nA justificativa apresentada pela Comissão de Orçamento da Alerj é o congelamento dos vencimentos do primeiro escalão desde janeiro de 2015. No período até setembro de 2026, a inflação medida pelo IPCA, o índice oficial de preços, acumulou 89,56%, percentual superior aos aumentos aprovados agora. A proposta tramitou em regime de urgência, como Projeto de Lei 8.552/2026.\n\nA votação estava prevista para o dia 10, mas acabou adiada depois que deputados apresentaram emendas. Antes da aprovação, o deputado Vitor Junior (PDT) entrou com um mandado de segurança no Tribunal de Justiça do Rio para suspender a tramitação. Ele apontou conflito de interesses, porque o presidente da Assembleia, Douglas Ruas (PL), partido de direita, é o governador eleito e poderia se beneficiar da mudança, e reclamou da falta de um estudo de impacto orçamentário.\n\n## Contas no vermelho\n\nO reajuste foi aprovado num momento de aperto nas finanças fluminenses. A previsão para 2027 é de um déficit, a diferença entre despesas e receitas, de quase R$ 14 bilhões. Esse é o primeiro ano do mandato de Ruas, que já anunciou que abrirá mão do salário de governador para continuar recebendo como inspetor da Polícia Civil, remuneração de cerca de R$ 10 mil. Ele defendeu, porém, o aumento para os demais integrantes do governo.\n\nA decisão de Ruas reduz o efeito prático da nova remuneração do chefe do Executivo no início da gestão, mas não altera os valores fixados em lei para o vice, os secretários e os subsecretários, que respondem pela maior parte dos cargos atingidos. Segundo a estimativa original, o cálculo considerava 28 secretarias e 96 subsecretarias.\n\n## O que vem agora\n\nO texto segue para sanção ou veto do governador em exercício, Ricardo Couto.\n\nNUMS R$ 36 mil|novo salário do governador;85%|alta aproximada da vice-governadora;R$ 14 bi|déficit previsto para 2027",
+  "fontes": [
+   [
+    "g1 RJ",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-aprova-reajuste-no-salario-do-governador-do-rj.ghtml"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/politica/alerj-aprova-aumento-de-646-no-salario-do-governador-do-rio-que-chega-a-r-36-mil/"
+   ],
+   [
+    "NC News (projeto e ação judicial)",
+    "https://ncnews.com.br/2026/12/10/com-previsao-de-rombo-de-r-14-bilhoes-rio-discute-aumento-de-ate-85-nos-salarios-do-alto-escalao/"
+   ],
+   [
+    "Agenda do Poder",
+    "https://agendadopoder.com.br/alerj-aprova-reajuste-para-governador-e-primeiro-escalao-sob-criticas-da-oposicao/"
+   ]
+  ]
+ }
+}

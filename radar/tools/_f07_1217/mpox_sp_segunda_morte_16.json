@@ -1,0 +1,37 @@
+{
+ "id": "mpox_sp_segunda_morte_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "Regiões · São Paulo",
+  "hora": "16/12",
+  "t": "São Paulo confirma a segunda morte por mpox em 2026, e vacina segue restrita a grupos prioritários",
+  "sub": "Vítima de 41 anos morava em Mogi Guaçu e tinha doença autoimune; país tem o maior número de casos desde 2022.",
+  "dado": {
+   "n": "2.932",
+   "l": "casos confirmados de mpox no Brasil em 2026"
+  },
+  "resumo": "São Paulo confirmou na quarta (16) a segunda morte por mpox no ano, a de um homem de 41 anos, de Mogi Guaçu, que tinha doença autoimune. O país soma 2.932 casos, o maior número desde 2022. A vacina é oferecida a grupos prioritários e a pessoas que tiveram contato de risco.",
+  "ampliada": true,
+  "fundo": "O estado de São Paulo confirmou na quarta-feira (16) a segunda morte por mpox em 2026. A vítima, um homem de 41 anos que morava em Mogi Guaçu, no interior, tinha uma doença autoimune anterior à infecção. Sem histórico de viagem ao exterior, ele foi atendido num hospital particular da cidade em 5 de dezembro e morreu no sábado (12).\n\nA primeira morte do ano no estado havia sido confirmada na segunda-feira (14). Era um homem de 30 anos, morador da capital, com histórico de viagem ao exterior, internado desde 24 de novembro no Instituto de Infectologia Emílio Ribas, onde morreu em 11 de dezembro. O Instituto Adolfo Lutz, laboratório público estadual, identificou nos dois pacientes o subclado Ib, uma das linhagens do vírus.\n\n## Números em alta\n\nO estado tem mais de 900 casos confirmados neste ano, e os balanços divulgados variam conforme a data de fechamento, de 920 a 932, além de casos ainda em investigação. No país, o Ministério da Saúde contabilizava em dezembro 2.932 confirmações, 97 registros prováveis e 2.534 suspeitas em apuração. É o maior número desde 2022, quando a doença chegou ao Brasil.\n\n## Quem pode se vacinar\n\nA vacinação não é em massa. Na capital, são atendidos com prioridade pessoas com HIV ou aids e imunidade muito baixa, usuários da profilaxia pré-exposição ao HIV, a chamada PrEP, e profissionais de laboratório que manipulam o vírus. A oferta para os demais pacientes com HIV é ampliada em etapas, e pessoas com exposição de médio ou alto risco passam por avaliação da vigilância em saúde.\n\nTambém há vacinação depois do contato com um caso, para adultos de 18 a 49 anos, de preferência em até quatro dias. O esquema completo tem duas doses, com intervalo de 28 dias. O estado recebeu 4.530 doses para distribuir aos municípios, e o ministério recebeu em 10 de dezembro um lote de 25 mil para o estoque do Sistema Único de Saúde. A capital informava 21 unidades de referência.\n\n## Sinais de alerta\n\nA mpox é causada pelo vírus MPXV, da mesma família da varíola humana. A doença pode começar com febre, dor de cabeça e cansaço, seguidos de lesões na pele e ínguas. Quem apresentar esses sinais deve procurar um serviço de saúde e evitar contato próximo com outras pessoas até a avaliação.\n\n## O que vem agora\n\nA vigilância estadual segue investigando os casos suspeitos, e os municípios distribuem as doses recebidas aos grupos prioritários.\n\nNUMS 2|mortes no estado em 2026;2.932|casos confirmados no país;4.530|doses recebidas pelo estado",
+  "fontes": [
+   [
+    "g1 SP",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sao-paulo-confirma-segunda-morte-por-mpox-em-2026.ghtml?mrfhud=true"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/saude/sao-paulo-confirma-2a-morte-por-mpox/"
+   ],
+   [
+    "Correio (números e sintomas)",
+    "https://www.correio24horas.com.br/saude/voce-sabe-reconhecer-a-mpox-infectologista-explica-os-sinais-e-como-evitar-o-contagio-1226"
+   ],
+   [
+    "NC News (vacinação)",
+    "https://ncnews.com.br/2026/12/15/vacina-mpox-tomar-quem-pode-receber-apos-1a-morte-sp/"
+   ]
+  ]
+ }
+}

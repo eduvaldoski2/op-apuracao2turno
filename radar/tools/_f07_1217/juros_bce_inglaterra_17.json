@@ -1,0 +1,35 @@
+{
+ "id": "juros_bce_inglaterra_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Juros",
+  "hora": "17/12",
+  "t": "BCE e Banco da Inglaterra decidem juros nesta quinta com alta esperada nos dois",
+  "sub": "Mercado aposta em taxa de 2,75% na zona do euro e de 4,25% no Reino Unido, movimento que aperta o crédito para emergentes como o Brasil.",
+  "dado": {
+   "n": "0,25 ponto",
+   "l": "alta esperada em cada um dos dois bancos centrais"
+  },
+  "resumo": "O Banco Central Europeu e o Banco da Inglaterra decidem os juros nesta quinta-feira (17), e o mercado espera aumento de 0,25 ponto em ambos. Com o Fed também em alta, o aperto nos países ricos pode pressionar o real e o espaço para cortes da Selic, hoje em 13,75% ao ano.",
+  "fundo": "O Banco Central Europeu (BCE) e o Banco da Inglaterra anunciam nesta quinta-feira (17) suas últimas decisões de juros de 2026, e a expectativa do mercado é de alta de 0,25 ponto percentual nos dois casos. As reuniões ocorrem pouco mais de uma semana depois de o banco central americano também ter elevado sua taxa, o que aperta as condições financeiras para países emergentes, entre eles o Brasil.\n\nNo BCE, a taxa de depósito, principal referência para a zona do euro, está em 2,50% desde setembro e deve passar a 2,75%. Seria o terceiro aumento do ano. Todos os 73 economistas consultados em uma pesquisa da agência Reuters previam a alta. No Reino Unido, a taxa básica deve subir de 4% para 4,25%, com probabilidade próxima de 86% indicada pelos contratos derivativos, depois do aumento de novembro, o primeiro em mais de três anos.\n\n## Inflação ainda acima da meta\n\nO pano de fundo é a alta de preços puxada pela energia. Na zona do euro, a inflação anual recuou de 4% em outubro para 3,7% em novembro, segundo a prévia da agência de estatísticas Eurostat, mas os preços de energia ainda estavam 18,1% acima dos de um ano antes. O núcleo, que exclui itens mais voláteis, caiu de 2,6% para 2,4%. A meta do BCE é de 2%.\n\nEntre os britânicos, o consenso apontava inflação de 3,9% no dado de novembro, e a OCDE, organização que reúne economias desenvolvidas, projeta que o índice pode chegar a 4,5% no próximo ano.\n\n## Dúvida sobre 2027\n\nMais do que a decisão em si, os investidores procuram pistas sobre o que vem depois. Na pesquisa da Reuters, 38 de 73 economistas esperavam que a taxa do BCE chegue a 3% em março, enquanto 34 achavam que dezembro encerra o ciclo. O banco ING aposta em uma pausa prolongada, e a seguradora Allianz prevê mais um aumento.\n\nSobre o Reino Unido, o Bank of America projeta novas altas em dezembro e março, estabilidade no restante de 2027 e quatro cortes em 2028. Outras casas consideram exagerada a quantidade de aumentos embutida nos preços.\n\n## Efeito para o Brasil\n\nJuros mais altos na Europa e nos Estados Unidos, onde o Federal Reserve levou a taxa à faixa de 4% a 4,25% neste mês, tornam mais atraentes os títulos de países ricos e tendem a reduzir o apetite por ativos de risco. Isso pode pressionar o real, que fechou a quarta-feira cotado a R$ 5,77 por dólar. Do lado brasileiro, o Comitê de Política Monetária (Copom) manteve a Selic, a taxa básica, em 13,75% ao ano na semana passada, e um câmbio mais fraco é um dos fatores que dificultam o início de cortes.\n\n## O que vem agora\n\nOs comunicados e a entrevista da presidente do BCE, Christine Lagarde, devem indicar se o ciclo de alta continua em março. A agenda do dia inclui também a decisão de juros do México.\n\nNUMS 2,75%|taxa de depósito esperada no BCE;4,25%|taxa esperada no Reino Unido;3,7%|inflação anual na zona do euro em novembro",
+  "fontes": [
+   [
+    "Morningstar (BCE)",
+    "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
+   ],
+   [
+    "Morningstar (Banco da Inglaterra)",
+    "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
+   ],
+   [
+    "FXStreet",
+    "https://www.fxstreet.com/analysis/will-the-ecb-signal-another-hike-in-2027-202612151251"
+   ],
+   [
+    "Poder360 (agenda)",
+    "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-5a-feira/"
+   ]
+  ]
+ }
+}

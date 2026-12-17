@@ -1,0 +1,40 @@
+{
+ "id": "pec_fim_reeleicao_senado_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Congresso",
+  "hora": "16/12",
+  "t": "Fim da reeleição fica para depois de quarta no Senado, sob resistência do governo Lula",
+  "sub": "Relator diz que plenário pode votar nesta quinta ou na sexta; líder do PT afirma que o presidente é contra a votação.",
+  "dado": {
+   "n": "49",
+   "l": "votos necessários em cada um dos dois turnos no Senado"
+  },
+  "resumo": "A PEC que acaba com a reeleição para presidente, governadores e prefeitos não foi votada na quarta-feira (16). O relator, Marcelo Castro (MDB-PI), espera a análise nesta quinta (17) ou sexta (18). O líder do PT no Senado, Camilo Santana, disse que Lula é contra a votação. São necessários 49 votos em dois turnos.",
+  "fundo": "A votação no Senado da proposta que acaba com a reeleição para presidente, governadores e prefeitos não ocorreu nesta quarta-feira (16) e passou a ser esperada para esta quinta (17) ou, no máximo, sexta (18). O relator, senador Marcelo Castro (MDB-PI, centro), disse ter acertado o calendário com o presidente da Casa, Davi Alcolumbre (União Brasil-AP, direita). O governo Lula resiste à votação neste fim de ano.\n\nTambém na quarta, o líder do PT, partido de esquerda, no Senado, Camilo Santana (CE), afirmou que o presidente Lula é contra a votação da Proposta de Emenda à Constituição (PEC) 12/2022. A declaração foi dada após uma reunião no Palácio da Alvorada, que tratou ainda da pauta da última semana de trabalhos no Congresso.\n\n## Os argumentos de cada lado\n\nIntegrantes do governo avaliam que o tema precisa de mais discussão do que teve quando passou pela Comissão de Constituição e Justiça (CCJ), em maio de 2025. Parlamentares governistas descrevem o texto como uma minirreforma eleitoral, já que, além de encerrar a reeleição, muda a duração dos mandatos e unifica as eleições, e defendem tratá-lo em um pacote mais amplo no ano que vem.\n\nCastro rebate que a proposta é debatida há anos, foi aprovada por unanimidade na CCJ e não é votação apressada. Ele disse ainda que sete dos oito senadores petistas que consultou apoiam o fim da reeleição. A oposição, por sua vez, sinalizou que pode resistir se o relator apresentar em plenário um texto muito diferente do que saiu da comissão.\n\n## O ponto em aberto\n\nO texto da CCJ reduz o mandato dos senadores de oito para cinco anos e marca eleições a cada cinco anos. Castro prefere que os senadores tenham dez anos de mandato, e a redação ainda pode mudar. Pela versão da comissão, o fim da reeleição começaria a valer para prefeitos em 2028 e para governadores e presidente em 2030, sem afetar o mandato atual de Lula. A unificação das eleições ocorreria a partir de 2034.\n\n## O obstáculo do calendário\n\nUma PEC precisa de 49 dos 81 votos no Senado, em dois turnos, e depois de pelo menos 308 dos 513 deputados, também em dois turnos. Ainda que os senadores a aprovem nesta semana, nada muda antes da votação na Câmara. A quinta-feira está reservada à sessão do Congresso que deve votar o Orçamento, o que aperta o espaço para outras deliberações.\n\n## O que vem agora\n\nAlcolumbre sinalizou que pretende levar a proposta ao plenário até sexta-feira (18). Sem votação até o recesso, o tema fica para 2027, quando tomam posse os senadores eleitos em outubro.\n\nNUMS 49 de 81|votos necessários em cada turno no Senado;308 de 513|votos necessários em cada turno na Câmara;2028|primeira eleição municipal afetada",
+  "fontes": [
+   [
+    "SBT News (relator prevê quinta)",
+    "https://sbtnews.sbt.com.br/noticia/politica/pec-do-fim-da-reeleicao-pode-ser-votada-nesta-quinta-diz-relator"
+   ],
+   [
+    "CNN Brasil (resistência do governo)",
+    "https://www.cnnbrasil.com.br/politica/governo-resiste-a-votar-pec-do-fim-da-reeleicao-nesta-semana/"
+   ],
+   [
+    "Metrópoles (líder do PT)",
+    "https://metropoles.com/brasil/lula-e-contra-pec-que-acaba-com-a-reeleicao-diz-lider-do-pt-no-senado"
+   ],
+   [
+    "O Globo (o que muda)",
+    "https://oglobo.globo.com/politica/noticia/2026/12/17/senado-pode-votar-pec-do-fim-da-reeleicao-que-preve-mandatos-de-cinco-anos-e-unifica-eleicoes-veja-ponto-a-ponto.ghtml"
+   ],
+   [
+    "A Crítica (regras de transição)",
+    "https://acritica.net/nacional/pec-fim-reeleicao-senado-votacao-quarta-16-dezembro-mandato-cinco-anos-prefeitos-ms/"
+   ]
+  ],
+  "upd": "A votação não saiu na quarta; o relator passou a falar em quinta ou sexta e o líder do PT disse que Lula é contra."
+ }
+}

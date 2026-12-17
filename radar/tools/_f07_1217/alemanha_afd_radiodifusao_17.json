@@ -1,0 +1,35 @@
+{
+ "id": "alemanha_afd_radiodifusao_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Alemanha",
+  "hora": "16/12",
+  "t": "Governo da extrema direita na Alemanha aprova saída do sistema de rádio e TV públicos",
+  "sub": "Com apoio de partido da esquerda nacionalista, Parlamento da Saxônia-Anhalt mira romper os tratados até o fim de 2029; emissoras e oposição contestam.",
+  "dado": {
+   "n": "43 votos",
+   "l": "apoio à denúncia dos tratados de radiodifusão"
+  },
+  "resumo": "O Parlamento da Saxônia-Anhalt aprovou a denúncia dos tratados que financiam e organizam a radiodifusão pública, com votos da extrema direita, que governa o estado, e do partido de Sahra Wagenknecht. A saída é pretendida para o fim de 2029. Emissoras nacionais, democratas-cristãos, social-democratas, Verdes e Esquerda se opuseram, e juristas divergem sobre os prazos.",
+  "fundo": "O Parlamento do estado alemão da Saxônia-Anhalt aprovou nesta quarta-feira, 16 de dezembro, em Magdeburgo, a denúncia dos tratados que sustentam a radiodifusão pública na região. A proposta do governo da Alternativa para a Alemanha (AfD), partido de extrema direita, passou com o apoio da Aliança Sahra Wagenknecht (BSW), legenda de esquerda com pauta nacionalista, e mira a saída ao fim de 2029.\n\nÉ a primeira grande vitória legislativa do governador Ulrich Siegmund, empossado na semana passada como o primeiro chefe de governo estadual da extrema direita alemã desde a Segunda Guerra. A AfD não tem maioria absoluta e precisava de outra bancada. Segundo o jornal Berliner Zeitung, a proposta recebeu 43 votos, enquanto a União Democrata Cristã (CDU, direita), a Esquerda, o Partido Social-Democrata (SPD, centro-esquerda) e os Verdes, que somam 39, votaram contra.\n\n## O que está em jogo\n\nOs documentos denunciados são os tratados estaduais de mídia e de financiamento, além dos que regem as redes nacionais ARD, ZDF e Deutschlandradio e a emissora regional MDR, que atende também a Saxônia e a Turíngia. Sem eles, a MDR perderia a missão de produzir programação para a Saxônia-Anhalt, e o telejornal regional poderia acabar no formato atual.\n\nA AfD quer substituir o sistema por uma \"radiodifusão básica\", bem menor. Siegmund chama a contribuição obrigatória, hoje de 18,36 euros por mês por domicílio, de financiamento forçado, e acusou parte das emissoras públicas de desinformar durante a campanha eleitoral de setembro. O valor continua a ser cobrado durante o prazo de aviso prévio.\n\n## As reações\n\nOs diretores-gerais da ARD, da ZDF e da Deutschlandradio advertiram que a saída seria um sinal errado para a mídia alemã. O líder da bancada democrata-cristã, Sven Schulze, disse que a MDR estaria morta se tudo fosse destruído, e o social-democrata Falko Grube falou em ataque à imprensa livre. Deputados dos Verdes criticaram a BSW pelo apoio.\n\nA legenda de Wagenknecht afirma defender a radiodifusão pública sem reservas, mas considera que o modelo atual não funciona. Ela quer que uma mesa de discussão, com representantes da mídia, da ciência, de entidades e da população, negocie uma nova estrutura e o financiamento antes que a saída produza efeitos.\n\n## Os limites legais\n\nO caminho não está fechado. O Tribunal Constitucional da Alemanha já decidiu que a radiodifusão pública precisa ser mantida, embora sua organização possa ser reformada, e o modelo proposto pela AfD teria de atender a esse requisito. Há ainda divergência entre juristas sobre os prazos: parte dos tratados não pode ser denunciada pelo rito comum até a data pretendida, e discute-se se o voto desta quarta basta ou se será necessária nova deliberação.\n\n## O que vem agora\n\nO governo estadual afirma que pretende formalizar a denúncia ainda neste ano. Depois disso, começam o prazo de aviso e a negociação sobre o que substituiria o sistema atual, sob provável contestação judicial.\n\nNUMS 43|votos a favor, de AfD e BSW;18,36 euros|contribuição mensal por domicílio;2029|fim do prazo pretendido para a saída",
+  "fontes": [
+   [
+    "Tagesspiegel (votação e reações)",
+    "https://www.tagesspiegel.de/politik/mit-stimmen-von-afd-und-bsw-sachsen-anhalts-landtag-billigt-kundigung-von-rundfunkstaatsvertragen-16418698.html"
+   ],
+   [
+    "Berliner Zeitung (placar e efeitos)",
+    "https://www.berliner-zeitung.de/article/magdeburger-landtag-stimmt-fuer-kuendigung-der-rundfunkstaatsvertraege-10707164"
+   ],
+   [
+    "Reuters via The Star (contexto)",
+    "https://www.thestar.com.my/news/world/2026/12/15/far-right-afd-poised-for-first-major-policy-win-in-german-state-on-regional-broadcasting"
+   ],
+   [
+    "Valor (decisão)",
+    "https://valor.globo.com/mundo/noticia/2026/12/16/ultradireita-aprova-desmonte-de-sistema-pblico-de-radiodifuso-em-estado-da-alemanha.ghtml"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "df_brb_celina_suspende_stf_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Centro-Oeste · Distrito Federal",
+  "hora": "16/12",
+  "t": "Celina manda suspender ofensiva no STF contra a União enquanto negocia socorro ao BRB",
+  "sub": "Governadora do DF tenta acordo sobre o banco; ação pede que a União garanta empréstimo de até R$ 6,6 bilhões.",
+  "dado": {
+   "n": "R$ 6,6 bi",
+   "l": "empréstimo ao BRB para o qual o DF pede aval da União"
+  },
+  "resumo": "A governadora do Distrito Federal, Celina Leão (PP), determinou na quarta-feira (16) que a Procuradoria-Geral do DF suspenda iniciativas judiciais sobre o Banco de Brasília (BRB) enquanto negocia com União, Banco Central e Fundo Garantidor de Créditos. A ordem atinge a ação no Supremo que pede aval federal para um empréstimo de até R$ 6,6 bilhões.",
+  "fundo": "A governadora do Distrito Federal, Celina Leão (PP), de direita, determinou na noite de quarta-feira (16), em Brasília, que a Procuradoria-Geral do DF (PGDF) suspenda qualquer iniciativa judicial sobre o Banco de Brasília (BRB) enquanto durarem as negociações com o governo federal, o Banco Central e o Fundo Garantidor de Créditos (FGC), entidade privada que protege depositantes e pode financiar bancos em crise.\n\nA ordem veio logo depois de a própria PGDF apresentar ao Supremo Tribunal Federal (STF) uma manifestação insistindo para que a União conceda garantia a um empréstimo para o banco. Segundo uma coluna local, a governadora não teria sido avisada do movimento. O GDF então pediu a pausa do processo, relatado pelo ministro Luiz Fux.\n\n## O que está em jogo no Supremo\n\nA ação quer obrigar a União a avalizar um crédito de até R$ 6,6 bilhões. O procurador-geral da República, Paulo Gonet, deu parecer em 26 de novembro pela rejeição, por entender que conceder garantia é decisão discricionária do governo federal e que um acordo anterior havia excluído o aval.\n\nEsse acordo, homologado pelo STF em 28 de maio, previa crédito do FGC sem garantia da União, com fiança de um sindicato de bancos. O grupo não se formou, e o empréstimo nunca foi contratado.\n\n## Semana de reuniões\n\nCelina se reuniu na segunda (14) e na terça (15) com o ministro da Fazenda, Dario Durigan. A segunda conversa teve a participação do presidente do Banco Central, Gabriel Galípolo, além de representantes da Caixa e do FGC, e de Luiz Carlos Trabuco, anunciado como futuro titular da pasta, por videoconferência. Durigan já havia descartado a compra do BRB pela Caixa. As tratativas seguem nesta quinta (17).\n\nA crise está ligada a operações do BRB com o Banco Master, liquidado pelo Banco Central em 2025. Em 9 de dezembro, a Câmara Legislativa autorizou o governo distrital a transferir o controle do banco, com preferência pela federalização e a privatização como segunda opção.\n\nO desfecho interessa a correntistas, servidores e empresas do Distrito Federal, já que o BRB é o banco controlado pelo governo local. Um socorro com garantia federal transferiria à União o risco de um eventual calote; sem ela, o peso recai sobre o próprio GDF e sobre quem aceitar financiar a operação. É essa divisão de risco que está no centro das conversas entre o Buriti, sede do governo distrital, e a Fazenda.\n\n## O que vem agora\n\nCelina e Durigan devem apresentar a Fux os termos de um eventual acordo. Se as conversas fracassarem, o ministro volta a ter de decidir se a União pode ser obrigada a assumir o risco da operação.\n\n## O que ainda não está confirmado\n\nO formato e o valor da solução não foram anunciados, e Fux não havia decidido sobre o pedido de pausa.\n\nNUMS R$ 6,6 bi|empréstimo em disputa no STF;26/11|parecer da PGR contra o pedido;17 a 7|placar na Câmara do DF sobre o controle do BRB",
+  "fontes": [
+   [
+    "Correio Braziliense (ordem à PGDF)",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7555788-celina-determina-a-pgr-df-a-suspensao-de-medidas-juridicas-contra-o-brb.html"
+   ],
+   [
+    "Metrópoles (pausa no STF)",
+    "https://www.metropoles.com/colunas/grande-angular/celina-determina-a-pgdf-suspensao-de-pedidos-no-stf-sobre-brb"
+   ],
+   [
+    "Painel Político (ação e parecer)",
+    "https://painelpolitico.com/df-recua-no-stf-e-pede-pausa-em-acao-por-aval-da-uniao-ao-brb"
+   ],
+   [
+    "O Xadrez da Política (reunião)",
+    "https://oxadrezdapolitica.com.br/reuniao-de-celina-e-durigan-sobre-o-brb-termina-sem-solucao/"
+   ]
+  ]
+ }
+}

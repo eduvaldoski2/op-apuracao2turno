@@ -1,0 +1,37 @@
+{
+ "id": "sul_naufragio_pesqueiro_tramandai_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Sul · Rio Grande do Sul",
+  "hora": "16/12",
+  "t": "Marinha suspende busca ativa por 15 pescadores desaparecidos do Alalunga V no litoral gaúcho",
+  "sub": "Depois de sete dias e cerca de 16 mil km² percorridos, o caso segue sob acompanhamento por satélite e é investigado em frentes distintas.",
+  "dado": {
+   "n": "16 mil km²",
+   "l": "área percorrida em sete dias de buscas"
+  },
+  "upd": "A Marinha suspendeu no início da noite de quarta (16) a busca ativa pelos 15 desaparecidos, após varrer cerca de 16 mil km² com mais de 118 horas de voo.",
+  "resumo": "A Marinha suspendeu na quarta-feira (16) a busca ativa pelos 15 pescadores desaparecidos no naufrágio do Alalunga V, barco de Itajaí (SC) que afundou no dia 9 a pouco mais de 70 quilômetros de Tramandaí (RS). Dos 25 tripulantes, dez foram resgatados e um deles morreu. As causas e as condições de trabalho a bordo serão apuradas.",
+  "fundo": "A Marinha do Brasil suspendeu no início da noite de quarta-feira (16) a busca ativa pelos 15 pescadores desaparecidos no naufrágio do Alalunga V, barco de Itajaí (SC) que afundou no dia 9 a pouco mais de 70 quilômetros da orla de Tramandaí, no Litoral Norte do Rio Grande do Sul. A operação durou sete dias.\n\nEm nota, a Força justificou a decisão pela consolidação dos dados técnicos, pela cobertura das áreas definidas com base em estimativas de deriva e pela aplicação dos protocolos internacionais de busca e salvamento marítimo. Entre eles está a Convenção SAR, de 1979, que rege esse tipo de operação. Pesaram também as condições do mar e as estimativas de sobrevivência.\n\n## Sete dias no mar\n\nAs equipes percorreram cerca de 16 mil quilômetros quadrados, com mais de 118 horas de voo. Foram mobilizados cerca de cem militares, helicópteros, aviões e o navio Tritão. Em 13 de dezembro, o Tritão localizou uma capa de chuva e um bote salva-vidas. Nenhum sinal ativo de emergência foi detectado.\n\nA suspensão não encerra o caso. Segundo a Marinha, o acompanhamento continuará por satélite e por avisos aos navegantes, alertas enviados às embarcações que cruzam a região.\n\n## Do naufrágio ao resgate\n\nO Alalunga V havia saído de Itajaí para pescar atum, com 25 trabalhadores a bordo. Depois do naufrágio, dez foram resgatados com vida por outro pesqueiro, após ficarem à deriva em uma jangada improvisada. O mestre da embarcação, Ednilson Paulo da Silva, de 53 anos, morreu no dia 12 por complicações de saúde. Os dois últimos sobreviventes que continuavam internados no Rio Grande do Sul foram transferidos para Santa Catarina na terça-feira (15).\n\n## Frentes de apuração\n\nA Marinha abriu inquérito administrativo para investigar as causas do acidente. A Auditoria-Fiscal do Trabalho, ligada ao Ministério do Trabalho e Emprego, trata o naufrágio como acidente de trabalho e vai examinar o registro dos pescadores, a jornada, o treinamento da tripulação, o planejamento da viagem diante da previsão de mau tempo, os equipamentos de comunicação de emergência e as medidas de prevenção e resgate. Há também investigação da Polícia Federal.\n\nOs auditores citam dois naufrágios anteriores na costa gaúcha, o do Dom Manuel XVI, em 2017, e o do Anelise Cardoso, em 2023, que somaram 12 mortes. Nos dois casos, foram identificadas falhas na organização do trabalho, na qualificação dos pescadores e no preparo para emergências. \"A pesca em alto-mar está entre as atividades de maior risco para a vida do trabalhador\", afirmou o auditor Otávio Kolowski Rodrigues.\n\n## O que ainda não está confirmado\n\nNão há conclusão sobre o que provocou o naufrágio nem sobre eventuais responsabilidades. Os 15 tripulantes seguem oficialmente desaparecidos.\n\nNUMS 15|pescadores desaparecidos;16 mil km²|área percorrida;118 h|de voo nas buscas",
+  "fontes": [
+   [
+    "g1 RS (suspensão das buscas)",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/17/entenda-por-que-buscas-desaparecidos-naufragio-suspensas-litoral-rs.ghtml"
+   ],
+   [
+    "Correio do Povo (nota da Marinha)",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/marinha-suspende-busca-ativa-por-pescadores-desaparecidos-1.1773594"
+   ],
+   [
+    "Sul21 (auditoria do trabalho)",
+    "https://sul21.com.br/noticias/geral/2026/12/auditoria-fiscal-do-trabalho-ira-investigar-naufragio-de-barco-pesqueiro/"
+   ],
+   [
+    "g1 RS (transferência dos sobreviventes)",
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/ultimos-sobreviventes-internados-rs-naufragio-transferidos-sc-15-desaparecidos.ghtml"
+   ]
+  ]
+ }
+}

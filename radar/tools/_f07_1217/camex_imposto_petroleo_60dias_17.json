@@ -1,0 +1,35 @@
+{
+ "id": "camex_imposto_petroleo_60dias_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Petróleo",
+  "hora": "16/12",
+  "t": "Governo estende por até 60 dias imposto de 12% sobre exportação de petróleo",
+  "sub": "Cobrança acabaria em 31 de dezembro; decisão cita a retomada das tensões entre Estados Unidos e Irã no Estreito de Ormuz.",
+  "dado": {
+   "n": "12%",
+   "l": "alíquota do imposto sobre petróleo bruto exportado"
+  },
+  "resumo": "O Gecex-Camex, comitê que define tarifas de comércio exterior, manteve em 12% o imposto sobre a exportação de petróleo bruto por até 60 dias. A cobrança, criada em março para compensar o corte de tributos sobre o diesel, terminaria em 31 de dezembro. O governo cita a piora do cenário no Oriente Médio; as petroleiras consideram o tributo inconstitucional e arrecadatório.",
+  "fundo": "O governo decidiu nesta quarta-feira (16), em Brasília, manter em 12% por até 60 dias o imposto cobrado sobre o petróleo bruto exportado. A decisão é do Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex), colegiado que define tarifas de comércio exterior, e foi anunciada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Sem ela, a cobrança terminaria em 31 de dezembro.\n\nA justificativa apresentada é a piora do cenário no Oriente Médio, sobretudo a retomada das tensões entre Estados Unidos e Irã e os novos episódios de instabilidade no Estreito de Ormuz, passagem marítima por onde escoa parte relevante do petróleo mundial. No mesmo dia, o barril do tipo Brent, referência internacional, fechou a US$ 86,18, em alta de 3,62%.\n\n## Uma cobrança que nasceu para compensar o diesel\n\nO imposto foi criado em março por medida provisória, para compensar a redução de tributos federais sobre o diesel. Quando o texto perdeu a validade, em julho, o Gecex manteve a alíquota por resolução própria, sob o argumento de proteger o mercado interno de um eventual desabastecimento de combustíveis.\n\nEm 5 de novembro, o comitê voltou a prorrogar a taxa, até 31 de dezembro, a pedido do Ministério da Fazenda. Na ocasião, a pasta citou a continuidade dos conflitos no Oriente Médio e a necessidade de garantir o abastecimento de derivados, principalmente o diesel. A decisão desta quarta empurra o prazo para dentro de 2027, ano em que o governo terá de executar um Orçamento sob pressão.\n\n## O que o setor contesta\n\nAs petroleiras se opõem à cobrança desde o início. O Instituto Brasileiro de Petróleo e Gás (IBP), que representa empresas do setor, sustentou em julho que o imposto é inconstitucional por ter objetivo arrecadatório, quando tributos sobre exportação servem, em princípio, para regular o comércio. Para a entidade, a medida amplia a insegurança jurídica e desestimula investimentos.\n\nA Abpip, associação dos produtores independentes de petróleo e gás, afirmou na mesma época que reduzir a alíquota não resolveria o problema, que estaria no desvio de finalidade do tributo. O governo disputa a natureza da cobrança com exportadoras nos tribunais superiores.\n\nO peso do petróleo nas exportações brasileiras torna a alíquota relevante para as contas das produtoras e também para a arrecadação federal. Para o consumidor, o efeito é indireto: o governo apresenta a taxa como instrumento para estimular a oferta de combustíveis no país enquanto os preços internacionais oscilam.\n\n## O que vem agora\n\nA nova alíquota vale por até 60 dias, e a continuidade da cobrança depois desse período dependerá de nova deliberação do comitê, à luz da situação no Golfo e do preço do barril.\n\nNUMS 12%|alíquota sobre o petróleo exportado;60 dias|validade máxima da prorrogação;US$ 86,18|barril do Brent no fechamento de quarta",
+  "fontes": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/economia/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-2/"
+   ],
+   [
+    "Agência Gov (prorrogação de novembro)",
+    "https://agenciagov.ebc.com.br/noticias/202611/gecex-aprova-prorrogacao-do-imposto-de-exportacao-de-petroleo-para-manter-abastecimento-domestico"
+   ],
+   [
+    "eixos (reação do setor em julho)",
+    "https://eixos.com.br/petroleo-e-gas/governo-renova-imposto-de-exportacao-sobre-petroleo-sem-reducao-de-aliquota/"
+   ]
+  ]
+ }
+}

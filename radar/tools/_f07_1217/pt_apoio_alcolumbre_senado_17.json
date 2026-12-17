@@ -1,0 +1,43 @@
+{
+ "id": "pt_apoio_alcolumbre_senado_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Senado",
+  "hora": "16/12",
+  "t": "PT e MDB anunciam apoio à reeleição de Alcolumbre na presidência do Senado",
+  "sub": "Oposição discute lançar candidatura única entre Rogério Marinho e Tereza Cristina; eleição será em fevereiro de 2027, com voto secreto.",
+  "dado": {
+   "n": "41",
+   "l": "votos, entre 81 senadores, necessários para vencer a eleição"
+  },
+  "resumo": "A bancada do PT declarou apoio à reeleição de Davi Alcolumbre (União Brasil-AP) à presidência do Senado, e o MDB seguiu o mesmo caminho na quarta-feira (16). O senador já contava com a federação União Brasil-PP. A oposição avalia concentrar votos em um só nome, Rogério Marinho (PL-RN) ou Tereza Cristina (PP-MS).",
+  "fundo": "O PT, partido de esquerda, declarou apoio à reeleição de Davi Alcolumbre (União Brasil-AP, direita) para a presidência do Senado em nota da bancada divulgada na noite de terça-feira (15), em Brasília. Na quarta (16), o MDB, partido de centro, anunciou a mesma posição. A eleição está prevista para fevereiro de 2027, quando tomam posse os senadores eleitos em outubro.\n\nNa nota, a bancada petista afirmou que reconhece a \"capacidade de diálogo\" de Alcolumbre com as diferentes forças políticas da Casa. O texto também fala em trabalhar por um Senado comprometido com a defesa da democracia, com os direitos de quem trabalha e com a redução das desigualdades.\n\n## O tamanho dos apoios\n\nNa próxima legislatura, o PT deve ter 11 senadores. O MDB, que soma nove parlamentares, tem hoje a terceira maior bancada da Casa. Antes dos dois, a federação formada por União Brasil e PP, ambos de direita, já havia anunciado apoio ao atual presidente, apesar de o PP ter uma senadora cotada para a disputa.\n\nPara vencer, o candidato precisa de pelo menos 41 dos 81 votos, em votação secreta. O sigilo reduz a força das declarações de bancada, porque cada senador pode votar de forma diferente da orientação do partido sem que isso seja registrado.\n\n## Os adversários\n\nOs principais nomes da oposição são Rogério Marinho (PL-RN), líder oposicionista no Senado, e Tereza Cristina (PP-MS), ex-ministra da Agricultura do governo Jair Bolsonaro. Segundo o SBT News, os dois avaliam que um deles pode desistir para concentrar os votos da direita e de parte do Centrão, bloco de partidos que costuma negociar apoio com o governo da vez. A CNN Brasil informou que a expectativa é de candidatura única.\n\nO PL, partido de direita, terá a maior bancada a partir do ano que vem, com 29 senadores, pela conta do SBT News. O crescimento da sigla ajuda a explicar por que o apoio do PT a Alcolumbre era esperado: o governo Lula busca manter no comando da Casa um nome com quem consiga negociar.\n\n## A agenda de fim de ano\n\nNas últimas semanas, Alcolumbre levou ao plenário temas de interesse direto dos senadores, como o financiamento privado de campanhas, o fim da quarentena para parentes de políticos em agências reguladoras e o projeto que pune bancos por recusar serviços a políticos, aprovado em definitivo pela Câmara na quarta. Ele também sinalizou que pretende votar ainda este ano a proposta de emenda à Constituição que acaba com a reeleição para presidente, governador e prefeito.\n\nA sequência de votações rende críticas. Colunas de opinião apontaram na quarta que a pauta foi montada para atrair votos na eleição interna.\n\n## Imagem em baixa fora do Congresso\n\nO favoritismo dentro da Casa contrasta com a avaliação do senador na opinião pública. Pesquisa AtlasIntel/Bloomberg divulgada na quarta pelo jornal O Estado de S. Paulo mostrou que 77% da população vê Alcolumbre de maneira negativa. A eleição para a presidência do Senado, porém, é decidida apenas pelos 81 senadores.\n\nNa Câmara, o movimento é parecido. O presidente, Hugo Motta (Republicanos-PB, direita), reuniu 15 partidos em torno da própria reeleição, entre eles o PT, e deixou o PL fora do arranjo para a Mesa Diretora, órgão que dirige os trabalhos da Casa.\n\n## Por que a presidência importa\n\nO presidente do Senado também preside o Congresso Nacional. Cabe a ele decidir o que vai a votação, convocar as sessões conjuntas que analisam vetos presidenciais e o Orçamento e dar andamento às indicações do Planalto que dependem de aval dos senadores, como as de ministros do Supremo. Para um governo, ter ou não um aliado nesse posto muda o ritmo de toda a agenda legislativa, razão pela qual a disputa mobiliza partidos com quase dois meses de antecedência.\n\n## O que vem agora\n\nOs senadores escolhem o presidente e os demais integrantes da Mesa no início da nova legislatura, em fevereiro, para o biênio 2027-2028. Até lá, Marinho e Tereza precisam decidir quem segue na disputa, e outras bancadas ainda podem se posicionar.\n\nNUMS 41 de 81|votos necessários para presidir o Senado;11|senadores que o PT deve ter em 2027;29|senadores que o PL terá, maior bancada",
+  "fontes": [
+   [
+    "SBT News (nota do PT)",
+    "https://sbtnews.sbt.com.br/noticia/politica/pt-fecha-apoio-a-alcolumbre-na-reeleicao-a-presidencia-do-senado"
+   ],
+   [
+    "CNN Brasil (PT e adversários)",
+    "https://www.cnnbrasil.com.br/politica/pt-declara-apoio-a-reeleicao-de-alcolumbre-na-presidencia-do-senado/"
+   ],
+   [
+    "Jornal de Brasília (apoio do MDB)",
+    "https://jornaldebrasilia.com.br/noticias/politica-e-poder/mdb-anuncia-apoio-a-reeleicao-de-alcolumbre-como-presidente-do-senado/"
+   ],
+   [
+    "CNN Brasil (apoio de União-PP)",
+    "https://www.cnnbrasil.com.br/politica/uniao-pp-anuncia-apoio-a-reeleicao-de-alcolumbre-na-presidencia-do-senado/"
+   ],
+   [
+    "Paraíba Online (pesquisa AtlasIntel)",
+    "https://paraibaonline.com.br/politica/2026/12/16/presidente-do-senado-e-da-camara-lideram-a-aversao-popular/"
+   ],
+   [
+    "O Globo (opinião sobre a agenda)",
+    "https://oglobo.globo.com/blogs/malu-gaspar/coluna/2026/12/com-agenda-sob-medida-para-reeleger-alcolumbre-congresso-da-uma-banana-para-o-eleitor.ghtml"
+   ]
+  ]
+ }
+}

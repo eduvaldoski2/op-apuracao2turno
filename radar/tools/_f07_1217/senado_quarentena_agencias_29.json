@@ -1,0 +1,44 @@
+{
+ "id": "senado_quarentena_agencias_29",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Congresso",
+  "hora": "16/12",
+  "t": "Congresso aprova punição a bancos que negarem serviços a políticos e devolve proteção a investigados",
+  "sub": "Câmara recolocou no texto o veto à recusa de conta ou crédito a quem responde a investigação; projeto vai à sanção de Lula.",
+  "dado": {
+   "n": "5 dias úteis",
+   "l": "prazo para o banco justificar por escrito a recusa"
+  },
+  "resumo": "A Câmara aprovou nesta quarta-feira (16) o projeto que pune bancos que negarem contas ou crédito a políticos e outras autoridades. O relator, Elmar Nascimento (União Brasil-BA), recolocou a proibição de recusa a investigados, que o Senado havia retirado na véspera. PSOL-Rede, Novo e Missão obstruíram. O texto vai à sanção presidencial.",
+  "fundo": "A Câmara dos Deputados aprovou nesta quarta-feira (16), em Brasília, o projeto que pune bancos que recusarem contas ou crédito a pessoas expostas politicamente e proíbe a negativa a quem responde a investigações. O relator, deputado Elmar Nascimento (União Brasil-BA, direita), desfez mudanças feitas pelo Senado na véspera. O texto segue para sanção do presidente Lula (PT, partido de esquerda).\n\nA categoria das pessoas expostas politicamente reúne, entre outros, políticos com mandato, ministros, dirigentes partidários e integrantes da cúpula do Judiciário e do Ministério Público, com alcance sobre familiares e pessoas próximas. A proposta, de número 2.730/2023 na Câmara, obriga a instituição a justificar a recusa em até cinco dias úteis e prevê multa para o banco que deixar de responder ou estourar o prazo.\n\n## O que a Câmara retomou\n\nA principal diferença em relação à versão do Senado está nos investigados. Elmar recolocou a proibição de que instituições financeiras neguem esses serviços a quem seja alvo de investigação preliminar, inquérito ou outro procedimento na esfera penal, civil ou administrativa. Os senadores haviam retirado o trecho, criticado por alcançar pessoas sem vínculo algum com a política.\n\nNa votação, o governo, o bloco formado por União Brasil, PP, PSD, Republicanos, MDB, a federação PSDB-Cidadania e o Podemos, o PL, a federação PT-PCdoB-PV e o PSB ficaram do mesmo lado. A federação PSOL-Rede, o Novo e o Missão orientaram obstrução, manobra para tentar impedir ou atrasar a deliberação.\n\n## Do Senado à Câmara em um dia\n\nNa terça-feira (15), o Senado aprovou o projeto por 42 votos a 30. O relator na Casa, senador Cid Gomes (PSB-CE, esquerda), havia retirado a pena de dois a quatro anos de prisão, a responsabilização individual dos representantes legais dos bancos e a proteção específica a investigados e réus sem condenação definitiva. A versão dos senadores mantinha a possibilidade de recusa por critérios técnicos, com justificativa por escrito e direito de recurso do cliente.\n\nComo houve alteração, a proposta teve de voltar aos deputados, que a haviam aprovado pela primeira vez em junho de 2023. A autora é a deputada Dani Cunha, filha do ex-presidente da Câmara Eduardo Cunha. O texto ficou parado no Senado por mais de três anos, até o presidente da Casa, Davi Alcolumbre (União Brasil-AP, direita), levá-lo direto ao plenário com urgência.\n\n## As críticas\n\nOs bancos reagiram. A Federação Brasileira de Bancos (Febraban) e outras entidades do setor já haviam afirmado, antes da versão do Senado, que a proposta favorecia o crime organizado e a lavagem de dinheiro e poderia afetar a avaliação do Brasil pelo Gafi, grupo internacional que fiscaliza o combate a esses crimes. Depois da votação dos deputados, instituições financeiras voltaram a criticar o projeto.\n\nA Transparência Internacional, a Transparência Brasil, a Abraji e a Fiquem Sabendo também contestaram a inclusão repentina do tema na pauta do Senado e a falta de debate. Cid Gomes sustentou que o projeto não impedia os bancos de avaliar riscos.\n\n## O que está em jogo\n\nA disputa opõe duas preocupações. Os defensores do projeto sustentam que autoridades e seus familiares não podem ter conta ou crédito negados só por causa do cargo. Os críticos respondem que os bancos precisam de liberdade para evitar clientes de risco, sobretudo quando há investigação em curso, e que a restrição pode enfraquecer o controle sobre dinheiro de origem ilícita.\n\nA recusa por critérios técnicos continuava admitida na versão votada pelo Senado, desde que fundamentada. Também estavam mantidas naquela versão as obrigações de avaliar riscos, prevenir a lavagem de dinheiro e comunicar operações suspeitas ao Coaf, o Conselho de Controle de Atividades Financeiras, órgão que recebe esses alertas. O projeto original chegou a prever prisão para quem descumprisse a regra, ponto que senadores do PL e do MDB haviam considerado excessivo, defendendo apenas a aplicação de multa.\n\n## O que vem agora\n\nLula poderá sancionar o texto, vetar partes dele ou barrá-lo por inteiro. Eventuais vetos voltam ao Congresso, que pode mantê-los ou derrubá-los em sessão conjunta de deputados e senadores.\n\nNUMS 5 dias úteis|prazo para o banco justificar a recusa;42 a 30|placar da votação no Senado na terça;2023|ano da primeira aprovação na Câmara",
+  "fontes": [
+   [
+    "Valor (aprovação na Câmara)",
+    "https://valor.globo.com/financas/noticia/2026/12/16/cmara-aprova-projeto-que-pune-bancos-por-discriminao-contra-pessoa-politicamente-exposta.ghtml"
+   ],
+   [
+    "Agência Brasil (envio à sanção)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos"
+   ],
+   [
+    "Veja (trecho retomado)",
+    "https://veja.abril.com.br/politica/camara-aprova-projeto-que-proibe-recusa-de-abertura-de-conta-a-politicos/"
+   ],
+   [
+    "Folha (críticas dos bancos)",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bancos-criticam-projeto-de-lei-que-pune-restricao-de-servicos-a-politicos-e-parentes.shtml"
+   ],
+   [
+    "Exame (votação no Senado)",
+    "https://exame.com/brasil/senado-aprova-projeto-que-restringe-recusa-de-servicos-bancarios-a-politicos-e-autoridades/"
+   ],
+   [
+    "CartaCapital (críticas de entidades)",
+    "https://www.cartacapital.com.br/politica/senado-adia-votacao-de-projeto-que-pune-a-discriminacao-de-bancos-contra-politicos/"
+   ]
+  ],
+  "upd": "Na noite de quarta, a Câmara rejeitou mudanças do Senado, retomou a proteção a investigados e enviou o projeto à sanção."
+ }
+}

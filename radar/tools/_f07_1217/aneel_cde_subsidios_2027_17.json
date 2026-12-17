@@ -1,0 +1,31 @@
+{
+ "id": "aneel_cde_subsidios_2027_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Energia",
+  "hora": "16/12",
+  "t": "Conta de luz terá R$ 47,8 bilhões em subsídios em 2027, com alta no Norte e Nordeste",
+  "sub": "Orçamento do setor aprovado pela agência reguladora aplica pela primeira vez um teto e prevê redução no Sul, Sudeste e Centro-Oeste.",
+  "dado": {
+   "n": "R$ 47,8 bi",
+   "l": "subsídios a serem pagos via conta de luz em 2027"
+  },
+  "resumo": "A Aneel aprovou o orçamento de 2027 da Conta de Desenvolvimento Energético: R$ 56,4 bilhões, dos quais R$ 47,8 bilhões sairão das contas de luz. A previsão é de alta de 0,67% nas tarifas no Norte e no Nordeste e queda de 0,71% nas demais regiões. É o primeiro ano com teto para parte dos subsídios.",
+  "fundo": "Os consumidores de energia elétrica vão pagar R$ 47,8 bilhões em subsídios embutidos na conta de luz em 2027. O valor faz parte do orçamento da Conta de Desenvolvimento Energético (CDE), aprovado nesta quarta-feira (16), em Brasília, pela diretoria da Agência Nacional de Energia Elétrica (Aneel), órgão que regula o setor.\n\nA CDE é um fundo setorial abastecido em boa parte pelas tarifas, que banca políticas públicas e descontos concedidos a determinados grupos, como a Tarifa Social para famílias de baixa renda e benefícios à energia solar. O orçamento total para 2027 ficou em R$ 56,4 bilhões, cerca de R$ 3,8 bilhões acima dos R$ 52,7 bilhões previstos para 2026.\n\n## Norte e Nordeste pagam mais\n\nO efeito nas tarifas não será igual no país. A previsão é de aumento de 0,67% nas contas do Norte e do Nordeste e de redução de 0,71% no Sul, no Sudeste e no Centro-Oeste. O impacto também varia conforme o nível de tensão em que o consumidor é atendido.\n\n## Primeiro ano com teto\n\nEste é o primeiro orçamento da conta sob um limite criado pela Lei 15.269, de 2025, para conter o repasse de subsídios às tarifas. No começo de dezembro, a Aneel regulamentou o funcionamento desse teto: o que passa do limite deixa de ser rateado entre todos os consumidores e passa a ser cobrado de quem recebe o benefício, por meio de um novo encargo.\n\nA trava vale para duas rubricas: os descontos no uso da rede dados a fontes incentivadas de energia e os subsídios à micro e minigeração distribuída, modalidade em que o próprio consumidor produz eletricidade, como nos painéis solares em telhados. Segundo estimativas apresentadas em outubro pela área técnica da agência, a geração distribuída custaria cerca de R$ 8,5 bilhões, contra um limite de R$ 4 bilhões. O Ministério de Minas e Energia calculou que o teto evita o repasse de R$ 6,3 bilhões aos demais usuários em 2027.\n\nFicam fora do limite a Tarifa Social, o programa Luz para Todos, o combustível usado em sistemas isolados e os subsídios à irrigação, entre outros itens.\n\n## O que vem agora\n\nOs novos valores passam a compor as tarifas em 2027, à medida que a Aneel calcula os reajustes de cada distribuidora. O percentual final na fatura dependerá também de outros componentes, como o custo da energia comprada e da transmissão.\n\nNUMS R$ 47,8 bi|parcela paga pelos consumidores em 2027;R$ 56,4 bi|orçamento total da CDE;0,67%|alta prevista no Norte e no Nordeste",
+  "fontes": [
+   [
+    "g1",
+    "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml"
+   ],
+   [
+    "eixos (regra do teto)",
+    "https://eixos.com.br/politica/aneel-regulamenta-teto-da-cde-e-limita-repasse-de-subsidios-a-conta-de-luz-em-r-487-bilhoes-para-2027/"
+   ],
+   [
+    "Canal Rural (estimativa de outubro)",
+    "https://canalrural.com.br/economia/cde-custeada-pelo-consumidor-e-estimada-em-r-478-bilhoes-em-2027"
+   ]
+  ]
+ }
+}

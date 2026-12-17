@@ -1,0 +1,57 @@
+{
+ "id": "sp_temporal_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "Regiões · São Paulo",
+  "hora": "17/12",
+  "t": "São Paulo amanhece com garoa após temporal que alagou a Marginal Tietê e parou o trânsito",
+  "sub": "Capital teve mais de 1.200 km de congestionamento na quarta; chuva deve continuar, com menos força.",
+  "dado": {
+   "n": "1.200 km",
+   "l": "de congestionamento superados durante o temporal de quarta"
+  },
+  "resumo": "A capital paulista amanheceu nesta quinta (17) com garoa, e São Miguel Paulista ainda em alerta. O temporal de quarta alagou a Marginal Tietê, gerou mais de 1.200 km de congestionamento e suspendeu o rodízio. Em Cajamar, um jovem levado por um ribeirão conseguiu sair da água e foi localizado em casa.",
+  "upd": "A chuva perdeu força nesta quinta, São Miguel Paulista segue em alerta e o jovem arrastado em Cajamar foi localizado com vida.",
+  "fundo": "A cidade de São Paulo amanheceu com chuviscos e garoa isolada nesta quinta-feira (17), depois do temporal que na quarta (16) provocou alagamentos, transbordamento de rios e mais de 1.200 quilômetros de congestionamento. São Miguel Paulista, na zona leste, continuava em alerta nas primeiras horas do dia.\n\nA água fechou a Marginal Tietê, uma das principais vias expressas da capital, e parou o trânsito em várias regiões. O rodízio de veículos foi suspenso, e houve motoristas retidos por até seis horas. Na região da rua 25 de Março, no centro, comerciantes fecharam as comportas das lojas para tentar impedir a entrada da água. Em outros pontos, ruas ficaram submersas e carros foram encobertos.\n\n## Ônibus desgovernado e resgate em Cajamar\n\nNo meio do congestionamento, um ônibus elétrico atingiu ao menos 12 carros na avenida Carlos de Campos, entre os bairros do Brás e do Pari. Segundo uma testemunha, o coletivo estava parado no trânsito e começou a avançar sozinho, empurrando os veículos à frente. Um automóvel ficou em posição vertical, escorado num poste. O Corpo de Bombeiros enviou cinco viaturas, e não houve confirmação de feridos.\n\nEm Cajamar, na Grande São Paulo, um jovem de 20 anos caiu no Ribeirão dos Cristais e foi levado pela correnteza na tarde de quarta. Ele conseguiu sair da água por conta própria e voltou para casa, onde a Defesa Civil o localizou sem ferimentos graves. Com isso, as buscas foram encerradas.\n\n## Chuva de 20 dias em três\n\nA Defesa Civil do estado emitiu na quarta um alerta extremo para a capital, o nível usado para situações de risco alto à população. A cidade havia acumulado 123 milímetros de chuva em 72 horas, o equivalente a 20 dias do volume esperado para dezembro. Pela manhã, eram 21 pontos de alagamento, e 12 rios e córregos transbordaram em todo o estado.\n\nO temporal se somou ao da noite de segunda-feira (14), quando duas mulheres morreram arrastadas por enxurradas na capital, uma na região do Raposo Tavares, na zona oeste, e outra na Vila Guilherme, na zona norte. Naquele episódio, 18 pessoas ficaram desalojadas.\n\nNesta quinta, as linhas 7 e 10 de trens metropolitanos voltaram a iniciar a operação normalmente.\n\n## O que vem agora\n\nA previsão é de que a chuva continue nesta quinta, com menor intensidade. A Defesa Civil havia indicado risco de temporais até sexta-feira (18), e o solo encharcado mantém a atenção para enxurradas e deslizamentos.\n\nNUMS 123 mm|de chuva em 72 horas até quarta;1.200 km|de congestionamento, marca superada na quarta;12|carros atingidos por ônibus no centro",
+  "fontes": [
+   [
+    "UOL (manhã de quinta)",
+    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/sp-hoje-chuva-temporal.ghtm"
+   ],
+   [
+    "g1 SP (ônibus)",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/onibus-eletrico-desgovernado-bate-em-ao-menos-12-carros-apos-alagamento-travar-transito-no-centro-de-sp.ghtml"
+   ],
+   [
+    "Metrópoles (Cajamar)",
+    "https://www.metropoles.com/sao-paulo/homem-arrastado-por-correnteza-em-cajamar-e-localizado-com-vida"
+   ],
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-envia-alerta-extremo-para-chuva-cidade-de-sp-registrou-em-72h-o-equivalente-ao-acumulado-de-20-dias-do-mes-de-dezembro/"
+   ],
+   [
+    "Folha (previsão)",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/apos-transtornos-em-serie-chuva-deve-continuar-em-sp-nesta-quinta-17-mas-em-menor-intensidade.shtml"
+   ],
+   [
+    "UOL (trens)",
+    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/situacao-linhas-7-e-10-trens.ghtm"
+   ],
+   [
+    "Terra (rodízio)",
+    "https://www.terra.com.br/noticias/brasil/cidades/chuva-em-sao-paulo-suspende-rodizio-bloqueia-marginal-tiete-e-gera-1217-km-de-transito,50121eed33ee8f6b99187778f26e9420d9y33z97.html"
+   ],
+   [
+    "Folha (motoristas parados)",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/motoristas-encaram-6-horas-de-congestionamento-em-dia-de-caos-em-sao-paulo.shtml"
+   ],
+   [
+    "UOL (Agência Estado)",
+    "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/ruas-viram-rios-e-carros-ficam-submersos-em-sp-previsao-e-de-temporal-ate-sexta.htm"
+   ]
+  ]
+ }
+}

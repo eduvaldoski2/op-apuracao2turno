@@ -1,0 +1,64 @@
+{
+ "id": "marinho_5x2_mediacao_vale_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "17/12",
+  "t": "Escala 5x2 estreia com paralisações de ônibus e disputa sobre custos e benefícios",
+  "sub": "Belo Horizonte avalia nesta quinta acordo no TRT; na Grande Florianópolis, serviço voltou após dois dias de interrupções.",
+  "dado": {
+   "n": "42 h",
+   "l": "jornada máxima semanal em vigor desde 16/12"
+  },
+  "resumo": "A jornada de 42 horas e a escala 5x2 estrearam com atritos no transporte coletivo. Ônibus voltaram a circular na Grande Florianópolis após dois dias de paralisação, e motoristas de Belo Horizonte avaliam nesta quinta (17) um acordo mediado pelo TRT. Empresários apontam alta de custos; o Ministério do Trabalho promete mediar categorias sem acordo e punir fraudes.",
+  "fundo": "A entrada em vigor da escala 5x2, com jornada máxima de 42 horas, chegou ao transporte coletivo na forma de paralisações, assembleias e mudanças de horário. Na Grande Florianópolis, os ônibus só voltaram a circular no fim da tarde desta quarta-feira (16), depois do segundo dia de interrupção. Em Belo Horizonte, a paralisação foi suspensa após um acordo no Tribunal Regional do Trabalho (TRT), que ainda será avaliado pelos motoristas nesta quinta (17).\n\nEm Santa Catarina, o impasse é sobre o aumento da jornada diária que a nova escala traz. O sindicato dos trabalhadores, o Sintraturb, informou que o serviço funcionará normalmente na quinta e na sexta, e uma nova assembleia está marcada para domingo.\n\n## Belo Horizonte tenta fechar acordo\n\nNa capital mineira, os protestos vinham desde sexta-feira (11). A audiência de conciliação desta quarta resultou em reajustes e vale-refeição de R$ 1.100, além de uma comissão com representantes sindicais para discutir a escala 5x2. Nova rodada no tribunal está marcada para sexta (18), e a assembleia dos rodoviários, convocada para as 15h30 desta quinta, decide os próximos passos.\n\nA conta é o ponto de atrito. Rubens Lessa, presidente da federação das empresas de ônibus de Minas, a Fetram, afirmou que o novo modelo exigirá de 16% a 20% mais motoristas, profissionais que, segundo ele, estão em falta. Ele estimou que o impacto nas tarifas pode chegar a 17% no transporte metropolitano. A estimativa é do setor patronal. No Ceará, a operadora estadual de metrô e VLT, o Metrofor, também anunciou mudanças de horários, com intervalos maiores e viagens suspensas em datas específicas.\n\n## Indústria critica e tecnologia faz contas\n\nA Federação das Indústrias de Minas Gerais (Fiemg) classificou a mudança como “arriscada e precipitada” e sustentou que reduzir a jornada sem ganho de produtividade pode elevar custos e comprometer empregos e investimentos. A Confederação Nacional da Indústria (CNI) está entre as entidades que contestam a regra no Supremo Tribunal Federal (STF).\n\nHá setores que projetam o efeito oposto sobre o emprego. Um estudo do Seprosp, sindicato das empresas de tecnologia da informação de São Paulo, calculou que a primeira etapa pode gerar 1.775 vagas no setor no estado, embora serviços de alguns segmentos possam ficar cerca de 10% mais caros. Segundo a análise, contratar tende a sair mais barato do que pagar horas extras.\n\nA mudança vem da Emenda Constitucional 141, de 2026, e começou na data prevista depois que o Supremo rejeitou pedidos de entidades empresariais para adiá-la. Ela reduz o limite semanal de 44 para 42 horas, sem corte de salário, e garante dois dias de descanso remunerado, que não precisam ser seguidos nem cair no fim de semana. O domingo continua apenas como folga preferencial. No varejo gaúcho, a rede de supermercados Asun aplicou a nova escala em todas as lojas já na segunda-feira (14).\n\n## Fiscalização, benefícios e denúncias\n\nO ministro do Trabalho, Luiz Marinho (PT, partido de esquerda), disse em coletiva nesta quarta que a pasta vai acompanhar e mediar as categorias sem acordo e que empresas não adaptadas terão de pagar duas horas extras por semana a cada funcionário. Ele alertou que demitir um empregado para recontratá-lo como microempreendedor individual (MEI) será tratado como fraude.\n\nSobre benefícios, o ministro chamou de “mesquinharia” cortar o vale-alimentação. O vale-refeição pode diminuir quando é calculado por dia trabalhado, mas deve ser mantido se houver valor mensal garantido. Já o vale-transporte pode ser reduzido na proporção dos deslocamentos que deixam de ocorrer.\n\nQuem trabalha em empresa que descumpre a regra pode procurar o sindicato, denunciar ao Ministério do Trabalho ou recorrer à Justiça do Trabalho. O governo calcula que cerca de 14,8 milhões de pessoas que hoje cumprem a escala 6x1 sejam diretamente afetadas, e outras 21,7 milhões que já têm dois dias de folga passem a ter carga menor.\n\n## O que vem agora\n\nA próxima redução, para 40 horas semanais, está prevista para 16 de dezembro de 2027. Antes disso, o plenário do Supremo ainda precisa analisar a liminar do ministro Flávio Dino sobre a distribuição das 42 horas em cinco dias, e empresas e sindicatos têm 90 dias, contados de quarta, para renegociar contrapartidas.\n\nNUMS 42 horas|limite semanal em vigor desde quarta;17%|impacto tarifário estimado por empresários em Minas;1.775|vagas projetadas em TI em São Paulo",
+  "upd": "Paralisações de ônibus em Belo Horizonte e na Grande Florianópolis marcaram a estreia da regra, e rodoviários da capital mineira votam nesta quinta o acordo proposto no TRT.",
+  "fontes": [
+   [
+    "g1 Santa Catarina",
+    "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/onibus-grande-florianopolis-voltam-apos-2o-dia-paralisacao-escala-5x2.ghtml"
+   ],
+   [
+    "g1 Minas",
+    "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/greve-de-onibus-em-bh-e-suspensa-apos-acordo-no-trt.ghtml"
+   ],
+   [
+    "Itatiaia (assembleia)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/futuro-da-greve-de-onibus-em-bh-sera-decidido-em-assembleia-nesta-quinta-17/"
+   ],
+   [
+    "Estado de Minas (empresas de ônibus)",
+    "https://www.em.com.br/gerais/2026/12/7555333-reivindicacao-de-motoristas-pode-aumentar-passagem-em-17-diz-sindicato.html"
+   ],
+   [
+    "Estado de Minas (Fiemg)",
+    "https://www.em.com.br/economia/2026/12/7555525-fiemg-critica-inicio-da-escala-5x2-e-ve-mudanca-como-arriscada.html"
+   ],
+   [
+    "InfoMoney (estudo de TI)",
+    "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-pode-gerar-cerca-de-2-mil-empregos-em-ti-em-sao-paulo/"
+   ],
+   [
+    "g1 Ceará",
+    "https://g1.globo.com/ce/ceara/noticia/2026/12/16/escala-5x2-passageiros-vao-esperar-mais-por-metro-no-ceara-com-mudancas-nos-horarios.ghtml"
+   ],
+   [
+    "g1 (benefícios)",
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml"
+   ],
+   [
+    "Jornal da Paraíba (denúncias)",
+    "https://jornaldaparaiba.com.br/vamos-trabalhar/fim-da-escala-6x1-o-que-fazer-se-a-empresa-nao-cumprir-as-novas-regras"
+   ],
+   [
+    "Valor Econômico (ministro)",
+    "https://valor.globo.com/brasil/noticia/2026/12/16/marinho-diz-que-empresa-que-nao-adotar-5x2-a-partir-de-hoje-vai-ter-que-pagar-duas-horas-extras-por-semana.ghtml"
+   ],
+   [
+    "Jornal do Comércio (varejo)",
+    "https://www.jornaldocomercio.com/economia/2026/12/1274305-empresas-adaptam-rotinas-com-o-inicio-a-implementacao-da-escala-5x2.html"
+   ]
+  ]
+ }
+}

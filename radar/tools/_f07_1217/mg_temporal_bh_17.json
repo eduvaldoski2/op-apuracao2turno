@@ -1,0 +1,36 @@
+{
+ "id": "mg_temporal_bh_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Regiões · Minas Gerais",
+  "hora": "16/12",
+  "t": "Temporal com ventos de 82 km/h deixa 50 mil imóveis sem luz em Belo Horizonte",
+  "sub": "Enxurrada arrastou carro no Barreiro, onde uma bacia de contenção de cheias transbordou e alagou ruas.",
+  "dado": {
+   "n": "50 mil",
+   "l": "imóveis sem energia em Belo Horizonte"
+  },
+  "resumo": "Um temporal com rajadas de até 82 km/h deixou cerca de 50 mil imóveis sem energia em Belo Horizonte na noite de quarta (16). No Barreiro, um carro foi arrastado pela enxurrada e a Bacia do Olaria transbordou, alagando ruas do bairro Tirol. A Cemig informou que o religamento é gradual.",
+  "fundo": "Um temporal com rajadas de até 82 km/h deixou cerca de 50 mil imóveis sem energia elétrica em Belo Horizonte na noite de quarta-feira (16). Os dados são da Companhia Energética de Minas Gerais (Cemig), a distribuidora de energia controlada pelo governo estadual. A chuva também provocou alagamentos, enxurradas e quedas de árvores em vários pontos da capital, com os estragos mais visíveis na região do Barreiro.\n\nSegundo a empresa, a falta de luz atingiu bairros de pelo menos cinco regiões. Entre os pontos mais afetados estavam a Vila Paris, na região Centro-Sul; o Céu Azul, na Pampulha; o Primeiro de Maio e a Cidade Nova, na região Nordeste; e o Barreiro de Baixo. Moradores também relataram interrupções nos bairros União, também na região Nordeste, Santa Amélia, na Pampulha, e Copacabana, em Venda Nova. A companhia informou que a rede de distribuição foi bastante afetada e que o religamento seria feito de forma gradual.\n\n## Barreiro debaixo d'água\n\nNo Barreiro, a avenida Olinto Meireles ficou completamente coberta pela água, e um carro foi arrastado pela enxurrada. A região registrou chuva classificada como extremamente forte, quando o volume passa de 5 milímetros a cada cinco minutos. Os bairros Tirol e Vale do Jatobá também tiveram alagamentos.\n\nA Bacia do Olaria, estrutura de contenção ligada aos córregos Olaria e Jatobá, transbordou e inundou ruas do bairro Tirol. A bacia serve para reter o excesso de água dos córregos e liberá-la aos poucos. Um morador relatou que o nível atingido foi o mais alto desde a inauguração da obra e que a água entrou em sua casa pela primeira vez. O bairro já havia registrado outros episódios de alagamento em períodos de chuva intensa, com danos ao asfalto.\n\n## Alerta de granizo\n\nAlém do Barreiro, houve alagamento na avenida Otacílio Negrão de Lima, que contorna a Lagoa da Pampulha. Durante a tempestade, a Defesa Civil municipal avisou sobre a possibilidade de queda de granizo na cidade, em comunicado divulgado às 22h23, com a orientação para que os moradores se protegessem. O Corpo de Bombeiros Militar também foi mobilizado para ocorrências ligadas à queda de árvores.\n\nA interrupção de energia costuma estar associada a galhos e árvores que caem sobre a fiação durante ventanias. Em situações assim, a recomendação das autoridades é não se aproximar de cabos partidos e evitar atravessar ruas alagadas, a pé ou de carro, porque a força da correnteza pode arrastar veículos e pessoas, como ocorreu na Olinto Meireles.\n\n## O que vem agora\n\nA Cemig informou que trabalha na recomposição do fornecimento por etapas. O número de imóveis ainda sem luz na manhã de quinta-feira (17) e o balanço dos danos nos bairros alagados ainda não foram divulgados.\n\nNUMS 82 km/h|rajada máxima de vento;50 mil|imóveis sem energia;22h23|alerta de granizo da Defesa Civil",
+  "fontes": [
+   [
+    "Estado de Minas (vento e energia)",
+    "https://www.em.com.br/gerais/2026/12/7555838-temporal-em-bh-ventos-acima-de-80-km-h-deixam-50-mil-casas-sem-luz.html"
+   ],
+   [
+    "Itatiaia (Cemig)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/temporal-com-ventos-de-82-km-h-deixa-cerca-de-50-mil-imoveis-sem-energia-em-bh/"
+   ],
+   [
+    "Estado de Minas (Barreiro)",
+    "https://www.em.com.br/gerais/2026/12/7555841-temporal-em-bh-corrego-transborda-e-alaga-bairros-do-barreiro.html"
+   ],
+   [
+    "Itatiaia (enxurrada)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/carro-e-arrastado-por-enxurrada-apos-chuva-forte-alagar-ruas-do-barreiro-em-bh/"
+   ]
+  ]
+ }
+}

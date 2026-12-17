@@ -1,0 +1,35 @@
+{
+ "id": "argentina_paso_suspensao_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Argentina",
+  "hora": "16/12",
+  "t": "Congresso argentino suspende as primárias de 2027 e entrega vitória eleitoral a Milei",
+  "sub": "Reforma, que passou na Câmara por 139 a 113, também cria a Ficha Limpa e limita debates obrigatórios ao segundo turno; no mesmo dia, o país entrou em recessão técnica.",
+  "dado": {
+   "n": "133 a 118",
+   "l": "placar do capítulo que suspende as primárias"
+  },
+  "resumo": "A Câmara argentina aprovou em definitivo, na quarta-feira, a reforma eleitoral que suspende as primárias obrigatórias antes da eleição presidencial de 2027. O texto, já votado pelo Senado, cria a Ficha Limpa, corta pela metade o horário eleitoral e torna os debates obrigatórios só no segundo turno. O governo Milei obteve a maioria com aliados de direita, radicais e blocos provinciais; o peronismo votou contra.",
+  "fundo": "A Câmara dos Deputados da Argentina aprovou nesta quarta-feira, 16 de dezembro, em Buenos Aires, a reforma eleitoral que suspende as primárias de 2027, ano em que o presidente Javier Milei, de direita, disputará a reeleição. Como o Senado já havia votado o texto em novembro, a proposta virou lei e impõe mudanças que vão da cédula de votação ao horário eleitoral no rádio e na televisão.\n\n## Placar apertado no capítulo das primárias\n\nO projeto passou no plenário, em votação geral, por 139 votos a 113, com uma abstenção. Leis eleitorais exigem ao menos 129 deputados a favor. O capítulo das disposições transitórias, que contém a suspensão das primárias, teve o resultado mais estreito da sessão: 133 votos a 118 e uma abstenção, apenas quatro acima do mínimo. Parte dos deputados que apoiou o texto geral, entre eles integrantes do bloco provincial Argentina Federal e um parlamentar do PRO, partido de direita fundado pelo ex-presidente Mauricio Macri, votou contra esse trecho.\n\nAs primárias abertas, simultâneas e obrigatórias, conhecidas pela sigla PASO, funcionam como uma rodada anterior à eleição geral: todos os partidos vão às urnas no mesmo dia, e os eleitores são obrigados a participar da escolha das candidaturas. Na prática, elas servem também como grande termômetro da disputa antes do primeiro turno e como mecanismo para que coalizões resolvam brigas internas.\n\n## Quem votou de cada lado\n\nA base da aprovação foi o partido do governo, A Liberdade Avança, somado ao PRO, à União Cívica Radical, sigla centenária de centro, e a deputados de blocos ligados a governadores. A oposição reuniu a União pela Pátria, coalizão peronista que abriga o kirchnerismo, a Frente de Esquerda, a Coalizão Cívica e o bloco Encontro Federal. Um deputado da União pela Pátria, Paulo Tita, rompeu a orientação e apoiou a suspensão.\n\nO governo defendeu a medida como forma de economizar recursos, argumento usado no Senado pela líder governista na Casa, Patricia Bullrich. Críticos sustentaram que a mudança favorece o oficialismo, porque sem as primárias o peronismo, que não tem um candidato de consenso, terá mais dificuldade para se organizar. A Casa Rosada acompanhou de perto: Karina Milei, irmã do presidente, e o chefe de gabinete, Diego Santilli, assistiram à votação.\n\n## O que mais muda\n\nO texto cria a chamada Ficha Limpa, que impede a candidatura de condenados em segunda instância por crimes dolosos. Os debates presidenciais deixam de ser obrigatórios no primeiro turno e passam a valer apenas para o segundo turno, dez dias antes da votação. O tempo de propaganda eleitoral gratuita cai de 5% para 2,5% da programação das emissoras, e partidos e candidatos ficam proibidos de comprar espaço por meio de terceiros.\n\nOs representantes argentinos no Parlamento do Mercosul deixam de ser eleitos diretamente e passam a ser escolhidos pelo Congresso, em partes iguais entre Senado e Câmara. A lei também permite a filiação partidária digital e libera atos de massa e venda de bebidas alcoólicas nas 48 horas anteriores ao pleito.\n\nO Senado havia aprovado o projeto no fim de novembro por 43 votos a 29, com apoio de 21 senadores governistas, dez radicais, três do PRO e nove de blocos provinciais e outros partidos. Na ocasião, o governo cedeu à pressão de entidades civis e manteve o debate obrigatório ao menos no segundo turno.\n\n## Economia em recessão\n\nA vitória no Congresso coincidiu com uma notícia ruim para o presidente. O instituto de estatística argentino informou no mesmo dia que o Produto Interno Bruto (PIB) caiu 1,6% no terceiro trimestre em relação ao anterior, o segundo recuo seguido, o que caracteriza recessão técnica. Na comparação com o mesmo período de 2025, a queda foi de 1,3%, embora o acumulado de janeiro a setembro ainda seja positivo em 1%. O governo conseguiu reduzir a inflação anual de 211% para cerca de 33% e equilibrar as contas, mas enfrenta retração da indústria e do comércio e alta do desemprego.\n\n## O que vem agora\n\nSem as primárias, partidos e coalizões terão de definir por conta própria seus candidatos à eleição de 2027, e a disputa interna do peronismo passa a ser o principal ponto de atenção.\n\nNUMS 139 a 113|votação geral na Câmara;133 a 118|capítulo que suspende as primárias;43 a 29|placar no Senado em novembro",
+  "fontes": [
+   [
+    "Parlamentario (votação na Câmara)",
+    "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/"
+   ],
+   [
+    "MercoPress (votação no Senado)",
+    "https://en.mercopress.com/2026/11/27/milei-wins-senate-approval-to-suspend-primaries-with-debates-mandatory-only-in-a-run-off"
+   ],
+   [
+    "MDZ (pauta da sessão)",
+    "https://mdzol.com/politica/2026/12/16/diputados-define-la-suspension-de-las-paso-en-una-sesion-maratonica-2002586.html"
+   ],
+   [
+    "DW (PIB argentino)",
+    "https://www.dw.com/pt-br/argentina-entra-em-recessão-técnica-após-pib-cair-1-6/a-80245740?maca=bra-rss-br-all-1030-rdf"
+   ]
+  ]
+ }
+}

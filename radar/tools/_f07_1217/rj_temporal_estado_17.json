@@ -1,0 +1,40 @@
+{
+ "id": "rj_temporal_estado_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Regiões · Rio de Janeiro",
+  "hora": "16/12",
+  "t": "Temporal alaga cidades do Rio, aciona 71 sirenes e interrompe sessão na Câmara de Niterói",
+  "sub": "Defesa Civil enviou 37 alertas severos a 34 municípios; há previsão de mais chuva nesta quinta.",
+  "dado": {
+   "n": "37",
+   "l": "alertas severos enviados a 34 municípios fluminenses"
+  },
+  "resumo": "Um temporal provocou alagamentos e quedas de árvores em várias cidades fluminenses na quarta (16). A Defesa Civil estadual enviou 37 alertas severos a 34 municípios e acionou 71 sirenes. Em Niterói, a água invadiu o plenário da Câmara. Caxias e Miguel Pereira tiveram os maiores acumulados. Há previsão de mais chuva nesta quinta.",
+  "fundo": "Um temporal com raios e ventos fortes provocou na quarta-feira (16) alagamentos e quedas de árvores em cidades do Grande Rio, da Costa Verde, do sul e da região serrana fluminense. Ao longo do dia, a Secretaria estadual de Defesa Civil enviou 37 alertas de nível severo para 34 municípios e acionou 71 sirenes em cinco toques de aviso.\n\nDos alertas emitidos pelo sistema estadual, 21 se referiam a chuvas intensas, dez a alagamentos, um a inundação e um a deslizamento. Duque de Caxias, na Baixada Fluminense, e Miguel Pereira somaram os maiores volumes do estado num intervalo de seis horas, com 68 milímetros. Em Caxias, o bairro Jardim Primavera foi o mais afetado, e sirenes foram acionadas no município.\n\n## Na capital e em Niterói\n\nNa cidade do Rio, o vento chegou a 53,7 km/h, e o sistema municipal Alerta Rio registrou os maiores acumulados na Saúde, na Ilha do Governador e em São Cristóvão. Houve também pancadas fortes em Campo Grande, na zona oeste, e em bairros da zona sul como Jardim Botânico, Gávea e Leblon.\n\nEm Niterói, a água invadiu o plenário da Câmara Municipal durante os trabalhos, e a sessão foi interrompida por 45 minutos. Os vereadores retomaram a reunião em seguida. A Defesa Civil da cidade colocou o município, às 17h, no estágio 3 de uma escala de quatro níveis e emitiu alerta severo à população.\n\n## Interior\n\nFora da região metropolitana, vídeos registraram os efeitos da chuva em Valença e Paty do Alferes, no sul do estado. Petrópolis, na serra, teve chuva forte, ventania e interdições de ruas, e Mendes também enfrentou tempestade com raios e trovoadas. A serra fluminense exige atenção especial nessa época do ano, por causa do risco de deslizamentos em encostas ocupadas.\n\nO Centro Estadual de Monitoramento e Alerta de Desastres Naturais e a Defesa Civil acompanharam a situação nos municípios atingidos. A recomendação em casos assim é evitar ruas alagadas, deixar áreas de encosta quando as sirenes tocarem e não se abrigar sob árvores durante ventanias.\n\nOs transtornos não se limitaram a um único ponto do estado nem a um horário. A capital fluminense ficou sob aviso de severidade alta, enquanto a Defesa Civil de Caxias manteve o município em estágio de atenção e orientou os moradores. Em Niterói, São Gonçalo e Magé, além de Caxias, a população recebeu alertas diretamente, numa ação voltada a quem estava em áreas sujeitas a alagamentos e deslizamentos.\n\n## O que vem agora\n\nA previsão é de novas pancadas de chuva, com raios, nesta quinta-feira (17). Na capital, o aviso da prefeitura indica chuva moderada a forte e rajadas de vento que podem chegar a 60 km/h.\n\nNUMS 37|alertas severos da Defesa Civil estadual;34|municípios avisados;68 mm|em seis horas em Caxias e Miguel Pereira",
+  "fontes": [
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/temporal-no-rj-causa-alagamentos-queda-de-arvores-e-mobiliza-defesa-civil-2/"
+   ],
+   [
+    "g1 RJ",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerta-de-chuva-intensa-atinge-cidades-do-rj.ghtml"
+   ],
+   [
+    "g1 RJ (Niterói)",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/chuva-invade-camara-de-niteroi-e-interrompe-sessao-cidade-esta-em-estagio-3-e-tem-alerta-severo.ghtml"
+   ],
+   [
+    "O Dia (Caxias)",
+    "https://odia.ig.com.br/duque-de-caxias/2026/12/7332300-temporal-provoca-alagamentos-e-causa-transtornos-em-caxias.html"
+   ],
+   [
+    "Diário do Rio",
+    "https://diariodorio.com/meio-ambiente/2026/12/16/chuva-forte-atinge-bairros-do-rio-e-defesa-civil-emite-alerta.html"
+   ]
+  ]
+ }
+}

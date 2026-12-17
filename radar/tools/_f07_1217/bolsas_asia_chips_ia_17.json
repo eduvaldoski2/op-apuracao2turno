@@ -1,0 +1,35 @@
+{
+ "id": "bolsas_asia_chips_ia_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Mercado",
+  "hora": "17/12",
+  "t": "Bolsas da Ásia sobem com força, puxadas por chips e anúncios bilionários em inteligência artificial",
+  "sub": "Nikkei avançou quase 3% e Taiwan, 3,8%, enquanto autoridades alertam para o risco de bolha no setor.",
+  "dado": {
+   "n": "2,99%",
+   "l": "alta do índice Nikkei, de Tóquio, nesta quinta"
+  },
+  "resumo": "As bolsas asiáticas fecharam em alta nesta quinta-feira (17), lideradas por empresas de tecnologia, após o avanço de Wall Street. Tóquio subiu 2,99% e Taiwan, 3,8%. Anúncios de investimento de Samsung e parcerias de Apple e Micron reforçaram o apetite por risco, em meio a alertas sobre uma bolha de inteligência artificial.",
+  "fundo": "As principais bolsas da Ásia fecharam em alta nesta quinta-feira (17), puxadas por empresas de tecnologia e de semicondutores, depois de um avanço forte em Wall Street na véspera. No Japão, o índice Nikkei 225 saltou 2,99%, para 59.765,96 pontos, e em Taiwan o Taiex subiu 3,8%, para 38.267,23 pontos. Os contratos futuros das bolsas americanas também operavam em alta.\n\nO destaque japonês foi o SoftBank, investidor da OpenAI, dona do ChatGPT, cujas ações dispararam 11,2%. A Tokyo Electron, fabricante de equipamentos para a produção de chips, avançou 5,9%. Em Taiwan, a TSMC, principal fabricante mundial de chips avançados, ganhou 3,5%.\n\n## Anúncios bilionários reacendem o apetite\n\nNa Coreia do Sul, o índice Kospi subiu 2,26%. A Samsung Electronics ganhou 2,9%, após anunciar nesta semana que planeja elevar para cerca de US$ 133 bilhões seus investimentos em fabricação de chips nos Estados Unidos, e a SK Hynix, produtora de chips de memória, avançou 4,1%.\n\nOutros negócios ajudaram a reanimar os investidores. A Apple e a Micron fecharam parceria de US$ 8,5 bilhões para desenvolver componentes de modems 5G. A empresa de inteligência artificial Anthropic negocia com credores cerca de US$ 17 bilhões para comprar chips da Nvidia, segundo a agência Bloomberg.\n\n## O alerta sobre uma bolha\n\nA euforia convive com a preocupação de autoridades. A discussão sobre uma possível bolha nas ações ligadas à inteligência artificial chegou ao comando do Federal Reserve, o banco central americano, cujo vice-presidente alertou que um sistema de financiamento pouco transparente no setor pode provocar uma crise. O receio é que empréstimos e estruturas financeiras complexas sustentem investimentos que demorem a dar retorno.\n\n## Reflexo no Brasil\n\nO bom humor externo já tinha ajudado a Bolsa de São Paulo, que subiu 0,70% na quarta-feira e interrompeu quatro quedas seguidas, com apoio também de ações de bancos. O dólar, porém, ficou praticamente estável, em R$ 5,77. Para emergentes, pesam na direção contrária os juros mais altos nos países ricos: o Fed elevou sua taxa neste mês, e os bancos centrais da zona do euro e do Reino Unido decidem nesta quinta.\n\n## O que vem agora\n\nNos Estados Unidos, a agenda do dia traz os pedidos semanais de auxílio-desemprego, os preços de importação e uma pesquisa industrial do Fed. No Japão, o banco central anuncia sua decisão de juros na virada para sexta.\n\nNUMS 2,99%|alta do Nikkei em Tóquio;3,8%|alta do Taiex em Taiwan;US$ 133 bi|investimento da Samsung em chips nos EUA",
+  "fontes": [
+   [
+    "Diário do Grande ABC",
+    "https://www.dgabc.com.br/Noticia/4374871/bolsas-da-asia-fecham-majoritariamente-em-alta-puxadas-por-acoes-de-tecnologia"
+   ],
+   [
+    "InfoMoney",
+    "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/"
+   ],
+   [
+    "Folha",
+    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/a-bolha-de-ia-agora-preocupa-os-chefes-dos-juros-e-do-dinheiro-do-mundo.shtml"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas"
+   ]
+  ]
+ }
+}

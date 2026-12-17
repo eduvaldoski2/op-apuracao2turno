@@ -1,0 +1,39 @@
+{
+ "id": "estatuto_aprendiz_sancao_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Congresso",
+  "hora": "16/12",
+  "t": "Congresso aprova Estatuto do Aprendiz com exceções que reduzem base da cota",
+  "sub": "Texto mantém multa de R$ 1,5 mil, metade da prevista antes na Câmara, e vai à sanção; relator no Senado havia estimado perda de 377 mil vagas.",
+  "dado": {
+   "n": "R$ 1,5 mil",
+   "l": "multa por aprendiz que a empresa deixar de contratar"
+  },
+  "resumo": "A Câmara aprovou nesta quarta-feira (16) o Estatuto do Aprendiz e manteve as mudanças do Senado que excluem atividades de setores como agronegócio, transporte e segurança da conta da cota. A obrigação continua entre 5% e 15%, mas sobre uma base menor. A multa fica em R$ 1,5 mil, e o texto segue para sanção presidencial.",
+  "fundo": "A Câmara dos Deputados aprovou nesta quarta-feira (16), em Brasília, o Estatuto do Aprendiz, que reorganiza as regras de contratação de adolescentes e jovens em formação profissional. Os deputados mantiveram as exceções incluídas pelo Senado para setores como agronegócio, transporte e segurança e a multa de R$ 1,5 mil para a empresa que descumprir a cota. O projeto vai à sanção presidencial.\n\nA aprendizagem é o contrato que combina trabalho com curso técnico ou profissionalizante. A regra geral exige que as empresas reservem de 5% a 15% das vagas em funções que demandam formação para aprendizes. Os percentuais não mudaram. O que encolheu foi a base de funcionários sobre a qual eles são calculados.\n\n## A emenda que dividiu o Senado\n\nNo Senado, a alteração central partiu de Tereza Cristina (PP-MS, direita) e passou por 35 votos a 33, no início de dezembro. Ela tira da conta os contratos de safra, postos criados apenas para etapas do ciclo agrícola, atividades insalubres, externas e especializadas e os próprios contratos de aprendizagem em vigor. Com menos empregados na base, cai o número de aprendizes obrigatórios.\n\nA mesma emenda reduziu a multa prevista pela Câmara, de R$ 3 mil para R$ 1,5 mil por aprendiz não contratado, e acabou com a cobrança em dobro em caso de reincidência ou de obstrução à fiscalização. \"As condutas possuem natureza e gravidade distintas e, por isso, não devem receber tratamento sancionatório idêntico\", argumentou a senadora.\n\n## O alerta sobre as vagas\n\nO relator no Senado, Veneziano Vital do Rêgo (MDB-PB, centro), defendeu rejeitar a emenda e estimou que ela eliminaria 377 mil vagas de aprendizagem. A Febraeda, federação de associações socioeducativas que diz representar mais de 100 entidades, calculou perda de quase 400 mil vagas nos contratos atuais. Para o superintendente da entidade, Antonio Pasin, é uma contradição que uma lei criada para ampliar oportunidades acabe por reduzi-las.\n\n## Outros pontos\n\nO contrato, hoje limitado a dois anos, poderá chegar a três quando o aprendiz fizer curso técnico. O salário deixa de entrar no cálculo de renda do Bolsa Família. A contratação segue facultativa para microempresas, empresas de pequeno porte e estabelecimentos com menos de sete empregados. Na saúde, a cota considera apenas as funções administrativas, e terceirizadas podem transferir a obrigação à empresa contratante.\n\nQuem comprovar que não consegue oferecer atividades práticas poderá fazer um pagamento ao Fundo de Amparo ao Trabalhador (FAT), de R$ 750 por aprendiz ao mês, por até 12 meses, segundo a versão votada pelos senadores.\n\n## O que vem agora\n\nO presidente Lula (PT, partido de esquerda) decide se sanciona o texto por inteiro ou veta trechos, entre eles as exceções. Vetos ainda podem ser derrubados pelo Congresso.\n\nNUMS 5% a 15%|cota de aprendizes, mantida;R$ 1,5 mil|multa por aprendiz não contratado;377 mil|vagas que o relator no Senado estimou perder",
+  "fontes": [
+   [
+    "g1 (aprovação na Câmara)",
+    "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml"
+   ],
+   [
+    "Folha (exceções mantidas)",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estatuto-do-aprendiz-e-aprovado-no-congresso-com-excecoes-para-agro-transporte-e-seguranca.shtml"
+   ],
+   [
+    "Agência Brasil (envio à sanção)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial"
+   ],
+   [
+    "A Crítica (mudanças do Senado)",
+    "https://acritica.net/politica/senado-aprova-estatuto-do-aprendiz-emenda-tereza-cristina-reduz-multas/"
+   ],
+   [
+    "O Hoje (estimativas de vagas)",
+    "https://ohoje.com/2026/12/04/senado-aprova-estatuto-do-aprendiz-mas-mudanca-pode-reduzir-mais-de-300-mil-vagas-no-brasil/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+[["congresso_ldo_remarcada_15","superada por ldo_2027_sessao_quinta_15"],
+["sp_trem_intervencao_19","superada por sp_linhas_8_9_16"],
+["congresso_ultima_semana_13","superada por motta_bloco_15_partidos_16"],
+["wagner_credcesta_delacao_14","sem desdobramento novo desde 15/12"],
+["lula_adia_ministros_g20","superada por lula_anuncio_ministros_adiado_14"],
+["juscelino_filho_stf_15_14","superada por juscelino_stf_adiado_15"],
+["supersalarios_projeto_teto_14","sem desdobramento novo desde 14/12"],
+["lula_trump_g20_distancia_16","fato encerrado"],
+["enem_reaplicacao_19","fato encerrado"],
+["alessandro_vieira_acordao_19","sem desdobramento novo desde 13/12"]]

@@ -1,0 +1,36 @@
+{
+ "id": "ba_orcamento_2027_alba_17",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Nordeste · Bahia",
+  "hora": "15/12",
+  "t": "Assembleia da Bahia aprova orçamento de R$ 90,9 bilhões para 2027",
+  "sub": "Texto passou em segundo turno e autoriza o governo a abrir créditos suplementares de até 30%; investimentos somam R$ 9,76 bilhões.",
+  "dado": {
+   "n": "R$ 90,89 bi",
+   "l": "receitas e despesas previstas para a Bahia em 2027"
+  },
+  "resumo": "A Assembleia Legislativa da Bahia aprovou em segundo turno, na terça-feira (15), o orçamento estadual de 2027, de R$ 90,89 bilhões, por maioria dos deputados. O valor é 17,4% maior que o de 2026. Há R$ 9,76 bilhões para investimentos e R$ 40,95 bilhões para pessoal, e o Executivo poderá remanejar recursos por créditos suplementares.",
+  "fundo": "A Assembleia Legislativa da Bahia (Alba) aprovou em segundo turno, na terça-feira (15), em Salvador, o Projeto de Lei Orçamentária Anual de 2027, que prevê receitas e despesas de R$ 90,89 bilhões. A maioria dos deputados estaduais votou a favor, e o texto segue para sanção do governador Jerônimo Rodrigues (PT), de partido de esquerda.\n\nA primeira votação havia ocorrido na segunda-feira (14), de forma simbólica, sem contagem individual de votos e sem manifestação contrária ao orçamento. Naquela sessão, a bancada de oposição se posicionou contra outro projeto, que atualizava as metas fiscais de 2026 e passou a prever um déficit primário de R$ 5,8 bilhões. Déficit primário é o resultado negativo entre receitas e despesas antes do pagamento de juros.\n\n## Para onde vai o dinheiro\n\nEnviada pelo governo em 30 de setembro, a proposta representa alta de 17,4% sobre os R$ 77,4 bilhões do orçamento de 2026. Do total, R$ 89,20 bilhões correspondem aos orçamentos fiscal e da seguridade social, que cobre saúde, previdência e assistência. O restante é o investimento das empresas estatais, puxado pela Embasa, a companhia de água e saneamento.\n\nO relator indicou que 89% dos recursos irão para áreas sociais. Na versão enviada pelo Executivo, a Saúde aparecia com R$ 14,9 bilhões, a Educação com R$ 14,5 bilhões, a Previdência com R$ 14,3 bilhões e a Segurança Pública com R$ 8,5 bilhões.\n\nA despesa com pessoal e encargos sociais soma R$ 40,95 bilhões, e os investimentos chegam a R$ 9,76 bilhões. Entre os projetos citados pelo governo estão o VLT, veículo leve sobre trilhos, de Salvador, a expansão do metrô, a ponte Salvador-Itaparica e a Ferrovia de Integração Oeste-Leste (Fiol).\n\n## Margem para remanejar\n\nO texto autoriza o Executivo a abrir créditos suplementares, reforços de dotações já existentes, de até 30% do orçamento durante o ano. Na prática, o governo pode ajustar parte considerável da distribuição aprovada sem nova votação.\n\nA peça foi montada com a expectativa de crescimento de 2% a 2,5% da economia baiana. O projeto original usava como premissas inflação de 4,2% pelo IPCA, o índice oficial, Selic de 12% no fim do período e dólar a R$ 5,30.\n\nA aprovação encerra a tramitação legislativa da principal peça fiscal do ano seguinte. A lei orçamentária fixa quanto cada órgão pode gastar, mas a liberação efetiva do dinheiro depende da arrecadação. Se a receita ficar abaixo do previsto, o governo pode conter despesas ao longo do exercício. Por isso as premissas de crescimento e inflação usadas no projeto pesam sobre a execução dos investimentos anunciados.\n\n## O que vem agora\n\nO orçamento depende da sanção de Jerônimo para valer a partir de 1º de janeiro.\n\nNUMS R$ 90,89 bi|orçamento da Bahia para 2027;R$ 9,76 bi|investimentos;17,4%|alta sobre 2026",
+  "fontes": [
+   [
+    "g1 Bahia (aprovação em 2º turno)",
+    "https://g1.globo.com/ba/bahia/noticia/2026/12/16/assembleia-legislativa-aprova-orcamento-de-2027.ghtml"
+   ],
+   [
+    "A Tarde (primeiro turno)",
+    "https://atarde.com.br/politica/alba-aprova-orcamento-de-r-909-bilhoes-para-2027-em-primeiro-turno-1412661"
+   ],
+   [
+    "Bahia Notícias (votação simbólica)",
+    "https://www.bahianoticias.com.br/noticia/324673-assembleia-legislativa-da-bahia-aprova-orcamento-de-r-909-bi-para-2027-em-1-turno"
+   ],
+   [
+    "Muita Informação (proposta do governo)",
+    "https://muitainformacao.com.br/politica/governo-da-bahia-preve-orcamento-de-r-909-bilhoes-para-2027-alta-de-174-em-relacao-a-2026/"
+   ]
+  ]
+ }
+}

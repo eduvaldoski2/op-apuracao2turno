@@ -1,0 +1,40 @@
+{
+ "id": "bigtechs_camara_aprovado_04_12",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · Senado",
+  "hora": "16/12",
+  "t": "Senado aprova lei que dá ao Cade poder para regular big techs e envia texto à sanção",
+  "sub": "Projeto do governo passou por 39 votos a 34, sem mudanças em relação à versão da Câmara.",
+  "dado": {
+   "n": "39 a 34",
+   "l": "placar da aprovação no plenário do Senado"
+  },
+  "resumo": "O Senado aprovou nesta quarta-feira (16), por 39 votos a 34, o PL dos Mercados Digitais, que permite ao Cade impor obrigações a grandes plataformas com faturamento acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no mundo. O texto da Câmara foi mantido e segue para sanção presidencial.",
+  "fundo": "O Senado aprovou nesta quarta-feira (16), em Brasília, por 39 votos a 34, o projeto que regula a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade), autarquia que combate abusos econômicos, sobre as grandes empresas de tecnologia. O texto, enviado pelo governo do presidente Lula (PT, partido de esquerda), segue para sanção.\n\nO relator, senador Veneziano Vital do Rêgo (MDB-PB, centro), defendeu manter integralmente a versão aprovada pela Câmara e rejeitar as quatro emendas apresentadas em plenário. Sem mudanças, o Projeto de Lei 4.675/2025 não precisou voltar aos deputados, que o haviam aprovado em 3 de dezembro por 311 votos a 160.\n\n## Quem será alcançado\n\nO Cade poderá designar como agentes econômicos de relevância sistêmica empresas que faturem mais de R$ 5 bilhões por ano no Brasil ou R$ 50 bilhões no mundo e que reúnam outras características, como poder de mercado substancial e acesso a grande volume de dados. A designação vale por até seis anos. A lei não cita nomes, e Google, Amazon, Apple, Meta e Microsoft aparecem como possíveis alvos, a depender de análise do órgão.\n\n## O que muda para as plataformas\n\nDepois da designação, as obrigações são definidas caso a caso. Elas podem incluir explicar os critérios de busca e de classificação de produtos, permitir aplicativos de terceiros, liberar a transferência de dados do usuário e deixar de favorecer produtos próprios. Uma superintendência criada dentro do Cade conduzirá os processos, e a decisão continua com o tribunal da autarquia. As plataformas terão de informar fusões e aquisições, mas a exigência de submetê-las previamente caiu durante a tramitação.\n\nA mudança central é permitir que o Cade imponha regras de conduta antes que o dano aconteça, em vez de agir só depois de investigações longas. O relatório aprovado na Câmara sustentava que um único buscador concentra cerca de 94% das pesquisas no Brasil.\n\n## Vitória apertada\n\nA diferença de cinco votos mostrou que o tema dividiu os senadores, em uma semana em que o governo também sancionou a taxação de 5% sobre as big techs. Na Câmara, deputados do PL e do Novo, partidos de direita, tentaram adiar a votação e mudar o texto. Para a deputada Bia Kicis (PL-DF), tratava-se de \"censura velada\". O relator na Casa, Aliel Machado (PV-PR), respondeu que a proposta não trata de moderação de conteúdo e proíbe o Cade de impor obrigações que violem a liberdade de expressão. Ex-diretores do órgão avaliaram que ele passa a ter poderes demais ou já podia agir nesses casos.\n\n## O que vem agora\n\nLula poderá sancionar ou vetar trechos. Depois disso, caberá ao Cade montar a nova superintendência e abrir os processos para definir quais empresas entram no regime.\n\nNUMS 39 a 34|placar no Senado;R$ 5 bi|faturamento mínimo no Brasil;6 anos|validade máxima da designação",
+  "fontes": [
+   [
+    "Agência Brasil (aprovação no Senado)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao"
+   ],
+   [
+    "Terra (vitória do governo)",
+    "https://www.terra.com.br/noticias/brasil/governo-acelera-votacao-e-aprova-novas-regras-comerciais-para-big-techs-antes-do-fim-da-legislatura,84c90c0430a164cef4dfa9a69fd714053uxak1ez.html"
+   ],
+   [
+    "NSC Total (semana da taxação)",
+    "https://www.nsctotal.com.br/politica/senado-aprova-regras-para-big-techs-em-semana-de-nova-taxacao-de-5-sobre-plataformas-digitais"
+   ],
+   [
+    "CNN Brasil (conteúdo e críticas)",
+    "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-cria-regras-para-big-techs/"
+   ],
+   [
+    "JC (votação na Câmara)",
+    "https://jc.uol.com.br/politica/2026/12/03/camara-aprova-projeto-que-regula-concorrencia-de-big-techs-nos-mercados-digitais-texto-segue-ao-senado.html"
+   ]
+  ],
+  "upd": "O plenário do Senado aprovou o projeto por 39 votos a 34 na quarta, mantendo o texto da Câmara, que vai à sanção."
+ }
+}

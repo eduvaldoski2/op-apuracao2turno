@@ -1,0 +1,32 @@
+{
+ "id": "orcamento_2027_cortes_17_9_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Orçamento",
+  "hora": "17/12",
+  "t": "Congresso deve votar nesta quinta Orçamento de 2027 de R$ 7,5 trilhões",
+  "sub": "Sessão depende da votação das diretrizes orçamentárias; meta é de superávit de R$ 73,2 bilhões, e a divisão de emendas segue em negociação.",
+  "dado": {
+   "n": "R$ 7,5 tri",
+   "l": "tamanho aproximado do Orçamento de 2027"
+  },
+  "resumo": "Deputados e senadores devem votar nesta quinta-feira (17) a LDO e o Orçamento de 2027, de cerca de R$ 7,5 trilhões, com meta de superávit primário de R$ 73,22 bilhões. O texto incorpora R$ 15,1 bilhões a mais de receita e passou por pedido de corte de R$ 17,9 bilhões em despesas. O recesso está previsto para o dia 23.",
+  "fundo": "O Congresso Nacional deve votar nesta quinta-feira (17), em Brasília, o Orçamento de 2027, com receitas e despesas próximas de R$ 7,5 trilhões. A sessão conjunta de deputados e senadores depende da votação prévia da Lei de Diretrizes Orçamentárias (LDO), que fixa as regras para a elaboração das contas, e inclui na pauta 36 vetos presidenciais, ainda sem acordo pleno.\n\nA meta prevista na LDO é de superávit primário, o saldo positivo antes do pagamento de juros da dívida, de R$ 73,22 bilhões, cerca de 0,5% do Produto Interno Bruto (PIB). Há uma margem de tolerância de R$ 36,61 bilhões.\n\n## Cortes pedidos e receita maior\n\nO texto chega ao plenário depois de dois ajustes. Em ofício à Comissão Mista de Orçamento (CMO), o Ministério do Planejamento propôs reduzir R$ 17,9 bilhões em despesas do Executivo, atingindo o Pé-de-Meia Universitário, a saúde, a Farmácia Popular e obras do Programa de Aceleração do Crescimento (PAC). A pasta afirmou que se tratava de etapa intermediária e que a Farmácia Popular e o piso constitucional da saúde seriam preservados na versão final.\n\nDo lado da arrecadação, a CMO somou na segunda-feira (14) R$ 15,1 bilhões à receita prevista, resultado do pacote fiscal aprovado na semana anterior. A nova contribuição sobre plataformas digitais responde por R$ 7 bilhões, e o aumento do tributo sobre o lucro dos bancos, por R$ 4 bilhões.\n\nO ganho efetivo para a União é menor que o impacto bruto das medidas, porque parte da arrecadação é repartida com estados e municípios. Além disso, a contribuição digital e o aumento do tributo dos bancos só valem 90 dias depois da publicação da lei, o que impede a cobrança durante todo o ano de 2027.\n\n## Disputa por emendas\n\nGoverno e parlamentares negociam como dividir os recursos entre investimentos e emendas, verbas que deputados e senadores direcionam a obras e programas. A proposta enviada em agosto já reservava R$ 44,8 bilhões para elas, e o Congresso articulava somar R$ 12,7 bilhões em emendas de comissão.\n\nHá também interesses setoriais em jogo. Para os ministérios da Agricultura, do Desenvolvimento Agrário e da Pesca, o texto prevê R$ 21,6 bilhões, incluindo R$ 1,2 bilhão para o seguro rural, que poderá ganhar proteção contra bloqueios durante a execução. A Confederação Nacional da Indústria (CNI), por sua vez, alertou que a maior retenção federal sobre as contribuições do Sistema S, rede de entidades mantidas pelas empresas, pode eliminar a partir de 2027 cerca de 300 mil vagas gratuitas em cursos de curta duração do Senai, o serviço de aprendizagem industrial.\n\n## O que vem agora\n\nO recesso parlamentar está previsto para começar em 23 de dezembro. Se aprovado, o Orçamento segue para sanção presidencial.\n\nNUMS R$ 7,5 tri|receitas e despesas previstas para 2027;R$ 73,22 bi|meta de superávit primário;R$ 17,9 bi|redução de despesas proposta pelo governo",
+  "upd": "A votação no plenário do Congresso está marcada para esta quinta, depois da análise da LDO e junto com 36 vetos presidenciais.",
+  "fontes": [
+   [
+    "Diário de Pernambuco",
+    "https://www.diariodepernambuco.com.br/brasil/2026/12/11731593-congresso-tem-pressa-para-votar-orcamento-e-vetos-antes-do-recesso.html"
+   ],
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/"
+   ],
+   [
+    "InfoMoney (receita revisada)",
+    "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/"
+   ]
+  ]
+ }
+}

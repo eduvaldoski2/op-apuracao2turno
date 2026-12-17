@@ -1,0 +1,36 @@
+{
+ "id": "agenda_economica_sexta_11",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Juros",
+  "hora": "17/12",
+  "t": "Banco Central publica nesta quinta relatório com novas projeções de inflação e PIB",
+  "sub": "Galípolo dá entrevista às 11h; no mesmo dia, bancos centrais da Europa e do Reino Unido decidem juros.",
+  "dado": {
+   "n": "8h",
+   "l": "horário de publicação do Relatório de Política Monetária"
+  },
+  "resumo": "O Banco Central divulga nesta quinta-feira (17) o Relatório de Política Monetária, com novas projeções para inflação e crescimento. Gabriel Galípolo e Paulo Picchetti dão entrevista às 11h. O mercado procura pistas sobre quando a Selic, hoje em 13,75% ao ano, poderá cair. A agenda inclui ainda CMN, BCE e Banco da Inglaterra.",
+  "fundo": "O Banco Central divulga nesta quinta-feira (17), às 8h, em Brasília, o último Relatório de Política Monetária de 2026, documento trimestral que atualiza as projeções da autoridade monetária para preços e crescimento. Às 11h, o presidente do banco, Gabriel Galípolo, e o diretor de Política Econômica, Paulo Picchetti, apresentam os números e concedem entrevista coletiva, transmitida pelo canal da instituição no YouTube.\n\nPicchetti fica encarregado de expor os dados antes das perguntas. O relatório sai uma semana depois de o Comitê de Política Monetária (Copom), formado pela diretoria do BC, manter a taxa básica de juros, a Selic, em 13,75% ao ano pela segunda vez seguida.\n\n## Pistas sobre 2027\n\nO interesse está nas projeções de inflação. Economistas do banco Itaú avaliavam, antes da divulgação, que elas poderiam superar estimativas anteriores por causa dos preços administrados, aqueles definidos por contrato ou por órgãos públicos, como tarifas. Também estavam no radar as premissas do BC para o petróleo e a volta dos tributos federais sobre combustíveis.\n\nA ata divulgada na terça-feira (15) manteve o tom de cautela: o comitê falou em perseverança, firmeza e serenidade diante de expectativas de inflação acima da meta, sem indicar quando os cortes podem voltar. No boletim Focus, pesquisa do próprio BC com o mercado, a previsão de inflação para 2026 subiu pela quarta vez, a 5,20%, na segunda-feira (14).\n\nO pano de fundo externo também mudou desde o relatório anterior, de setembro. O Federal Reserve, o banco central americano, elevou neste mês os juros para a faixa de 4% a 4,25% e indicou novas altas em 2027, e o petróleo voltou a subir com a tensão entre Estados Unidos e Irã. Na quarta-feira (16), o dólar fechou a R$ 5,77. Juros maiores lá fora, câmbio pressionado e combustíveis mais caros são fatores que costumam pesar nas contas do BC.\n\n## Um dia carregado\n\nA agenda desta quinta tem ainda relatórios e dados da Instituição Fiscal Independente (IFI), órgão do Senado que acompanha as contas públicas, e das confederações do comércio (CNC) e da indústria (CNI). O Conselho Monetário Nacional (CMN), que reúne o comando da área econômica e do BC, também se encontra.\n\nNo exterior, o Banco Central Europeu e o Banco da Inglaterra decidem os juros, com expectativa de alta nos dois casos, e o México também anuncia sua taxa. O Banco do Japão fecha a rodada na virada para sexta-feira (18), quando o mercado espera aumento de 1,25% para 1,50%. O Brasil publica na sexta as contas externas de novembro.\n\n## O que vem agora\n\nA entrevista das 11h deve indicar como o BC avalia a desaceleração da atividade frente à inflação. A próxima decisão sobre a Selic está prevista para janeiro.\n\nNUMS 13,75%|Selic em vigor;8h|publicação do relatório nesta quinta;5,20%|inflação de 2026 esperada pelo mercado no Focus",
+  "upd": "O relatório sai às 8h desta quinta, com entrevista de Galípolo e Picchetti às 11h.",
+  "fontes": [
+   [
+    "Legismap (avisos do BC)",
+    "https://legismap.com.br/conteudos/artigos-e-noticias/noticias-bc-10-12-2026"
+   ],
+   [
+    "Brazil Economy",
+    "https://brazileconomy.com.br/economia/2026/12/mercado-busca-pistas-sobre-juros-em-2027-na-ultima-ata-do-copom-do-ano/"
+   ],
+   [
+    "Poder360 (agenda)",
+    "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-5a-feira/"
+   ],
+   [
+    "InfoMoney (agenda do Copom)",
+    "https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/"
+   ]
+  ]
+ }
+}
