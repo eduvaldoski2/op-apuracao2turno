@@ -828,63 +828,63 @@
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-17-07h",
-      "achado": "Sem queda ou prisão de chefe de Estado; promotoria paraguaia amplia o caso Peña."
+      "feita": "2026-12-17-11h",
+      "achado": "Sem queda ou prisão de chefe de Estado (buscas de 17/12); nada novo."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-17-07h",
-      "achado": "Argentina suspende primárias; Chile indica nome ao BC; Venezuela solta presos."
+      "feita": "2026-12-17-11h",
+      "achado": "Nada novo com data de 16 ou 17/12 nos vizinhos sul-americanos."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-17-07h",
-      "achado": "Israel mata capacetes azuis na Síria; Zelensky em Bruxelas; protestos no Líbano."
+      "feita": "2026-12-17-11h",
+      "achado": "Sem fato novo datado de 16 ou 17/12 em guerras e diplomacia."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-17-07h",
-      "achado": "Veto de Trump no caso Epstein; tropas a Guantánamo; AfD tira estado alemão da rede pública."
+      "feita": "2026-12-17-11h",
+      "achado": "Sem fato novo datado de 16 ou 17/12 em EUA, China, Europa e Ásia."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "BCE e Banco da Inglaterra decidem juros; bolsas da Ásia sobem.",
-      "feita": "2026-12-17-07h"
+      "achado": "Sem fato novo datado; mais recentes são boletins de 09 e 10/12 e a ata do Copom de 09/12.",
+      "feita": "2026-12-17-11h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-17-07h",
-      "achado": "Anúncio de ministros segue adiado; Celina e BRB."
+      "feita": "2026-12-17-11h",
+      "achado": "Lula adiou anúncio de novos ministros para depois do G20; nada de 16 ou 17/12."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-17-07h",
-      "achado": "Câmara pune bancos; Senado aprova big techs; Congresso vota Orçamento; Estatuto do Aprendiz."
+      "feita": "2026-12-17-11h",
+      "achado": "O Liberal (14/12): sessão do Congresso remarcada para quinta (17/12) para LDO 2027, LOA 2027 e vetos; sem resultado de votação ainda."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-17-07h",
-      "achado": "TSE julga Deltan; Dino devolve processo do caso Master; Bolsonaro pede redução de pena."
+      "feita": "2026-12-17-11h",
+      "achado": "Última fase da PF sobre venda de sentenças no STJ datada de 10/12; nada de 16 ou 17/12."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-17-07h",
-      "achado": "PT e MDB apoiam Alcolumbre."
+      "feita": "2026-12-17-11h",
+      "achado": "Nada novo datado de 16 ou 17/12 em partidos, eleições e pesquisas."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-17-07h",
-      "achado": "Relatório de Política Monetária sai hoje; Ibovespa +0,7%; Camex prorroga imposto do petróleo."
+      "feita": "2026-12-17-11h",
+      "achado": "Sem registro novo datado de 17/12 (última ata do Copom em 09/12)."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-17-07h",
-      "achado": "Matérias novas de RJ, SP, MG, NE, Sul, Norte e Centro-Oeste."
+      "feita": "2026-12-17-11h",
+      "achado": "Nada novo datado nos estados RJ, SP e MG."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-17-07h",
-      "achado": "Pautas P0/P1 revisadas."
+      "feita": "2026-12-17-11h",
+      "achado": "Nada novo datado em NE, Sul, Norte e CO; leilão de R$ 576 mi para portos do NE (sem dia)."
     }
   ]
 }
