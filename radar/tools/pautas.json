@@ -23,10 +23,10 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-17-15h",
+   "verificada": "2026-12-18-15h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo confirmado na busca de 17/12. Último registro localizado: busca na casa de Peña, em Assunção, para rastrear desvio de dinheiro ao exterior (11/11/2026).",
-   "proximo": "Análise dos dados dos celulares de Peña e novo chamado de ofertas do Ueno."
+   "ultimo_fato": "Peña anunciou a saída em 5/11/2026; o Senado o destituiu em 6/11 por 44 votos. Cerca de um mês depois estava preso em prisão militar de Assunção, investigado por administração em proveito próprio e associação criminosa. Pedro Alliana governa desde 6/11, até agosto de 2028 (correção: a edição anterior registrava busca de 11/11 como último fato).",
+   "proximo": "Investigação do Ueno Bank e do processo contra Peña; governo Alliana com vice Antonio Barrios."
   },
   {
    "id": "transicao-lula",
@@ -118,9 +118,9 @@
     "lula_adia_ministros_g20",
     "motta_bloco_15_partidos_16"
    ],
-   "verificada": "2026-12-17-19h",
+   "verificada": "2026-12-18-15h",
    "fato_novo": true,
-   "ultimo_fato": "17/12: Lula confirma Alexandre Padilha na Saúde no quarto mandato e diz que a equipe está 99% definida; Márcio Elias Rosa vai à Defesa em janeiro de 2027.",
+   "ultimo_fato": "18/12: Erika Hilton e Boulos se filiam ao PT em ato com Lula e Dilma, em São Bernardo do Campo. 17/12: Lula confirma Padilha na Saúde e Márcio Elias Rosa na Defesa em 2027.",
    "proximo": "Anúncio dos demais ministros, sem data divulgada; posse em 5 de janeiro de 2027."
   },
   {
@@ -146,10 +146,10 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-18-11h",
+   "verificada": "2026-12-18-15h",
    "fato_novo": true,
-   "ultimo_fato": "18/12: Fachin pede que os ministros do STF evitem novas decisões individuais sobre Dallagnol e cobra conclusão do TSE; Fux havia restabelecido a diplomação na noite de 17/12, e o relator Floriano de Azevedo Marques suspendeu os efeitos dela. Mendonça tem voto-vista pendente.",
-   "proximo": "Voto-vista de Mendonça no TSE; manifestação de Floriano em 10 dias; sessão extraordinária proposta por Gilmar Mendes.",
+   "ultimo_fato": "17/12: TSE forma maioria de 4 a 0 contra o registro de Dallagnol e Mendonça pede vista. 18/12: Fachin pede que o STF evite decisões individuais e que o TSE conclua o julgamento.",
+   "proximo": "Voto-vista de Mendonça, sem prazo divulgado; sessão extraordinária do STF proposta por Gilmar Mendes.",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -269,12 +269,13 @@
     "congresso_ldo_remarcada_15",
     "ia_urgencia_camara_16",
     "maioridade",
-    "motta_bloco_15_partidos_16"
+    "motta_bloco_15_partidos_16",
+    "reajuste_servidores_camara_dpu_17"
    ],
-   "verificada": "2026-12-18-11h",
+   "verificada": "2026-12-18-15h",
    "fato_novo": true,
-   "ultimo_fato": "18/12: Congresso prorrogou o esforço concentrado até segunda (21); o marco da IA vai a votação nas duas Casas e a PEC do fim da reeleição não será votada neste ano, segundo Alcolumbre. Orçamento 2027 aprovado com R$ 68,7 bi em emendas (17/12).",
-   "proximo": "Votação do marco da IA e de projetos remanescentes na segunda (21); sanção do Orçamento 2027 por Lula."
+   "ultimo_fato": "17/12: Congresso derruba 17 vetos de Lula (11 integrais e 6 parciais), incluindo reajustes do Judiciário, MPU e TCU e regras de armas para policiais.",
+   "proximo": "Promulgação dos trechos derrubados; impacto fiscal ainda não quantificado pela Fazenda."
   },
   {
    "id": "seguranca-publica",
@@ -356,10 +357,10 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-17-19h",
+   "verificada": "2026-12-18-15h",
    "fato_novo": true,
-   "ultimo_fato": "17/12: motoristas de ônibus de BH rejeitam por unanimidade proposta de reajuste de 5,6% e mantêm greve; motoristas da garagem São Dimas voltaram ao trabalho.",
-   "proximo": "Nova rodada de negociação entre sindicato e empresas, sem data."
+   "ultimo_fato": "16/12: começa a primeira fase, com jornada de 44 para 42 horas semanais sem redução salarial. 15/12: STF forma maioria de 7 votos para manter a data.",
+   "proximo": "eSocial até 15/01/2027; renegociação de contrapartidas em 90 dias; jornada de 40 horas em 16/12/2027."
   },
   {
    "id": "economia-mercado",
@@ -837,63 +838,63 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-18-11h",
-   "achado": "Sem queda de chefe de Estado nesta busca; Sara Duterte afastada desde 17/12."
+   "feita": "2026-12-18-15h",
+   "achado": "Sem nova queda de chefe de Estado identificada nas buscas desta passada; Peña (Paraguai) já havia deixado o cargo em 5-6/11."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-18-11h",
-   "achado": "Argentina: Câmara de Cassação retira tornozeleira de Kirchner (17/12). Peru: deslizamento em Huancavelica deixa 19 mortos (18/12)."
+   "feita": "2026-12-18-15h",
+   "achado": "Paraguai: Alliana no governo e Peña preso (confirmado). Argentina: Kirchner sem tornozeleira (17/12). Peru: deslizamento em Huancavelica (18/12)."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-18-11h",
-   "achado": "Peru: deslizamento em Huancavelica. Ucrânia, Líbano e Israel sem fato novo nesta busca."
+   "feita": "2026-12-18-15h",
+   "achado": "Não varrido nesta passada (pendente)."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-18-11h",
-   "achado": "EUA: Congresso derruba veto de Trump à lei de Epstein (17/12)."
+   "feita": "2026-12-18-15h",
+   "achado": "EUA: Congresso aprova lei que barra carros chineses até 2042 (17/12). Elizabeth Holmes pede anulação da condenação (18/12)."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "BCE eleva taxa de depósito a 2,75% (17/12).",
-   "feita": "2026-12-18-11h"
+   "achado": "Não varrido nesta passada (pendente), exceto arrecadação federal recorde e Raízen (Brasil).",
+   "feita": "2026-12-18-15h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-18-11h",
-   "achado": "Governo anuncia salário mínimo de R$ 1.743 (18/12); Márcio Elias Rosa vai à Defesa."
+   "feita": "2026-12-18-15h",
+   "achado": "Lula: nenhum novo ministro anunciado nas buscas; Padilha (Saúde) e Márcio Elias Rosa (Defesa) já confirmados."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-18-11h",
-   "achado": "Congresso estica votações até 21/12; bancada cristã criada na Câmara (17/12)."
+   "feita": "2026-12-18-15h",
+   "achado": "Congresso derrubou 17 vetos de Lula (17/12), incluindo cadastro nacional de torcedores e reajustes do Judiciário."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-18-11h",
-   "achado": "Fachin pede fim de decisões individuais sobre Dallagnol (18/12); STF bloqueia bens de Rueda e Ibaneis (18/12)."
+   "feita": "2026-12-18-15h",
+   "achado": "TSE 4 a 0 contra Dallagnol e pedido de vista (17/12). Fachin: código de conduta com 90 dias (18/12)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-18-11h",
-   "achado": "Federação PSB-PDT aprovada pelo TSE (17/12); MP Eleitoral pede anular filiação de Carol do Amiltinho em Goiás."
+   "feita": "2026-12-18-15h",
+   "achado": "Erika Hilton e Boulos se filiam ao PT (18/12). Tarcísio diplomado governador de SP (18/12)."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-18-11h",
-   "achado": "Orçamento 2027 aprovado (17/12); BC projeta PIB de 0,7% em 2027 (17/12); Braskem ganha mais prazo para o plano."
+   "feita": "2026-12-18-15h",
+   "achado": "Arrecadação federal recorde em novembro (R$ 253,9 bi, 18/12). Raízen conclui etapa central da recuperação (16-18/12). Gripen: aditivo de R$ 12,16 bi (18/12)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-18-11h",
-   "achado": "MG: Cleitinho anuncia calamidade financeira (17/12). Norte: PF cumpre mandados em Manaus por incêndios de R$ 135,9 mi (17/12)."
+   "feita": "2026-12-18-15h",
+   "achado": "RJ: policial civil preso por ligação com milícia (18/12). SP: desabamento no Itaim Paulista (18/12). MG: troca na Sedese (17/12). Nordeste, Sul, Norte e Centro-Oeste não varridos nesta passada (pendente)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-18-11h",
-   "achado": "Conferidas: tse-acoes, congresso-novo, brb-federalizacao, eua-meio-mandato, economia-mercado, ucrania-paz, israel-governo, transicao-bc-chile, minas-teto-propag. Com fato novo: as cinco primeiras."
+   "feita": "2026-12-18-15h",
+   "achado": "Paraguai, TSE, transição Lula, escala 6x1 e vetos no Congresso verificados nesta passada. Demais pautas P1 pendentes."
   }
  ]
 }
