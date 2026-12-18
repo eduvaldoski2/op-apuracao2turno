@@ -146,10 +146,10 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-18-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": true,
-   "ultimo_fato": "18/12: Fux reverte decisão do TSE e restabelece o diploma de Deltan Dallagnol; o TSE tinha maioria contra o registro e Mendonça pediu vista.",
-   "proximo": "Julgamento do registro no TSE em 2027; posse no Senado em fevereiro.",
+   "ultimo_fato": "18/12: Fachin pede que os ministros do STF evitem novas decisões individuais sobre Dallagnol e cobra conclusão do TSE; Fux havia restabelecido a diplomação na noite de 17/12, e o relator Floriano de Azevedo Marques suspendeu os efeitos dela. Mendonça tem voto-vista pendente.",
+   "proximo": "Voto-vista de Mendonça no TSE; manifestação de Floriano em 10 dias; sessão extraordinária proposta por Gilmar Mendes.",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -271,10 +271,10 @@
     "maioridade",
     "motta_bloco_15_partidos_16"
    ],
-   "verificada": "2026-12-18-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": true,
-   "ultimo_fato": "17-18/12: Congresso aprova o Orçamento de 2027 com R$ 68,7 bi em emendas e derruba vetos de Lula; Câmara e Senado adiam o marco da IA para segunda (21).",
-   "proximo": "Sanção do Orçamento e retomada em fevereiro de 2027."
+   "ultimo_fato": "18/12: Congresso prorrogou o esforço concentrado até segunda (21); o marco da IA vai a votação nas duas Casas e a PEC do fim da reeleição não será votada neste ano, segundo Alcolumbre. Orçamento 2027 aprovado com R$ 68,7 bi em emendas (17/12).",
+   "proximo": "Votação do marco da IA e de projetos remanescentes na segunda (21); sanção do Orçamento 2027 por Lula."
   },
   {
    "id": "seguranca-publica",
@@ -517,10 +517,10 @@
     "ibov_dolar_16",
     "brasil_canada_acordo_16"
    ],
-   "verificada": "2026-12-18-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": true,
-   "ultimo_fato": "17/12: Conselho do FGTS reduz juros do Minha Casa, Minha Vida; BC corta a projeção do PIB de 2027 para 0,7%; Ibovespa sobe 0,87% e dólar cai a R$ 5,677.",
-   "proximo": "Agenda de sexta (18) e Copom em 26 e 27/1.",
+   "ultimo_fato": "18/12: governo anunciou salário mínimo de R$ 1.743 em 2027 (reajuste de 7,52%). 17/12: BCE elevou a taxa de depósito para 2,75%; Conselho do FGTS reduziu juros do Minha Casa, Minha Vida; BC projeta PIB de 0,7% em 2027.",
+   "proximo": "Copom em 26 e 27/1; decreto do salário mínimo antes do Natal; próxima reunião do BCE em 4/2/2027.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -532,10 +532,10 @@
     "eua_epstein_veto_17",
     "eua_censo_imigrantes_13"
    ],
-   "verificada": "2026-12-18-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": true,
-   "ultimo_fato": "17/12: Senado (98 a 1) e Câmara (415 a 5) derrubam o veto de Trump à lei dos arquivos de Epstein; o Departamento de Justiça indica contestação judicial.",
-   "proximo": "Possível ação do Departamento de Justiça contra a lei.",
+   "ultimo_fato": "17/12: Senado (98 a 1) e Câmara (415 a 5) derrubaram o veto de Trump à lei dos arquivos de Epstein; o procurador-geral Todd Blanche diz que o governo vai contestar partes da lei na Justiça.",
+   "proximo": "Ação do Departamento de Justiça contra trechos da lei nos tribunais.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
   },
   {
@@ -586,7 +586,7 @@
     "ucrania_treguas_troca_12",
     "zelensky_renuncia_16"
    ],
-   "verificada": "2026-12-18-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo confirmado em 18/12 além da adesão e sanções da UE de 17/12.",
    "proximo": "Reuniões com Costa, Von der Leyen e na Otan."
@@ -616,7 +616,7 @@
     "israel_eisenkot_posse_11",
     "eisenkot_hamas_comissao_14"
    ],
-   "verificada": "2026-12-17-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": false,
    "ultimo_fato": "16/12: Israel matou dois capacetes azuis do Nepal no sul da Síria e aprovou 3.104 moradias em assentamentos; o impasse de governo segue.",
    "proximo": "Formação do governo."
@@ -672,7 +672,7 @@
    "ultimo_fato": "Sem fato novo em 18/12: Kast propôs Juan Andrés Fontaine; votação no Senado esperada para 22/12.",
    "proximo": "Votação no Senado em 22/12.",
    "aberta": true,
-   "verificada": "2026-12-18-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": false
   },
   {
@@ -702,7 +702,7 @@
    "ultimo_fato": "Em 9/12 a Assembleia de Minas aprovou em segundo turno o teto de gastos do Propag; sanção não verificada. A busca não trouxe fato novo em 13/12.",
    "proximo": "Sanção do governador e adesão formal ao Propag.",
    "aberta": true,
-   "verificada": "2026-12-17-07h",
+   "verificada": "2026-12-18-11h",
    "fato_novo": false
   },
   {
@@ -787,10 +787,10 @@
     "brb_cldf_projeto_08",
     "brb_bloqueio_bens_05"
    ],
-   "verificada": "2026-12-18-07h",
-   "fato_novo": false,
-   "ultimo_fato": "18/12: ministro Dario Durigan participa de reunião sobre a reestruturação do BRB; Celina Leão diz que o acordo, a ser submetido a Fux no STF, mantém o banco público.",
-   "proximo": "Análise do acordo por Luiz Fux, do STF."
+   "verificada": "2026-12-18-11h",
+   "fato_novo": true,
+   "ultimo_fato": "18/12: STF (ministro Mendonça) bloqueou bens de Antonio Rueda e de Ibaneis no caso Master, revelado pela coluna de Lauro Jardim. No BRB, o acordo de separação de cerca de R$ 24 bi em obrigações segue ao ministro Fux, e Durigan descartou federalização e aporte da União (17/12).",
+   "proximo": "Homologação do acordo pelo STF (AGU e Procuradoria do GDF pedem); defesas de Rueda e Ibaneis."
   },
   {
    "id": "libano-hezbollah",
@@ -837,63 +837,63 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-18-07h",
-   "achado": "Sem queda de chefe de Estado nesta busca; Sara Duterte segue afastada (17/12)."
+   "feita": "2026-12-18-11h",
+   "achado": "Sem queda de chefe de Estado nesta busca; Sara Duterte afastada desde 17/12."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-18-07h",
-   "achado": "Argentina: Cassação manda retirar a tornozeleira de Cristina Kirchner (17/12). Chile e Venezuela sem fato novo."
+   "feita": "2026-12-18-11h",
+   "achado": "Argentina: Câmara de Cassação retira tornozeleira de Kirchner (17/12). Peru: deslizamento em Huancavelica deixa 19 mortos (18/12)."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-18-07h",
-   "achado": "Ucrânia, Líbano e Israel sem fato novo além do já publicado; Índia: explosão em mina de carvão deixa 42 mortos (18/12)."
+   "feita": "2026-12-18-11h",
+   "achado": "Peru: deslizamento em Huancavelica. Ucrânia, Líbano e Israel sem fato novo nesta busca."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-18-07h",
-   "achado": "EUA: Congresso derruba veto de Trump à lei de Epstein; Japão apresenta plano de segurança."
+   "feita": "2026-12-18-11h",
+   "achado": "EUA: Congresso derruba veto de Trump à lei de Epstein (17/12)."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "BCE sobe a taxa a 2,75%; Banco da Inglaterra mantém 4% por 5 a 4; Banco do Japão em 1,5%.",
-   "feita": "2026-12-18-07h"
+   "achado": "BCE eleva taxa de depósito a 2,75% (17/12).",
+   "feita": "2026-12-18-11h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-18-07h",
-   "achado": "Lula confirma Márcio Elias Rosa na Defesa e fala sobre as Forças Armadas (17/12); Erika Hilton se filia ao PT."
+   "feita": "2026-12-18-11h",
+   "achado": "Governo anuncia salário mínimo de R$ 1.743 (18/12); Márcio Elias Rosa vai à Defesa."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-18-07h",
-   "achado": "Congresso derruba vetos e aprova Orçamento de 2027; marco da IA fica para segunda (21)."
+   "feita": "2026-12-18-11h",
+   "achado": "Congresso estica votações até 21/12; bancada cristã criada na Câmara (17/12)."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-18-07h",
-   "achado": "Fux devolve o diploma a Dallagnol; Gilmar pede sessão extraordinária sobre liminares; PF prende Leonardo Valverde (Master)."
+   "feita": "2026-12-18-11h",
+   "achado": "Fachin pede fim de decisões individuais sobre Dallagnol (18/12); STF bloqueia bens de Rueda e Ibaneis (18/12)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-18-07h",
-   "achado": "TSE aprova federação PSB-PDT; Erika Hilton deixa o PSOL; Cleitinho promete projeto sobre IPVA."
+   "feita": "2026-12-18-11h",
+   "achado": "Federação PSB-PDT aprovada pelo TSE (17/12); MP Eleitoral pede anular filiação de Carol do Amiltinho em Goiás."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-18-07h",
-   "achado": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida; BC projeta PIB de 0,7% em 2027; Orçamento 2027 aprovado."
+   "feita": "2026-12-18-11h",
+   "achado": "Orçamento 2027 aprovado (17/12); BC projeta PIB de 0,7% em 2027 (17/12); Braskem ganha mais prazo para o plano."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-18-07h",
-   "achado": "Diplomações em PE, MG e DF; manchas de óleo em PE, PB e RN; greve de ônibus em BH; Refis do ICMS na PB; naufrágio no RS."
+   "feita": "2026-12-18-11h",
+   "achado": "MG: Cleitinho anuncia calamidade financeira (17/12). Norte: PF cumpre mandados em Manaus por incêndios de R$ 135,9 mi (17/12)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-18-07h",
-   "achado": "Conferidas: tse-acoes, congresso-novo, eua-meio-mandato, economia-mercado, brb-federalizacao, ucrania-paz, transicao-bc-chile, libano-hezbollah, flavio-senado, indultos-venezuela. Demais pautas sem busca específica nesta passada."
+   "feita": "2026-12-18-11h",
+   "achado": "Conferidas: tse-acoes, congresso-novo, brb-federalizacao, eua-meio-mandato, economia-mercado, ucrania-paz, israel-governo, transicao-bc-chile, minas-teto-propag. Com fato novo: as cinco primeiras."
   }
  ]
 }
