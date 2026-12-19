@@ -80265,9 +80265,9 @@ GIRO.unshift(["Casos de covid graves sobem em todo o país, diz Fiocruz", "SRAG 
 GIRO.unshift(["Salário mínimo sobe para R$ 1.743 em 2027, com reajuste de 7,53%", "Aumento de R$ 122 vale a partir de janeiro; o valor será fixado por decreto presidencial.", "Exame", "https://exame.com/brasil/salario-minimo-de-2027-mpo-confirma-valor-confira/", "", "salario_minimo_7_53_2027_11h"]);
 
 /* ===== Edição das 11h de 19/12 (passada 3: upd) ===== */
-S.to_ponto_facultativo_19.upd="Governo de Pernambuco confirmou o ponto facultativo nos dias 24 e 31 de dezembro, em nota divulgada nesta semana.";
+S.to_ponto_facultativo_19.upd="O Governo de Pernambuco anunciou ponto facultativo nos dias 24 e 31 de dezembro, segundo as reportagens desta semana.";
 S.sp_tarcisio_ministerio_seguranca_15.upd="Lula voltou a criticar Tarcísio na sexta (18), sem citar o nome, durante a entrega de casas em São Bernardo do Campo.";
-S.goiana_manchas_oleo_17.upd="Novas manchas de óleo foram encontradas na praia de Goiana, no Litoral Norte de Pernambuco, e o caso segue sem origem confirmada.";
+S.goiana_manchas_oleo_17.upd="Manchas de óleo foram encontradas na praia de Goiana, no Litoral Norte de Pernambuco, segundo as reportagens de hoje.";
 S.policia_passa_tudo_rj_18.upd="Policial civil preso dentro de delegacia no Rio é suspeito de repassar relatórios do Disque-Denúncia à milícia de Zinho.";
 S.audo_faleiro_itamaraty_18.upd="Lula escolheu Audo Faleiro para o Itamaraty no quarto mandato; a escolha é relatada pela imprensa e ainda não foi anunciada oficialmente.";
 S.ms_ivinhema_prefeito_preso_19.upd="O prefeito de Ivinhema foi preso em flagrante em Jaguariúna (SP), por suspeita de importunação sexual, segundo as reportagens.";
