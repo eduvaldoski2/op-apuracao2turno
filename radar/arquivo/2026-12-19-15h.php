@@ -80349,3 +80349,71 @@ ORDER.politica = _top((ORDER.politica||[]), ['tagliaferro_condenado_19']);
 ORDER.mundo = _top((ORDER.mundo||[]), ['trump_kim_2027_19']);
 ORDER.regioes = _top((ORDER.regioes||[]), ['am_diplomacao_omar_19','incendio_25_marco_sp_14']);
 /* ===== FIM DOS DADOS 19/12 15h (passada 1) ===== */
+
+/* ===== Edição 15h 19/12 (passada 2: reescrita integral) ===== */
+EDICAO = {hora:'15h', data:'Sábado, 19 de dezembro de 2026'};
+
+_UO("tagliaferro_condenado_19", {"ed":"politica","k":"Política · STF","hora":"19/12",
+"t":"STF julga ex-assessor Eduardo Tagliaferro por vazar mensagens; Moraes vota por mais de 11 anos de prisão",
+"sub":"Caso trata de mensagens divulgadas para atrapalhar o julgamento da trama golpista; Tagliaferro diz que a condenação é perseguição.",
+"resumo":"O ministro Alexandre de Moraes votou para condenar o ex-assessor Eduardo Tagliaferro a mais de 11 anos de prisão, por ter vazado mensagens para obstruir o julgamento de envolvidos na trama golpista. Tagliaferro chama o voto de perseguição. Ainda faltam votos na Primeira Turma.",
+"fundo":[
+["p","O ministro Alexandre de Moraes votou para condenar o ex-assessor Eduardo Tagliaferro a mais de 11 anos de prisão. O julgamento acontece na Primeira Turma do Supremo Tribunal Federal e trata do vazamento de mensagens que, segundo a acusação, tinha o objetivo de atrapalhar o julgamento de envolvidos na trama golpista."],
+["p","Tagliaferro foi assessor de Moraes no Tribunal Superior Eleitoral. Segundo a acusação, ele teria agido para obstruir o julgamento ao divulgar mensagens, o que levou a Primeira Turma a tornar o ex-assessor réu. A Primeira Turma tornou o ex-assessor réu por unanimidade, segundo O Liberal."],
+["p","Há uma divergência sobre o estágio do caso. A Folha registra que o STF condenou Tagliaferro a 11 anos e 4 meses de prisão. Já a Band e a Gazeta do Povo tratam a informação como voto de Moraes, com o julgamento ainda em curso. A diferença importa porque a pena só se torna definitiva ao fim do colegiado e dos recursos previstos em lei."],
+["p","Ao comentar o voto, Tagliaferro afirmou, segundo a Band, que a condenação é perseguição. Ele contesta a leitura de que o vazamento teve a finalidade de obstruir o caso."],
+["p","O caso se conecta com a disputa sobre o uso de mensagens privadas em processos do Supremo, que tem sido um dos temas mais sensíveis do inquérito da trama golpista. A condenação, se confirmada, atinge um ex-servidor do próprio gabinete de um dos relatores dos processos."],
+["h","O que vem agora"],
+["p","Faltam os votos dos demais ministros da Primeira Turma. Depois da conclusão do julgamento, cabem recursos previstos em lei, e a pena só passa a valer em definitivo quando esgotados os recursos."]
+],
+"fontes":[["Folha","https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml"],["Band","https://www.band.com.br/politica/moraes-vota-por-mais-de-11-anos-de-prisao-para-eduardo-tagliaferro"],["Band (critica voto)","https://www.band.com.br/politica/tagliaferro-critica-voto-de-moraes-por-11-anos-de-prisao-perseguicao"],["Gazeta do Povo","https://www.gazetadopovo.com.br/republica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao/"],["O Liberal","https://www.oliberal.com/politica/moraes-vota-por-mais-de-11-anos-de-prisao-para-tagliaferro-ex-assessor-do-tse-1.1203652"],["CNN Brasil","https://www.cnnbrasil.com.br/politica/zanin-acompanha-moraes-para-tornar-tagliaferro-reu/"]]});
+
+_UO("trump_kim_2027_19", {"ed":"mundo","k":"Mundo · EUA · Coreia do Norte","hora":"19/12",
+"t":"Trump repete que quer se reunir com Kim Jong-un, sem data nem local definidos",
+"sub":"Na sexta (18), o presidente americano disse ter boa relação com o líder norte-coreano; a promessa de encontro já aparece desde agosto.",
+"resumo":"Donald Trump disse na sexta (18) que pretende se reunir com Kim Jong-un e que tem boa relação com o líder norte-coreano. A promessa de um encontro aparece desde agosto, sem data ou local confirmados. Pyongyang não confirmou a reunião.",
+"fundo":[
+["p","O presidente dos Estados Unidos, Donald Trump, afirmou na sexta-feira (18) que pretende se reunir com o líder norte-coreano, Kim Jong-un, e que mantém uma boa relação com ele. A declaração foi feita depois de Trump receber o presidente sul-coreano na Flórida, segundo a Veja."],
+["p","A Itatiaia relata que Trump citou 2027 como ano provável para o encontro e lembrou que os dois já se encontraram três vezes durante o primeiro mandato dele, entre 2017 e 2021. A emissora também registra que a fala veio depois de críticas de Trump ao presidente sul-coreano."],
+["p","A promessa não é nova. Em 20 de agosto, o Korea Times registrou que Trump afirmou que a Coreia do Norte tem 57 armas nucleares e que planejava se reunir com Kim ainda naquele ano. O encontro não aconteceu, e a Folha Vitória registrou, em outro momento, que a reunião entre os dois terminou sem acordo na etapa anterior."],
+["p","O tema central das conversas anteriores, a desnuclearização, segue sem acordo, segundo a Folha Vitória."],
+["p","Para o leitor, a distinção importa: a fala de 18 de dezembro é uma intenção declarada pelo presidente americano, não um anúncio oficial. Não há data, local ou pauta definidos, e a Casa Branca não divulgou detalhes."],
+["h","O que vem agora"],
+["p","Sem anúncio formal do governo americano ou de Pyongyang, a reunião segue como intenção. O próximo sinal relevante seria a definição de data e de local, ou uma resposta norte-coreana à proposta."]
+],
+"fontes":[["Itatiaia","https://www.itatiaia.com.br/mundo/trump-diz-que-vai-se-reunir-com-kim-jong-un-em-2027/"],["Veja","https://veja.abril.com.br/mundo/o-elogio-de-donald-trump-a-relacao-com-kim-jong-un-e-a-previsao-de-encontro-entre-os-lideres/"],["Korea Times","https://koreatimes.co.kr/world/20260820/trump-says-n-korea-has-57-nuclear-weapons-plans-to-meet-kim-later-this-year"],["Folha Vitória","https://www.folhavitoria.com.br/geral/reuniao-entre-trump-e-kim-termina-repentinamente-e-sem-acordo/"]]});
+
+_UO("incendio_25_marco_sp_14", {"ed":"regioes","reg":"sp","k":"São Paulo · Centro","hora":"19/12",
+"t":"Focos voltam a prédio da 25 de Março, e nove imóveis seguem interditados",
+"sub":"Brasas nos destroços reacenderam o fogo menos de 48 horas depois do fim da operação; área segue isolada sem previsão de liberação.",
+"resumo":"O prédio da Rua Comendador Afonso Kherlakian, no centro de São Paulo, voltou a ter focos de fogo na sexta (18) e no sábado (19), menos de 48 horas depois de o rescaldo ser dado como concluído. Nove imóveis estão interditados por risco de colapso.",
+"fundo":[
+["p","O prédio da Rua Comendador Afonso Kherlakian, na região da Rua 25 de Março, voltou a ter focos de fogo na sexta-feira (18) e neste sábado (19). Os novos focos surgiram menos de 48 horas depois de o rescaldo ter sido dado como concluído, e foram controlados pelos bombeiros."],
+["p","O incêndio de grandes proporções durou cerca de 44 horas, segundo a Istoé. Ele começou em uma drogaria, segundo a Jovem Pan, e atingiu mais de 30 lojas da região, conforme a Revista Oeste. Os bombeiros trabalharam por mais de 30 horas no combate, e precisaram mudar de estratégia no meio da operação."],
+["p","Segundo os bombeiros, as brasas que restaram nos destroços causaram os novos focos. A Terra informa que a viatura foi enviada de novo ao local para controlar o foco. Um bombeiro ouvido pela CNN Brasil disse que a equipe não sabe para que lado a estrutura pode tombar, o que mantém o perímetro fechado."],
+["p","A CNN Brasil informa que nove edifícios foram interditados por risco de desabamento, e que ruas do entorno seguem fechadas. A região é um dos principais polos de comércio popular de São Paulo, e o fechamento de ruas atinge o comércio às vésperas do Natal, segundo o Brasil 61."],
+["p","Um bombeiro ouvido pela CNN Brasil afirmou que a estrutura ainda pode tombar, por isso o perímetro segue fechado, e a área depende de vistoria técnica antes de qualquer liberação."],
+["h","O que vem agora"],
+["p","A área segue isolada, sem previsão de liberação. Os imóveis interditados só voltam a ser usados depois de vistoria técnica."]
+],
+"upd":"Os focos voltaram ao prédio na sexta (18) e no sábado (19), e nove imóveis seguem interditados, com a área isolada.",
+"fontes":[["InfoMoney","https://www.infomoney.com.br/brasil/predio-da-regiao-da-25-de-marco-volta-a-ter-fogo-dias-apos-incendio-em-sao-paulo/"],["O Liberal","https://www.oliberal.com/variedades/predio-da-25-de-marco-volta-a-ter-focos-de-incendio-menos-de-48h-apos-rescaldo-1.1205928"],["Terra","https://www.terra.com.br/noticias/brasil/cidades/incendio-na-regiao-da-25-de-marco-reacende-menos-de-48h-apos-fim-de-operacao,33f5d23990c3983057f65430914d1b74947rqnld.html"],["CNN Brasil","https://www.cnnbrasil.com.br/nacional/nove-edificios-sao-interditados-apos-incendio-na-regiao-da-25-de-marco-em-sp/"],["Istoé","https://istoe.com.br/incendio-44-horas-25-de-marco-imoveis-interditados"],["Jovem Pan","https://jovempan.com.br/brasil/incendio-25-de-marco/"]]});
+
+_UO("am_diplomacao_omar_19", {"ed":"regioes","reg":"norte","k":"Norte · Amazonas","hora":"18/12",
+"t":"Omar Aziz é diplomado governador do Amazonas; posse será em janeiro",
+"sub":"O TRE-AM diplomou também a vice, Alessandra Campêlo, e os parlamentares eleitos no estado.",
+"resumo":"O Tribunal Regional Eleitoral do Amazonas diplomou na sexta (18) o governador eleito Omar Aziz, a vice Alessandra Campêlo e os parlamentares eleitos. A posse está prevista para janeiro de 2027.",
+"fundo":[
+["p","O Tribunal Regional Eleitoral do Amazonas diplomou nesta sexta-feira (18) o governador eleito Omar Aziz, a vice-governadora eleita Alessandra Campêlo e os demais eleitos no estado para o Senado e a Câmara. O ato é a etapa formal que encerra o processo eleitoral e habilita os eleitos a tomar posse."],
+["p","Omar Aziz volta ao governo do Amazonas depois de mais de uma década, segundo o g1 Amazonas. A posse está prevista para janeiro de 2027, quando começa o novo mandato."],
+["p","A diplomação ocorre em um momento em que o governo eleito já prepara a estrutura de governo. Em 15 de dezembro, a Assembleia Legislativa autorizou Omar Aziz a reformar o governo sem novas votações, o que permite montar a equipe antes da posse."],
+["h","O que vem agora"],
+["p","A próxima etapa é a posse, em janeiro de 2027. Até lá, o governo eleito deve anunciar a equipe e detalhar a reforma administrativa autorizada pela Assembleia."]
+],
+"fonteunica":true,
+"fontes":[["g1 Amazonas","https://g1.globo.com/am/amazonas/noticia/2026/12/18/omar-aziz-senadores-e-deputados-eleitos-no-amazonas-sao-diplomados-pelo-tre-am.ghtml"]]});
+
+HOME_LEAD = 'tagliaferro_condenado_19';
+HOME_ROW = ['incendio_25_marco_sp_14','trump_kim_2027_19'];
+ORDER.regioes = _top((ORDER.regioes||[]), ['incendio_25_marco_sp_14','am_diplomacao_omar_19']);
+/* ===== FIM DOS DADOS 19/12 15h (passada 2: reescrita integral) ===== */
