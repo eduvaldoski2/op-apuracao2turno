@@ -371,6 +371,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "toffoli_cbs_cronograma_17",
     "fgts_mcmv_juros_teto_17",
     "inframerica_aeroporto_brasilia_17",
     "teto_simples_durigan_17",
@@ -528,9 +529,9 @@
     "reforma_cbs_bug_14"
    ],
    "verificada": "2026-12-20-15h",
-   "fato_novo": false,
-   "ultimo_fato": "19-20/12: Fazenda aceita acordo e pede ao STF adiar a reforma tributária para 1º/3/2027; inadimplência de empresas sobe a 9,5 milhões de CNPJs.",
-   "proximo": "Decreto do salário mínimo antes do Natal; Copom em 26 e 27/1.",
+   "fato_novo": true,
+   "ultimo_fato": "17/12: Toffoli rejeita pedido de CNA, CNC e CNT para adiar a CBS e mantém o cronograma de 1º/1/2027; a decisão depende de referendo no plenário virtual.",
+   "proximo": "Referendo da decisão de Toffoli no plenário virtual, sem data; decreto do salário mínimo antes do Natal; Copom em 26 e 27/1.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -681,30 +682,31 @@
    "tema": "Renúncia de Rosanna Costa e sucessão no Banco Central do Chile",
    "prio": "P1",
    "materias": [
+    "chile_bc_fontaine_16",
     "chile_bc_fontaine_17",
     "chile_bc_rosanna_costa_02",
     "chile_bc_sucessao_costa_06"
    ],
-   "ultimo_fato": "Governo Kast busca o PPD para aprovar Fontaine; votação em 22/12.",
-   "proximo": "Votação no Senado em 22/12.",
+   "ultimo_fato": "16/12: Kast propõe Juan Andrés Fontaine ao Conselho do Banco Central, na vaga que Rosanna Costa deixa em 3/2/2027; a indicação depende do Senado, sem data de votação nas reportagens lidas.",
+   "proximo": "Votação no Senado sem data confirmada (a data de 22/12 citada antes não aparece nas reportagens lidas em 20/12).",
    "aberta": true,
    "verificada": "2026-12-20-15h",
-   "fato_novo": false
+   "fato_novo": true
   },
   {
    "id": "indultos-venezuela",
    "tema": "Indultos anunciados pelo governo interino venezuelano",
    "prio": "P1",
    "materias": [
+    "venezuela_indultos_delcy_11",
     "venezuela_indultos_delcy_02",
-    "venezuela_indultos_delcy_06",
-    "venezuela_indultos_delcy_11"
+    "venezuela_indultos_delcy_06"
    ],
-   "ultimo_fato": "Sem fato novo localizado em 18/12. Sem fato novo nas buscas de 20/12 (07h).",
-   "proximo": "Novas libertações.",
+   "ultimo_fato": "14/12: Delcy Rodríguez assina decreto de indulto a mais de mil pessoas; as libertações começam em El Rodeo; a Foro Penal conta 319 presos políticos.",
+   "proximo": "Verificação dos nomes libertados pela Foro Penal; medidas adicionais para cerca de 200 pessoas.",
    "aberta": true,
    "verificada": "2026-12-20-15h",
-   "fato_novo": false
+   "fato_novo": true
   },
   {
    "id": "minas-teto-propag",
