@@ -23,9 +23,9 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-20-15h",
-   "fato_novo": false,
-   "ultimo_fato": "Peña anunciou a saída em 5/11/2026; o Senado o destituiu em 6/11 por 44 votos. Cerca de um mês depois estava preso em prisão militar de Assunção, investigado por administração em proveito próprio e associação criminosa. Pedro Alliana governa desde 6/11, até agosto de 2028 (correção: a edição anterior registrava busca de 11/11 como último fato). Busca de 19/12 (ES e EN) não achou fato novo. Sem fato novo nas buscas de 20/12 (07h).",
+   "verificada": "2026-12-20-19h",
+   "fato_novo": true,
+   "ultimo_fato": "Dois suspeitos do sequestro de produtor brasileiro foram presos no Paraguai em 19/12; o caso Ueno Bank e o processo de Peña seguem sem fato novo verificado nesta edição.",
    "proximo": "Investigação do Ueno Bank e do processo contra Peña; governo Alliana com vice Antonio Barrios."
   },
   {
@@ -118,9 +118,9 @@
     "lula_adia_ministros_g20",
     "motta_bloco_15_partidos_16"
    ],
-   "verificada": "2026-12-20-15h",
-   "fato_novo": false,
-   "ultimo_fato": "18/12: Erika Hilton e Boulos se filiam ao PT em ato com Lula e Dilma, em São Bernardo do Campo. 17/12: Lula confirma Padilha na Saúde e Márcio Elias Rosa na Defesa em 2027. Sem fato novo nas buscas de 20/12 (07h).",
+   "verificada": "2026-12-20-19h",
+   "fato_novo": true,
+   "ultimo_fato": "20/12: Lula anuncia Audo Faleiro no Itamaraty, mantém Dweck, Marinho e Margareth e indica Trabuco para a Fazenda, Alckmin para a Segurança e Márcio Elias Rosa para a Defesa; demais nomes em 26/12.",
    "proximo": "Anúncio dos demais ministros, sem data divulgada; posse em 5 de janeiro de 2027."
   },
   {
@@ -146,7 +146,7 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "18-19/12: Fachin pediu ao TSE sessão virtual urgente sobre as ações contra Dallagnol e que o STF evite novas decisões individuais; TRE-PR respondeu a Dino sobre a diplomação. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Voto-vista de Mendonça, sem prazo divulgado; sessão extraordinária do STF proposta por Gilmar Mendes.",
@@ -180,7 +180,7 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "17/12: Flávio Bolsonaro critica a escala 5x2 em vídeo, mas votou a favor; sem fato novo sobre a eleição do Senado. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Eleição do Senado em fevereiro de 2027."
@@ -275,7 +275,7 @@
     "alencar_santana_lideranca_camara_19",
     "orcamento_2027_aprovado_lula_20"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "20/12: orçamento de 2027 segue para sanção com R$ 68,7 bi em emendas; Lula critica o valor.",
    "proximo": "Sanção presidencial do orçamento de 2027 e reação do Congresso; sem data confirmada."
@@ -333,9 +333,9 @@
     "pgr_instituto_mendonca_venda_influencia_10",
     "moro_gilmar_depoimento_calunia_11"
    ],
-   "verificada": "2026-12-20-15h",
-   "fato_novo": false,
-   "ultimo_fato": "3/12: Lula assinou a MP que cria o Ministério da Segurança Pública, comandado por Alckmin; PF, PRF e Polícia Penal Federal passam para a pasta e a Abin vai para o Ministério da Justiça. Sem fato novo nas buscas de 20/12 (07h).",
+   "verificada": "2026-12-20-19h",
+   "fato_novo": true,
+   "ultimo_fato": "20/12: Lula anuncia Geraldo Alckmin para a Segurança Pública, pasta criada pela MP de dezembro com PF, PRF e Polícia Penal Federal.",
    "proximo": "Tramitação da MP no Congresso e estrutura interna da nova pasta.",
    "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
   },
@@ -360,9 +360,9 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-20-15h",
-   "fato_novo": false,
-   "ultimo_fato": "16/12: começa a primeira fase, com jornada de 44 para 42 horas semanais sem redução salarial. 15/12: STF forma maioria de 7 votos para manter a data. Sem fato novo nas buscas de 20/12 (07h).",
+   "verificada": "2026-12-20-19h",
+   "fato_novo": true,
+   "ultimo_fato": "20/12: Lula comemora a escala 5x2 em vigor e admite dificuldades pontuais na transição; a primeira fase começou em 16/12 com jornada de 42 horas.",
    "proximo": "eSocial até 15/01/2027; renegociação de contrapartidas em 90 dias; jornada de 40 horas em 16/12/2027."
   },
   {
@@ -528,7 +528,7 @@
     "divida_paf_2027_18",
     "reforma_cbs_bug_14"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": true,
    "ultimo_fato": "17/12: Toffoli rejeita pedido de CNA, CNC e CNT para adiar a CBS e mantém o cronograma de 1º/1/2027; a decisão depende de referendo no plenário virtual.",
    "proximo": "Referendo da decisão de Toffoli no plenário virtual, sem data; decreto do salário mínimo antes do Natal; Copom em 26 e 27/1.",
@@ -544,7 +544,7 @@
     "eua_censo_imigrantes_13",
     "eua_epstein_processos_19"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "18/12: processos sobre os arquivos de Epstein e contestação do DOJ à lei derrubada pelo Congresso. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Ação do Departamento de Justiça contra trechos da lei nos tribunais.",
@@ -600,7 +600,7 @@
     "zelensky_renuncia_16",
     "mar_negro_romenia_19"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": true,
    "ultimo_fato": "18/12 (sexta): drones atingem a ponte de Kerch, que liga a Rússia à Crimeia, e suspendem o tráfego; Moscou diz ter interceptado 341 drones. Rússia e Ucrânia acertaram três cessares-fogo de 48 horas entre 24/12 e 8/1, com incentivo de Trump.",
    "proximo": "Primeira trégua de Natal em 24/12; reação ao ataque à ponte."
@@ -632,7 +632,7 @@
     "eisenkot_hamas_comissao_14",
     "israel_protesto_eisenkot_20"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": true,
    "ultimo_fato": "17/12: Israel Hayom marca para 22/12, às 16h no horário dos EUA, o primeiro encontro de Eisenkot com Trump como premiê; o local previsto é Mar-a-Lago, segundo a Al Jazeera.",
    "proximo": "Encontro de Eisenkot com Trump em 22/12; sem pauta oficial divulgada."
@@ -659,7 +659,7 @@
     "ira_cantora_chibatadas_24",
     "hormuz_bloqueio_petroleiros_20"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "Irã diz ter rompido o bloqueio dos EUA em Ormuz; Trump descarta acordo por ora.",
    "proximo": "Retaliações no Golfo e situação em Ormuz."
@@ -674,7 +674,7 @@
    "ultimo_fato": "Em 1º/12 a PF firmou com a Interpol a força-tarefa de 12 países, com sede em Buenos Aires. Sem fato novo em 13/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false
   },
   {
@@ -690,7 +690,7 @@
    "ultimo_fato": "16/12: Kast propõe Juan Andrés Fontaine ao Conselho do Banco Central, na vaga que Rosanna Costa deixa em 3/2/2027; a indicação depende do Senado, sem data de votação nas reportagens lidas.",
    "proximo": "Votação no Senado sem data confirmada (a data de 22/12 citada antes não aparece nas reportagens lidas em 20/12).",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": true
   },
   {
@@ -705,7 +705,7 @@
    "ultimo_fato": "14/12: Delcy Rodríguez assina decreto de indulto a mais de mil pessoas; as libertações começam em El Rodeo; a Foro Penal conta 319 presos políticos.",
    "proximo": "Verificação dos nomes libertados pela Foro Penal; medidas adicionais para cerca de 200 pessoas.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": true
   },
   {
@@ -720,7 +720,7 @@
    "ultimo_fato": "Em 9/12 a Assembleia de Minas aprovou em segundo turno o teto de gastos do Propag; sanção não verificada. A busca não trouxe fato novo em 13/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Sanção do governador e adesão formal ao Propag.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false
   },
   {
@@ -735,7 +735,7 @@
    "ultimo_fato": "Em 10/12 sindicato, Fundação Saúde e empresas negociaram; as empresas ficaram de formalizar proposta de recomposição pelo IPCA, abaixo do valor anterior, e a greve continua (publicado em 11/12). Sem fato novo verificado em 12/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Proposta formal das empresas e assembleia dos médicos.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false
   },
   {
@@ -748,7 +748,7 @@
    "ultimo_fato": "Em 2-3/12 o Gaeco cumpriu mandados em Barueri e Osasco. A busca não trouxe fato novo em 13/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Denúncia e sindicâncias.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false
   },
   {
@@ -762,7 +762,7 @@
    "ultimo_fato": "Em 4/12 a segunda etapa contratou 824 MW; as duas rodadas somam cerca de 3 GW. A busca não trouxe fato novo em 13/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Homologação, contratos e PL 3.716/2026 sobre o rateio.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false
   },
   {
@@ -775,7 +775,7 @@
    "ultimo_fato": "Lula assinou o projeto em 2/12; sem relator verificado. A busca não trouxe fato novo em 13/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Protocolo e distribuição no Congresso.",
    "aberta": true,
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false
   },
   {
@@ -807,7 +807,7 @@
     "bloqueio_bens_ibaneis_vorcaro_18",
     "co_brb_fux_homologa_19"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "MP autoriza empréstimo de R$ 3 bi da Caixa ao BRB.",
    "proximo": "Adesão dos tribunais de Justiça ao acordo e defesas de Rueda e Ibaneis."
@@ -821,7 +821,7 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo confirmado em 18/12; último registro: ataque israelense ao Bekaa em 14/12. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Tramitação no Conselho Judicial."
@@ -835,7 +835,7 @@
     "ma_juscelino_filho_dino_codevasf_21",
     "juscelino_filho_stf_15_14"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "Julgamento na Primeira Turma retirado da pauta de terça (15/12); Zanin pediu sessão presencial; sem nova data. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Julgamento da Primeira Turma na terça (15)."
@@ -848,7 +848,7 @@
    "materias": [
     "rio_bonito_prefeito_morto_09"
    ],
-   "verificada": "2026-12-20-15h",
+   "verificada": "2026-12-20-19h",
    "fato_novo": false,
    "ultimo_fato": "11/12: a polícia prendeu Valdemir Macedo na Avenida Brasil; a polícia acredita que duas pessoas participaram do crime, mas o mandante e o segundo participante não foram identificados. Sem fato novo nas buscas de 20/12 (07h).",
    "proximo": "Identificação do segundo participante e do mandante."
@@ -857,62 +857,62 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Sem queda, renúncia ou prisão de chefe de Estado nas fontes lidas; Cuba, França (protestos), Equador (inundações), Ormuz e Mar Negro viraram matérias."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Sem queda, renúncia ou prisão de chefe de Estado nas fontes lidas; Cuba, França (protestos), Equador (inundações), Ormuz e Mar Negro viraram matérias."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Ponte da Crimeia atingida na sexta (18), com trégua de fim de ano acertada (matéria ponte_crimeia_18_20). Sem queda de chefe de Estado."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Sem queda, renúncia ou prisão de chefe de Estado nas fontes lidas; Cuba, França (protestos), Equador (inundações), Ormuz e Mar Negro viraram matérias."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
    "achado": "Sem queda, renúncia ou prisão de chefe de Estado nas fontes lidas; Cuba, França (protestos), Equador (inundações), Ormuz e Mar Negro viraram matérias.",
-   "feita": "2026-12-20-15h"
+   "feita": "2026-12-20-19h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Coberto nas matérias da edição das 07h; sem outro fato relevante nas buscas."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Coberto nas matérias da edição das 07h; sem outro fato relevante nas buscas."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Código de conduta do STF apresentado por Fachin na sexta (18), com prazo de 90 dias (matéria stf_codigo_conduta_fachin_18). Demais decisões já cobertas."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Coberto nas matérias da edição das 07h; sem outro fato relevante nas buscas."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Coberto nas matérias da edição das 07h; sem outro fato relevante nas buscas."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Coberto nas matérias da edição das 07h; sem outro fato relevante nas buscas."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-20-15h",
+   "feita": "2026-12-20-19h",
    "achado": "Coberto nas matérias da edição das 07h; sem outro fato relevante nas buscas."
   }
  ]
