@@ -610,6 +610,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "israel_eisenkot_trump_22_20",
     "israel_onu_siria_capacetes_17",
     "israel_dialogo_brasil_14",
     "israel_lapid_chanceler_19",
@@ -631,9 +632,9 @@
     "israel_protesto_eisenkot_20"
    ],
    "verificada": "2026-12-20-15h",
-   "fato_novo": false,
-   "ultimo_fato": "Netanyahu convoca novo ato após protesto violento em Tel Aviv.",
-   "proximo": "Encontro de Eisenkot com Trump na semana de 20/12."
+   "fato_novo": true,
+   "ultimo_fato": "17/12: Israel Hayom marca para 22/12, às 16h no horário dos EUA, o primeiro encontro de Eisenkot com Trump como premiê; o local previsto é Mar-a-Lago, segundo a Al Jazeera.",
+   "proximo": "Encontro de Eisenkot com Trump em 22/12; sem pauta oficial divulgada."
   },
   {
    "id": "ira-oriente-medio",
