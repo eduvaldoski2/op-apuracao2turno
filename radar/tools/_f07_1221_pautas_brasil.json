@@ -1,0 +1,119 @@
+{
+ "transicao-lula": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: Lula chega a oito ministros anunciados e negocia pastas com MDB, PSD, PP e União Brasil.",
+  "proximo": "Conversa com o Republicanos (21 ou 22/12) e restante da equipe na transmissão de 26/12.",
+  "materias_novas": [
+   "lula_ministerios_votos_centrao_09",
+   "ministerio_lula4_17",
+   "lula_trabuco_torneiro_banqueiro_21"
+  ]
+ },
+ "tse-acoes": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: o TSE admite ação contra Flávio Bolsonaro e o prefeito de Salvador por redução da frota de ônibus no 2º turno.",
+  "proximo": "Defesas e instrução da ação.",
+  "materias_novas": [
+   "tse_onibus_salvador_flavio_21"
+  ]
+ },
+ "flavio-senado": {
+  "fato_novo": false,
+  "ultimo_fato": "Sem fato de 20/12 sobre viagem, voto remoto ou resposta do Senado nas buscas; levantamento sobre os inquéritos no STF indica que seguem em 2027.",
+  "proximo": "Decisão do Senado sobre faltas e mandato; inquéritos no STF.",
+  "materias_novas": []
+ },
+ "congresso-novo": {
+  "fato_novo": true,
+  "ultimo_fato": "Congresso aprovou LDO e Orçamento de 2027; Alcolumbre deixou o fim da reeleição para depois (18/12).",
+  "proximo": "Sanção do Orçamento e eleições das Mesas em fevereiro.",
+  "materias_novas": [
+   "orcamento_2027_receita_15_1_bi_14"
+  ]
+ },
+ "seguranca-publica": {
+  "fato_novo": false,
+  "ultimo_fato": "PEC promulgada e Ministério da Segurança criado por MP no início de dezembro, sob Alckmin; o indulto em preparo exclui facções (20/12), sem fato novo sobre o ministério.",
+  "proximo": "Instalação das secretarias e votação da MP.",
+  "materias_novas": []
+ },
+ "escala-6x1": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: FGV Agro estima 313,5 mil vagas e folha 6,2% maior no agro com 40 horas; Lula critica empresários que foram ao STF.",
+  "proximo": "Ajuste dos acordos coletivos; 40 horas em dezembro de 2027.",
+  "materias_novas": [
+   "marinho_resistencia_jornada_16"
+  ]
+ },
+ "economia-mercado": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: governo leva ao STF o adiamento da reforma tributária para março, com impacto líquido de até R$ 11,3 bi.",
+  "proximo": "Focus nesta segunda (21); IPCA-15 e PCE na quarta (23).",
+  "materias_novas": [
+   "reforma_cbs_bug_14"
+  ]
+ },
+ "equipe-interpol-sul": {
+  "fato_novo": false,
+  "ultimo_fato": "1º/12: PF e Interpol firmam força-tarefa de 12 países; sem fato novo nas buscas de 21/12.",
+  "proximo": "Operações coordenadas, sem data.",
+  "materias_novas": []
+ },
+ "minas-teto-propag": {
+  "fato_novo": false,
+  "ultimo_fato": "9/12: Assembleia de Minas aprova o teto de gastos em 2º turno; sanção não encontrada nas buscas de 21/12.",
+  "proximo": "Sanção e adesão formal ao Propag.",
+  "materias_novas": []
+ },
+ "sp-operacao-pastelaria": {
+  "fato_novo": false,
+  "ultimo_fato": "2-3/12: Gaeco cumpre mandados em Barueri e Osasco; sem fato novo nas buscas de 21/12.",
+  "proximo": "Denúncia e sindicâncias.",
+  "materias_novas": []
+ },
+ "leilao-baterias-2026": {
+  "fato_novo": false,
+  "ultimo_fato": "4/12: segunda etapa contrata 824 MW, total de cerca de 3 GW; sem fato novo nas buscas de 21/12.",
+  "proximo": "Homologação, contratos e PL 3.716/2026.",
+  "materias_novas": []
+ },
+ "projeto-antifaccoes-contratos": {
+  "fato_novo": false,
+  "ultimo_fato": "2/12: Lula assina o projeto; relator não identificado nas buscas de 21/12.",
+  "proximo": "Distribuição e relatoria no Congresso.",
+  "materias_novas": []
+ },
+ "brb-federalizacao": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: Celina Leão convoca funcionários do BRB para 23/12; MP 1.408 de 19/12 regulamenta o socorro, que depende da adesão dos tribunais.",
+  "proximo": "Reunião na quarta (23), adesão dos cinco TJs e votação da MP.",
+  "materias_novas": [
+   "brb_caixa_celina_fazenda_nega_26"
+  ]
+ },
+ "juscelino-stf": {
+  "fato_novo": false,
+  "ultimo_fato": "15/12: julgamento retirado da pauta virtual para sessão presencial; sem nova data nas buscas de 21/12.",
+  "proximo": "Nova data na Primeira Turma.",
+  "materias_novas": []
+ },
+ "rio-bonito-prefeito": {
+  "fato_novo": false,
+  "ultimo_fato": "11/12: suspeito de atirar é preso; sem fato novo nas buscas de 21/12.",
+  "proximo": "Identificação do mandante e do segundo participante.",
+  "materias_novas": []
+ },
+ "rj-plantao-upas": {
+  "fato_novo": false,
+  "ultimo_fato": "Meados de dezembro: greve nas UPAs estaduais seguia, com relatos de falta de remédios (17/12); sem fato de 20/12 nas buscas.",
+  "proximo": "Proposta formal e assembleia dos médicos.",
+  "materias_novas": []
+ },
+ "_varredura": {
+  "Política:Planalto": "Lula negocia ministérios com o Centrão (20/12) e prepara indulto de Natal sem 8 de janeiro nem facções (indulto_natal_lula_21).",
+  "Política:Congresso": "Nada de 20/12 além do que já está coberto; PEC do fim da reeleição ficou para depois e o Congresso entra em recesso nesta semana.",
+  "Política:Judiciário": "STF deve julgar o adiamento da reforma tributária e as emendas impositivas; caso Master fica para 2027.",
+  "Política:partidos": "Republicanos deve se reunir com Lula em 21 ou 22/12, com resistência de Tarcísio.",
+  "Economia": "FGV Agro sobre 5x2 no agro; convocação de Celina sobre o BRB; Focus sai nesta segunda e IPCA-15 na quarta."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "eua_relatorio_fraude_midterms_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · EUA",
+  "hora": "20/12",
+  "t": "Trump diz ter recebido relatório sigiloso sobre fraude nas eleições, sem apresentar conclusões",
+  "sub": "Grupo da Casa Branca ganha prazo até 28 de janeiro; inteligência não anunciou irregularidade na votação de novembro.",
+  "dado": {
+   "n": "28/1",
+   "l": "novo prazo do grupo de trabalho da Casa Branca"
+  },
+  "resumo": "Donald Trump afirmou no domingo (20) que um relatório sobre fraude eleitoral e interferência estrangeira foi entregue e está temporariamente sob sigilo. Ele não revelou conclusões nem data de divulgação e prorrogou até 28 de janeiro o grupo de trabalho da Casa Branca que trata do tema. A inteligência informou ter concluído a avaliação das eleições de novembro, sem anunciar irregularidades. Os democratas venceram com folga o pleito.",
+  "fundo": "O presidente dos Estados Unidos, Donald Trump, do Partido Republicano (direita), afirmou no domingo (20) que um relatório sobre fraude eleitoral e interferência estrangeira foi entregue e está, por ora, sob sigilo. Em sua rede, a Truth Social, ele chamou o documento de abrangente e muito preciso, mas não apresentou conclusões, autor nem data de divulgação.\n\nTrump disse que o texto será liberado no momento adequado e que sua equipe jurídica trabalha para isso nas próximas semanas. Agradeceu ao diretor de Inteligência Nacional, Jay Clayton, confirmado pelo Senado em julho por 51 votos a 47, e ao grupo de trabalho da Casa Branca sobre transparência e integridade eleitoral. O grupo, que se encerraria em 31 de dezembro, teve o prazo estendido até 28 de janeiro porque, segundo o presidente, suas descobertas são extensas.\n\n## O que se sabe do documento\n\nNa sexta (18), o escritório do diretor de Inteligência informou ter concluído a avaliação obrigatória sobre as eleições de meio de mandato de 3 de novembro e enviado o texto sigiloso ao presidente, ao gabinete e a parlamentares. Trump não esclareceu se o relatório que citou é o mesmo. A avaliação decorre de uma ordem executiva de 2018, que dá 45 dias à inteligência para analisar interferência externa e não exige publicação. Depois dela, o secretário de Justiça e o de Segurança Interna têm outros 45 dias para dizer se houve efeito material sobre a votação ou a apuração.\n\n## Acusações sem prova\n\nNo sábado (19), Trump escreveu que seu gabinete tem evidências impressionantes de ameaças às eleições e citou documentos recém-localizados, que relacionou ao ex-presidente Barack Obama e à investigação sobre a Rússia. Na véspera, ele havia repassado uma publicação segundo a qual os militares teriam gravado o roubo das eleições de novembro. O escritório de inteligência não fez nenhum anúncio público de irregularidade.\n\nEm julho, o mesmo grupo de trabalho, de três membros e chefiado por John Solomon, apoiou a tese de Trump de que a eleição de 2020 foi roubada e de que a China obteve dados de eleitores. Especialistas em eleições classificaram as alegações como sem fundamento. Em 2020, autoridades eleitorais federais e estaduais disseram não ter encontrado indício de que algum sistema de votação tivesse apagado, perdido ou alterado votos.\n\n## O pano de fundo político\n\nOs democratas, de oposição, conquistaram maiorias amplas nas eleições de novembro, inclusive em distritos redesenhados para favorecer republicanos. Trump vinha defendendo o SAVE America Act, projeto sobre regras de votação que não reuniu apoio republicano suficiente no Senado. Até agora, o governo não apresentou evidência de que algum resultado tenha sido alterado.\n\n## O que vem agora\n\nA divulgação depende da desclassificação prometida por Trump, sem data. O grupo de trabalho segue ativo até 28 de janeiro, já com o novo Congresso instalado.\n\nNUMS 45 dias|prazo da avaliação de inteligência;28/1|novo fim do grupo de trabalho;51 a 47|votação que confirmou Clayton",
+  "fontes": [
+   [
+    "Rio Times (publicação de Trump e prazos)",
+    "https://riotimesonline.com/trump-election-fraud-interference-report-classified-2026"
+   ],
+   [
+    "Democracy Docket (acusações e contexto)",
+    "https://www.democracydocket.com/news-alerts/trump-teases-stunning-evidence-of-election-threats-from-white-house-taskforce-thats-yet-to-produce-credible-proof-of-any-fraud/"
+   ],
+   [
+    "g1 (relatório sob sigilo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml"
+   ]
+  ]
+ }
+}

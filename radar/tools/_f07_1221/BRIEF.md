@@ -1,7 +1,7 @@
 # Brief dos redatores: Radar Oficina Política, edição das 07h de segunda, 21/12/2026
 
 Repo: /home/claude/op-apuracao2turno (já clonado; NÃO faça git, NÃO edite radar/_edicao.php nem pautas.json, NÃO rode publicar.cjs; quem monta e publica é o editor).
-Hoje é SEGUNDA, 21/12/2026, ~06h19 em Brasília (a edição anterior é a de ontem, domingo 20/12 19h). PRAZO DURO (confira com `TZ=America/Sao_Paulo date`): grave cada matéria assim que ficar pronta (uma por vez), na ordem de prioridade da sua lista. O editor monta a passada 1 às 06:50; TERMINE E RESPONDA até 06:47, sem exceção (o que não couber fica de fora). Seja rápido: ~3 min por matéria. Escreva UMA matéria por vez e grave o arquivo logo que estiver pronta.
+Hoje é SEGUNDA, 21/12/2026, ~06h32 em Brasília (a edição anterior é a de ontem, domingo 20/12 19h). PRAZO DURO (confira com `TZ=America/Sao_Paulo date`): grave cada matéria assim que ficar pronta (uma por vez), na ordem de prioridade da sua lista. A passada 1 já foi publicada (06:30); esta é a passada 2. TERMINE E RESPONDA até 07:08, sem exceção. Seja rápido: ~3 min por matéria. Escreva UMA matéria por vez e grave o arquivo logo que estiver pronta.
 
 ## Ferramentas
 - `node radar/tools/artigo.cjs <palavras>` (trechos de reportagens já baixadas ; o editor atualiza o arquivo se o coletor trouxer coleta nova; `--url <link>`) - rápido, use primeiro.
@@ -28,3 +28,10 @@ Hoje é SEGUNDA, 21/12/2026, ~06h19 em Brasília (a edição anterior é a de on
 ## Resposta final
 Só uma lista curta: id | tipo | palavras | nº fontes, e quantas buscas/consultas fez. Faça ao menos 10 buscas/consultas.
 Atenção: o WebFetch pode pedir permissão que ninguém responde (perde-se tempo); prefira artigo.cjs e o texto dos resultados do WebSearch.
+
+## Passada 2 (leia)
+- Manchetes novas (coleta de 06:15 de hoje) já estão em `_manchetes.json` e `_artigos.json`.
+- NÃO apague arquivos desta pasta (são de outros redatores); auxiliares só no scratchpad.
+- Todo `resumo` tem de ter 60 a 100 palavras. Toda "upd" sem "ampliada" precisa do campo `upd`. `hora` = 20/12 ou 21/12 (data do fato mais recente); sem fato de 20 ou 21/12, não escreva (salvo "ampliada").
+- Fontes: mínimo 2 veículos diferentes com link. Lide não cita veículo.
+- Verifique no scratchpad/ativas.txt e com `ls radar/tools/_f07_1221/` para não duplicar.

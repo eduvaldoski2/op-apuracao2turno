@@ -1,0 +1,70 @@
+{
+ "paraguai-pena": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: ex-senador diz que não haverá investigação séria do caso Ueno após homenagem da procuradora-geral a senador cartista; em 19/12, ABC Color apontou que ex-chefes do IPS seguem sem denúncia.",
+  "proximo": "Possível denúncia sobre o dinheiro do IPS e novos documentos da defesa de Julio Rey.",
+  "materias_novas": [
+   "paraguai_ueno_ips_21"
+  ]
+ },
+ "ucrania-paz": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: Ucrânia atinge de novo a ponte de Kerch e diz ter parado todo o transporte; trens suspensos sem prazo.",
+  "proximo": "Primeira trégua de 48 horas em 24/12; resposta russa ao ataque.",
+  "materias_novas": [
+   "ponte_crimeia_18_20"
+  ]
+ },
+ "israel-governo": {
+  "fato_novo": true,
+  "ultimo_fato": "21/12: visita de Eisenkot a Trump em Mar-a-Lago confirmada para terça; 20/12: premiê diz que não cederá à violência após protestos de apoiadores de Netanyahu.",
+  "proximo": "Encontro em 22/12; novo ato convocado por Netanyahu para sábado.",
+  "materias_novas": [
+   "israel_eisenkot_trump_22_20"
+  ]
+ },
+ "ira-oriente-medio": {
+  "fato_novo": false,
+  "ultimo_fato": "Sem fato novo de peso em 20-21/12 sobre Ormuz; TV estatal anunciou fechamento de repartições na terça para economizar energia.",
+  "proximo": "Situação em Ormuz e guerra no Iêmen.",
+  "materias_novas": []
+ },
+ "eua-meio-mandato": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: Trump diz que relatório sobre fraude e interferência nas eleições foi entregue e está sob sigilo; grupo de trabalho vai até 28/1.",
+  "proximo": "Desclassificação prometida, sem data.",
+  "materias_novas": [
+   "eua_relatorio_fraude_midterms_21"
+  ]
+ },
+ "transicao-bc-chile": {
+  "fato_novo": false,
+  "ultimo_fato": "17/12: governo Kast busca apoio do PPD para aprovar Fontaine no Banco Central; sem fato novo em 20-21/12.",
+  "proximo": "Votação no Senado na terça (22), segundo a matéria chile_bc_fontaine_17.",
+  "materias_novas": []
+ },
+ "indultos-venezuela": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: negociadora opositora Dinorah Figuera projeta novo Tribunal Supremo até janeiro e eleição presidencial no fim de 2027.",
+  "proximo": "Anúncio dos 32 magistrados; depois, renovação do CNE.",
+  "materias_novas": [
+   "venezuela_tsj_figuera_21"
+  ]
+ },
+ "libano-hezbollah": {
+  "fato_novo": true,
+  "ultimo_fato": "20/12: Hezbollah leva cerca de 200 mil às ruas de Beirute; tiroteio após o ato mata duas pessoas.",
+  "proximo": "Investigação das mortes; continuidade dos protestos e caso no Conselho Judicial.",
+  "materias_novas": [
+   "libano_hezbollah_protestos_08",
+   "franca_israel_libano_barrot_21"
+  ]
+ },
+ "_varredura": {
+  "Mundo:chefes": "Trump anuncia relatório sigiloso sobre fraude eleitoral (20/12), coberto; Lula comenta não ter se levantado para Trump no G20.",
+  "Mundo:vizinhos": "Kast fez a 4ª reforma ministerial no Chile (manchete da Folha, não coberta aqui); Rio Paraguai chegou a 9,24 m e ampliou área de evacuação (21/12); Venezuela: roteiro eleitoral, coberto.",
+  "Mundo:guerras": "Ponte da Crimeia atacada em 20/12 e tiroteio em Beirute, cobertos; houthis e Arábia Saudita seguem em escalada (19-20/12), já com matéria.",
+  "Mundo:eua_china_europa": "China confirma negociar extensão da trégua comercial com os EUA antes de 10/1 (18/12, Fortune); Senado dos EUA aprova restrições a chips (20/12), já com matéria.",
+  "Mundo:economia": "Busca sem fato confirmado de 20 ou 21/12 sobre mercados globais; só semana de bancos centrais anterior (14/12)."
+ }
+}

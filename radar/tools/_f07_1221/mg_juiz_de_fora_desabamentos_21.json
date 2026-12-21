@@ -1,0 +1,40 @@
+{
+ "id": "mg_juiz_de_fora_desabamentos_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas Gerais · Chuvas",
+  "hora": "21/12",
+  "t": "Desabamentos em Juiz de Fora matam ao menos um e mobilizam buscas noite adentro",
+  "sub": "Uma casa ruiu no Granbery e outra no bairro Borboleta durante o temporal de domingo; várias pessoas foram retiradas com vida dos escombros.",
+  "dado": {
+   "n": "2",
+   "l": "imóveis que desabaram no domingo em Juiz de Fora"
+  },
+  "resumo": "Dois imóveis desabaram em Juiz de Fora, na Zona da Mata mineira, durante o temporal de domingo (20). No bairro Granbery, um homem de 58 anos morreu e uma jovem de 25 foi resgatada ferida; uma mulher da mesma casa era procurada. No Borboleta, ao menos cinco pessoas foram retiradas com vida até a noite, segundo um dos balanços, e havia outras sob busca. O Hospital de Pronto Socorro restringiu o atendimento para receber as vítimas.",
+  "fundo": "Dois imóveis desabaram em Juiz de Fora, na Zona da Mata mineira, entre a tarde e a noite de domingo (20), durante um temporal com granizo e alagamentos. No bairro Granbery, na região central, um homem de 58 anos morreu soterrado. No Borboleta, na Zona Oeste, bombeiros retiraram moradores com vida e continuaram as buscas noite adentro.\n\n## A casa do Granbery\n\nO primeiro colapso ocorreu por volta das 17h40, na rua José Romão Guedes, em uma casa de três andares que veio abaixo por completo. Uma jovem de 25 anos foi resgatada consciente, com fratura exposta em um tornozelo, e levada ao hospital. O homem encontrado morto era o advogado Carlos Otávio Ferreira Del Lhano, segundo o portal Mídia Mineira, que identificou a jovem como filha dele.\n\nOs bombeiros procuravam ainda uma mulher que estava no imóvel. O Mídia Mineira informou na madrugada desta segunda que ela havia sido localizada e tratou o caso como a segunda morte, confirmação que os demais balanços, fechados na noite de domingo, ainda não traziam. A Defesa Civil determinou a saída preventiva de moradores de um prédio e de uma casa vizinhos.\n\n## O desabamento no Borboleta\n\nPor volta das 20h, outro imóvel ruiu na rua José Lourenço Kelmer. Os primeiros relatos dos bombeiros falavam em quatro resgatados e oito desaparecidos. Até cerca de 22h, um balanço posterior apontava cinco pessoas retiradas com vida, entre elas uma criança, um homem que conversava com as equipes sob os escombros e um adulto e uma criança ainda não localizados. Os números eram preliminares.\n\nCom a chegada dos feridos, o Hospital de Pronto Socorro (HPS) passou a receber apenas casos de urgência ligados à tragédia, sem previsão de normalizar o serviço. A prefeitura orientou os demais pacientes a procurar as Unidades de Pronto Atendimento (UPAs).\n\nA chuva foi intensa em pouco tempo: em cerca de uma hora, foram 42,3 mm no bairro Floresta e 33,8 mm no Centro, segundo dados da prefeitura. O município abriu um abrigo emergencial no bairro Santa Luzia para famílias sob risco de deslizamento ou alagamento. Em fevereiro, a cidade já havia sido atingida por uma tragédia de chuvas com dezenas de mortos na Zona da Mata.\n\n## O que ainda não está confirmado\n\nAs causas dos desabamentos não foram divulgadas, e o total de mortos e desaparecidos ainda depende de um balanço oficial atualizado.\n\nNUMS 17h40|hora do primeiro desabamento;42,3 mm|chuva em cerca de uma hora no bairro Floresta;58|idade do morto confirmado no Granbery",
+  "fontes": [
+   [
+    "O Tempo (Granbery)",
+    "https://www.otempo.com.br/cidades/2026/12/20/corpo-de-homem-e-encontrado-apos-desabamento-em-juiz-de-fora-mulher-segue-desaparecida"
+   ],
+   [
+    "O Tempo (Borboleta)",
+    "https://www.otempo.com.br/cidades/2026/12/20/novo-desabamento-em-juiz-de-fora-deixa-oito-desaparecidos-quatro-foram-resgatados"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/gerais/2026/12/7557548-desabamento-em-juiz-de-fora-deixa-um-morto-e-um-ferido-buscas-continuam.html"
+   ],
+   [
+    "Mídia Mineira",
+    "https://www.midiamineira.com.br/2026/12/desabamentos-deixam-dois-mortos-e.html"
+   ],
+   [
+    "O Tempo (hospital)",
+    "https://www.otempo.com.br/cidades/2026/12/20/hospital-de-juiz-de-fora-restringe-atendimento-para-priorizar-vitimas-de-desabamentos"
+   ]
+  ]
+ }
+}

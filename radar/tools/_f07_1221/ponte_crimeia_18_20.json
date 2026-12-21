@@ -1,0 +1,40 @@
+{
+ "id": "ponte_crimeia_18_20",
+ "tipo": "upd",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Ucrânia · Rússia",
+  "hora": "20/12",
+  "t": "Ucrânia volta a atingir a ponte da Crimeia e diz ter parado todo o transporte, a quatro dias da trégua",
+  "sub": "Moscou suspende os trens sem prazo de retomada; primeiro cessar-fogo de fim de ano está previsto para quinta-feira.",
+  "dado": {
+   "n": "20+",
+   "l": "impactos no trecho ferroviário, segundo Kiev"
+  },
+  "resumo": "A Ucrânia atacou de novo a ponte de Kerch na madrugada de domingo (20) e afirmou ter interrompido todo o transporte entre a Rússia e a Crimeia, com mais de 20 impactos no trecho ferroviário. Moscou suspendeu os trens para inspeção, sem prazo para retomada, e prometeu reparos rápidos. Foi o segundo ataque em três dias, pouco antes do primeiro dos três cessares-fogo de fim de ano.",
+  "upd": "Novo ataque no domingo (20), com mísseis Flamingo segundo Kiev, voltou a parar a ferrovia; desta vez a Rússia não deu prazo para retomada.",
+  "fundo": "A Ucrânia voltou a atacar a ponte de Kerch, que liga a Rússia à Crimeia, na madrugada de domingo (20), e afirmou ter interrompido todo o transporte pela travessia. O Estado-Maior ucraniano informou mais de 20 impactos no trecho ferroviário, no segundo ataque em três dias, a quatro dias do primeiro cessar-fogo de fim de ano.\n\nSegundo Kiev, mísseis de cruzeiro FP-5 Flamingo, de fabricação ucraniana, acertaram o ponto em que uma coluna do arco encontra o tabuleiro. A operação teria danificado um arco, um pilar, uma junta estrutural e os trilhos. Imagens de satélite divulgadas por um canal de análise de fontes abertas indicaram deformação relevante no arco ferroviário, mas a extensão dos estragos ainda depende de imagens de maior resolução.\n\n## A reação russa\n\nO chefe da Crimeia nomeado por Moscou afirmou que mais de 200 drones e mísseis foram lançados contra a travessia. O Ministério dos Transportes russo suspendeu a circulação de trens para inspeção, sem prazo para retomada, e a operadora de passageiros informou atrasos em quatro composições. O porta-voz do Kremlin, Dmitry Peskov, disse que os danos serão reparados o mais rápido possível.\n\n## Um alvo recorrente\n\nA ponte, de 19 quilômetros, foi construída depois da anexação da península, em 2014, e inaugurada por Vladimir Putin em 2018. Para Moscou, é uma rota logística importante e um símbolo do domínio sobre a Crimeia. Desde 2022, foi atingida várias vezes. Em novembro, mísseis e drones derrubaram um arco de aço e parte da pista rodoviária no estreito, e a Rússia passou a depender do corredor terrestre pelas áreas ocupadas de Donetsk e Zaporizhzhia.\n\nNa noite de sexta (18), outro ataque com drones já havia suspendido os trens por algumas horas. O vice-premiê russo Marat Khusnullin disse então que não houve dano crítico e que a ponte continuaria funcionando. O Ministério da Defesa russo informou ter interceptado 341 drones naquela noite. O Instituto para o Estudo da Guerra, centro de pesquisa americano, avalia que os ataques repetidos degradaram seriamente as linhas de abastecimento russas para a península.\n\n## Trégua à vista\n\nRússia e Ucrânia devem observar três cessares-fogo de 48 horas entre 24 de dezembro e 8 de janeiro, no Natal ocidental, no Ano Novo e no Natal ortodoxo. As pausas saíram de um incentivo do presidente dos Estados Unidos, Donald Trump, após conversa com Putin. No domingo, o papa Leão XIV disse esperar que a trégua abra caminho para um cessar-fogo definitivo e para uma paz justa e duradoura.\n\nNa semana passada, os dois países também fizeram a maior troca de prisioneiros da guerra, de 3.404 pessoas, acompanhada na Bielorrússia pelos enviados americanos Steve Witkoff e Jared Kushner. Apesar disso, o presidente ucraniano, Volodymyr Zelensky, afirmou na quinta que a Rússia não está pronta para uma desescalada real.\n\n## O que vem agora\n\nA primeira trégua está prevista para começar na quinta-feira (24). Resta saber quanto tempo a ferrovia ficará parada e como Moscou responderá ao novo ataque.\n\nNUMS 20+|impactos no trecho ferroviário, segundo Kiev;200+|drones e mísseis, segundo a administração russa;3|tréguas de 48 horas previstas",
+  "fontes": [
+   [
+    "SOFX (ataque de domingo)",
+    "https://www.sofx.com/ukraine-says-flamingo-missiles-hit-crimean-bridge-rail-arch-halting-train-traffic/"
+   ],
+   [
+    "Al Jazeera (ataque de sexta e tréguas)",
+    "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+   ],
+   [
+    "Ahram Online (ponte e troca de prisioneiros)",
+    "https://english.ahram.org.eg/News/586178.aspx"
+   ],
+   [
+    "South China Morning Post (dano de sexta)",
+    "https://scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+   ],
+   [
+    "Brasil de Fato (papa e trégua)",
+    "https://www.brasildefato.com.br/2026/12/20/leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em-cuba/"
+   ]
+  ]
+ }
+}

@@ -5,7 +5,6 @@
   "ed": "economia",
   "k": "Economia · Orçamento",
   "hora": "20/12",
-  "ampliada": true,
   "t": "Superávit de R$ 108,5 bilhões no Orçamento de 2027 depende de receita revista e gastos fora da meta",
   "sub": "Órgão de análise do Senado calcula déficit de R$ 86,1 bilhões no mesmo texto, que reserva R$ 87,9 bilhões a investimentos.",
   "dado": {
@@ -31,6 +30,7 @@
     "Valor Econômico",
     "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
    ]
-  ]
+  ],
+  "upd": "Passa a contrapor o superávit previsto no texto aprovado ao déficit de R$ 86,1 bilhões calculado pela Instituição Fiscal Independente."
  }
 }

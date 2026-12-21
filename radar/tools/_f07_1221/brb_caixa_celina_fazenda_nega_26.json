@@ -1,0 +1,40 @@
+{
+ "id": "brb_caixa_celina_fazenda_nega_26",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · BRB",
+  "hora": "20/12",
+  "t": "Celina convoca funcionários do BRB para apresentar metas de recuperação, e acordo ainda depende dos tribunais",
+  "sub": "Maranhão concordou em passar os depósitos judiciais à Caixa; a Bahia pediu mais prazo para analisar os termos.",
+  "dado": {
+   "n": "R$ 3 bi",
+   "l": "empréstimo da Caixa ao BRB em dez anos"
+  },
+  "resumo": "Celina Leão anunciou reunião com os funcionários do BRB na quarta-feira (23) para apresentar as metas de recuperação do banco. A medida provisória publicada no sábado prevê empréstimo de R$ 3 bilhões da Caixa e uma estatal para assumir depósitos judiciais e precatórios. A eficácia total depende da adesão de cinco Tribunais de Justiça: o do Maranhão concordou, e o da Bahia pediu mais prazo.",
+  "fundo": "A governadora do Distrito Federal, Celina Leão (PP, direita), convocou todos os funcionários do Banco de Brasília (BRB) para uma reunião na quarta-feira (23), às 8h, na qual vai apresentar as metas do governo local para recuperar o banco. O anúncio foi feito no domingo (20), na Estrutural, um dia depois da publicação da medida provisória que dá base ao socorro.\n\n\"Vamos chamar todos os trabalhadores\", disse a governadora, que afirmou querer regras internas mais rígidas de controle e corte de gastos públicos com a colaboração dos servidores. Sobre o balanço do banco, ainda não divulgado, ela disse que não pode antecipar data, porque o tema segue normas da Comissão de Valores Mobiliários (CVM), mas garantiu que o documento vai sair.\n\n## O que prevê o acordo\n\nA medida provisória 1.408/2026, assinada no sábado (19) pelo presidente Luiz Inácio Lula da Silva (PT, partido de esquerda) e publicada em edição extra do Diário Oficial, regulamenta o acordo homologado na sexta (18) pelo ministro Luiz Fux, do Supremo Tribunal Federal (STF), entre o Distrito Federal e a União. A Caixa Econômica Federal vai emprestar R$ 3 bilhões ao BRB, em prazo de dez anos, sem aval da União.\n\nO plano cria uma empresa pública não financeira do Distrito Federal para assumir depósitos judiciais e administrativos, precatórios, requisições de pequeno valor e fianças, somando cerca de R$ 24 bilhões em obrigações. Carteiras de crédito compradas do Banco Master devem sair do balanço do BRB. A crise do banco, fundado em 1964, decorre das perdas em operações com o Master, investigadas pela Operação Compliance Zero, da Polícia Federal.\n\n## Adesão dos tribunais\n\nO acordo só tem eficácia plena com a adesão formal dos Tribunais de Justiça que mantêm depósitos no banco, os do Distrito Federal, da Bahia, de Alagoas, do Maranhão e da Paraíba, e com novos contratos com a Caixa. O Tribunal de Justiça do Maranhão manifestou concordância com a transferência da gestão dos depósitos para a Caixa. No estado, a Ordem dos Advogados do Brasil (OAB) contabiliza 124 reclamações sobre demora na liberação de valores, que envolvem 288 processos.\n\nNa Bahia, o tribunal pediu mais prazo para analisar os termos, embora a transferência de recursos para a Caixa já tenha começado de forma gradual.\n\n## O que vem agora\n\nA reunião com os funcionários está marcada para quarta (23). A medida provisória precisa ser votada pelo Congresso para não perder a validade, e a adesão dos cinco tribunais segue pendente.\n\nNUMS R$ 3 bi|empréstimo da Caixa em dez anos;R$ 24 bi|obrigações judiciais que vão para a nova estatal;5|Tribunais de Justiça que precisam aderir",
+  "fontes": [
+   [
+    "Correio Braziliense (reunião com funcionários)",
+    "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557413-celina-anuncia-reuniao-com-funcionarios-do-brb-para-quarta-feira-23.html"
+   ],
+   [
+    "Agora Litoral (acordo e falas)",
+    "https://agoralitoral.com.br/2026/12/20/celina-reunira-funcionarios-do-brb-para-tratar-de-acordo-com-a-uniao/"
+   ],
+   [
+    "Agência Brasil (medida provisória)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+   ],
+   [
+    "O Imparcial (Tribunal do Maranhão)",
+    "https://oimparcial.com.br/justica/2026/12/tjma-aprova-acordo-que-preve-transferencia-de-depositos-judiciais-do-brb-para-a-caixa/"
+   ],
+   [
+    "A Tarde (Tribunal da Bahia)",
+    "https://atarde.com.br/bahia/bahia-pode-transferir-depositos-judiciais-do-brb-para-a-caixa-1413278"
+   ]
+  ],
+  "upd": "Celina Leão marcou para quarta (23) reunião com os funcionários do BRB, e os tribunais do Maranhão e da Bahia passaram a se posicionar sobre a transferência dos depósitos."
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "marinho_resistencia_jornada_16",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Trabalho",
+  "hora": "20/12",
+  "t": "Escala 5x2 pode exigir 313 mil contratações no agronegócio e elevar folha em 6,2%, estima FGV",
+  "sub": "Lula criticou empresários que tentaram barrar a mudança no STF, e o presidente do TST disse que não é preciso nova lei.",
+  "dado": {
+   "n": "313,5 mil",
+   "l": "postos necessários no agronegócio com jornada de 40 horas"
+  },
+  "resumo": "Estudo da FGV Agro estima que o agronegócio precisará de cerca de 313,5 mil novos postos em tempo integral para manter a produção com jornada de 40 horas, com alta de 6,2% na folha. A nova escala começou em 16 de dezembro, com 42 horas semanais. No domingo (20), o presidente Lula admitiu problemas pontuais e criticou empresários que recorreram ao Supremo contra a mudança.",
+  "fundo": "A escala 5x2 no agronegócio pode exigir cerca de 313,5 mil novos postos de trabalho em tempo integral para manter a produção e elevar em 6,2% a despesa do setor com folha de pagamento. A estimativa é do Centro de Estudos do Agronegócio da Fundação Getulio Vargas (FGV Agro) e foi divulgada no domingo (20), quatro dias depois de a nova escala começar a valer no país.\n\n## O que diz o estudo\n\nO cálculo considera a redução da jornada de 44 para 40 horas semanais, patamar previsto para dezembro de 2027, sem corte de salário. Das vagas projetadas, 110,1 mil ficariam na agropecuária e 203,4 mil na agroindústria. As maiores demandas apareceriam no abate e fabricação de carne, com 40,9 mil postos, na criação de bovinos, com 24,4 mil, e na cana-de-açúcar, com 22,1 mil. Os números indicam a mão de obra necessária para repor as horas perdidas e não garantem contratações.\n\nO custo médio da hora trabalhada subiria mais no arroz (8,7%), na suinocultura (8,5%), no algodão (8,3%), na bovinocultura (7,8%) e na cana (7,7%). A análise parte de dados da PNAD Contínua, pesquisa domiciliar do Instituto Brasileiro de Geografia e Estatística (IBGE), segundo a qual o trabalhador rural cumpre jornadas acima da média nacional. O economista Felippe Serigati afirmou que a produção no campo segue ciclos biológicos que não param, o que dificulta fixar escalas como em outros setores.\n\nA FGV Agro alertou que a mudança pode empurrar mais gente para a informalidade, já que o limite não alcança quem trabalha sem registro. Os empregados formais são 38% das 13,3 milhões de pessoas ocupadas no agronegócio. No Paraná, um levantamento anterior da federação da agricultura do estado (Faep) havia estimado 107 mil contratações e custo adicional de R$ 4,1 bilhões por ano.\n\n## Governo e Justiça do Trabalho\n\nTambém no domingo, o presidente Luiz Inácio Lula da Silva (PT, partido de esquerda) comemorou a nova escala em transmissão com o deputado federal André Janones (Rede-MG) e lamentou que empresários tenham recorrido ao Supremo Tribunal Federal (STF) para tentar barrar a mudança. Lula admitiu problemas em algumas categorias e disse que o Ministério do Trabalho e os sindicatos estão preparados para negociar soluções com os empresários.\n\nO presidente do Tribunal Superior do Trabalho (TST), Luiz Philippe Vieira de Mello Filho, disse em entrevista que não vê necessidade de uma nova lei para regulamentar a escala. Para o ministro, as normas já editadas permitem a implementação, e questões específicas podem ser resolvidas por negociação sindical.\n\nA adaptação dos contratos coletivos ainda está em curso. No primeiro dia de vigência, 16 de dezembro, o Ministério do Trabalho contou 37.405 acordos e convenções em vigor, dos quais 17.365, ou 46,4%, tinham cláusulas incompatíveis com as novas regras. Indústria, transporte e logística, e hotelaria, alimentação e turismo concentravam as irregularidades.\n\n## O que vem agora\n\nA jornada, hoje de 42 horas, deve chegar a 40 horas em dezembro de 2027. Até lá, empresas e sindicatos precisam ajustar os acordos coletivos às novas regras.\n\nNUMS 313,5 mil|vagas projetadas pela FGV Agro no agronegócio;6,2%|alta estimada da folha do setor;46,4%|acordos coletivos com cláusulas a ajustar",
+  "fontes": [
+   [
+    "O Alto Acre (estudo da FGV Agro)",
+    "https://oaltoacre.com/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo/"
+   ],
+   [
+    "ClicRDC (números por setor)",
+    "https://clicrdc.com.br/agricultura/escala-5x2-pode-gerar-mais-de-300-mil-empregos-no-agro-e-elevar-custos-de-producao/"
+   ],
+   [
+    "Agência Brasil (live de Lula)",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais"
+   ],
+   [
+    "Folha (presidente do TST)",
+    "https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-tst-diz-que-escala-5x2-dispensa-nova-lei.shtml"
+   ],
+   [
+    "Diário de Pernambuco (acordos coletivos)",
+    "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732109-mte-pe-e-o-9-estado-com-mais-acordos-trabalhistas-para-ajustar-e-primeiro-dia-da-jornada-5x2.html"
+   ],
+   [
+    "Band (estimativa no Paraná)",
+    "https://www.band.com.br/agro/escala-5x2-impoe-novas-rotinas-e-eleva-custos-de-producao-no-campo"
+   ]
+  ],
+  "upd": "Entra o estudo da FGV Agro, que projeta 313,5 mil vagas e folha 6,2% maior no agronegócio, além da avaliação do presidente do TST de que a escala dispensa nova lei."
+ }
+}

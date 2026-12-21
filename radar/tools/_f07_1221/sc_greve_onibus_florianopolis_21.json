@@ -1,0 +1,32 @@
+{
+ "id": "sc_greve_onibus_florianopolis_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Santa Catarina · Transporte",
+  "hora": "21/12",
+  "t": "Motoristas marcam greve de ônibus na Grande Florianópolis a partir das 9h desta segunda",
+  "sub": "Categoria rejeitou proposta sobre a escala 5x2; Justiça do Trabalho determinou a circulação de ao menos 80% da frota.",
+  "dado": {
+   "n": "80%",
+   "l": "frota mínima determinada pela Justiça do Trabalho"
+  },
+  "resumo": "Trabalhadores do transporte coletivo de Florianópolis e região aprovaram, na noite de domingo (20), uma greve a partir das 9h desta segunda (21). O impasse é a implantação da escala 5x2, com jornada diária mais longa. O Tribunal Regional do Trabalho determinou a manutenção de ao menos 80% da frota, sob multa diária de R$ 100 mil ao sindicato. São José, Biguaçu e Palhoça também devem ser afetados.",
+  "fundo": "Os trabalhadores do transporte coletivo de Florianópolis e região aprovaram em assembleia, na noite de domingo (20), uma greve a partir das 9h desta segunda-feira (21). Segundo o Sintraturb, sindicato da categoria, os ônibus rodariam normalmente até esse horário e depois seriam recolhidos aos poucos, sem previsão de retorno.\n\n## O impasse da jornada\n\nA categoria rejeitou a proposta apresentada pelas empresas e pela prefeitura sobre a adoção da escala 5x2, com cinco dias de trabalho e dois de descanso. Hoje os motoristas cumprem 6h20 por dia, em seis dias, mais uma hora de intervalo. No modelo em discussão, para contratos de 38 horas semanais, a jornada passaria a 7h36 diárias em cinco dias, o que somaria 8h36 de permanência com o intervalo.\n\nO sindicato afirma que o novo formato pode esticar o tempo à disposição e prejudicar o descanso dos motoristas. Na quinta-feira (17), o Tribunal Regional do Trabalho da 12ª Região (TRT-12), que julga causas trabalhistas em Santa Catarina, autorizou provisoriamente a escala 5x2, desde que mantidas a carga horária contratual e a remuneração. A categoria já havia feito paralisações nos dias 15 e 16, a segunda delas das 9h às 17h.\n\n## Frota mínima\n\nA Justiça do Trabalho determinou que ao menos 80% da frota e das tripulações continuem circulando durante a greve, em todos os horários. O descumprimento pode render ao sindicato multa diária de R$ 100 mil.\n\nAlém da capital, a paralisação deve atingir cidades atendidas pelo sistema integrado, como São José, Biguaçu e Palhoça. Quem depende do transporte para trabalhar ou fazer compras na semana do Natal foi avisado do movimento apenas na noite anterior, quando a assembleia terminou.\n\nAté o anúncio da greve, não havia data informada para a volta da operação normal nem nova proposta aceita pelas duas partes.\n\n## O que vem agora\n\nA situação nas ruas a partir das 9h vai mostrar se o percentual fixado pela Justiça será cumprido. Novas rodadas de negociação ou decisões do TRT-12 podem encerrar o movimento.\n\nNUMS 9h|início previsto da greve;80%|frota mínima exigida;R$ 100 mil|multa diária ao sindicato",
+  "fontes": [
+   [
+    "ND Mais",
+    "https://ndmais.com.br/transportes/greve-geral-de-onibus-e-anunciada-em-florianopolis-e-passageiros-podem-ficar-sem-transporte-nesta-segunda-21/"
+   ],
+   [
+    "Diário do Transporte",
+    "https://diariodotransporte.com.br/2026/12/21/rodoviarios-do-transporte-publico-anunciam-greve-geral-e-onibus-podem-parar-em-florianopolis-sc-nesta-segunda-feira-21/"
+   ],
+   [
+    "SCC10",
+    "https://scc10.com.br/cidades/greve-onibus-grande-florianopolis-segunda-feira/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "df_temporal_arvores_20",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Distrito Federal · Chuvas",
+  "hora": "20/12",
+  "t": "Temporal derruba árvores em nove regiões do Distrito Federal",
+  "sub": "Uma árvore atingiu um carro e avenidas foram interditadas durante o atendimento; não houve registro de feridos.",
+  "dado": {
+   "n": "9",
+   "l": "regiões administrativas com quedas de árvores"
+  },
+  "resumo": "Um temporal derrubou árvores em nove regiões administrativas do Distrito Federal na tarde de domingo (20). O ponto de maior destaque foi a Avenida Central do Riacho Fundo I, onde várias caíram. Uma árvore atingiu um carro e avenidas precisaram ser interditadas para o trabalho das equipes. O Corpo de Bombeiros, que recebeu chamados entre 15h e 16h, não registrou feridos.",
+  "fundo": "Um temporal derrubou árvores em nove regiões administrativas do Distrito Federal na tarde deste domingo (20). O Corpo de Bombeiros Militar (CBMDF) recebeu os chamados entre 15h e 16h e mobilizou equipes de diferentes unidades para atender as ocorrências. Até o balanço da corporação, não havia registro de feridos.\n\n## Onde caíram as árvores\n\nAs quedas foram registradas no Riacho Fundo I, no Plano Piloto, na Asa Sul, na Candangolândia, no Núcleo Bandeirante, no Lago Sul, no Gama, em Sobradinho e no Jardim Botânico. As regiões administrativas são as divisões do Distrito Federal, que não é repartido em municípios.\n\nO ponto de maior destaque foi a Avenida Central do Riacho Fundo I, onde várias árvores tombaram. Houve um caso de árvore sobre um carro, e algumas avenidas foram interditadas enquanto as equipes trabalhavam na retirada de troncos e galhos. O número total de árvores derrubadas não foi informado.\n\n## Segundo temporal em poucos dias\n\nO episódio veio três dias depois de outra chuva forte. Na quinta-feira (17), os bombeiros haviam registrado 23 ocorrências em regiões como Planaltina, Taguatinga, Park Way, Riacho Fundo e Gama, e uma pessoa ficou levemente ferida no Riacho Fundo ao ser atingida por uma calha que se desprendeu.\n\nNaquele dia, o mau tempo também alcançou o Entorno, conjunto de cidades goianas vizinhas à capital. Em Cidade Ocidental, Valparaíso de Goiás e no distrito de Jardim Ingá, em Luziânia, houve alagamentos, destelhamentos, queda de muros e falta de energia, e um trecho da rodovia BR-040 ficou tomado pela água.\n\nA repetição aumenta a atenção para árvores com raízes enfraquecidas pelo solo encharcado, um risco comum no período chuvoso do Centro-Oeste, sobretudo para quem estaciona ou circula sob copas durante rajadas de vento.\n\nOs dois episódios têm em comum a queda de árvores sobre vias e veículos, com interrupções no trânsito enquanto as equipes fazem a desobstrução.\n\n## O que vem agora\n\nA liberação das vias depende da retirada das árvores pelas equipes. Os bombeiros não divulgaram balanço consolidado de danos materiais do domingo.\n\nNUMS 9|regiões administrativas atingidas no domingo;23|ocorrências registradas na quinta-feira (17);0|feridos informados no domingo",
+  "fontes": [
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/distrito-federal/temporal-atinge-o-df-e-derruba-arvores-em-regioes"
+   ],
+   [
+    "Jornal de Brasília",
+    "https://jornaldebrasilia.com.br/brasilia/temporal-derruba-arvores-em-diversas-regioes-do-df/"
+   ],
+   [
+    "Portal Notícias Goiás (temporal de quinta)",
+    "https://portalnoticiasgoias.com.br/temporal-provoca-quedas-de-arvores-alagamentos-e-danos-no-entorno/"
+   ]
+  ]
+ }
+}

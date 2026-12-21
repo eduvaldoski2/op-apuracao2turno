@@ -1,0 +1,37 @@
+{
+ "id": "incendio_correios_pituba_20",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Bahia · Salvador",
+  "hora": "20/12",
+  "t": "Fogo na antiga sede dos Correios em Salvador começou em material na área externa e foi controlado",
+  "sub": "Chamas se concentraram em um prédio anexo; a principal suspeita é de que tenham começado durante um serviço feito por funcionários da nova dona do imóvel.",
+  "dado": {
+   "n": "R$ 97,76 mi",
+   "l": "valor pelo qual o imóvel foi arrematado em junho"
+  },
+  "upd": "Os bombeiros informaram que o fogo começou em materiais armazenados na área externa, concentrou-se em um prédio anexo e foi controlado; surgiu a suspeita de ligação com um serviço no local.",
+  "resumo": "O incêndio que atingiu a antiga sede dos Correios na Pituba, em Salvador, no domingo (20), começou em materiais armazenados na área externa e se concentrou em um prédio anexo, segundo o Corpo de Bombeiros. O fogo foi controlado pouco depois. A principal suspeita é de que tenha começado durante um serviço de funcionários da empresa que hoje é dona do imóvel, arrematado em junho por R$ 97,76 milhões.",
+  "fundo": "O incêndio que atingiu a antiga sede dos Correios, no bairro da Pituba, em Salvador, no início da tarde de domingo (20), começou em materiais armazenados na área externa e se concentrou em um prédio anexo ao principal. O Corpo de Bombeiros Militar da Bahia informou que controlou as chamas pouco depois.\n\n## Suspeita recai sobre serviço no local\n\nA principal suspeita, apurada pela TV Bahia, é de que o fogo tenha começado durante um serviço executado por funcionários da empresa que agora é proprietária do imóvel. A hipótese ainda não foi confirmada por perícia.\n\nAs chamas subiram alto e a fumaça preta foi vista de diferentes pontos da cidade, assustando moradores de uma das áreas mais valorizadas da capital baiana. Além dos bombeiros, equipes da Defesa Civil de Salvador (Codesal) foram acionadas. A corporação não informou feridos.\n\n## O destino do imóvel\n\nO prédio foi arrematado por R$ 97,76 milhões em junho deste ano e tem projeto para dar lugar a um empreendimento imobiliário. O diretor de incorporação da construtora Moura Dubeux, ligada ao projeto, já havia previsto a demolição da antiga sede.\n\nAntes do incêndio, o imóvel desocupado vinha sendo invadido e saqueado, com registros de furtos relatados por moradores da região. A presença de materiais guardados na parte externa ajuda a explicar a intensidade da fumaça vista no domingo, embora a causa oficial ainda não tenha sido divulgada.\n\nO episódio acrescenta um capítulo à transição do endereço, que passou da estatal a um comprador privado neste ano. Enquanto a antiga estrutura não dá lugar ao novo empreendimento, o terreno segue no meio de um bairro densamente ocupado, onde a fumaça alcançou moradores do entorno. Por se tratar de um prédio anexo e de material depositado do lado de fora, o registro inicial não permite dizer se houve dano à estrutura principal da antiga sede.\n\nO esclarecimento dessa dúvida e da origem das chamas cabe à perícia, que poderá confirmar ou descartar a relação com o serviço que era feito no local.\n\n## O que vem agora\n\nA apuração da causa depende da perícia. O andamento do empreendimento depende do projeto e das autorizações de obra na prefeitura.\n\nNUMS R$ 97,76 mi|valor do arremate do imóvel;junho|mês do arremate",
+  "fontes": [
+   [
+    "g1 BA",
+    "https://g1.globo.com/ba/bahia/noticia/2026/12/20/incendio-em-salvador.ghtml"
+   ],
+   [
+    "A Tarde",
+    "https://atarde.com.br/salvador/incendio-de-grandes-proporcoes-atinge-antigo-predio-dos-correios-na-pituba-1413255"
+   ],
+   [
+    "Metro1",
+    "https://www.metro1.com.br/noticias/cidade/193126,incendio-atinge-antigo-predio-dos-correios-na-pituba"
+   ],
+   [
+    "Bahia Notícias",
+    "https://www.bahianoticias.com.br/noticia/320206-video-diretor-de-incorporacao-da-moura-dubeux-preve-demolicao-do-antigo-predio-dos-correios-na-pituba-em-salvador"
+   ]
+  ]
+ }
+}

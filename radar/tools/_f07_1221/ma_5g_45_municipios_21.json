@@ -1,0 +1,28 @@
+{
+ "id": "ma_5g_45_municipios_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Maranhão · Conectividade",
+  "hora": "20/12",
+  "t": "Maranhão chega a 45 municípios com faixa liberada para o 5G, um em cada cinco",
+  "sub": "Liberação da frequência não garante oferta imediata do serviço; 4G chegou a 17 localidades do interior pelas metas do leilão.",
+  "dado": {
+   "n": "45",
+   "l": "municípios maranhenses com faixa liberada para o 5G"
+  },
+  "resumo": "O Maranhão tem 45 dos seus 217 municípios com a faixa de frequência liberada para a instalação do 5G, ou 20,7% do total, com alcance potencial de 4,6 milhões de pessoas, segundo dados do Ministério das Comunicações. A liberação não significa que o serviço já esteja disponível nas cidades. O estado também teve 17 localidades do interior atendidas com 4G, como parte das obrigações assumidas pelas operadoras no leilão.",
+  "fundo": "O Maranhão tem 45 de seus 217 municípios com a faixa de frequência liberada para a implantação do 5G, a quinta geração da internet móvel. O número, equivalente a 20,7% das cidades do estado, consta de dados do Ministério das Comunicações divulgados na quinta-feira (18) e detalhados neste domingo (20).\n\n## Liberada, mas não instalada\n\nEssas cidades reúnem um alcance potencial de 4.611.708 pessoas. O dado, porém, não mede quem já usa a tecnologia. A liberação da faixa é uma etapa necessária para que as operadoras instalem o 5G, mas não garante que o serviço esteja à venda nos municípios contemplados.\n\nA distinção importa para quem mora no interior: ter a frequência desimpedida permite a instalação de antenas, e a cobertura efetiva depende do investimento das empresas em cada cidade e bairro. Até lá, o sinal disponível continua sendo o das gerações anteriores.\n\n## 4G no interior\n\nNo mesmo balanço, 17 localidades distribuídas em 16 municípios maranhenses passaram a ser atendidas com 4G. A expansão faz parte dos compromissos que as operadoras assumiram no leilão do 5G, que também fixou metas para levar conexão a áreas afastadas dos grandes centros.\n\nNo país, 1.719 municípios têm a faixa liberada para o 5G, número 16,6% acima da meta prevista para 2026. Já o 4G ligado aos compromissos do leilão alcançou 3.402 localidades em 1.816 municípios brasileiros.\n\nOs compromissos fazem parte das regras do leilão, pelo qual as empresas vencedoras das faixas assumiram obrigações de investimento, além do direito de explorar o serviço. Para o Ministério das Comunicações, o resultado nacional mostra o programa à frente do cronograma fixado para este ano.\n\nNo Maranhão, o contraste está no tamanho do que ainda falta: 172 dos 217 municípios, ou quase quatro em cada cinco, seguem fora da lista de cidades com a frequência liberada. O balanço também trata separadamente as duas tecnologias, de modo que uma localidade atendida com 4G não passa, por isso, a contar com o 5G.\n\n## O que vem agora\n\nA próxima etapa é a instalação da infraestrutura pelas operadoras. O calendário de oferta comercial em cada um dos 45 municípios maranhenses não foi informado no balanço.\n\nNUMS 45|municípios do Maranhão com faixa liberada;4,6 milhões|alcance potencial de pessoas;17|localidades atendidas com 4G",
+  "fontes": [
+   [
+    "g1 MA",
+    "https://g1.globo.com/ma/maranhao/noticia/2026/12/20/internet-5g-tem-faixa-liberada-em-45-municipios-do-ma-cobertura-4g-chega-a-17-localidades-do-interior-do-estado.ghtml"
+   ],
+   [
+    "O Imparcial",
+    "https://oimparcial.com.br/cidades/2026/12/maranhao-tem-45-municipios-com-faixa-liberada-para-implantacao-do-5g/"
+   ]
+  ]
+ }
+}

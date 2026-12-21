@@ -5,7 +5,6 @@
   "ed": "economia",
   "k": "Economia · Salário mínimo",
   "hora": "20/12",
-  "ampliada": true,
   "t": "Salário mínimo de R$ 1.743 deve ter decreto antes do Natal e chega ao bolso em fevereiro",
   "sub": "Piso sobe R$ 122, com 2,5% de ganho real, e reajusta aposentadorias, BPC, abono e seguro-desemprego.",
   "dado": {
@@ -39,6 +38,7 @@
     "O Povo",
     "https://www.opovo.com.br/noticias/economia/2026/12/18/salario-minimo-sera-de-rs-1-743-em-2027.html"
    ]
-  ]
+  ],
+  "upd": "Inclui a previsão de decreto antes do Natal, o primeiro pagamento em fevereiro e o efeito sobre aposentadorias, BPC, abono e seguro-desemprego."
  }
 }
