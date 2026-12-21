@@ -1,6 +1,6 @@
 {
   "atualizado": "21/12/2026",
-  "edicao": "15h",
+  "edicao": "19h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -272,8 +272,8 @@
               "status": "rumor",
               "nome": "Aguinaldo Ribeiro",
               "partido": "PP-PB",
-              "obs": "O deputado do PP deve assumir o MDIC, segundo fontes ouvidas após reunião com Lula. A vaga é aberta pela ida de Elias Rosa à Defesa.",
-              "fonte": "Muita Informação, Times Brasil (11/12)",
+              "obs": "Aceitou o convite de Lula para o MDIC, segundo a Band (21/12). Ainda falta o anúncio oficial. A vaga é aberta pela ida de Elias Rosa à Defesa.",
+              "fonte": "Band, via Blog Milton Figueiredo (21/12); Muita Informação, Times Brasil (11/12)",
               "tendencia": "alta"
             }
           ]
@@ -1064,6 +1064,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "21/12",
+      "edicao": "19h",
+      "t": "Aguinaldo Ribeiro aceita convite para o MDIC",
+      "fina": "Segundo a Band, o deputado do PP aceitou comandar o Desenvolvimento, Indústria, Comércio e Serviços a partir de janeiro. O anúncio oficial ainda não saiu.",
+      "url": "https://blogdomiltonfigueiredo.com.br/noticias/geral/urgente-aguinaldo-ribeiro-aceita-convite-de-lula-para-ser-ministro-e-aguarda-anuncio-oficial/",
+      "materia": ""
+    },
     {
       "data": "21/12",
       "edicao": "15h",
