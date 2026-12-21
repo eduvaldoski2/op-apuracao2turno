@@ -151,7 +151,7 @@
         "pb_tse_flavio_brasileiro_07"
       ],
       "verificada": "2026-12-21-19h",
-      "fato_novo": true,
+      "fato_novo": false,
       "ultimo_fato": "20/12: o corregedor-geral do TSE aceitou ação da campanha de Lula contra Flávio Bolsonaro e o prefeito de Salvador por redução da frota de ônibus no 2º turno; o TRE-BA determinou a prisão do secretário de Mobilidade, que estava fora do país.",
       "proximo": "Defesas e instrução da ação.",
       "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
@@ -565,6 +565,7 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "ponte_kerch_18",
         "ponte_crimeia_18_20",
         "ucrania_zelensky_bruxelas_17",
         "ucrania_troca_segunda_etapa_16",
@@ -611,7 +612,7 @@
       ],
       "verificada": "2026-12-21-19h",
       "fato_novo": true,
-      "ultimo_fato": "20/12: Ucrânia atacou de novo a ponte de Kerch, segundo ataque em três dias; trens voltaram em parte na segunda (21); cessar-fogo de Natal previsto para 24/12.",
+      "ultimo_fato": "18/12: novo ataque atingiu a ponte de Kerch, que liga a Rússia à Crimeia, segundo autoridade russa; tráfego parado e trens afetados (21/12 Kerch segue na pauta).",
       "proximo": "Primeira trégua de 48 horas em 24/12; resposta russa ao ataque."
     },
     {
