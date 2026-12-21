@@ -1,0 +1,36 @@
+{
+ "id": "rs_calor_temporais_natal_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sul",
+  "k": "Sul · Clima",
+  "hora": "21/12",
+  "t": "RS abre o verão com calor de até 40°C e risco de temporais na semana do Natal",
+  "sub": "Linha de instabilidade vinda do Uruguai deve chegar na madrugada de terça, com vendavais no Oeste e no Sul do estado.",
+  "dado": {
+   "n": "40°C",
+   "l": "marca que pode ser superada em localidades gaúchas"
+  },
+  "resumo": "O Rio Grande do Sul inicia o verão nesta segunda com máximas acima de 30°C em todas as regiões. A partir da madrugada de terça, uma linha de instabilidade deve trazer vendavais e chuva intensa. A semana do Natal pode ter calor acima de 40°C e acumulados de até 300 milímetros.",
+  "fundo": "O Rio Grande do Sul começa o verão nesta segunda-feira (21) sob calor forte e com previsão de temporais para a semana do Natal. As máximas passam de 30°C em todas as regiões, inclusive na Serra e no litoral, e podem chegar ou superar os 35°C na Região Metropolitana de Porto Alegre.\n\nA nova estação começa às 17h50. Ao longo do dia, o sol aparece entre nuvens e a chuva fica restrita a pancadas isoladas, com possibilidade de maior intensidade no Oeste. O quadro muda na madrugada de terça-feira (22), quando uma linha de instabilidade deve avançar do Uruguai sobre o território gaúcho.\n\n## Vendaval no radar\n\nA previsão indica alta probabilidade de vendavais capazes de causar danos, sobretudo no Oeste e no Sul. A partir de terça, a instabilidade tende a se espalhar pelo estado, com risco de chuva intensa, rajadas de vento e acumulados elevados, em especial na metade Sul.\n\nA explicação está numa área de baixa pressão entre o norte da Argentina e o Paraguai, combinada a outros sistemas de altitude e a uma corrente de ventos fortes, segundo a análise da Climatempo.\n\n## Calor de mais de 40°C\n\nA empresa de meteorologia MetSul alerta que a semana pode ter temperaturas acima de 40°C em algumas localidades e máximas superiores a 35°C em diversas cidades, sobretudo à tarde. Um bloqueio atmosférico favorece a entrada de uma massa de ar muito quente, enquanto a umidade alimenta pancadas de chuva diárias. Os volumes podem chegar a 300 milímetros em pontos do estado, com risco de tempestades severas localizadas.\n\nO alerta vem depois de um fim de semana que já tinha avisos para o estado. Na sexta-feira (18), o Instituto Nacional de Meteorologia (Inmet) havia emitido alerta laranja, de perigo, para a metade oeste, com previsão de chuva de 50 a 100 milímetros por dia, ventos de até 100 km/h e granizo.\n\nA MetSul associa a instabilidade ao El Niño, o aquecimento do Pacífico que altera o regime de chuvas, e prevê um verão com precipitação muito acima da média no estado.\n\n## O que vem agora\n\nA atenção se volta para a madrugada de terça, com a chegada da linha de temporais, e para os avisos das autoridades ao longo da semana.\n\nNUMS 40°C|temperatura que pode ser superada em pontos do RS;300 mm|volume de chuva possível na semana;17h50|início do verão nesta segunda",
+  "fontes": [
+   [
+    "GZH",
+    "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/calor-e-risco-de-temporais-marcam-a-primeira-semana-do-verao-no-rs-veja-a-previsao-cmxwb5civ025x0189htll2mqt.html"
+   ],
+   [
+    "Correio do Povo (semana de Natal)",
+    "https://www.correiodopovo.com.br/tempo/rs-tera-semana-de-natal-com-calor-extremo-temperaturas-acima-de-40c-e-risco-de-temporais-1.1774579"
+   ],
+   [
+    "Correio do Povo (segunda-feira)",
+    "https://www.correiodopovo.com.br/tempo/segunda-feira-sera-de-sol-e-calor-no-rs-na-abertura-do-verao-1.1774531"
+   ],
+   [
+    "Sul21",
+    "https://sul21.com.br/noticias/geral/2026/12/metsul-alerta-para-risco-de-fim-de-ano-com-chuva-muito-acima-da-media-no-rs/"
+   ]
+  ]
+ }
+}

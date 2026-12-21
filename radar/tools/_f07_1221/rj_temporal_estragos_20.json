@@ -1,0 +1,53 @@
+{
+ "id": "rj_temporal_estragos_20",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "rj",
+  "k": "Rio de Janeiro · Clima",
+  "hora": "20/12",
+  "t": "Rio volta a ter chuva após temporal com ventos de 112,7 km/h que tombou caminhão na Linha Vermelha",
+  "sub": "A previsão é de pancadas isoladas de segunda a quarta-feira, sem chuva esperada na véspera de Natal.",
+  "upd": "No domingo (20), a capital registrou 36,3°C e nova chuva no início da noite; medições mostraram que o vento de sábado chegou a 112,7 km/h em Marambaia.",
+  "dado": {
+   "n": "112,7 km/h",
+   "l": "rajada registrada em Marambaia, na zona oeste, no sábado"
+  },
+  "resumo": "A chuva voltou ao Rio no início da noite de domingo (20), depois de máxima de 36,3°C. No sábado, o temporal teve rajadas de 112,7 km/h em Marambaia, tombou um caminhão-baú na Linha Vermelha, derrubou árvores, alagou a Baixada e cortou a energia em vários pontos. A previsão indica pancadas isoladas até quarta-feira.",
+  "fundo": "A chuva voltou a atingir o Rio de Janeiro no início da noite de domingo (20), depois de um dia de calor com máxima de 36,3°C na Vila Militar, na zona oeste, e menos de 24 horas depois de um temporal que teve rajadas de 112,7 km/h. O Sistema Alerta Rio, serviço de meteorologia da prefeitura, registrou chuva moderada em pontos das zonas Sul, Norte e Sudoeste da capital.\n\n## O vento de sábado\n\nA marca mais alta foi medida na estação de Marambaia, na zona oeste. Na Linha Vermelha, perto do Aeroporto Internacional do Galeão, um caminhão-baú tombou ao ser atingido pelas rajadas, e uma faixa no sentido Baixada Fluminense ficou interditada temporariamente. Não houve informação de feridos. Em Madureira, na zona norte, o acumulado de chuva chegou a 49,4 milímetros.\n\nO temporal de sábado (19) também derrubou árvores na Tijuca e em outros pontos da capital, provocou alagamentos em São João de Meriti, Duque de Caxias, Belford Roxo e Nilópolis e arrancou telhas em Nova Iguaçu. No estádio de São Januário, do Vasco, uma estrutura metálica em montagem desabou. Houve interrupções no fornecimento de energia em diferentes pontos do Estado, e a Quinta da Boa Vista fechou por causa das quedas de árvores.\n\n## Calor e estágio de alerta\n\nA combinação de calor forte e instabilidade explica a sequência. No sábado, a Climatempo mediu 38,1°C na Vila Militar, e o Centro de Operações e Resiliência da prefeitura (COR-Rio) acionou o nível 3 de calor, numa escala de cinco, usado quando os termômetros ficam entre 36°C e 40°C com previsão de permanência por ao menos três dias. A partir das 17h daquele dia, a cidade passou também ao estágio 2, numa escala que vai até 5, que indica risco de ocorrências de alto impacto.\n\nA Defesa Civil municipal havia enviado alerta severo por mensagem de celular às 16h51 de sábado e recomenda que moradores evitem áreas alagadas.\n\n## O que vem agora\n\nO Alerta Rio prevê pancadas isoladas de segunda-feira (21) a quarta-feira (23). Não há previsão de chuva para quinta-feira (24), véspera de Natal.\n\nNUMS 112,7 km/h|rajada em Marambaia no sábado;36,3°C|máxima de domingo;49,4 mm|chuva em Madureira no sábado",
+  "fontes": [
+   [
+    "g1 RJ (domingo)",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/rio-tem-chuva-apos-domingo-de-calor.ghtml"
+   ],
+   [
+    "A Tarde (ventania)",
+    "https://atarde.com.br/brasil/video-ventania-derruba-caminhao-durante-forte-temporal-1413280"
+   ],
+   [
+    "Brasil de Fato",
+    "https://www.brasildefato.com.br/2026/12/20/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas/"
+   ],
+   [
+    "Diário do Rio (Madureira)",
+    "https://diariodorio.com/rio-de-janeiro/2026/12/20/homem-aranha-de-madureira-salva-carrocinha-arrastada-pelo-vento-durante-temporal-no-rio.html"
+   ],
+   [
+    "Diário do Rio (estragos)",
+    "https://diariodorio.com/seguranca/2026/12/19/temporal-provoca-queda-de-arvores-derruba-estrutura-no-estadio-do-vasco-e-causa-alagamentos-no-rio-e-na-baixada.html"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/esporte/estrutura-cai-em-sao-januario-durante-temporal-no-rio/"
+   ],
+   [
+    "O Dia (Quinta da Boa Vista)",
+    "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333540-operacao-tolerancia-zero-completa-primeiro-fim-de-semana-nas-praias.html"
+   ]
+  ]
+ }
+}

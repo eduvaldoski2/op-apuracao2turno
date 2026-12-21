@@ -1,0 +1,44 @@
+{
+ "id": "salario_minimo_2027_1744_02",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Salário mínimo",
+  "hora": "20/12",
+  "ampliada": true,
+  "t": "Salário mínimo de R$ 1.743 deve ter decreto antes do Natal e chega ao bolso em fevereiro",
+  "sub": "Piso sobe R$ 122, com 2,5% de ganho real, e reajusta aposentadorias, BPC, abono e seguro-desemprego.",
+  "dado": {
+   "n": "R$ 1.743",
+   "l": "salário mínimo a partir de janeiro de 2027"
+  },
+  "resumo": "O salário mínimo passa de R$ 1.621 para R$ 1.743 em janeiro de 2027, alta de cerca de 7,5%. O decreto deve sair antes do Natal. O novo valor aparece nos pagamentos de fevereiro e corrige aposentadorias, BPC, abono salarial e seguro-desemprego. Lula defendeu manter os reajustes acima da inflação.",
+  "fundo": "O salário mínimo passará de R$ 1.621 para R$ 1.743 em janeiro de 2027, alta de R$ 122, ou cerca de 7,5%, e o decreto presidencial que formaliza o valor deve ser publicado antes do Natal, por volta de quarta-feira (23). O governo confirmou o novo piso na sexta (18), e no domingo (20) o presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, defendeu reajustes acima da inflação.\n\nA conta soma duas parcelas. A primeira é a inflação medida pelo Índice Nacional de Preços ao Consumidor (INPC) em 12 meses até novembro, que ficou em 4,89%. A segunda é o ganho real, de 2,5%, ligado ao crescimento do Produto Interno Bruto (PIB) de dois anos antes, o de 2025. O projeto de Orçamento previa inicialmente R$ 1.741, e o número foi refeito depois da divulgação do INPC de novembro.\n\n## O que muda no bolso\n\nO efeito do reajuste vai além de quem tem carteira assinada. O piso corrige aposentadorias e pensões do Instituto Nacional do Seguro Social (INSS), o Benefício de Prestação Continuada (BPC, pago a idosos e pessoas com deficiência de baixa renda), o abono do PIS/Pasep, o seguro-desemprego, o seguro-defeso dos pescadores e critérios de renda do Cadastro Único. Já os benefícios acima do mínimo seguem o INPC de 2026, cujo índice final só sai em janeiro.\n\nEmbora o valor passe a valer em 1º de janeiro, o trabalhador só o verá no salário pago em fevereiro. No INSS, os depósitos referentes a janeiro começam entre 25 de janeiro e 5 de fevereiro para quem recebe até um mínimo, e entre 1º e 5 de fevereiro para os demais. O abono salarial poderá ser consultado a partir de 5 de fevereiro, com saque até 30 de dezembro de 2027.\n\n## O peso no Orçamento\n\nA valorização também tem custo para as contas públicas. Cada real a mais no piso eleva em cerca de R$ 311 milhões as despesas com benefícios previdenciários em 2027, enquanto a arrecadação sobe perto de R$ 8 milhões, segundo cálculo divulgado pelo portal Economic News Brasil. O Congresso aprovou na quinta (17) a Lei de Diretrizes Orçamentárias e o Orçamento de 2027 já considerando o piso de R$ 1.743.\n\nO tema ganhou peso em meio ao ajuste das contas. O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que a emenda constitucional do ajuste fiscal não altera a regra de reajuste do mínimo. Na live de domingo, ao lado do deputado André Janones (Rede-MG), Lula comparou o valor atual com o que o piso seria sem ganho real e disse que pretende manter a política de valorização no próximo mandato.\n\n## O que vem agora\n\nFalta a publicação do decreto, que precisa sair antes da virada do ano para que o novo valor valha em 1º de janeiro. Em janeiro, o IBGE divulga o INPC fechado de 2026, que definirá a correção dos benefícios do INSS acima do piso.\n\nNUMS R$ 1.743|salário mínimo de 2027;R$ 122|aumento em reais;2,5%|ganho real",
+  "fontes": [
+   [
+    "g1",
+    "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml"
+   ],
+   [
+    "Brasil de Fato",
+    "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/"
+   ],
+   [
+    "Diário do Pará",
+    "https://dol.com.br/noticias/brasil/971529/salario-minimo-sera-de-r-1743-em-2027-com-aumento-de-r-122"
+   ],
+   [
+    "Economic News Brasil",
+    "https://economicnewsbrasil.com.br/2026/12/11/salario-minimo-2027-custo-previdencia/"
+   ],
+   [
+    "ND Mais",
+    "https://ndmais.com.br/politica/salario-minimo-de-r-970-lula-compara-valor-atual-com-cenario-sem-reajuste-real-em-live-com-janones/"
+   ],
+   [
+    "O Povo",
+    "https://www.opovo.com.br/noticias/economia/2026/12/18/salario-minimo-sera-de-rs-1-743-em-2027.html"
+   ]
+  ]
+ }
+}

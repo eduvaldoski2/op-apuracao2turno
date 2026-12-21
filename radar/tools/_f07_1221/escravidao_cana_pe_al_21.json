@@ -1,0 +1,32 @@
+{
+ "id": "escravidao_cana_pe_al_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "ne",
+  "k": "Nordeste · Trabalho",
+  "hora": "18/12",
+  "t": "Operação resgata 19 cortadores de cana submetidos a trabalho análogo à escravidão entre PE e AL",
+  "sub": "Trabalhadores atuavam em Xexéu (PE), dormiam em Campestre (AL) sem camas suficientes e eram levados em ônibus depois interditado.",
+  "dado": {
+   "n": "19",
+   "l": "trabalhadores resgatados no corte de cana"
+  },
+  "resumo": "Fiscais do trabalho, Ministério Público do Trabalho e Polícia Rodoviária Federal resgataram 19 cortadores de cana em Xexéu (PE), alojados em Campestre (AL). Havia água amarelada, falta de camas e de banheiros adequados e transporte irregular. O ônibus foi interditado.",
+  "fundo": "Uma operação conjunta resgatou 19 trabalhadores em condições análogas à escravidão no corte de cana-de-açúcar em Xexéu, na Mata Sul de Pernambuco, na terça-feira (15). O grupo ficava alojado em Campestre, no interior de Alagoas. O resultado da fiscalização foi divulgado na sexta-feira (18).\n\nA ação reuniu auditores fiscais do Ministério do Trabalho e Emprego, o Ministério Público do Trabalho (MPT) e a Polícia Rodoviária Federal (PRF). Os policiais ajudaram a localizar os trabalhadores, acompanharam as inspeções nas lavouras de Xexéu e nos alojamentos de Campestre e garantiram a segurança das equipes.\n\n## Sem cama e com água amarelada\n\nNos alojamentos, a fiscalização encontrou infiltrações, falta de camas e de dormitórios suficientes, ausência de instalações sanitárias adequadas e de espaço para as refeições. A água destinada ao consumo tinha cor amarelada e forte odor, e os banheiros não recebiam abastecimento.\n\nO transporte também foi reprovado. O ônibus usado para levar o grupo não tinha cinto de segurança nem tacógrafo, o aparelho que registra velocidade e tempo de direção, e era conduzido por uma pessoa sem a habilitação exigida. A auditoria do trabalho interditou o veículo por risco à vida dos passageiros.\n\n## Como a lei enquadra\n\nO caso foi enquadrado no artigo 149 do Código Penal, que trata da redução de alguém à condição análoga à de escravo. Duas das situações previstas no texto foram apontadas: jornada exaustiva e condições degradantes de trabalho. A lei não exige que a vítima esteja presa ou acorrentada para que o crime se configure; o tratamento dado ao trabalhador na lavoura, na moradia e no deslocamento pode bastar.\n\nA fiscalização atravessou a divisa porque o local de trabalho e a moradia ficavam em estados diferentes, separados por municípios vizinhos da zona canavieira.\n\n## O que ainda não está confirmado\n\nO nome do empregador não foi divulgado, e não há informação sobre prisões ou denúncia criminal. Também não foram detalhados os valores de verbas rescisórias devidos aos resgatados.\n\nNUMS 19|trabalhadores resgatados;2|estados envolvidos, Pernambuco e Alagoas;15/12|data da operação",
+  "fontes": [
+   [
+    "g1 Alagoas",
+    "https://g1.globo.com/al/alagoas/noticia/2026/12/18/prf-resgata-19-trabalhadores-em-condicoes-analogas-a-escravidao-em-alagoas-e-pernambuco.ghtml"
+   ],
+   [
+    "Diario de Pernambuco",
+    "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731942-operacao-resgata-19-trabalhadores-em-condicoes-analogas-a-escravidao-em-xexeu-mata-sul-de-pernambuco.html"
+   ],
+   [
+    "NovaCana",
+    "https://www.novacana.com/noticias/prf-resgata-19-trabalhadores-em-condicoes-analogas-a-escravidao-em-alagoas-e-pernambuco"
+   ]
+  ]
+ }
+}

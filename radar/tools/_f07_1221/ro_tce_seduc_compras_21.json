@@ -1,0 +1,28 @@
+{
+ "id": "ro_tce_seduc_compras_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "norte",
+  "k": "Rondônia · Contas públicas",
+  "hora": "20/12",
+  "t": "TCE de Rondônia trava compras da Educação, de aluguel de carros a R$ 193 milhões em livros",
+  "sub": "Tribunal aponta adesão a registro de preços já anulado e falhas de planejamento; decisões são cautelares.",
+  "dado": {
+   "n": "R$ 193 mi",
+   "l": "em compras de livros e serviços pedagógicos suspensas"
+  },
+  "resumo": "O Tribunal de Contas de Rondônia suspendeu em dezembro um contrato de R$ 6,6 milhões para alugar carros e uma licitação de R$ 23,9 milhões de plataforma digital da Secretaria da Educação, além de compras de livros que somam R$ 193,3 milhões. As decisões são cautelares.",
+  "fundo": "O Tribunal de Contas do Estado de Rondônia (TCE-RO) acumulou em dezembro uma série de suspensões em compras da Secretaria de Estado da Educação (Seduc). Entre elas estão um contrato de R$ 6,6 milhões para alugar veículos e a licitação de uma plataforma digital estimada em R$ 23,9 milhões, conforme decisões detalhadas no domingo (20).\n\nAs duas medidas cautelares foram assinadas pelo conselheiro Paulo Curi Neto nos dias 8 e 10 e valem até nova deliberação da Corte. Não são julgamento definitivo.\n\n## Carros de uma ata anulada\n\nO aluguel foi fechado com a KAELE, a KL Rent a Car, de Manaus, por adesão a um registro de preços do Conminas, um consórcio de municípios de Minas Gerais. Adesão desse tipo permite a um órgão aproveitar a licitação feita por outro. A fiscalização do tribunal apontou que a Seduc aderiu depois que o registro já havia sido anulado e o consórcio, extinto. O grupo mineiro existiu por apenas 184 dias.\n\n## Livros para 2027\n\nEm decisão de 14 de dezembro, o mesmo conselheiro suspendeu outras duas contratações, que somam R$ 193,3 milhões, para o ano letivo de 2027. Uma delas, o programa Leitura em Ação, previa R$ 105,5 milhões em livros, kits e formação. A outra reservava R$ 87,8 milhões para 210.984 exemplares sobre relações étnico-raciais.\n\nO tribunal viu falhas no planejamento e na justificativa de quantidades e preços, além do risco de compras duplicadas para os mesmos alunos. Também registrou que um servidor retirou documentos do processo em 9 de dezembro, sob o argumento de que não estavam assinados. A decisão cita fraude apenas como hipótese a investigar.\n\nO governador Marcos Rocha recebeu prazo de cinco dias para informar as providências, e o secretário interino da Educação, Alisson Antônio Maia de Souza, de sete. O Ministério Público do estado deve ser comunicado.\n\n## O que ainda não está confirmado\n\nNão houve manifestação pública da Seduc ou da fornecedora dos livros, e não se sabe se os documentos pedidos foram entregues.\n\nNUMS R$ 193,3 mi|compras de livros e serviços pedagógicos suspensas;R$ 23,9 mi|licitação de plataforma digital;R$ 6,6 mi|aluguel de veículos",
+  "fontes": [
+   [
+    "News Rondônia",
+    "https://newsrondonia.com.br/politica/2026/12/20/seduc-alugou-carros-de-ata-anulada-e-tce-suspendeu-contrato/"
+   ],
+   [
+    "NC News",
+    "https://ncnews.com.br/2026/12/14/tce-rondonia-suspende-compras-193-milhoes/"
+   ]
+  ]
+ }
+}

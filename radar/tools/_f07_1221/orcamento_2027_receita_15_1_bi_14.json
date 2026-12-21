@@ -1,0 +1,36 @@
+{
+ "id": "orcamento_2027_receita_15_1_bi_14",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Orçamento",
+  "hora": "20/12",
+  "ampliada": true,
+  "t": "Superávit de R$ 108,5 bilhões no Orçamento de 2027 depende de receita revista e gastos fora da meta",
+  "sub": "Órgão de análise do Senado calcula déficit de R$ 86,1 bilhões no mesmo texto, que reserva R$ 87,9 bilhões a investimentos.",
+  "dado": {
+   "n": "R$ 86,1 bi",
+   "l": "déficit calculado pela IFI no Orçamento de 2027"
+  },
+  "resumo": "O Orçamento de 2027, à espera de sanção, prevê superávit de R$ 108,5 bilhões com receitas reestimadas e R$ 64,7 bilhões em deduções. A Instituição Fiscal Independente calcula déficit de R$ 86,1 bilhões. O investimento fica em R$ 87,9 bilhões, e os parlamentares têm R$ 68,7 bilhões. O texto foi aprovado pelo Congresso na quinta (17).",
+  "fundo": "O Orçamento de 2027 que aguarda a sanção do presidente Luiz Inácio Lula da Silva, do PT, partido de esquerda, prevê superávit primário de R$ 108,5 bilhões, mas esse número depende de receitas reestimadas para cima e de gastos deixados fora da conta. Aprovado pelo Congresso na quinta-feira (17), o texto reserva R$ 68,7 bilhões a parlamentares e R$ 87,9 bilhões ao investimento público.\n\nSuperávit primário é a sobra de receitas sobre despesas antes do pagamento de juros. O valor aprovado supera em R$ 35,3 bilhões a meta de 0,5% do Produto Interno Bruto (PIB). Para chegar lá, a peça desconta R$ 64,7 bilhões em deduções previstas em lei, sobretudo precatórios, que são dívidas da União reconhecidas pela Justiça. Na conta da Instituição Fiscal Independente (IFI), órgão de análise ligado ao Senado, o mesmo texto traz déficit de R$ 86,1 bilhões.\n\n## Onde fica o dinheiro\n\nPrevidência, assistência social, saúde e encargos especiais ocupam 78,5% das despesas primárias. O que sobra para investimento equivale a 0,59% do PIB. O aperto foi reforçado pela Emenda Constitucional 143, do ajuste fiscal, que reduziu o limite de crescimento real do gasto de 2,5% para 1,8% ao ano e levou a cortes até em promessas de campanha, como o programa de renegociação de dívidas Desenrola 3.0.\n\nEntre os pisos, a saúde fica com R$ 282,7 bilhões e a educação, com no mínimo R$ 213,6 bilhões. A despesa total chega a R$ 7,5 trilhões, dos quais R$ 2,18 trilhões vão para o refinanciamento da dívida pública. O texto também já incorpora o salário mínimo de R$ 1.743.\n\n## A queixa sobre as emendas\n\nO volume destinado ao Congresso virou alvo de Lula na sexta-feira (18), em ato de filiação ao PT em São Bernardo do Campo (SP). O presidente disse que o Legislativo ficou com mais dinheiro do que o governo e que o problema terá de ser enfrentado. Do total, R$ 57,4 bilhões são emendas e R$ 11,3 bilhões, recursos que os parlamentares ainda podem negociar.\n\nA folga sobre a meta também passou a ser usada em outra conta. A equipe econômica avalia que ela absorve a perda de até R$ 11,3 bilhões prevista caso o Supremo confirme o adiamento de dois meses da reforma tributária, segundo o Valor Econômico. O ajuste entraria no relatório bimestral de março, sem revisão extraordinária.\n\n## O que vem agora\n\nLula tem 15 dias úteis, contados do recebimento, para sancionar o projeto, com ou sem vetos. Trechos vetados voltam ao Congresso, que pode mantê-los ou derrubá-los.\n\nNUMS R$ 108,5 bi|superávit previsto;R$ 86,1 bi|déficit na conta da IFI;R$ 87,9 bi|investimento público",
+  "fontes": [
+   [
+    "Diário de Pernambuco",
+    "https://www.diariodepernambuco.com.br/colunas/diario-economico/2026/12/11732064-agenda-fiscal-vence-a-agenda-empresarial-no-orcamento-de-2027.html"
+   ],
+   [
+    "SBT News",
+    "https://sbtnews.sbt.com.br/noticia/economia/congresso-aprova-orcamento-de-2027-com-superavit-acima-da-meta"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+   ],
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
+   ]
+  ]
+ }
+}

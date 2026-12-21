@@ -1,0 +1,43 @@
+{
+ "id": "eua_senado_chips_nvidia_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "mundo",
+  "k": "Mundo · Estados Unidos · Tecnologia",
+  "hora": "20/12",
+  "t": "Senado dos EUA aprova restrições à exportação de chips após escândalo da Nvidia; texto vai à Câmara",
+  "sub": "Deputados podem votar nesta segunda (21), antes do recesso; sem aprovação, a tramitação recomeça em janeiro.",
+  "dado": {
+   "n": "3",
+   "l": "projetos de controle de chips aprovados"
+  },
+  "resumo": "O Senado dos Estados Unidos aprovou por unanimidade, no domingo (20), três projetos que endurecem o controle sobre a exportação de chips de inteligência artificial e de máquinas para fabricá-los. A votação veio após o escândalo que envolve o presidente da Nvidia, Jensen Huang, e suspeitas de contrabando para a China. A Câmara ainda precisa aprovar o pacote.",
+  "fundo": "O Senado dos Estados Unidos aprovou por unanimidade, no domingo (20), em Washington, um pacote que endurece o controle sobre a exportação de chips de inteligência artificial e de equipamentos para fabricar semicondutores. O avanço veio depois do escândalo que envolve a fabricante Nvidia, e o texto ainda precisa passar pela Câmara dos Representantes, o equivalente à Câmara dos Deputados.\n\nO pacote reúne três projetos, conhecidos como AI Overwatch Act, Chip Security Act e Match Act. Entre as medidas estão mecanismos para rastrear a localização dos chips exportados e a ampliação do poder do Congresso de fiscalizar as vendas ao exterior. Uma das propostas também pressiona aliados de Washington a adotar restrições semelhantes às americanas sobre equipamentos vendidos à China, ponto que enfrenta resistência da União Europeia.\n\n## O escândalo da Nvidia\n\nA votação ganhou força com as suspeitas sobre a Nvidia e seu presidente-executivo, Jensen Huang. Ele admitiu um relacionamento com Alice Huang, ex-executiva da Megaspeed, cliente da empresa sediada em Singapura. Algumas autoridades americanas alegam que ela tem ligação com a inteligência chinesa, o que Pequim nega. A Megaspeed é investigada nos Estados Unidos e em Singapura por suposto contrabando de chips Nvidia para a China.\n\nHuang depôs ao Congresso no início de dezembro e negou ter repassado informação sensível. A Megaspeed informou que abriu uma apuração interna e que vai cooperar com as autoridades. Os chips no centro do caso incluem a linha Blackwell, uma das mais avançadas da companhia. As suspeitas seguem sob investigação e não há condenação.\n\nAs medidas já vinham sendo negociadas. No começo do mês, líderes do Congresso acertaram anexá-las ao projeto de defesa, de aprovação obrigatória, e o presidente da Comissão Bancária do Senado, o republicano (direita) Tim Scott, deu o aval que faltava. Em 8 de dezembro, o texto de mais de 4 mil páginas divulgado na Câmara trazia a possibilidade de controle parlamentar sobre a venda de chips avançados e a exigência de rastreamento.\n\n## Reação da China e prazo apertado\n\nA China já havia se oposto às partes do texto de defesa que a atingem e afirmado que vai defender sua soberania e seus interesses de desenvolvimento. Os projetos aprovados agora podem provocar nova resposta de Pequim e reacender a disputa comercial entre as duas maiores economias. Eles também preocupam governos aliados atingidos por parte das restrições, caso de países que abrigam fabricantes de máquinas para chips.\n\nO calendário é curto. A Câmara pode votar o pacote nesta segunda-feira (21), e o período de sessões do Congresso termina nesta semana, antes do recesso de Natal. Se os deputados não aprovarem os textos, o Senado terá de recomeçar a tramitação em janeiro, já com nova composição, de maioria democrata, eleita nas eleições de meio de mandato. Dias antes, os senadores haviam aprovado outro projeto do setor, que veda a empresas com subsídios federais o uso de equipamentos de fornecedores controlados por China, Irã e Coreia do Norte.\n\n## O que vem agora\n\nA decisão passa para a Câmara, onde a votação é prevista para esta segunda. A aprovação sem mudanças levaria o pacote ao presidente Donald Trump, do Partido Republicano (direita), para sanção ou veto.\n\nNUMS 3|projetos aprovados pelo Senado;21/12|data prevista da votação na Câmara",
+  "fontes": [
+   [
+    "Poder360 (votação)",
+    "https://www.poder360.com.br/poder-internacional/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips/"
+   ],
+   [
+    "g1 (pacote)",
+    "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml"
+   ],
+   [
+    "Folha/AFP (projetos e prazo)",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.shtml"
+   ],
+   [
+    "GV Wire/Reuters (escândalo e China)",
+    "https://gvwire.com/2026/12/09/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal/"
+   ],
+   [
+    "Bloomberg Tax (negociação)",
+    "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+   ],
+   [
+    "Bloomberg Government (projeto anterior)",
+    "https://news.bgov.com/bloomberg-government-news/senate-passes-chip-manufacturing-bill-in-final-days-of-congress"
+   ]
+  ]
+ }
+}

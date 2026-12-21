@@ -1,0 +1,48 @@
+{
+ "id": "reforma_cbs_bug_14",
+ "tipo": "upd",
+ "o": {
+  "ed": "economia",
+  "k": "Economia · Reforma tributária",
+  "hora": "20/12",
+  "t": "Governo leva ao STF acordo que adia reforma tributária para março, com perda de até R$ 11,3 bilhões",
+  "sub": "Documento projeta arrecadação até R$ 16,9 bilhões menor, atenuada por repasses adiados a fundos de compensação; Toffoli ainda precisa homologar.",
+  "dado": {
+   "n": "R$ 11,3 bi",
+   "l": "teto do impacto fiscal do adiamento em 2027"
+  },
+  "resumo": "O governo encaminhou ao Supremo o acordo para adiar de 1º de janeiro para 1º de março de 2027 a cobrança de CBS, IBS e Imposto Seletivo. A perda de arrecadação pode chegar a R$ 16,9 bilhões, com efeito fiscal líquido de até R$ 11,3 bilhões. O ministro Dias Toffoli precisa homologar o entendimento.",
+  "fundo": "O governo federal levou ao Supremo Tribunal Federal (STF) o acordo para adiar de 1º de janeiro para 1º de março de 2027 o início da cobrança dos novos tributos sobre o consumo. O documento, encaminhado em Brasília pela Advocacia-Geral da União (AGU) no fim de semana, estima perda de arrecadação de até R$ 16,9 bilhões, com impacto fiscal líquido de até R$ 11,3 bilhões, e pede que a Corte homologue o entendimento.\n\nA mudança alcança a Contribuição sobre Bens e Serviços (CBS), tributo federal que substituirá o PIS e a Cofins, o Imposto sobre Bens e Serviços (IBS), de estados e municípios, que ocupará o lugar do ICMS e do ISS, e o Imposto Seletivo, cobrado sobre produtos nocivos à saúde ou ao meio ambiente. A palavra final cabe ao ministro Dias Toffoli, relator das ações sobre o tema. Sem a homologação, o calendário original continua válido.\n\n## A conta do adiamento\n\nA diferença entre a perda bruta e o efeito nas contas vem de um ajuste nos fundos de compensação criados pela reforma. O acordo prevê adiar repasses a dois desses fundos no primeiro bimestre, com despesas que somam R$ 10,2 bilhões. Apenas uma delas, porém, pesa sobre o resultado primário (a diferença entre receitas e despesas antes dos juros) de 2027: a transferência ao fundo que compensa as perdas com a substituição do Imposto sobre Produtos Industrializados (IPI). Por isso, o impacto foi calculado entre R$ 8,8 bilhões e R$ 11,3 bilhões.\n\nA equipe econômica trabalha com um efeito líquido em torno de R$ 10 bilhões para a União, segundo apuração do Valor Econômico. A avaliação é que o buraco cabe na folga de R$ 35,3 bilhões em relação ao centro da meta fiscal prevista no Orçamento de 2027, aprovado pelo Congresso na quinta-feira (17). A meta é de superávit de 0,5% do Produto Interno Bruto (PIB), ou R$ 73,2 bilhões. A perda deve entrar no primeiro relatório bimestral de receitas e despesas, em março, sem revisão extraordinária antes disso.\n\n## Da derrota no plenário ao entendimento\n\nO acordo foi anunciado no sábado (19), um dia depois de o plenário do STF rejeitar o adiamento por 7 votos a 3 e manter a largada em 1º de janeiro. A proposta partiu das confederações nacionais da Indústria (CNI), do Comércio de Bens, Serviços e Turismo (CNC), da Agricultura e Pecuária (CNA) e do Transporte (CNT), que alegavam falta de tempo para empresas e cadeias produtivas adaptarem sistemas. Fazenda, AGU e o Comitê Gestor do IBS, que representa estados e municípios, aceitaram o pedido.\n\nAs negociações, do lado do governo, foram conduzidas pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, que se reuniu com Toffoli durante a semana, de acordo com o Valor. A pressão empresarial vinha de antes. Pesquisa da CNI divulgada em 11 de dezembro apontou que 77% dos empresários industriais defendiam o adiamento da CBS, e a Receita Federal havia estimado em R$ 65,46 bilhões o custo de uma prorrogação de um ano.\n\n## Quem ganha fôlego\n\nSe o tribunal confirmar o acordo, PIS, Cofins, IPI e IOF-Seguros seguem em vigor em janeiro e fevereiro, e a cobrança plena dos novos tributos começa em março. No sábado, as quatro confederações chamaram a decisão do governo de gesto responsável e disseram que ela permite uma transição mais organizada, sobretudo para pequenas e médias empresas. Elas haviam pleiteado prazo maior do que os dois meses obtidos.\n\nO setor aéreo, especialmente no transporte internacional, vê o prazo como um alívio adicional em um ano que também terá a obrigatoriedade de combustíveis sustentáveis e a pressão da alta do petróleo provocada pela guerra no Oriente Médio, segundo análise do Valor. Entre tributaristas, o adiamento é visto como positivo para a preparação das empresas, mas há dúvidas jurídicas sobre a forma escolhida e sobre o risco de judicialização da reforma.\n\n## O que vem agora\n\nToffoli precisa decidir se homologa o acordo antes da virada do ano. Até lá, a orientação da Fazenda é que as empresas continuem se preparando para 1º de janeiro. A transição completa para o novo sistema tributário segue gradual até 2033.\n\nNUMS R$ 11,3 bi|teto do impacto fiscal estimado;R$ 16,9 bi|perda de arrecadação projetada;1º/3/2027|nova data proposta para CBS e IBS",
+  "upd": "O acordo chegou ao STF e veio com a conta: perda bruta de até R$ 16,9 bilhões e impacto líquido entre R$ 8,8 bilhões e R$ 11,3 bilhões, com repasses a fundos de compensação adiados.",
+  "fontes": [
+   [
+    "O Globo",
+    "https://oglobo.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes-estima-governo.ghtml"
+   ],
+   [
+    "Folha",
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
+   ],
+   [
+    "Valor Econômico (impacto)",
+    "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
+   ],
+   [
+    "Correio do Povo",
+    "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/governo-protocola-acordo-no-stf-para-adiar-inicio-da-reforma-tributaria-em-dois-meses-1.1774523"
+   ],
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
+   ],
+   [
+    "Valor Econômico (negociação)",
+    "https://valor.globo.com/brasil/noticia/2026/12/19/trabuco-esta-a-frente-das-negociacoes-sobre-possivel-adiamento-da-reforma-tributaria-segundo-fontes.ghtml"
+   ],
+   [
+    "Valor Econômico (aéreas)",
+    "https://valor.globo.com/empresas/noticia/2026/12/20/analise-possivel-adiamento-da-reforma-tributaria-da-folego-ao-setor-aereo.ghtml"
+   ]
+  ]
+ }
+}

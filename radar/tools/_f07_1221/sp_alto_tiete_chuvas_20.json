@@ -1,0 +1,45 @@
+{
+ "id": "sp_alto_tiete_chuvas_20",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Chuvas",
+  "hora": "20/12",
+  "t": "Governo de SP abre comportas da Barragem da Penha e envia ajuda a famílias alagadas no Jardim Pantanal",
+  "sub": "Gestão estadual diz que a manobra não altera o nível da água no bairro; Tarcísio anunciou 2.700 moradias para áreas de várzea do Alto Tietê.",
+  "upd": "Neste domingo (20), a agência estadual de águas abriu duas das seis comportas da Barragem da Penha e o Estado entregou nova remessa de ajuda humanitária ao Jardim Pantanal.",
+  "dado": {
+   "n": "2 de 6",
+   "l": "comportas da Barragem da Penha abertas no domingo"
+  },
+  "resumo": "A agência de águas de São Paulo começou no domingo (20) a abrir as comportas da Barragem da Penha, na zona leste da capital, depois que o Rio Tietê baixou no trecho rumo ao centro. O governo afirma que a manobra não muda o nível da água no Jardim Pantanal, onde famílias alagadas receberam cestas básicas, kits e água.",
+  "fundo": "A SP Águas, agência estadual de águas de São Paulo, abriu no domingo (20) duas das seis comportas da Barragem da Penha, na zona leste da capital, enquanto o governo entregava uma nova remessa de ajuda às famílias alagadas do Jardim Pantanal. A manobra veio um dia depois de moradores protestarem diante do Parque Nascentes do Tietê pela abertura da estrutura.\n\n## A explicação do governo\n\nA agência informou que a abertura começou quando o nível do Rio Tietê abaixo da barragem, no trecho em direção ao centro, recuou até a cota de 718 metros, referência técnica para iniciar a operação. Segundo o órgão, não é a abertura que faz o rio baixar nesse ponto: é a redução prévia do nível que permite reabrir com segurança. A SP Águas também sustenta que a manobra tem efeito restrito ao entorno da barragem e não altera a água acumulada no Jardim Pantanal.\n\nA estrutura controla o volume que segue pelo Tietê rumo à região central. Em chuvas intensas, as comportas são fechadas e a água ocupa temporariamente a várzea próxima. O governo nega que isso cause as cheias. O vertedouro, argumenta, tem crista na cota 724, abaixo do Jardim Pantanal (entre 729 e 730), de Itaquaquecetuba (731) e de Mogi das Cruzes (entre 735 e 736).\n\n## Ajuda às famílias\n\nA Defesa Civil e o Fundo Social do Estado enviaram no domingo cestas básicas, kits de higiene, limpeza e dormitório, água potável, roupas e ração para animais, a pedido da prefeitura da capital. Só a Defesa Civil mandou 50 kits de dormitório, 50 cestas básicas e 50 kits de higiene, além de água e produtos de limpeza.\n\n## Moradias e obras\n\nNo sábado (19), o governador Tarcísio de Freitas (Republicanos, direita) visitou cidades atingidas do Alto Tietê, na Grande São Paulo, e anunciou que 2.700 moradias previstas em Itaquaquecetuba serão destinadas a famílias de várzeas do rio. As áreas desocupadas devem virar parques lineares. O Estado também fala em um pacote de R$ 230 milhões para recuperar os municípios afetados.\n\nEm entrevista, Tarcísio disse não ter \"solução mágica\" para os alagamentos e atribuiu parte do problema a um sistema de comportas que não foi projetado para o volume de chuva dos últimos meses e exige muito investimento.\n\n## O que vem agora\n\nA abertura das comportas é gradual. O cronograma de entrega das moradias de Itaquaquecetuba não foi detalhado.\n\nNUMS 2 de 6|comportas abertas no domingo;2.700|moradias anunciadas em Itaquaquecetuba;R$ 230 mi|pacote estadual para o Alto Tietê",
+  "fontes": [
+   [
+    "Agência SP (comportas)",
+    "https://www.agenciasp.sp.gov.br/meio-ambiente/barragem-da-penha-inicia-abertura-gradual-das-comportas-apos-reducao-do-nivel-do-rio-tiete/"
+   ],
+   [
+    "Metrópoles (protesto e comportas)",
+    "https://www.metropoles.com/sao-paulo/governo-de-sp-abre-comportas-da-barragem-da-penha-na-zona-leste"
+   ],
+   [
+    "Agência SP (ajuda)",
+    "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-e-fundo-social-do-estado-de-sp-enviam-novos-materiais-de-ajuda-humanitaria-as-familias-do-jardim-pantanal/"
+   ],
+   [
+    "Agência SP (moradias)",
+    "https://www.agenciasp.sp.gov.br/social/governo-de-sp-anuncia-2-700-moradias-para-familias-de-areas-de-varzea-em-itaquaquecetuba/"
+   ],
+   [
+    "Agência SP (barragem)",
+    "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-detalha-por-que-a-barragem-da-penha-nao-provoca-os-alagamentos-no-alto-tiete-e-no-jardim-pantanal/"
+   ],
+   [
+    "Metrópoles (entrevista)",
+    "https://www.metropoles.com/sao-paulo/tarcisio-diz-nao-ter-solucao-magica-para-alagamentos-em-sao-paulo"
+   ]
+  ]
+ }
+}

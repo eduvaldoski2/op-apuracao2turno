@@ -1,0 +1,40 @@
+{
+ "id": "bh_temporal_via_expressa_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas Gerais · Chuvas",
+  "hora": "20/12",
+  "t": "Novo temporal em Belo Horizonte alaga a Via Expressa e deixa milhares sem energia",
+  "sub": "Ao menos dez pessoas ficaram ilhadas neste domingo, um dia depois de outra tempestade ter derrubado quase 100 árvores na capital mineira.",
+  "dado": {
+   "n": "23,5 mil",
+   "l": "consumidores sem energia em BH e região, segundo um balanço da Cemig no domingo"
+  },
+  "resumo": "Um temporal com raios, granizo e rajadas de vento atingiu Belo Horizonte no domingo (20), alagou a Via Expressa e deixou ao menos dez pessoas ilhadas. A queda de árvores e de objetos sobre a rede derrubou o fornecimento de energia a milhares de imóveis na capital e em cidades vizinhas, menos de um dia depois de outra tempestade.",
+  "fundo": "Um temporal com raios, granizo e rajadas de vento atingiu Belo Horizonte na tarde de domingo (20), alagou trechos da Via Expressa, deixou ao menos dez pessoas ilhadas e cortou a energia de milhares de imóveis na capital mineira e em cidades da região metropolitana. Foi o segundo episódio de chuva forte em menos de 24 horas.\n\n## Carros submersos\n\nNa altura do bairro Coração Eucarístico, na região Noroeste, carros ficaram com a água na altura das janelas, e o Corpo de Bombeiros foi mobilizado para o resgate. Duas das pessoas ilhadas estavam na Via Expressa, segundo a rádio Itatiaia. Outras cinco ficaram presas dentro de um único carro em outro ponto alagado. A via chegou a ser interditada e, depois que a água baixou, ficou coberta de barro, mas voltou a receber veículos.\n\nEntre os resgatados estava uma mulher de 75 anos que dirigia de Piracema, no Centro-Oeste do Estado, para a capital. O carro boiou, rodou e bateu em um poste. O neto dela, de 14 anos, e dois amigos da mesma idade a ajudaram a sair do veículo. \"Estava entrando muita água, saímos nadando\", contou o adolescente à rádio.\n\n## Sem luz\n\nA Companhia Energética de Minas Gerais (Cemig), estatal que distribui energia no Estado, atribuiu as interrupções à queda de árvores grandes e a galhos e pedaços de telhado lançados contra a rede, que quebraram postes, romperam cabos e provocaram curtos-circuitos. Um balanço citado pela Itatiaia indicava cerca de 23,5 mil consumidores sem luz em Belo Horizonte e região, com Contagem e Vespasiano entre os municípios mais afetados.\n\nOutro levantamento, publicado pelo jornal Estado de Minas, apontava 31.089 consumidores sem fornecimento só na capital, com problemas em bairros como Sion, Belvedere, São Pedro, Anchieta e Mangabeiras. Moradores do São Pedro relataram explosões em uma subestação. Os números mudaram ao longo do dia conforme novas ocorrências surgiam e equipes religavam trechos da rede.\n\n## O temporal de sábado\n\nA cidade ainda se recuperava da chuva da noite de sábado (19), que havia interrompido a energia de cerca de 17 mil clientes. Na manhã de domingo, mais de 82% deles já tinham sido religados e cerca de 3,2 mil seguiam no escuro, concentrados nas regionais (divisões administrativas da prefeitura) Pampulha e Noroeste, onde choveu 44,4 mm e 42,6 mm, respectivamente. O Corpo de Bombeiros registrou 94 chamados por queda de árvores.\n\nA Defesa Civil da capital manteve o alerta de risco geológico, que indica possibilidade de deslizamentos em encostas já encharcadas pelas chuvas das últimas semanas. A recomendação em casos assim é observar trincas em paredes, muros inclinados e água barrenta escorrendo de barrancos.\n\n## O que vem agora\n\nA Cemig informou que trabalha sem interrupção desde sábado e que prioriza os atendimentos com maior risco para a população. O alerta geológico da Defesa Civil seguia em vigor no domingo.\n\nNUMS 23,5 mil|consumidores sem luz em BH e região (um dos balanços);10|pessoas ilhadas, ao menos;94|chamados por queda de árvores no sábado",
+  "fontes": [
+   [
+    "g1 MG (temporal de sábado)",
+    "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/cerca-de-32-mil-clientes-continuam-sem-luz-neste-domingo-apos-temporal-em-bh.ghtml"
+   ],
+   [
+    "Itatiaia (Via Expressa)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/via-expressa-fica-coberta-de-lama-apos-temporal-que-deixou-motoristas-ilhados-em-bh-veja-video/"
+   ],
+   [
+    "Itatiaia (energia)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/mais-de-23-mil-consumidores-ficam-sem-energia-apos-temporal-em-bh-e-regiao/"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/gerais/2026/12/7557528-falta-de-luz-atinge-mais-de-30-mil-clientes-em-bh-apos-temporal.html"
+   ],
+   [
+    "Itatiaia (resgate)",
+    "https://www.itatiaia.com.br/brasil/sudeste/mg/estava-entrando-muita-agua-saimos-nadando-diz-adolescente-que-resgatou-avo-de-carro-ilhado-na-via-expressa/"
+   ]
+  ]
+ }
+}

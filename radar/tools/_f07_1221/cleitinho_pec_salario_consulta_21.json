@@ -1,0 +1,36 @@
+{
+ "id": "cleitinho_pec_salario_consulta_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "mg",
+  "k": "Minas Gerais · Governo eleito",
+  "hora": "20/12",
+  "t": "Cleitinho quer que aumento de salário do governador de Minas passe por consulta popular",
+  "sub": "Governador eleito promete enviar proposta de emenda à Assembleia ao tomar posse e criticou a ampliação da cota dos deputados federais.",
+  "dado": {
+   "n": "R$ 32 mil",
+   "l": "aumento mensal no limite da cota de deputados federais criticado por Cleitinho"
+  },
+  "resumo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), disse no domingo (20) que enviará à Assembleia Legislativa uma proposta de emenda à Constituição para submeter a consulta popular aumentos de salário e benefícios do governador e do secretariado. Ele comparou o novo salário mínimo com o reajuste de despesas permitido a deputados federais.",
+  "fundo": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos, direita), afirmou no domingo (20) que pretende enviar à Assembleia Legislativa de Minas Gerais (ALMG), assim que assumir o cargo, uma proposta para que aumentos de salário e de benefícios do governador e do secretariado só ocorram depois de consulta à população.\n\n## O que seria mudado\n\nO instrumento anunciado é uma Proposta de Emenda à Constituição (PEC), texto que altera a Constituição do Estado e exige tramitação própria no Legislativo, com votação em plenário e maioria qualificada. A ideia é criar consultas populares sobre reajustes na remuneração do chefe do Executivo e de seus auxiliares. O anúncio não trouxe o formato da consulta, quem a organizaria nem quanto ela custaria.\n\n## A crítica à cota\n\nCleitinho, que ainda exerce o mandato de senador, apresentou a proposta em um vídeo nas redes sociais em que atacou a ampliação de benefícios dos deputados federais. Ele comparou o salário mínimo, que passará a R$ 1.743 em 2027, com o aumento de até R$ 32 mil mensais no limite da cota parlamentar, verba pública usada para custear despesas do mandato.\n\n\"Enquanto vocês tiveram um aumento de pouco mais de R$ 100, só nesses privilégios eles tiveram mais de R$ 32 mil\", declarou. O governador eleito também disse que vai \"cortar tudo\" o que puder na estrutura do governo.\n\n## O contexto das contas\n\nO anúncio se soma a uma sequência de promessas de corte feitas pela equipe de transição. Na sexta-feira (18), o vice-governador eleito, Luiz Eduardo Falcão, apresentou metas para os primeiros 100 dias que incluem renegociar a dívida de cerca de R$ 200 bilhões com a União, reduzir diretorias da Companhia Energética de Minas Gerais (Cemig) e desfazer parte do aumento de cargos do governo Zema.\n\nA transição projeta um déficit de até R$ 14 bilhões em 2027, acima dos R$ 10,5 bilhões estimados pela gestão atual. O governo eleito também prevê decretar calamidade financeira, medida que depende de aprovação da mesma Assembleia que receberia a PEC.\n\n## O que vem agora\n\nA posse está marcada para 6 de janeiro, e o secretariado deve ser anunciado em 23 de dezembro. A PEC só poderá ser enviada pelo Executivo depois que o novo governo assumir.\n\nNUMS R$ 32 mil|alta mensal no limite da cota de deputados, segundo Cleitinho;R$ 1.743|salário mínimo de 2027;R$ 14 bi|déficit de 2027 projetado pela transição",
+  "fontes": [
+   [
+    "O Tempo",
+    "https://www.otempo.com.br/politica/2026/12/20/cleitinho-anuncia-pec-sobre-salario-do-governador-de-mg-e-avalia-minimo"
+   ],
+   [
+    "Estado de Minas",
+    "https://www.em.com.br/politica/2026/12/7557488-cleitinho-critica-beneficios-de-deputados-e-promete-cortar-privilegios.html"
+   ],
+   [
+    "g1 Minas Gerais (transição)",
+    "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/18/governo-cleitinho-quer-negociar-divida-com-uniao-e-cortar-gastos-diz-vice-deficit-de-mg-pode-chegar-a-r-14-bilhoes.ghtml"
+   ],
+   [
+    "Bhaz (calamidade)",
+    "https://bhaz.com.br/noticias/minas-gerais/vice-de-cleitinho-confirma-que-minas-gerais-vai-decretar-calamidade-financeira-para-conter-divida-de-r-188-bi/"
+   ]
+  ]
+ }
+}

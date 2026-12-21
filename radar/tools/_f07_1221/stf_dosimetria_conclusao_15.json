@@ -1,0 +1,48 @@
+{
+ "id": "stf_dosimetria_conclusao_15",
+ "tipo": "upd",
+ "o": {
+  "ed": "politica",
+  "k": "Política · STF",
+  "hora": "20/12",
+  "t": "Famílias de condenados do 8 de janeiro mantêm pressão por anistia após 107 reduções de pena",
+  "sub": "Gabinete de Moraes informa que presos e condenados às menores penas têm prioridade na revisão.",
+  "dado": {
+   "n": "107",
+   "l": "condenados com pena reduzida pela Lei da Dosimetria"
+  },
+  "resumo": "Até domingo (20), o ministro Alexandre de Moraes havia reduzido as penas de 107 condenados pelos atos de 8 de janeiro. Representante das famílias disse que a mobilização por anistia continua. O gabinete do ministro informou que presos e condenados às menores penas têm prioridade, enquanto pedidos de Bolsonaro e ex-ministros aguardam análise.",
+  "fundo": "Chegou a 107 o número de condenados pelos atos golpistas de 8 de janeiro de 2023 que tiveram a pena reduzida pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), até domingo (20). A aplicação da Lei da Dosimetria não encerrou a disputa: representantes das famílias afirmam que vão continuar pressionando por uma anistia ampla.\n\n“Os familiares estão muito felizes, é uma esperança. Mas eles ainda esperam a anistia. A luta vai continuar”, disse ao Painel, da Folha, a advogada Carolina Siebra, da Associação de Familiares e Vítimas do 8 de Janeiro.\n\n## Quem tem prioridade\n\nO gabinete de Moraes, relator das execuções penais, informou que a revisão é prioritária para os condenados que estão presos e para os que receberam as menores penas. Na sexta-feira (18), o ministro mandou recalcular as penas de mais 30 pessoas, o que elevou o total a 67. No sábado (19), outros 40 casos foram revistos.\n\nUm dos casos mais conhecidos é o da cabeleireira Débora Rodrigues dos Santos, a “Débora do Batom”, que pichou a estátua em frente ao STF. A pena dela caiu de 14 anos para 9 anos e seis meses. A decisão não determinou a soltura nem concedeu progressão de regime, apenas mandou atualizar o cálculo.\n\n## O que mudou na lei\n\nO Congresso aprovou a norma, derrubou o veto total do presidente Luiz Inácio Lula da Silva (PT, partido de esquerda) e a lei foi promulgada em maio. Ela impede a soma das penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito quando os crimes ocorrem no mesmo contexto, além de prever diminuição para quem agiu em meio à multidão, sem liderar nem financiar os atos. Moraes chegou a suspender a aplicação até o plenário decidir, e o STF validou o texto neste mês, por 8 votos a 2.\n\n## Os pedidos do núcleo central\n\nO ex-presidente Jair Bolsonaro (PL, direita) pediu que sua pena passe de 27 anos e 3 meses para 22 anos, 1 mês e 10 dias. O general Braga Netto, ex-ministro da Casa Civil e da Defesa, quer a redução de 26 para 14 anos, e Anderson Torres, ex-ministro da Justiça, de 24 para 13 anos. O benefício previsto para quem estava na multidão não vale para quem exerceu liderança, caso em que Bolsonaro foi enquadrado.\n\n## O que vem agora\n\nNovas revisões devem sair conforme Moraes analisar os processos. Os pedidos de Bolsonaro e dos ex-ministros serão examinados caso a caso, e o Judiciário está às vésperas do recesso.\n\nNUMS 107|condenados com pena reduzida até domingo;40|casos revistos no sábado;8 a 2|placar do STF pela validade da lei",
+  "upd": "Associação de familiares afirmou que seguirá cobrando anistia, e o gabinete de Moraes informou a ordem de prioridade das revisões.",
+  "fontes": [
+   [
+    "Folha (Painel)",
+    "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/advogada-de-condenados-por-81-diz-que-dosimetria-nao-encerrara-pedidos-por-anistia.shtml"
+   ],
+   [
+    "Amazonas Atual",
+    "https://amazonasatual.com.br/ministro-do-stf-reduziu-pena-de-107-condenados-por-atos-golpistas/"
+   ],
+   [
+    "Estadão",
+    "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/"
+   ],
+   [
+    "Folha de Pernambuco",
+    "https://www.folhape.com.br/politica/no-stf-moraes-vota-para-declarar-constitucionalidade-da-lei-da/527881/"
+   ],
+   [
+    "SBT News",
+    "https://sbtnews.sbt.com.br/noticia/politica/moraes-reduz-pena-de-mais-30-casos-de-condenados-pelo-8-1-total-chega-a-67"
+   ],
+   [
+    "Migalhas",
+    "https://www.migalhas.com.br/quentes/470918/moraes-reduz-pena-de-debora-do-batom-de-14-para-9-anos-e-6-meses"
+   ],
+   [
+    "g1 (pedido de Bolsonaro)",
+    "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "ms_socorro_uniao_18",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "co",
+  "k": "Mato Grosso do Sul · Chuvas",
+  "hora": "20/12",
+  "t": "Chuvas levam metade dos municípios de Mato Grosso do Sul a decretar emergência",
+  "sub": "Estado soma 34 interdições em rodovias, com ponte caída entre Ponta Porã e Antônio João; fronteira pede corredor para caminhões do Paraguai.",
+  "dado": {
+   "n": "40",
+   "l": "dos 79 municípios em emergência ou calamidade"
+  },
+  "resumo": "A Defesa Civil de Mato Grosso do Sul contabiliza 40 dos 79 municípios em emergência ou calamidade e 65 com danos causados pelas chuvas desde novembro. As rodovias têm 34 interdições, e uma ponte cedeu entre Ponta Porã e Antônio João. Parlamentares da fronteira pedem corredor de abastecimento para o Paraguai.",
+  "fundo": "Mais da metade dos municípios de Mato Grosso do Sul decretou situação de emergência ou estado de calamidade pública por causa das chuvas. Balanço da Defesa Civil estadual atualizado no domingo (20) mostra 40 das 79 cidades nessa condição, enquanto as estradas acumulavam 34 pontos de interdição.\n\nO levantamento considera as ocorrências desde 3 de novembro, entre temporais, enxurradas e vendavais. Ao todo, 65 municípios, ou 82,3% do estado, registraram algum tipo de dano. Dez decretos já haviam sido reconhecidos pelo governo estadual.\n\nNa esfera federal, o reconhecimento abre caminho para pedir recursos à União. Até sexta-feira (18), nove cidades tinham a situação de emergência por chuvas intensas confirmada: Porto Murtinho, Coronel Sapucaia, Ponta Porã, Paranhos, Bela Vista, Antônio João, Aquidauana, Caarapó e Ivinhema. Naviraí foi reconhecido por enxurradas. A União previa liberar R$ 11 milhões para o socorro neste fim de semana.\n\n## Estradas cortadas\n\nDos 34 bloqueios, 25 eram totais e 9 parciais, distribuídos por 30 rodovias estaduais e quatro federais. Outros cinco trechos exigiam atenção dos motoristas. Uma ponte cedeu no quilômetro 8 da MS-384 e interrompeu a ligação entre Ponta Porã e Antônio João. A água também avançou sobre estradas de terra no Pantanal.\n\nO volume de decretos mostra o alcance do problema: metade das prefeituras do estado declarou que precisa de medidas excepcionais para responder aos danos, enquanto outras 25 cidades registraram estragos sem chegar a esse passo.\n\nOs estragos atravessam a fronteira. A queda de uma ponte em Cruce Bella Vista, no Paraguai, isolou cidades do departamento de Amambay. Legisladores de Ponta Porã e de Pedro Juan Caballero pediram no sábado (19) um corredor provisório para que caminhões paraguaios cruzem Mato Grosso do Sul, por Ponta Porã, Aral Moreira e Coronel Sapucaia, sem descarregar no Brasil. O pedido foi enviado ao senador Nelsinho Trad.\n\nO governo estadual já havia decretado emergência por 180 dias, medida que permite acelerar contratações para reparos e assistência.\n\n## O que vem agora\n\nMunicípios ainda dependem de reconhecimento para acessar ajuda, e o corredor pedido pelos parlamentares da fronteira precisa de autorização.\n\nNUMS 40 de 79|municípios em emergência ou calamidade;34|interdições em rodovias no domingo;65|cidades com algum dano desde novembro",
+  "upd": "Balanço de domingo mostra 40 municípios em emergência ou calamidade, ponte caída na MS-384 e pedido de corredor para abastecer cidades paraguaias.",
+  "fontes": [
+   [
+    "Poder360 (balanço da Defesa Civil)",
+    "https://www.poder360.com.br/poder-sustentavel/metade-dos-municipios-do-ms-decreta-emergencia-apos-chuvas/"
+   ],
+   [
+    "g1 MS (rodovias)",
+    "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/20/com-ponte-que-cedeu-e-pistas-alagadas-ms-chega-a-34-interdicoes-em-rodovias-veja-rotas.ghtml"
+   ],
+   [
+    "Campo Grande News (fronteira)",
+    "https://www.campograndenews.com.br/cidades/interior/paraguai-pede-corredor-emergencial-por-ms-para-evitar-desabastecimento"
+   ],
+   [
+    "Correio do Estado (recursos)",
+    "https://correiodoestado.com.br/cidades/2026/12/18/uniao-preve-liberar-r-11-milhoes-para-socorrer-ms-neste-fim-de-semana.html"
+   ],
+   [
+    "Correio do Estado (decreto)",
+    "https://correiodoestado.com.br/cidades/2026/12/15/mato-grosso-do-sul-decreta-emergencia-apos-chuvas-prazo-e-de-180-dias.html"
+   ]
+  ]
+ }
+}

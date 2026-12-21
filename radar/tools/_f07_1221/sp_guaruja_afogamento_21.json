@@ -1,0 +1,29 @@
+{
+ "id": "sp_guaruja_afogamento_21",
+ "tipo": "novo",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Litoral",
+  "hora": "19/12",
+  "fonteunica": true,
+  "t": "Correnteza arrasta quatro turistas mineiros no Guarujá e dois morrem afogados",
+  "sub": "Acidente ocorreu em trecho da praia da Enseada que estava sinalizado e isolado, segundo os bombeiros.",
+  "dado": {
+   "n": "2",
+   "l": "mortos entre os quatro banhistas arrastados"
+  },
+  "resumo": "Quatro turistas de Camanducaia (MG) foram arrastados por uma correnteza na praia da Enseada, no Guarujá, no sábado (19), e dois morreram. As vítimas tinham 40 e 62 anos; os sobreviventes, 20 e 32. Segundo o Corpo de Bombeiros, o trecho estava sinalizado e isolado.",
+  "fundo": "Dois turistas de Minas Gerais morreram afogados no sábado (19) depois que uma correnteza arrastou um grupo de quatro banhistas na praia da Enseada, no Guarujá, litoral de São Paulo. Os mortos tinham 40 e 62 anos. Os dois sobreviventes têm 20 e 32 anos, e todos eram de Camanducaia, no sul mineiro.\n\nDe acordo com o Corpo de Bombeiros, o acidente ocorreu em um trecho sinalizado e isolado da praia. Os guarda-vidas resgataram primeiro dois banhistas e em seguida iniciaram as buscas pelos outros, que haviam submergido.\n\n## O resgate\n\nUma das vítimas foi encontrada cerca de dez minutos depois de desaparecer, já em parada cardiorrespiratória. Ela chegou a ser reanimada e levada a um hospital, mas morreu depois. A segunda só foi localizada cerca de uma hora após sumir na água, também em parada cardiorrespiratória.\n\n## Alerta para o verão\n\nO caso ocorreu às vésperas do verão, que começa nesta segunda-feira (21) e leva grande número de turistas ao litoral paulista. A Defesa Civil do Estado prevê uma estação mais quente e chuvosa que a média, o que tende a favorecer o movimento nas praias nos dias de calor. Correntes de retorno, faixas de água que puxam o banhista para o fundo, costumam ser indicadas por placas e bandeiras dos guarda-vidas. A orientação é não entrar em trechos interditados e, em caso de arraste, não nadar contra a corrente.\n\nNUMS 4|banhistas arrastados;2|mortos;10 min e 1 h|tempo até a localização das vítimas",
+  "fontes": [
+   [
+    "Folha (Cotidiano)",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/quatro-pessoas-sao-arrastadas-por-correnteza-no-guaruja-sp-duas-morrem.shtml"
+   ],
+   [
+    "Agência SP (verão)",
+    "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-preve-verao-mais-quente-e-chuvoso-que-a-media-historica-em-sao-paulo/"
+   ]
+  ]
+ }
+}
