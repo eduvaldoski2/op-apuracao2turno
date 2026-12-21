@@ -30,6 +30,8 @@ const nome = data + '-' + hh;
 const dia = new Date(data + 'T12:00:00Z');
 if (!Number.isFinite(dia.getTime()) || dia.toISOString().slice(0, 10) !== data) dieFatal('data de publicação inválida: ' + data);
 process.on('exit', (c) => { if (c === 0 && PENDENCIAS.length) console.log('\n=== ARQUIVOS GERADOS COM ' + PENDENCIAS.length + ' PENDÊNCIA(S). PASSADA 2 OBRIGATÓRIA: pesquise, escreva e rode publicar.cjs de novo na mesma edição até zerar: ===\n - ' + PENDENCIAS.join('\n - ')); });
+// Aviso (nunca bloqueia): a página A nova Esplanada precisa ser conferida a cada edição até o último ministro ser anunciado.
+process.on('exit', (c) => { try { if (c !== 0) return; const ed = require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'esplanada', '_dados.json'), 'utf8'); const j = JSON.parse(ed); const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10).split('-').reverse().join('/') + '/' + new Date(Date.now() - 3 * 3600e3).getUTCFullYear(); const dd = new Date(Date.now() - 3 * 3600e3); const hojeBR = String(dd.getUTCDate()).padStart(2, '0') + '/' + String(dd.getUTCMonth() + 1).padStart(2, '0') + '/' + dd.getUTCFullYear(); if (j.atualizado !== hojeBR) console.log('\n=== ATENÇÃO: A NOVA ESPLANADA está com data ' + j.atualizado + ' (hoje é ' + hojeBR + '). Confira os ministérios nas notícias desta edição e atualize esplanada/_dados.json (seção "Página A nova Esplanada" do INSTRUCOES.md) antes de encerrar. ==='); } catch (e) {} });
 
 function carregar(txt) {
   const corpo = txt.replace(/^<\?php.*?\?>\s*/s, '');
