@@ -1,6 +1,6 @@
 {
-  "atualizado": "17/12/2026",
-  "edicao": "15h",
+  "atualizado": "20/12/2026",
+  "edicao": "23h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -9,7 +9,7 @@
       "pastas": [
         {
           "nome": "Casa Civil",
-          "hoje": "",
+          "hoje": "Miriam Belchior",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -17,8 +17,8 @@
               "nome": "Camilo Santana",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Segue como o nome dado como certo. Lula retoma os anúncios em 17/12, mas até a manhã não havia oficialização.",
-              "fonte": "Metrópoles (17/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. O senador aceitou o convite em 26/11.",
+              "fonte": "Jovem Pan (20/12); O Povo (26/11)",
               "tendencia": "alta"
             }
           ]
@@ -73,8 +73,8 @@
               "status": "rumor",
               "nome": "Isnaldo Bulhões",
               "partido": "MDB-AL",
-              "obs": "Foi convidado por Lula para chefiar a SRI, e o Metrópoles o chama de principal cotado. Setores do PT ainda resistem.",
-              "fonte": "Metrópoles (17/12), Folha de Pernambuco, SpaceMoney",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             },
             {
@@ -97,16 +97,16 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Deixou de ser citada para a Secom.",
-              "fonte": "Muita Informação (12/12)",
+              "obs": "Perde espaço na Secom: a Jovem Pan a coloca no Desenvolvimento Social.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "queda"
             },
             {
               "nome": "Reginaldo Lopes",
               "status": "rumor",
               "partido": "PT-MG",
-              "obs": "Foi convidado por Lula e deve substituir Sidônio Palmeira.",
-              "fonte": "Muita Informação (12/12), SpaceMoney",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             }
           ]
@@ -121,16 +121,16 @@
               "nome": "Guilherme Boulos",
               "status": "rumor",
               "partido": "Em transição para o PT",
-              "obs": "Segue na Secretaria-Geral, segundo as apurações de 12 a 17/12.",
-              "fonte": "Muita Informação (12/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             },
             {
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Deixou de ser citada para esta pasta.",
-              "fonte": "Muita Informação (12/12)",
+              "obs": "Perde espaço aqui: a Jovem Pan a coloca no Desenvolvimento Social.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "queda"
             }
           ]
@@ -144,7 +144,7 @@
         },
         {
           "nome": "Controladoria-Geral da União",
-          "hoje": "",
+          "hoje": "Vinícius Carvalho",
           "nova": false,
           "nota": "",
           "nomes": []
@@ -186,22 +186,25 @@
               "nome": "Bruno Moretti",
               "status": "rumor",
               "partido": "",
-              "obs": "Apontado para permanecer no comando do Planejamento no quarto mandato.",
-              "fonte": "SBT News (02/12), Band, Estadão"
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. É o atual ministro.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Miriam Belchior",
               "status": "rumor",
               "partido": "",
-              "obs": "Também é citada para a Secretaria de Investimentos Estratégicos, depois que Fernando Haddad recusou o convite.",
-              "fonte": "Muita Informação (12/12)"
+              "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Aloizio Mercadante",
               "status": "rumor",
               "partido": "",
-              "obs": "Citado como alternativa em levantamento de meados de novembro.",
-              "fonte": "ND Mais"
+              "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -213,10 +216,11 @@
           "nomes": [
             {
               "nome": "Esther Dweck",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Tratada como possível permanência.",
-              "fonte": "Transmissão Política"
+              "obs": "Lula confirmou a permanência em live em 20/12.",
+              "fonte": "O Globo/Tribuna do Sertão (20/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -230,15 +234,15 @@
               "status": "rumor",
               "nome": "Aguinaldo Ribeiro",
               "partido": "PP-PB",
-              "obs": "Deve assumir o MDIC, segundo o Metrópoles. Deixou de ser citado para a Saúde.",
-              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "obs": "O deputado do PP deve assumir o MDIC, segundo fontes ouvidas após reunião com Lula. A vaga é aberta pela ida de Elias Rosa à Defesa.",
+              "fonte": "Muita Informação, Times Brasil (11/12)",
               "tendencia": "alta"
             }
           ]
         },
         {
           "nome": "Empreendedorismo, Microempresa e Pequena Empresa",
-          "hoje": "",
+          "hoje": "Tadeu Alencar",
           "nova": false,
           "nota": "",
           "nomes": []
@@ -258,15 +262,15 @@
               "nome": "Renan Filho",
               "status": "rumor",
               "partido": "MDB-AL",
-              "obs": "Deve ser mantido no ministério, segundo as apurações de 12 a 17/12.",
-              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             }
           ]
         },
         {
           "nome": "Portos e Aeroportos",
-          "hoje": "",
+          "hoje": "Tomé Franca",
           "nova": false,
           "nota": "Pode ser fundido a Transportes; o Centrão tem interesse em manter as pastas separadas (O Globo, 19/11).",
           "nomes": [
@@ -314,8 +318,8 @@
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "É dado como certo para Cidades, segundo as listas de 12 a 17/12. Falta o anúncio.",
-              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             }
           ]
@@ -330,8 +334,8 @@
               "nome": "Rui Costa",
               "status": "rumor",
               "partido": "PT-BA",
-              "obs": "Deve assumir no lugar de Alexandre Silveira, que fica de fora. A oficialização depende dos anúncios de Lula.",
-              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             }
           ]
@@ -346,8 +350,9 @@
               "nome": "Pedro Lucas Fernandes",
               "status": "rumor",
               "partido": "União Brasil-MA",
-              "obs": "Indicado pelo União Brasil, mas a TVT News diz que a escolha está indefinida e que Lula prefere manter Waldez Góes.",
-              "fonte": "TVT News (10/12), Metrópoles (09/12)"
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -361,16 +366,16 @@
               "nome": "José Priante",
               "status": "rumor",
               "partido": "MDB",
-              "obs": "Perdeu espaço para Jader Filho, apontado como principal cotado.",
-              "fonte": "Muita Informação (12/12)",
+              "obs": "Perde força com a definição de Jader Filho, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "queda"
             },
             {
               "nome": "Jader Filho",
               "status": "rumor",
               "partido": "MDB",
-              "obs": "É o principal cotado do MDB para Comunicações.",
-              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             }
           ]
@@ -382,7 +387,7 @@
       "pastas": [
         {
           "nome": "Agricultura e Pecuária",
-          "hoje": "",
+          "hoje": "André de Paula",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -390,16 +395,16 @@
               "nome": "Domingos Neto",
               "status": "rumor",
               "partido": "PSD-CE",
-              "obs": "Deve ficar com a pasta, segundo o Metrópoles. Segue sem anúncio oficial.",
-              "fonte": "Metrópoles (17/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             },
             {
               "nome": "André de Paula",
               "status": "rumor",
               "partido": "PSD-PE",
-              "obs": "O BP Money diz que o atual ministro desistiu de ficar, e ele não aparece nas listas recentes.",
-              "fonte": "BP Money, Metrópoles (17/12)",
+              "obs": "Perde força com a definição de Domingos Neto para a pasta.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "queda"
             }
           ]
@@ -422,7 +427,7 @@
         },
         {
           "nome": "Pesca e Aquicultura",
-          "hoje": "",
+          "hoje": "Rivetla Édipo Araújo Cruz",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -453,8 +458,8 @@
               "nome": "Marina Silva",
               "status": "rumor",
               "partido": "Rede-SP",
-              "obs": "O retorno ao ministério está indefinido. Lula avalia para ela a Autoridade de Segurança Climática ou uma secretaria da emergência climática, e mais de 170 organizações pedem sua volta.",
-              "fonte": "O Liberal (08/12), Tribuna do Sertão (14/12), O Hoje/CNN (15/12)",
+              "obs": "O retorno segue indefinido. Marina nega ter conversado com Lula sobre o ministério, e outra versão fala em convite recusado; a Jovem Pan trata a pasta como disputa entre PT, PCdoB e Rede em 20/12.",
+              "fonte": "Diário de Pernambuco, Jovem Pan (20/12), Tribuna do Sertão (14/12)",
               "tendencia": "queda"
             },
             {
@@ -486,6 +491,13 @@
               "obs": "O atual ministro pode ficar se Marina não voltar, mas a lista de 16/12 o aponta para a secretaria-executiva.",
               "fonte": "Tribuna do Sertão (14/12), Brasil em Folhas (16/12)",
               "tendencia": "queda"
+            },
+            {
+              "nome": "Randolfe Rodrigues",
+              "status": "rumor",
+              "partido": "PT-AP",
+              "obs": "O senador também é citado como cotado para a pasta.",
+              "fonte": "Muita Informação"
             }
           ]
         }
@@ -528,8 +540,8 @@
               "nome": "Leonardo Barchini",
               "status": "rumor",
               "partido": "",
-              "obs": "Deixou de ser citado para permanecer no MEC. O Metrópoles chegou a apontá-lo para a secretaria-executiva da Casa Civil.",
-              "fonte": "Metrópoles (17/12)",
+              "obs": "O atual ministro deve ir para a secretaria-executiva da Casa Civil se Fonteles assumir.",
+              "fonte": "Folha via PEB (11/12), Agora RN",
               "tendencia": "queda"
             },
             {
@@ -560,8 +572,8 @@
               "nome": "Rafael Fonteles",
               "status": "rumor",
               "partido": "PT-PI",
-              "obs": "Entra entre os petistas que devem integrar o governo. A renúncia ao governo do Piauí causou impasse em 16/12.",
-              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "obs": "Lula o convidou em 10/12 e o nome ficou entre os encaminhados, mas o anúncio ainda não saiu. Há resistência de setores técnicos da educação.",
+              "fonte": "O Povo (11/12), Tribuna do Planalto",
               "tendencia": "alta"
             }
           ]
@@ -576,8 +588,8 @@
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "É dada como quase certa no Desenvolvimento Social, no comando do Bolsa Família. Falta o anúncio oficial.",
-              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. Ficaria com o Bolsa Família.",
+              "fonte": "Jovem Pan (20/12); Revista Fórum",
               "tendencia": "alta"
             }
           ]
@@ -614,10 +626,10 @@
           "nomes": [
             {
               "nome": "Luiz Marinho",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-SP",
-              "obs": "Aparece como provável para a pasta no levantamento do Nexo. O Planalto não confirmou.",
-              "fonte": "Nexo (11/12), Ric (13/12)",
+              "obs": "Lula confirmou a permanência em live em 20/12.",
+              "fonte": "O Globo/Tribuna do Sertão (20/12), Jovem Pan",
               "tendencia": "alta"
             }
           ]
@@ -630,10 +642,10 @@
           "nomes": [
             {
               "nome": "Margareth Menezes",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "A tendência é que continue na Cultura, com o apoio de Janja, segundo a Folha.",
-              "fonte": "Agenda do Poder (17/12)",
+              "obs": "Lula confirmou a permanência em live em 20/12.",
+              "fonte": "O Globo/Tribuna do Sertão (20/12)",
               "tendencia": "alta"
             }
           ]
@@ -648,8 +660,8 @@
               "nome": "Cláudio Cajado",
               "status": "rumor",
               "partido": "PP-BA",
-              "obs": "Está encaminhado para o Esporte, segundo as listas de 12 a 17/12.",
-              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
               "tendencia": "alta"
             }
           ]
@@ -664,15 +676,17 @@
               "nome": "Moses Rodrigues",
               "status": "rumor",
               "partido": "União Brasil-CE",
-              "obs": "O Metrópoles diz que Lula o escolheu, mas não houve anúncio oficial até 9/12.",
-              "fonte": "Metrópoles (09/12), Bahia.ba (08/12)"
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Gustavo Feliciano",
               "status": "rumor",
               "partido": "",
-              "obs": "Hugo Motta quer manter o nome que levou a Lula.",
-              "fonte": "Veja, Radar"
+              "obs": "Perde força com a definição de Moses Rodrigues, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -710,8 +724,9 @@
               "nome": "Jack Rocha",
               "status": "rumor",
               "partido": "PT-ES",
-              "obs": "A deputada é citada para a pasta na leva de nomes do PT.",
-              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -761,8 +776,9 @@
               "nome": "Marcelo Freixo",
               "status": "rumor",
               "partido": "PT",
-              "obs": "Aparece como convidado para a pasta.",
-              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -776,15 +792,17 @@
               "nome": "Paulo Paim",
               "status": "rumor",
               "partido": "PT-RS",
-              "obs": "Apontado como favorito pelo site Viva; ele nega disputa, mas não fecha a porta.",
-              "fonte": "Viva, NC News"
+              "obs": "Perde força com a definição de Benedita da Silva, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Benedita da Silva",
               "status": "rumor",
               "partido": "PT-RJ",
-              "obs": "Citada para o Ministério dos Idosos, na lista de nomes do PT a oficializar.",
-              "fonte": "Metrópoles (10/12), TVT News (10/12)"
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
             }
           ]
         }
@@ -825,16 +843,17 @@
               "nome": "Wellington César Lima e Silva",
               "status": "rumor",
               "partido": "",
-              "obs": "A tendência é que o atual ministro permaneça em 2027, segundo a Itatiaia. Uma ala do PT defende Marco Aurélio de Carvalho.",
-              "fonte": "Itatiaia",
-              "tendencia": "alta"
+              "obs": "O atual ministro era tido como mantido (Itatiaia), mas a reportagem de 20/12 dá a vantagem a Marco Aurélio de Carvalho.",
+              "fonte": "Itatiaia; BRA1 (20/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Marco Aurélio de Carvalho",
               "status": "rumor",
               "partido": "",
-              "obs": "Uma ala do PT defende o advogado do grupo Prerrogativas para o ministério.",
-              "fonte": "Itatiaia"
+              "obs": "Fundador do grupo Prerrogativas, é apontado como favorito ao Ministério da Justiça em 20/12.",
+              "fonte": "BRA1 / Jovem Pan (20/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -864,7 +883,7 @@
         },
         {
           "nome": "Relações Exteriores",
-          "hoje": "",
+          "hoje": "Mauro Vieira",
           "nova": false,
           "nota": "",
           "nomes": [
@@ -872,8 +891,25 @@
               "nome": "Mauro Vieira",
               "status": "rumor",
               "partido": "",
-              "obs": "Tratado como possível permanência.",
-              "fonte": "Transmissão Política"
+              "obs": "Deixa o Itamaraty no Lula 4, segundo as reportagens, após Lula mudar de ideia durante o G20.",
+              "fonte": "Brasil de Fato (18/12), Band",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Audo Faleiro",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Diplomata, número 2 da Assessoria Especial de Celso Amorim. Lula o confirmou em live em 20/12 e substitui Mauro Vieira em janeiro.",
+              "fonte": "O Globo/Tribuna do Sertão, Jornal O Goiás (20/12); Reuters (18/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Maurício Lyrio",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Era o mais cotado para suceder Vieira antes da escolha de Faleiro.",
+              "fonte": "eixos",
+              "tendencia": "queda"
             }
           ]
         },
@@ -887,8 +923,8 @@
               "nome": "João Campos",
               "status": "rumor",
               "partido": "PSB-PE",
-              "obs": "O presidente do PSB deve assumir a pasta, e o PCdoB deve perdê-la.",
-              "fonte": "O Hoje/CNN (15/12)",
+              "obs": "Lula quer o presidente do PSB na pasta, e O Povo o inclui entre os nomes definidos em 18/12. O PCdoB deve perder o ministério.",
+              "fonte": "O Povo (18/12), Folha PE (03/12)",
               "tendencia": "alta"
             }
           ]
@@ -955,6 +991,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "20/12",
+      "edicao": "23h",
+      "t": "Lula confirma Faleiro no Itamaraty e mantém Menezes, Dweck e Marinho",
+      "fina": "São oito ministros confirmados, com Trabuco, Alckmin, Elias Rosa e Padilha. Lula disse que vai definir o governo a partir de segunda (21).",
+      "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/20/1049695-lula-confirma-permanencia-de-ministros-em-novo-governo-veja-os-nomes-anunciados",
+      "materia": ""
+    },
+    {
+      "data": "20/12",
+      "edicao": "23h",
+      "t": "Jovem Pan lista 17 nomes já definidos, sem anúncio oficial",
+      "fina": "Entre eles estão Camilo (Casa Civil), Kassab (Cidades), Isnaldo (SRI), Gleisi (Desenvolvimento Social) e Freixo (Direitos Humanos). Justiça e Meio Ambiente seguem em disputa.",
+      "url": "https://www.bra1.com.br/politica/id-754767/lula_confirma_audo_faleiro_no_itamaraty_e_mantem_margareth_menezes_dweck_e_marinho_nos_ministerios",
+      "materia": ""
+    },
+    {
+      "data": "18/12",
+      "edicao": "23h",
+      "t": "Lula escolhe Audo Faleiro para o Itamaraty",
+      "fina": "A Reuters ouviu duas fontes sobre a troca de Mauro Vieira, decidida durante o G20.",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazil-s-foreign-minister-sources-say",
+      "materia": ""
+    },
     {
       "data": "17/12",
       "edicao": "15h",
