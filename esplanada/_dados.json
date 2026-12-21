@@ -1,6 +1,6 @@
 {
   "atualizado": "21/12/2026",
-  "edicao": "07h",
+  "edicao": "08h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -137,24 +137,62 @@
         },
         {
           "nome": "Gabinete de Segurança Institucional",
-          "hoje": "",
+          "hoje": "Marcos Antonio Amaro dos Santos",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Tomás Paiva",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual comandante do Exército é cotado para o GSI.",
+              "fonte": "Revista Fórum (21/12)"
+            }
+          ]
         },
         {
           "nome": "Controladoria-Geral da União",
           "hoje": "Vinícius Carvalho",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Mauro Menezes",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Citado nas apurações para a CGU. Vinícius Carvalho teria dito que seu ciclo no órgão se encerrou.",
+              "fonte": "Brasil em Folhas (19/12)"
+            },
+            {
+              "nome": "Georghio Tomelin",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Citado nas apurações para a CGU. Vinícius Carvalho teria dito que seu ciclo no órgão se encerrou.",
+              "fonte": "Brasil em Folhas (19/12)"
+            },
+            {
+              "nome": "Eveline Martins Brito",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Citada nas apurações para a CGU. Vinícius Carvalho teria dito que seu ciclo no órgão se encerrou.",
+              "fonte": "Brasil em Folhas (19/12)"
+            }
+          ]
         },
         {
           "nome": "Advocacia-Geral da União",
-          "hoje": "",
+          "hoje": "Jorge Messias",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Jorge Messias",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Lula deve mantê-lo no cargo, segundo apuração. Ele também é citado para a Justiça.",
+              "fonte": "Brasil em Folhas (19/12)"
+            }
+          ]
         }
       ]
     },
@@ -245,7 +283,23 @@
           "hoje": "Tadeu Alencar",
           "nova": false,
           "nota": "",
-          "nomes": []
+          "nomes": [
+            {
+              "nome": "Rodrigo Gambale",
+              "status": "rumor",
+              "partido": "Podemos-SP",
+              "obs": "Foi o escolhido do Podemos para a pasta, segundo o Poder360.",
+              "fonte": "Gazeta do Povo (16/12)"
+            },
+            {
+              "nome": "Renata Abreu",
+              "status": "rumor",
+              "partido": "Podemos-SP",
+              "obs": "A presidente do Podemos foi sondada por Lula e resistiu. O Sebrae é citado como alternativa.",
+              "fonte": "Gazeta do Povo (16/12)",
+              "tendencia": "queda"
+            }
+          ]
         }
       ]
     },
@@ -278,33 +332,30 @@
               "nome": "Silvio Costa Filho",
               "status": "rumor",
               "partido": "Republicanos-PE",
-              "obs": "Não aparece nas listas de 12 a 17/12.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
+              "obs": "Uma ala do PT quer a volta do ex-ministro, que comandou a pasta até março.",
+              "fonte": "CNN Brasil (21/12)"
             },
             {
               "status": "rumor",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "Perdeu espaço: a lista de 17/12 aponta Marcos Jorge, depois da recusa de Marcos Pereira.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
+              "obs": "O Republicanos insiste na indicação, apesar da resistência no Planalto e em parte do PT. O presidente do partido, Marcos Pereira, se reúne com Lula em 21/12.",
+              "fonte": "CNN Brasil (18 e 21/12)"
             },
             {
               "nome": "Marcos Pereira",
               "status": "rumor",
               "partido": "Republicanos-SP",
-              "obs": "O presidente do Republicanos foi convidado, mas teria recusado.",
-              "fonte": "Metrópoles (17/12)",
+              "obs": "Segundo as reportagens, Lula gostaria de tê-lo no ministério, mas ele resiste a assumir Portos. Deve se reunir com Lula em 21/12.",
+              "fonte": "CNN Brasil (18/12); Brasil 247 (20/12)",
               "tendencia": "queda"
             },
             {
               "nome": "Marcos Jorge",
               "status": "rumor",
               "partido": "Republicanos-RR",
-              "obs": "Deve ser indicado pelo Republicanos, que quer manter a pasta.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "alta"
+              "obs": "Segue como alternativa do Republicanos, mas o partido leva o nome de Pomini à reunião de 21/12.",
+              "fonte": "CNN Brasil (18 e 21/12)"
             }
           ]
         },
@@ -312,15 +363,21 @@
           "nome": "Cidades",
           "hoje": "",
           "nova": false,
-          "nota": "",
+          "nota": "MDB, PT e PSD disputam a pasta (TV Sim Brasil, 21/12).",
           "nomes": [
             {
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
+              "obs": "Teria aceitado o convite em 11/12 (Jornal do Brasil) e está entre os 17 nomes listados pela Jovem Pan, mas a pasta ainda é disputada e não há anúncio oficial.",
+              "fonte": "Jornal do Brasil (12/12); Jovem Pan (20/12); TV Sim Brasil (21/12)"
+            },
+            {
+              "nome": "Eduardo Paes",
+              "status": "rumor",
+              "partido": "PSD-RJ",
+              "obs": "O PSD apresentou o nome do ex-prefeito do Rio para a Esplanada. Ele era o nome cogitado antes para Cidades.",
+              "fonte": "TV Sim Brasil (21/12)"
             }
           ]
         },
@@ -435,16 +492,15 @@
               "nome": "André de Paula",
               "status": "rumor",
               "partido": "PSD-PE",
-              "obs": "Deixou de ser citado para a Pesca nas listas recentes.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
+              "obs": "O PSD voltou a indicá-lo para retornar à Pesca.",
+              "fonte": "TV Sim Brasil (21/12)"
             },
             {
               "status": "rumor",
               "nome": "Murilo Galdino",
               "partido": "Republicanos-PB",
-              "obs": "Aparece como o mais cotado na negociação do Planalto com o Republicanos, ainda sem anúncio.",
-              "fonte": "Poder360 (15/12)"
+              "obs": "O Republicanos indicou o deputado para a pasta a partir de 2027. Ainda não há anúncio.",
+              "fonte": "Brasil 247 (20/12)"
             }
           ]
         },
@@ -711,6 +767,13 @@
               "obs": "Lula planejava mandar o PCdoB para as Mulheres, mas agora ela é cotada para o Meio Ambiente.",
               "fonte": "Brasil em Folhas (16/12)",
               "tendencia": "queda"
+            },
+            {
+              "nome": "Fátima Bezerra",
+              "status": "rumor",
+              "partido": "PT-RN",
+              "obs": "Lula a sondou para a pasta, mas ela quer um ministério de mais peso. Também já foi citada para o Desenvolvimento Social.",
+              "fonte": "Metrópoles (18/12)"
             }
           ]
         },
@@ -854,6 +917,13 @@
               "obs": "Fundador do grupo Prerrogativas, é apontado como favorito ao Ministério da Justiça em 20/12.",
               "fonte": "BRA1 / Jovem Pan (20/12)",
               "tendencia": "alta"
+            },
+            {
+              "nome": "Jorge Messias",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O advogado-geral da União também aparece entre os citados para a Justiça.",
+              "fonte": "Revista Fórum, InfoMoney (21/12)"
             }
           ]
         },
@@ -944,8 +1014,8 @@
               "nome": "Antonio Carlos Rodrigues",
               "status": "rumor",
               "partido": "SP",
-              "obs": "Indicado pelo Podemos, que pede um ministério de médio porte para o deputado, que não se reelegeu, além de cargos na Geap e na Caixa.",
-              "fonte": "Folha (Painel)"
+              "obs": "Indicado pelo Podemos, que pede um ministério; o deputado é citado também para a presidência do Serpro.",
+              "fonte": "Folha (Painel); Gazeta do Povo (16/12)"
             },
             {
               "nome": "Simone Tebet",
@@ -991,6 +1061,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "21/12",
+      "edicao": "08h",
+      "t": "Republicanos leva Pomini a Lula para Portos",
+      "fina": "Marcos Pereira se reúne com o presidente nesta segunda; o nome enfrenta resistência no Planalto e em parte do PT.",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "08h",
+      "t": "PSD apresenta Paes, e Cidades vira disputa",
+      "fina": "MDB, PT e PSD querem a pasta. O PSD também indica André de Paula para voltar à Pesca.",
+      "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/21/ministerios-centrao-sobem-8-para-11-governo-lula",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "08h",
+      "t": "Lula tenta fechar a Esplanada antes do Natal",
+      "fina": "O comandante do Exército, Tomás Paiva, é citado para o GSI, e Jorge Messias aparece entre os cotados para a Justiça.",
+      "url": "https://revistaforum.com.br/politica/lula-ministerio",
+      "materia": ""
+    },
     {
       "data": "21/12",
       "edicao": "07h",
