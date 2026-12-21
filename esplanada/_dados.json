@@ -1,6 +1,6 @@
 {
   "atualizado": "21/12/2026",
-  "edicao": "08h",
+  "edicao": "12h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -339,8 +339,9 @@
               "status": "rumor",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "O Republicanos insiste na indicação, apesar da resistência no Planalto e em parte do PT. O presidente do partido, Marcos Pereira, se reúne com Lula em 21/12.",
-              "fonte": "CNN Brasil (18 e 21/12)"
+              "obs": "Não teria passado na análise prévia do Planalto, segundo coluna do Metrópoles (21/12). O Republicanos defendia a indicação antes da reunião de Marcos Pereira com Lula.",
+              "fonte": "Metrópoles (21/12); CNN Brasil (21/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Marcos Pereira",
@@ -354,8 +355,9 @@
               "nome": "Marcos Jorge",
               "status": "rumor",
               "partido": "Republicanos-RR",
-              "obs": "Segue como alternativa do Republicanos, mas o partido leva o nome de Pomini à reunião de 21/12.",
-              "fonte": "CNN Brasil (18 e 21/12)"
+              "obs": "Teria recusado a pasta por causa do perfil bolsonarista de sua base, segundo coluna do Metrópoles.",
+              "fonte": "Metrópoles (21/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -1061,6 +1063,22 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "21/12",
+      "edicao": "12h",
+      "t": "Lula deve fechar o ministério até quarta (23), dizem lideranças",
+      "fina": "A informação é de coluna do Metrópoles e não há confirmação oficial. No domingo (20), o PT havia informado que o anúncio do restante da equipe seria na live de sábado (26).",
+      "url": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "12h",
+      "t": "Portos: Pomini perde força e Marcos Jorge teria recusado",
+      "fina": "Segundo o Metrópoles, Anderson Pomini não passou na análise prévia do Planalto, e Marcos Jorge não quis a pasta. A escolha segue em aberto.",
+      "url": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
+      "materia": ""
+    },
     {
       "data": "21/12",
       "edicao": "08h",
