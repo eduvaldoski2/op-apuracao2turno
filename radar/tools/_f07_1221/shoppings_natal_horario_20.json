@@ -5,7 +5,6 @@
   "ed": "economia",
   "k": "Economia · Varejo",
   "hora": "21/12",
-  "ampliada": true,
   "t": "Shoppings abrem até as 23h de segunda a quarta e fecham mais cedo na véspera do Natal",
   "sub": "Em São Paulo, a maioria encerra entre 17h e 18h no dia 24; no dia 25, lojas ficam fechadas em centros do Rio.",
   "dado": {
@@ -35,6 +34,7 @@
     "Jornal de Brasília",
     "https://jornaldebrasilia.com.br/brasilia/ultimos-dias-antes-do-natal-movimentam-shoppings-do-df/"
    ]
-  ]
+  ],
+  "upd": "Passa a reunir o horário estendido até quarta (23) e o fechamento mais cedo na véspera de Natal, com os períodos em São Paulo e no Rio."
  }
 }

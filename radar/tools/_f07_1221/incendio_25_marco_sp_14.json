@@ -1,0 +1,41 @@
+{
+ "id": "incendio_25_marco_sp_14",
+ "tipo": "upd",
+ "o": {
+  "ed": "regioes",
+  "reg": "sp",
+  "k": "São Paulo · Centro",
+  "hora": "20/12",
+  "t": "Lojistas da 25 de Março tentam se reerguer após incêndio de mais de 90 horas, a dias do Natal",
+  "sub": "O fogo iniciado no dia 13 voltou a dar focos no fim de semana anterior ao feriado, e nove imóveis foram interditados.",
+  "dado": {
+   "n": "94h",
+   "l": "durou a primeira operação dos bombeiros"
+  },
+  "resumo": "Comerciantes da região da Rua 25 de Março, no centro de São Paulo, tentavam retomar as atividades neste domingo (20), depois do incêndio que começou no dia 13 e levou mais de 90 horas para ser apagado. O fogo atingiu quatro edificações, deixou três feridos e levou a prefeitura a interditar nove imóveis comerciais por danos estruturais. O bloqueio pesa sobre as vendas na semana do Natal. No sábado (19), os bombeiros voltaram ao local por novos focos.",
+  "upd": "No domingo (20), o foco passou aos comerciantes, que tentam se reerguer depois do incêndio, às vésperas do Natal.",
+  "fundo": "Lojistas da região da Rua 25 de Março, um dos principais polos de comércio popular de São Paulo, tentavam se reerguer neste domingo (20) depois do incêndio que levou mais de 90 horas para ser apagado. A semana que começa nesta segunda (21) é a do Natal, período de maior movimento para o comércio da área.\n\nO fogo começou no domingo (13) e atingiu quatro edificações. A primeira operação durou 94 horas, mobilizou mais de 120 bombeiros e deixou três feridos. Reportagens publicadas nos primeiros dias relataram mais de 30 lojas atingidas diretamente.\n\n## Interdições\n\nNa sexta (18), a prefeitura interditou nove imóveis comerciais por danos estruturais. O bloqueio e o fechamento de ruas do entorno prejudicaram o comércio local, inclusive de estabelecimentos que não foram queimados.\n\nUm balanço publicado durante o combate apontou cerca de 215 lojas afetadas no entorno, número que inclui os pontos que ficaram sem funcionar por causa do isolamento.\n\n## Focos voltaram\n\nDepois de os bombeiros encerrarem o combate, o fogo reapareceu. A corporação voltou ao local na madrugada de sábado (19), cerca de um dia e meio após o fim da operação, chamada por registro de fumaça dentro de lojas. A reignição ocorreu em um imóvel comercial e não deixou vítimas. Brasas que restaram nos destroços foram apontadas como causa dos novos focos.\n\nA estrutura mais comprometida ainda oferecia risco de desabamento, o que mantinha o perímetro fechado e sem previsão de liberação. Os imóveis interditados só podem voltar a ser usados depois de vistoria técnica.\n\nPara os comerciantes, o calendário é o principal problema: as vendas de dezembro concentram boa parte do movimento da região, e a semana que antecede o Natal começa com parte do entorno ainda afetada pelo isolamento determinado por causa dos riscos estruturais.\n\n## O que vem agora\n\nA liberação dos prédios e das ruas depende das vistorias, sem data divulgada. A causa do incêndio também não foi apresentada de forma conclusiva.\n\nNUMS 94h|primeira operação;9|imóveis interditados;3|feridos",
+  "fontes": [
+   [
+    "Fantástico/g1 (lojistas)",
+    "https://g1.globo.com/fantastico/noticia/2026/12/20/lojistas-da-25-de-marco-tentam-se-reerguer-apos-incendio-que-levou-mais-de-90-horas-para-ser-apagado.ghtml"
+   ],
+   [
+    "g1 SP (reignição)",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/incendio-na-25-de-marco-reacende-apos-bombeiros-encerrarem-operacao-de-94-horas-em-sp.ghtml"
+   ],
+   [
+    "InfoMoney",
+    "https://www.infomoney.com.br/brasil/predio-da-regiao-da-25-de-marco-volta-a-ter-fogo-dias-apos-incendio-em-sao-paulo/"
+   ],
+   [
+    "CNN Brasil (interdições)",
+    "https://www.cnnbrasil.com.br/nacional/nove-edificios-sao-interditados-apos-incendio-na-regiao-da-25-de-marco-em-sp/"
+   ],
+   [
+    "Gazeta SP (lojas afetadas)",
+    "https://www.gazetasp.com.br/estado/apos-4-dias-de-incendio-cerca-de-215lojas-no-entorno-da-rua-25-de/"
+   ]
+  ]
+ }
+}
