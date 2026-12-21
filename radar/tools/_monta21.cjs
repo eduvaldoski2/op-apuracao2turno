@@ -8,7 +8,7 @@ mundo:['cuba_trump_ameacas_20','israel_eisenkot_trump_22_20','libano_hezbollah_p
 regioes:['rj_temporal_estragos_20','mg_juiz_de_fora_desabamentos_21','aracaju_prefeita_carro_tiros_21','rj_ruas_secretariado_21','sc_greve_onibus_florianopolis_21','sp_alto_tiete_chuvas_20','ms_socorro_uniao_18','ne_manchas_oleo_paraiba_pe_18','bh_temporal_via_expressa_21','rs_calor_temporais_natal_21','ro_tce_seduc_compras_21']};
 const velhas={posse_lula_festival_10:'superada por posse_lula_roger_waters_05',itamaraty_faleiro_20:'superada por audo_faleiro_itamaraty_18',toffoli_cbs_cronograma_17:'superada por reforma_cbs_bug_14'};
 let out='\n/* ===== PASSADA EDITORIAL 2026-12-21 07h ===== */\nEDICAO = {hora:\'07h\', data:\'Segunda, 21 de dezembro de 2026\'};\nAMANHA = [];\n';
-arts.forEach(a=>{const o=Object.assign({},a.o);if(a.tipo!=='upd'||o.ampliada)delete o.upd;out+='_UO('+JSON.stringify(a.id)+', '+JSON.stringify(o)+');\n'});
+arts.forEach(a=>{const o=Object.assign({},a.o);if(a.tipo!=='upd'||o.ampliada===true)delete o.upd;out+='_UO('+JSON.stringify(a.id)+', '+JSON.stringify(o)+');\n'});
 for(const [i,m] of Object.entries(velhas)) out+='if(S['+JSON.stringify(i)+']){S['+JSON.stringify(i)+'].velha=true;S['+JSON.stringify(i)+'].velhaMotivo='+JSON.stringify(m)+';}\n';
 const ord={};arts.forEach(a=>{(ord[a.o.ed]=ord[a.o.ed]||[]).push(a.id)});
 for(const ed of Object.keys(ord)){const l=(lead[ed]||[]).filter(i=>ord[ed].includes(i));const rest=ord[ed].filter(i=>!l.includes(i));
