@@ -1,6 +1,6 @@
 {
   "atualizado": "21/12/2026",
-  "edicao": "12h",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -73,8 +73,8 @@
               "status": "rumor",
               "nome": "Isnaldo Bulhões",
               "partido": "MDB-AL",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Lula o convidou e ele aceitou, segundo o presidente do MDB, Baleia Rossi (21/12). Ainda não há anúncio do Planalto nem do próprio deputado.",
+              "fonte": "Exame, TV Sim Brasil (21/12)",
               "tendencia": "alta"
             },
             {
@@ -316,8 +316,8 @@
               "nome": "Renan Filho",
               "status": "rumor",
               "partido": "MDB-AL",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Voltará à pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio senador.",
+              "fonte": "Exame, TV Sim Brasil (21/12)",
               "tendencia": "alta"
             }
           ]
@@ -365,14 +365,15 @@
           "nome": "Cidades",
           "hoje": "",
           "nova": false,
-          "nota": "MDB, PT e PSD disputam a pasta (TV Sim Brasil, 21/12).",
+          "nota": "O MDB, que comandava a área, deve perder a pasta para o PSD (Exame, 21/12).",
           "nomes": [
             {
               "nome": "Gilberto Kassab",
               "status": "rumor",
               "partido": "PSD-SP",
-              "obs": "Teria aceitado o convite em 11/12 (Jornal do Brasil) e está entre os 17 nomes listados pela Jovem Pan, mas a pasta ainda é disputada e não há anúncio oficial.",
-              "fonte": "Jornal do Brasil (12/12); Jovem Pan (20/12); TV Sim Brasil (21/12)"
+              "obs": "Lula já o convidou, segundo a Exame (21/12), e o MDB fechou três pastas sem Cidades. Ainda não há anúncio oficial do Planalto nem de Kassab.",
+              "fonte": "Exame (21/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Eduardo Paes",
@@ -433,8 +434,8 @@
               "nome": "Jader Filho",
               "status": "rumor",
               "partido": "MDB",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Vai para a pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio indicado.",
+              "fonte": "Exame, TV Sim Brasil (21/12)",
               "tendencia": "alta"
             }
           ]
@@ -1063,6 +1064,22 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "21/12",
+      "edicao": "15h",
+      "t": "MDB diz que Renan Filho, Jader Filho e Isnaldo serão ministros",
+      "fina": "Segundo Baleia Rossi, os três aceitaram os convites para Transportes, Comunicações e Relações Institucionais. O Planalto ainda não anunciou.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/21/lula-fecha-mdb-3-ministerios-lider-governo-congresso",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "15h",
+      "t": "Cidades deve sair do MDB e ir para Kassab",
+      "fina": "Segundo a Exame, o presidente do PSD já foi convidado por Lula. Não há anúncio oficial.",
+      "url": "https://exame.com/brasil/lula-convida-renan-filho-jader-e-isnaldo-para-ser-ministros-e-marcelo-castro-para-lider-do-governo/",
+      "materia": ""
+    },
     {
       "data": "21/12",
       "edicao": "12h",
