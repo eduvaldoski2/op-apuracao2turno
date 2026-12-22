@@ -1,6 +1,6 @@
 {
-  "atualizado": "21/12/2026",
-  "edicao": "19h",
+  "atualizado": "22/12/2026",
+  "edicao": "8h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -525,8 +525,8 @@
               "nome": "Luciana Santos",
               "status": "rumor",
               "partido": "PCdoB-PE",
-              "obs": "A atual ministra de Ciência e Tecnologia é a principal cotada, depois que o PCdoB passou a reivindicar a pasta.",
-              "fonte": "Brasil em Folhas (16/12), O Hoje/CNN (15/12)",
+              "obs": "Segundo o Diário de Pernambuco, Lula a testa no Meio Ambiente e recebe PCdoB e a presidente interina do partido em 22/12; ela deixaria a Ciência e Tecnologia, sem garantia de ir ao Meio Ambiente. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil, via Diário de Pernambuco (22/12); Brasil em Folhas (16/12)",
               "tendencia": "alta"
             },
             {
@@ -996,8 +996,8 @@
               "nome": "João Campos",
               "status": "rumor",
               "partido": "PSB-PE",
-              "obs": "Lula quer o presidente do PSB na pasta, e O Povo o inclui entre os nomes definidos em 18/12. O PCdoB deve perder o ministério.",
-              "fonte": "O Povo (18/12), Folha PE (03/12)",
+              "obs": "Segue como favorito ao MCTI, segundo a reportagem de 22/12. Lula quer o presidente do PSB na pasta, e o PCdoB deve perdê-la. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil (22/12); O Povo (18/12); Folha PE (03/12)",
               "tendencia": "alta"
             }
           ]
@@ -1064,6 +1064,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "22/12",
+      "edicao": "8h",
+      "t": "Lula recebe o PCdoB e testa Luciana Santos no Meio Ambiente",
+      "fina": "Segundo relato dos bastidores, a reunião no Alvorada é nesta terça (22). João Campos segue como favorito ao MCTI. Lula quer fechar a Esplanada até quarta (23). Não há anúncio oficial.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/lula-testa-luciana-santos-meio-ambiente-fecha-ministerio",
+      "materia": ""
+    },
     {
       "data": "21/12",
       "edicao": "19h",
