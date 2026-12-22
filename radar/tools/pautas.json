@@ -882,63 +882,63 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-22-11h",
-   "achado": "Cuba: EUA confirmam exercícios perto de Guantánamo (22/12); ONU: Pollard recomendada como interina (21/12); Bélgica e Espanha sem matéria nova nesta passada."
+   "feita": "2026-12-22-19h",
+   "achado": "Cuba: EUA anunciam mais exercícios militares perto da ilha, um dia depois de manobras em Guantánamo (22/12, g1); Argentina: Justiça condena seis profissionais de saúde pela morte de Maradona (22/12, O Liberal); Peru: novo deslizamento mata ao menos 23 (22/12, Folha)."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-22-11h",
-   "achado": "Sem matéria nova nesta passada; Venezuela e Chile seguem nas pautas."
+   "feita": "2026-12-22-19h",
+   "achado": "Argentina: Maradona (condenação, 22/12) e relação Brasil-Argentina (Villarruel convidada para a posse); Chile: denúncia criminal contra executivos da Anglo American por contaminação do rio Mapocho (22/12, CartaCapital); Peru: deslizamento em Puno (22/12)."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-22-11h",
-   "achado": "Ucrânia: ataques à ponte de Kerch (19 e 20/12) e cessar-fogos de Natal."
+   "feita": "2026-12-22-19h",
+   "achado": "Ucrânia: nova embaixadora nomeada por decreto de Zelensky (22/12, Poder360); teste da trégua de Natal segue em aberto. Oriente Médio: petróleo sobe 3% com ataques a petroleiros perto de Ormuz (InfoMoney, crawl 22/12)."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-22-11h",
-   "achado": "EUA: exercícios perto de Cuba (22/12); sem outra matéria nova nesta passada."
+   "feita": "2026-12-22-19h",
+   "achado": "EUA: exercícios militares perto de Cuba (22/12). Itália: centro-esquerda fecha plataforma comum para desafiar Meloni em 2027 (Folha, 22/12). China: nega agentes de influência na América Central e no Caribe (CartaCapital)."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Sem matéria nova nesta passada.",
-   "feita": "2026-12-22-11h"
+   "achado": "EUA: payroll e chips de IA em pauta; Brasil entra na mira de importação de chips da Nvidia (g1 Economia). Sem novo fato de bancos centrais estrangeiros verificado nesta passada além do petróleo.",
+   "feita": "2026-12-22-19h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-22-11h",
-   "achado": "Ministros do MDB (Renan Filho, Jader Filho, Isnaldo Bulhões); indulto de Natal: minuta com exclusões (22/12)."
+   "feita": "2026-12-22-19h",
+   "achado": "Planalto: Guimarães faz coletiva de despedida da SRI e defende frente ampla com lealdade (Agência Brasil, 22/12); Marcos Pereira recusa ministério de Portos e Aeroportos (Exame, Poder360, g1, 22/12)."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-22-11h",
-   "achado": "Senado aprovou 48 cargos de desembargador federal (21/12)."
+   "feita": "2026-12-22-19h",
+   "achado": "Congresso: recesso parlamentar começa na quarta (23/12, Agência Brasil); sessenta deputados se despedem em discursos (Agência Câmara, 22/12); Motta diz que inquérito do caso Master comprovará correção de conduta (Agência Brasil)."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-22-11h",
-   "achado": "STF: Fux, Gilmar e Mendonça (vista na segunda, 21/12); Fachin promete providências; reforma tributária levada ao plenário físico por Dino."
+   "feita": "2026-12-22-19h",
+   "achado": "STF: guerra de liminares, placar de 2 a 1 a favor da proposta de Gilmar e pedido de vista de Mendonça, julgamento aberto até 8/1 (O Tempo, Meio Norte, 22/12); Toffoli homologa acordo que adia reforma tributária em dois meses e Dino pede destaque (Agência Brasil, Valor); PF: buscas contra Flávio Bolsonaro e Willer Tomaz (Aposta Fugaz, 22/12)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-22-11h",
-   "achado": "Datafolha: só 16% dizem que a economia melhorou (22/12); sem outra matéria nova nesta passada."
+   "feita": "2026-12-22-19h",
+   "achado": "Pesquisas: Quaest, 19 de 27 governadores com aprovação acima de 50%, Fonteles 77% (Folha, 22/12); Ipsos-Ipec, inflação citada por 32% (g1, 22/12). Bastidor: Bolsonaros miram espaços no PL (Estadão)."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-22-11h",
-   "achado": "Adiamento da CBS e do IBS homologado (21/12); pauta de economia atualizada."
+   "feita": "2026-12-22-19h",
+   "achado": "Economia: dólar a R$ 5,67 e Ibovespa em queda de mais de 1% com o adiamento da reforma tributária (g1, 22/12); Pix bate recorde com mais de 331 milhões de transações em um dia (Agência Brasil); Casas Bahia apresenta plano de recuperação judicial de R$ 17,3 bi (g1, 22/12)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-22-11h",
-   "achado": "Nordeste: chacina em Pirajá (Salvador) e Consórcio Nordeste; Aracaju sem matéria nesta passada; SP: arcebispo de São Paulo sem matéria publicada ainda."
+   "feita": "2026-12-22-19h",
+   "achado": "SP: Papa nomeia Sergio da Rocha para a Arquidiocese (22/12). RJ: nível 4 de calor e máximas de 40°C até sábado (g1, Diário do Rio). MG: BH reduz linhas alimentadoras de R$ 6 para R$ 3 (Itatiaia). NE: Pernambuco tem 32 reservatórios em colapso (Folha de Pernambuco). Norte: Borba (AM) contrata show de R$ 800 mil em emergência por seca (g1 AM). CO: BRB, projeto de empresa pública na CLDF (g1 DF, Correio). Sul: RS registra 81 feminicídios em 2026 (g1 RS)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-22-11h",
-   "achado": "Pautas P0/P1 conferidas; fatos novos em transicao-lula (22/12), ucrania-paz, congresso-novo e economia-mercado."
+   "feita": "2026-12-22-19h",
+   "achado": "Aposta Fugaz (Flávio e Willer Tomaz) e STF (liminares, reforma tributária) com novo fato em 22/12; BRB: votação na CLDF na quarta (23); Marcos Pereira e Guimarães (transição do quarto mandato)."
   }
  ]
 }
