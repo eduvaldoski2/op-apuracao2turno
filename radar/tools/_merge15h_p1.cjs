@@ -1,9 +1,9 @@
 // Edição das 15h de 22/12, passada 1: mescla _ed22_15h_p1.json ao radar/_edicao.php (padrão das passadas anteriores).
 const fs = require('fs');
 const root = 'radar/';
-const items = JSON.parse(fs.readFileSync(root + 'tools/_ed22_15h_p1.json', 'utf8'));
+const items = ['_ed22_15h_p1.json', '_ed22_15h_p2.json'].filter(f => fs.existsSync(root + 'tools/' + f)).flatMap(f => JSON.parse(fs.readFileSync(root + 'tools/' + f, 'utf8')));
 let src = fs.readFileSync(root + '_edicao.php', 'utf8');
-const mark = '\n/* ---- Edição 15h 22/12 (passada 1) ---- */';
+const mark = '\n/* ---- Edição 15h 22/12 (passadas 1 e 2) ---- */';
 const i0 = src.lastIndexOf(mark); if (i0 >= 0) src = src.slice(0, i0);
 let code = mark + "\nEDICAO = {hora:'15h', data:'Terça, 22 de dezembro de 2026'};\n";
 const ord = { politica: [], economia: [], mundo: [], regioes: [] };

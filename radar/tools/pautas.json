@@ -821,19 +821,19 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "co_brb_estatal_cldf_22",
     "brb_caixa_celina_fazenda_nega_26",
     "df_brb_celina_suspende_stf_17",
     "co_brb_presidente_cldf_09",
     "brb_cldf_projeto_08",
     "brb_bloqueio_bens_05",
     "bloqueio_bens_ibaneis_vorcaro_18",
-    "co_brb_fux_homologa_19",
-    "co_brb_estatal_cldf_22"
+    "co_brb_fux_homologa_19"
    ],
-   "verificada": "2026-12-22-11h",
-   "fato_novo": false,
-   "ultimo_fato": "22/12: Celina Leão envia à CLDF o PL 2.567/2026, que cria estatal para os passivos do BRB; votação na quarta (23).",
-   "proximo": "Votação na CLDF, reunião com funcionários e MP 1.408."
+   "verificada": "2026-12-22-15h",
+   "fato_novo": true,
+   "ultimo_fato": "22/12: Celina Leão enviou à CLDF o PL 2.567/2026, que cria estatal para os passivos do BRB; votação marcada para quarta (23), às 15h.",
+   "proximo": "Votação na CLDF na quarta (23) e sanção."
   },
   {
    "id": "libano-hezbollah",
