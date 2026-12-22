@@ -1,6 +1,6 @@
 {
   "atualizado": "22/12/2026",
-  "edicao": "8h",
+  "edicao": "11h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -525,8 +525,8 @@
               "nome": "Luciana Santos",
               "status": "rumor",
               "partido": "PCdoB-PE",
-              "obs": "Segundo o Diário de Pernambuco, Lula a testa no Meio Ambiente e recebe PCdoB e a presidente interina do partido em 22/12; ela deixaria a Ciência e Tecnologia, sem garantia de ir ao Meio Ambiente. Sem anúncio oficial.",
-              "fonte": "TV Sim Brasil, via Diário de Pernambuco (22/12); Brasil em Folhas (16/12)",
+              "obs": "Segundo o Diário de Pernambuco, Lula a testa no Meio Ambiente e recebe o PCdoB em 22/12; ela deixaria a Ciência e Tecnologia. O Brasil 247 diz que o partido quer o comando do Ibama para aceitar a pasta e que o nome enfrenta resistência no ministério, onde se prefere um técnico. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil, via Diário de Pernambuco (22/12); Correio Braziliense (22/12); Brasil 247 (21/12); Brasil em Folhas (16/12)",
               "tendencia": "alta"
             },
             {
@@ -1064,6 +1064,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "22/12",
+      "edicao": "11h",
+      "t": "PCdoB condiciona Meio Ambiente ao comando do Ibama",
+      "fina": "Segundo o Brasil 247, com base em coluna do Globo, Luciana Santos quer o Ibama para aceitar a pasta, e seu nome enfrenta resistência entre quem prefere um técnico. Não há anúncio oficial.",
+      "url": "https://www.brasil247.com/brasilia/pcdob-condiciona-ida-ao-meio-ambiente-ao-comando-do-ibama",
+      "materia": ""
+    },
     {
       "data": "22/12",
       "edicao": "8h",
