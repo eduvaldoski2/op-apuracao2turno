@@ -35,6 +35,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "marcos_pereira_recusa_ministerio_22",
     "lula_trabuco_torneiro_banqueiro_21",
     "ministerio_lula4_17",
     "padilha_saude_confirmado_17",
@@ -125,10 +126,10 @@
     "bastidor_randolfe_governo_22",
     "vanessa_dolce_itamaraty_22"
    ],
-   "verificada": "2026-12-22-11h",
-   "fato_novo": false,
-   "ultimo_fato": "22/12: Baleia Rossi confirma Renan Filho (Transportes), Jader Filho (Comunicações) e Isnaldo Bulhões (SRI) pelo MDB e Marcelo Castro como líder do governo; Itamaraty confirma Vanessa Dolce de Faria como secretária-geral.",
-   "proximo": "Anúncio dos demais ministros e conversa com o Republicanos."
+   "verificada": "2026-12-22-15h",
+   "fato_novo": true,
+   "ultimo_fato": "22/12: Marcos Pereira (Republicanos) diz ter recusado convite de Lula para ministério de Portos e Aeroportos.",
+   "proximo": "Definição das pastas restantes e da indicação do Republicanos, se houver."
   },
   {
    "id": "tse-acoes",
@@ -166,6 +167,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "pf_aposta_fugaz_flavio_22",
     "pt_apoio_alcolumbre_senado_17",
     "michelle_flavio_marinho_13",
     "nikolas_eduardo_carlos_pl_09",
@@ -188,10 +190,10 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-22-11h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 22/12 (coletor de capas e buscas das editorias). Último: Sem fato de 20/12 sobre viagem, voto remoto ou resposta do Senado nas buscas; levantamento sobre os inquéritos no STF indica que seguem em 2027.",
-   "proximo": "Decisão do Senado sobre faltas e mandato; inquéritos no STF."
+   "verificada": "2026-12-22-15h",
+   "fato_novo": true,
+   "ultimo_fato": "22/12, 15h: PF cumpre 21 mandados de Moraes contra Flávio Bolsonaro e Willer Tomaz na Operação Aposta Fugaz (lavagem com bets, holding Alcazar em Portugal, R$ 110,4 mil em cofre).",
+   "proximo": "Análise do material apreendido e defesas formais no STF."
   },
   {
    "id": "congresso-novo",
