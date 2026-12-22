@@ -1,6 +1,6 @@
 {
   "atualizado": "22/12/2026",
-  "edicao": "11h",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -525,8 +525,8 @@
               "nome": "Luciana Santos",
               "status": "rumor",
               "partido": "PCdoB-PE",
-              "obs": "Segundo o Diário de Pernambuco, Lula a testa no Meio Ambiente e recebe o PCdoB em 22/12; ela deixaria a Ciência e Tecnologia. O Brasil 247 diz que o partido quer o comando do Ibama para aceitar a pasta e que o nome enfrenta resistência no ministério, onde se prefere um técnico. Sem anúncio oficial.",
-              "fonte": "TV Sim Brasil, via Diário de Pernambuco (22/12); Correio Braziliense (22/12); Brasil 247 (21/12); Brasil em Folhas (16/12)",
+              "obs": "Lula a recebeu em 22/12 para discutir o espaço do PCdoB, segundo O Globo, sem decisão relatada. Ela deixaria a Ciência e Tecnologia. O Brasil 247 diz que o partido quer o Ibama para aceitar a pasta e que o nome enfrenta resistência no ministério, onde se prefere um técnico. Sem anúncio oficial.",
+              "fonte": "O Globo via Tribuna do Sertão (22/12); TV Sim Brasil (22/12); Brasil 247 (21/12); Brasil em Folhas (16/12)",
               "tendencia": "alta"
             },
             {
@@ -547,9 +547,8 @@
               "nome": "João Paulo Capobianco",
               "status": "rumor",
               "partido": "",
-              "obs": "O atual ministro pode ficar se Marina não voltar, mas a lista de 16/12 o aponta para a secretaria-executiva.",
-              "fonte": "Tribuna do Sertão (14/12), Brasil em Folhas (16/12)",
-              "tendencia": "queda"
+              "obs": "O atual ministro segue como opção, e Marina defende que ele fique, segundo O Globo (22/12). A lista de 16/12 o apontava para a secretaria-executiva.",
+              "fonte": "O Globo via Tribuna do Sertão (22/12); Brasil em Folhas (16/12)"
             },
             {
               "nome": "Randolfe Rodrigues",
@@ -1064,6 +1063,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "22/12",
+      "edicao": "15h",
+      "t": "Lula recebe Luciana Santos; Capobianco segue como opção no Meio Ambiente",
+      "fina": "Segundo O Globo, a presidente licenciada do PCdoB foi recebida por Lula nesta terça (22), sem decisão relatada. O atual ministro João Paulo Capobianco segue citado, com apoio de Marina. Não há anúncio oficial.",
+      "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/22/1051063-lula-se-reune-com-luciana-santos-cotada-para-trocar-ciencia-e-tecnologia-pelo-meio-ambiente",
+      "materia": ""
+    },
     {
       "data": "22/12",
       "edicao": "11h",
