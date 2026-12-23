@@ -204,6 +204,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "congresso_conanda_aborto_decreto_23",
     "maioridade",
     "congresso_juiz_federal_21",
     "academias_desfibrilador_21",
@@ -293,10 +294,10 @@
     "recesso_comissao_representativa_23",
     "congresso_recesso_23"
    ],
-   "verificada": "2026-12-23-11h",
+   "verificada": "2026-12-23-15h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: Congresso entra em recesso após votação intensa do ajuste fiscal; volta em 1º de fevereiro de 2027. Eleição da presidência do Senado é a primeira pauta (41 de 81 votos).",
-   "proximo": "Eleição da Mesa do Senado no retorno, em fevereiro."
+   "ultimo_fato": "23/12: Congresso promulga o Decreto Legislativo 105/2026, que suspende a resolução do Conanda sobre atendimento de vítimas de estupro; entidades dizem que vão recorrer ao STF. O Congresso entrou em recesso e volta em 1º de fevereiro de 2027.",
+   "proximo": "Ação das entidades do Conanda no STF; eleição da Mesa do Senado em fevereiro de 2027."
   },
   {
    "id": "seguranca-publica",
@@ -390,6 +391,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "ipca15_dezembro_23",
     "receita_stf_reforma_655_10",
     "bilionarios_14_3_tri_21",
     "toffoli_cbs_cronograma_17",
@@ -553,10 +555,10 @@
     "neon_pix_vazamento_23",
     "selic_2027_estagflacao_23"
    ],
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-15h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: adiamento da reforma tributária segue em análise no STF; mercado projeta Selic e estagflação em 2027; PCE dos EUA na quarta.",
-   "proximo": "Plenário físico do STF, IPCA-15 e PCE.",
+   "ultimo_fato": "23/12: IPCA-15 de dezembro sobe 0,67% (mediana do mercado: 0,68%) e fecha 12 meses em 5,08%, acima do limite de tolerância do Banco Central (4,5%). Também: PF indicia Paulo Guedes no caso Onil.",
+   "proximo": "IPCA fechado de dezembro em janeiro; PCE dos EUA; reajustes administrados de 2027.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -888,6 +890,19 @@
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 23/12 (capas e buscas das editorias). Último: 11/12: suspeito de atirar é preso; sem fato novo nas buscas de 21/12.",
    "proximo": "Identificação do mandante e do segundo participante."
+  },
+  {
+   "id": "posse-ataques",
+   "tema": "Grupo que planejava ataques ao Congresso, ao Planalto e ao STF antes da posse de Lula (5 de janeiro de 2027)",
+   "prio": "P1",
+   "aberta": true,
+   "materias": [
+    "posse_ataques_grupo_extremista_23"
+   ],
+   "verificada": "2026-12-23-15h",
+   "fato_novo": true,
+   "ultimo_fato": "23/12: operação Ante Impetum cumpre 15 mandados em oito estados; dois presos em flagrante, um com explosivos em Diadema; Fachin informa ministros de ameaças de assassinato e de destruição do STF.",
+   "proximo": "Análise do material apreendido, decisão sobre as prisões pedidas pela Polícia Civil do DF e eventual denúncia do Ministério Público."
   }
  ],
  "varredura": [
@@ -898,8 +913,8 @@
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-23-11h",
-   "achado": "Chile: Senado aprova Fontaine para o BC (38 a 2). Argentina: convite a Villarruel para a posse e exclusão de Milei."
+   "feita": "2026-12-23-15h",
+   "achado": "Paraguai decreta catástrofe climática em todo o país por 120 dias; Peru registra cerca de 35 mortos em deslizamentos ligados ao El Niño."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
@@ -928,8 +943,8 @@
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-23-11h",
-   "achado": "TSE: Cueva recebe ação de Flávio contra Lula e Alckmin; defesa em 5 dias. STF: placar de 2 a 1 e vista de Mendonça; ministros no recesso. Fachin suspende decisão sobre São Luiz Gonzaga (RS)."
+   "feita": "2026-12-23-15h",
+   "achado": "Fachin relata a ministros ameaças de assassinato e de destruição do STF no caso da posse; Congresso promulga decreto do Conanda; PF indicia Paulo Guedes."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -938,18 +953,18 @@
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-23-07h",
-   "achado": "Neon/Pix, reforma tributária, Selic 2027, Petrobras, dividendos; IPCA-15 e PCE na quarta."
+   "feita": "2026-12-23-15h",
+   "achado": "IPCA-15 de dezembro 0,67% (12 meses 5,08%); PF indicia Paulo Guedes (caso Onil); Copasa reajusta tarifas em 7,74%."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-23-11h",
-   "achado": "SP: Tarcísio tira férias e passa o governo ao vice até 3/1. BA: crédito de R$ 753,5 mi. RS: São Luiz Gonzaga e Fábrica de Calcinhas. MG: nomeações no Diário Oficial. RJ, PE e CE sem fato novo nas buscas desta passada."
+   "feita": "2026-12-23-15h",
+   "achado": "RJ: taxa de turismo de até R$ 20 sancionada. SP: deslizamento mata duas em Franco da Rocha. MG: Copasa 7,74%. Demais sub-regiões seguem na passada 2."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-23-11h",
-   "achado": "Verificadas nesta edição: transicao-lula, tse-acoes, congresso-novo, ucrania-paz, indultos-venezuela, brb-federalizacao, transicao-bc-chile. As demais seguem pendentes."
+   "feita": "2026-12-23-15h",
+   "achado": "Verificadas nesta passada: congresso-novo, economia-mercado e a nova pauta posse-ataques. As demais seguem pendentes para a passada 2."
   }
  ]
 }
