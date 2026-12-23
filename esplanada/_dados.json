@@ -1,6 +1,6 @@
 {
   "atualizado": "23/12/2026",
-  "edicao": "8h",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -17,8 +17,8 @@
               "nome": "Camilo Santana",
               "status": "rumor",
               "partido": "PT-CE",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. O senador aceitou o convite em 26/11.",
-              "fonte": "Jovem Pan (20/12); O Povo (26/11)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. O senador aceitou o convite em 26/11. Segundo O Povo (23/12), a ida de Rui Costa para Minas e Energia deixa a Casa Civil livre e nos bastidores Camilo é dado como certo, sem confirmação oficial.",
+              "fonte": "Jovem Pan (20/12); O Povo (26/11); O Povo (23/12)",
               "tendencia": "alta"
             }
           ]
@@ -339,9 +339,9 @@
               "status": "rumor",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "Não teria passado na análise prévia do Planalto, segundo coluna do Metrópoles (21/12). O Republicanos defendia a indicação antes da reunião de Marcos Pereira com Lula.",
-              "fonte": "Metrópoles (21/12); CNN Brasil (21/12)",
-              "tendencia": "queda"
+              "obs": "Segundo a Jovem Pan (23/12), Lula fechou acordo com o Republicanos e cedeu ao nome, antes barrado no Planalto, depois que Marcos Pereira recusou a pasta. A decisão teria sido comunicada ao partido na noite de 22/12, mas ainda não há anúncio oficial.",
+              "fonte": "Jovem Pan (23/12); Reconecta News/BE News (23/12); Metrópoles (21/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Marcos Pereira",
@@ -388,14 +388,14 @@
           "nome": "Minas e Energia",
           "hoje": "Alexandre Silveira",
           "nova": false,
-          "nota": "O atual ministro Alexandre Silveira (PSD) deve deixar a pasta, segundo o Metrópoles (17/12).",
+          "nota": "Alexandre Silveira (PSD) deixa a pasta em janeiro; Lula agradeceu a ele na nota de 23/12.",
           "nomes": [
             {
               "nome": "Rui Costa",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-BA",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Anunciado nesta quarta (23/12) em nota do Planalto e em publicação de Lula, que agradeceu a Alexandre Silveira. Segundo o Diário do Nordeste, é o 9º ministro confirmado do governo Lula 4.",
+              "fonte": "Planalto (nota, 23/12); O Povo (23/12); Diário do Nordeste (23/12)",
               "tendencia": "alta"
             }
           ]
@@ -502,8 +502,9 @@
               "status": "rumor",
               "nome": "Murilo Galdino",
               "partido": "Republicanos-PB",
-              "obs": "O Republicanos indicou o deputado para a pasta a partir de 2027. Ainda não há anúncio.",
-              "fonte": "Brasil 247 (20/12)"
+              "obs": "Segundo a Jovem Pan (23/12), Lula aceitou a indicação do Republicanos para a Pesca. É relato de imprensa; ainda não há anúncio oficial.",
+              "fonte": "Jovem Pan (23/12); Brasil 247 (20/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -1062,6 +1063,22 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "23/12",
+      "edicao": "15h",
+      "t": "Lula anuncia Rui Costa em Minas e Energia",
+      "fina": "O Planalto divulgou nota e Lula publicou registro do encontro com Rui Costa e Alexandre Silveira. É o primeiro anúncio oficial do dia, e a Casa Civil fica em aberto, com Camilo Santana apontado nos bastidores.",
+      "url": "https://www.opovo.com.br/noticias/politica/2026/12/23/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.html",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "15h",
+      "t": "Lula fecha com o Republicanos: Pomini em Portos e Galdino na Pesca",
+      "fina": "Segundo a Jovem Pan, Lula cedeu ao nome de Anderson Pomini depois que Marcos Pereira recusou a pasta, e aceitou Murilo Galdino para a Pesca. Relato de imprensa, sem anúncio oficial.",
+      "url": "https://jovempan.com.br/politica/lula-fecha-acordo-com-republicanos-e-indica-galdino-para-a-pesca-e-pomini-para-portos-e-aeroportos/",
+      "materia": ""
+    },
     {
       "data": "23/12",
       "edicao": "8h",
