@@ -129,10 +129,10 @@
     "lula_ministerio_mdb_randolfe_23",
     "brasil_eua_embaixadores_23"
    ],
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-11h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: Lula faz convites ao MDB e discute o cargo de Randolfe; Marcos Pereira recusou o convite; Brasil aceitou Daniel Perez como embaixador dos EUA.",
-   "proximo": "Definição das pastas restantes."
+   "ultimo_fato": "23/12: Lula fecha três ministérios com o MDB (Renan Filho, Jader Filho e a articulação com Isnaldo Bulhões) e Guimarães deixa a SRI por motivo de saúde; Marcos Pereira recusou o convite (22/12).",
+   "proximo": "Definição da pasta de Portos e Aeroportos e das demais pastas do Republicanos."
   },
   {
    "id": "tse-acoes",
@@ -158,10 +158,10 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-11h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: TSE admitiu a Aije de Flávio Bolsonaro contra a chapa Lula-Alckmin; defesa tem cinco dias.",
-   "proximo": "Defesas e instrução da ação.",
+   "ultimo_fato": "22/12: o corregedor-geral da Justiça Eleitoral, Ricardo Villas Bôas Cueva, recebeu a ação de Flávio Bolsonaro contra Lula e Alckmin por uso eleitoral de benefícios; a defesa tem cinco dias.",
+   "proximo": "Defesa de Lula e Alckmin e fase de instrução.",
    "ultimo": "Em 4/12 o TSE aprovou por unanimidade, sem ressalvas, as contas da campanha de Lula e Alckmin; a diplomação está prevista para 10/12."
   },
   {
@@ -290,12 +290,13 @@
     "alencar_santana_lideranca_camara_19",
     "orcamento_2027_aprovado_lula_20",
     "senado_posse_quatro_eleitos_22",
-    "recesso_comissao_representativa_23"
+    "recesso_comissao_representativa_23",
+    "congresso_recesso_23"
    ],
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-11h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: Congresso entra em recesso com pautas adiadas para 2027 e Comissão Representativa em funcionamento.",
-   "proximo": "Sanção ou veto dos cargos de TRF e calendário de 2027."
+   "ultimo_fato": "23/12: Congresso entra em recesso após votação intensa do ajuste fiscal; volta em 1º de fevereiro de 2027. Eleição da presidência do Senado é a primeira pauta (41 de 81 votos).",
+   "proximo": "Eleição da Mesa do Senado no retorno, em fevereiro."
   },
   {
    "id": "seguranca-publica",
@@ -628,10 +629,10 @@
     "russia_ucrania_tregua_natal_20p2",
     "ucrania_ataques_pre_tregua_23"
    ],
-   "verificada": "2026-12-23-07h",
-   "fato_novo": true,
-   "ultimo_fato": "23/12: ataques russos e ucranianos antes da trégua de Natal de 24/12.",
-   "proximo": "Teste da trégua e resposta russa."
+   "verificada": "2026-12-23-11h",
+   "fato_novo": false,
+   "ultimo_fato": "18/12: Zelensky propôs nova rodada de negociações em Abu Dhabi após a trégua de fim de ano; o Kremlin não confirmou data nem aceitou a proposta, segundo a reportagem consultada.",
+   "proximo": "Resposta do Kremlin e confirmação da data da nova rodada."
   },
   {
    "id": "israel-governo",
@@ -717,10 +718,10 @@
     "chile_gabinete_kast_22",
     "chile_fontaine_banco_central_23"
    ],
-   "ultimo_fato": "23/12: processo da indicação de Fontaine ao Banco Central do Chile.",
-   "proximo": "Resultado da votação no Senado.",
+   "ultimo_fato": "22/12: Senado do Chile aprova Juan Andrés Fontaine para o Conselho do Banco Central por 38 votos a 2, com 2 abstenções; ele assume em 3 de fevereiro e vai até dezembro de 2029.",
+   "proximo": "Nomeação de Fontaine para a presidência do BC, a cargo de Kast, sem prazo informado.",
    "aberta": true,
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-11h",
    "fato_novo": true
   },
   {
@@ -734,11 +735,11 @@
     "venezuela_indultos_delcy_06",
     "venezuela_indulto_foro_penal_23"
    ],
-   "ultimo_fato": "23/12: Foro Penal reporta desdobramentos dos indultos na Venezuela.",
-   "proximo": "Anúncio do novo Tribunal Supremo.",
+   "ultimo_fato": "14/12: decreto de indulto de Delcy Rodríguez a mais de mil pessoas; lista de beneficiados não divulgada; Foro Penal pede publicação, e não há data para eleições.",
+   "proximo": "Divulgação da lista de beneficiados e reforma do CNE.",
    "aberta": true,
-   "verificada": "2026-12-23-07h",
-   "fato_novo": true
+   "verificada": "2026-12-23-11h",
+   "fato_novo": false
   },
   {
    "id": "minas-teto-propag",
@@ -841,10 +842,10 @@
     "bloqueio_bens_ibaneis_vorcaro_18",
     "co_brb_fux_homologa_19"
    ],
-   "verificada": "2026-12-23-07h",
-   "fato_novo": true,
-   "ultimo_fato": "23/12: CLDF vota às 15h o projeto da estatal para as obrigações do BRB.",
-   "proximo": "Votação na CLDF e sanção."
+   "verificada": "2026-12-23-11h",
+   "fato_novo": false,
+   "ultimo_fato": "18/12: Fux homologou o acordo do BRB, com Caixa liberando R$ 3 bilhões e o GDF criando empresa pública para assumir obrigações; a Câmara Legislativa vota a empresa nesta quarta (23/12).",
+   "proximo": "Votação da empresa pública na CLDF e execução do acordo."
   },
   {
    "id": "libano-hezbollah",
@@ -892,23 +893,23 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-23-07h",
-   "achado": "Peru: deslizamento em Puno; Venezuela: indultos e Foro Penal; Israel: premier Eisenkot recebido por Trump. Sem queda de chefe de Estado nova."
+   "feita": "2026-12-23-11h",
+   "achado": "Israel: Trump recebe Eisenkot em Mar-a-Lago e diz que não há plano imediato sobre o Irã; Gaza, ajuda militar e Cruz Vermelha. Venezuela: indulto de dezembro, sem data de eleição (ND Mais, 17/12)."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-23-07h",
-   "achado": "Chile: Fontaine e o Banco Central; Venezuela: Foro Penal e indultos; Peru: deslizamento em Puno; Argentina: sentença de Maradona."
+   "feita": "2026-12-23-11h",
+   "achado": "Chile: Senado aprova Fontaine para o BC (38 a 2). Argentina: convite a Villarruel para a posse e exclusão de Milei."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-23-07h",
-   "achado": "Ucrânia: ataques antes da trégua de Natal; Israel/Irã: Trump diz não haver plano imediato; Cuba: exercícios dos EUA."
+   "feita": "2026-12-23-11h",
+   "achado": "Ucrânia: proposta de nova rodada de negociações em Abu Dhabi (18/12), sem resposta do Kremlin. Israel/Gaza: Trump apoiaria ação se o Hamas não se desarmar."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-23-07h",
-   "achado": "EUA: exercícios perto de Cuba e reunião de Trump com Eisenkot; morte de Clint Eastwood."
+   "feita": "2026-12-23-11h",
+   "achado": "EUA: Trump anuncia venda da sede da Cruz Vermelha à fundação de sua biblioteca; democratas reagem. Israel: Trump diz que Israel não precisa mais de ajuda, sem corte formal."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
@@ -917,18 +918,18 @@
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-23-07h",
-   "achado": "Convites do MDB, recusa de Marcos Pereira, agrément a Daniel Perez e visto de Viotti restaurado."
+   "feita": "2026-12-23-11h",
+   "achado": "MDB com três ministérios e liderança do governo no Congresso; Guimarães deixa a SRI por saúde; Pereira recusa Portos; agrément a Perez."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-23-07h",
-   "achado": "Recesso, Comissão Representativa e pautas adiadas para 2027; sanção dos TRFs sem notícia."
+   "feita": "2026-12-23-11h",
+   "achado": "Recesso em 23/12, volta em 1º/2/2027; Comissão Representativa; eleição do Senado é a primeira pauta de 2027."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-23-07h",
-   "achado": "PF/Aposta Fugaz com nova frente; TSE admite Aije de Flávio; STF liminares (2 a 1, vista de Mendonça); Motta e caso Master."
+   "feita": "2026-12-23-11h",
+   "achado": "TSE: Cueva recebe ação de Flávio contra Lula e Alckmin; defesa em 5 dias. STF: placar de 2 a 1 e vista de Mendonça; ministros no recesso. Fachin suspende decisão sobre São Luiz Gonzaga (RS)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -942,13 +943,13 @@
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-23-07h",
-   "achado": "RJ, SP, MG, Sul, Nordeste, Norte e Centro-Oeste cobertos; Norte com só uma matéria nesta passada."
+   "feita": "2026-12-23-11h",
+   "achado": "SP: Tarcísio tira férias e passa o governo ao vice até 3/1. BA: crédito de R$ 753,5 mi. RS: São Luiz Gonzaga e Fábrica de Calcinhas. MG: nomeações no Diário Oficial. RJ, PE e CE sem fato novo nas buscas desta passada."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-23-07h",
-   "achado": "Todas verificadas nesta edição."
+   "feita": "2026-12-23-11h",
+   "achado": "Verificadas nesta edição: transicao-lula, tse-acoes, congresso-novo, ucrania-paz, indultos-venezuela, brb-federalizacao, transicao-bc-chile. As demais seguem pendentes."
   }
  ]
 }
