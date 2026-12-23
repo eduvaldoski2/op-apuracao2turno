@@ -1,6 +1,6 @@
 {
-  "atualizado": "22/12/2026",
-  "edicao": "15h",
+  "atualizado": "23/12/2026",
+  "edicao": "8h",
   "pastas_hoje": 38,
   "pastas_previsto": 40,
   "grupos": [
@@ -347,8 +347,8 @@
               "nome": "Marcos Pereira",
               "status": "rumor",
               "partido": "Republicanos-SP",
-              "obs": "Segundo as reportagens, Lula gostaria de tê-lo no ministério, mas ele resiste a assumir Portos. Deve se reunir com Lula em 21/12.",
-              "fonte": "CNN Brasil (18/12); Brasil 247 (20/12)",
+              "obs": "Segundo a TV Sim Brasil (23/12), recusou o convite para Portos e Aeroportos. Lula o receberia em 21/12, e o Republicanos seguia defendendo Anderson Pomini, nome com resistência no Planalto.",
+              "fonte": "TV Sim Brasil (23/12); Regional Notícia (23/12); CNN Brasil (18/12)",
               "tendencia": "queda"
             },
             {
@@ -517,17 +517,16 @@
               "nome": "Marina Silva",
               "status": "rumor",
               "partido": "Rede-SP",
-              "obs": "O retorno segue indefinido. Marina nega ter conversado com Lula sobre o ministério, e outra versão fala em convite recusado; a Jovem Pan trata a pasta como disputa entre PT, PCdoB e Rede em 20/12.",
-              "fonte": "Diário de Pernambuco, Jovem Pan (20/12), Tribuna do Sertão (14/12)",
-              "tendencia": "queda"
+              "obs": "Lula ainda não decidiu a pasta e não falou com ela, segundo a TV Sim Brasil (23/12); em conversas reservadas, Marina diria a aliados que pode aceitar um convite. Ambientalistas pedem sua volta e a bancada ruralista é contra. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil (23/12); Diário de Pernambuco, Jovem Pan (20/12)"
             },
             {
               "nome": "Luciana Santos",
               "status": "rumor",
               "partido": "PCdoB-PE",
-              "obs": "Lula a recebeu em 22/12 para discutir o espaço do PCdoB, segundo O Globo, sem decisão relatada. Ela deixaria a Ciência e Tecnologia. O Brasil 247 diz que o partido quer o Ibama para aceitar a pasta e que o nome enfrenta resistência no ministério, onde se prefere um técnico. Sem anúncio oficial.",
-              "fonte": "O Globo via Tribuna do Sertão (22/12); TV Sim Brasil (22/12); Brasil 247 (21/12); Brasil em Folhas (16/12)",
-              "tendencia": "alta"
+              "obs": "Lula a recebeu em 22/12, mas a ideia de levá-la ao Meio Ambiente \"não avançou\", segundo a TV Sim Brasil (23/12). O Brasil 247 diz que o PCdoB quer o Ibama para aceitar a pasta e que há resistência ao nome. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil (23/12, 22/12); O Globo via Tribuna do Sertão (22/12); Brasil 247 (21/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Márcio Macêdo",
@@ -995,8 +994,8 @@
               "nome": "João Campos",
               "status": "rumor",
               "partido": "PSB-PE",
-              "obs": "Segue como favorito ao MCTI, segundo a reportagem de 22/12. Lula quer o presidente do PSB na pasta, e o PCdoB deve perdê-la. Sem anúncio oficial.",
-              "fonte": "TV Sim Brasil (22/12); O Povo (18/12); Folha PE (03/12)",
+              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em reunião em 21/12, segundo O Globo; não há confirmação de que ele aceitou nem anúncio oficial.",
+              "fonte": "Plantão Brasil, com base no O Globo (23/12); TV Sim Brasil (22/12); O Povo (18/12)",
               "tendencia": "alta"
             }
           ]
@@ -1063,6 +1062,30 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "23/12",
+      "edicao": "8h",
+      "t": "Lula ainda não decidiu o Meio Ambiente; Marina pode aceitar convite",
+      "fina": "Segundo a TV Sim Brasil, Lula não falou com Marina Silva e a hipótese Luciana Santos no Meio Ambiente não avançou. A Frente Parlamentar da Agropecuária reage à volta de Marina. Não há anúncio oficial.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/23/lula-nao-decide-marina-silva-volta-meio-ambiente",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "8h",
+      "t": "Lula reitera convite a João Campos para o MCTI",
+      "fina": "Segundo O Globo, relatado pelo Plantão Brasil, Lula reforçou o convite ao presidente do PSB em reunião na segunda (21). Não há confirmação de aceite nem anúncio oficial.",
+      "url": "https://www.plantaobrasil.net/noticias/170746-lula-intensifica-articulacao-e-convida-joao-campos-para-ministerio-estrategico",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "8h",
+      "t": "Republicanos segue sem solução para Portos e Aeroportos",
+      "fina": "Segundo a matéria de 23/12, o impasse sobre Anderson Pomini persiste e Marcos Pereira teria recusado a pasta. Lula quer fechar o ministério, mas os anúncios podem sair aos poucos até janeiro.",
+      "url": "https://www.regionalnoticia.com/noticia/8133/campo-grande/politica/lula-quer-fechar-o-novo-ministerio-ate-hoje-23-impasse-com-o-republicanos-e-o-no.html",
+      "materia": ""
+    },
     {
       "data": "22/12",
       "edicao": "15h",
