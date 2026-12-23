@@ -1,8 +1,8 @@
 {
   "atualizado": "23/12/2026",
-  "edicao": "15h",
+  "edicao": "19h",
   "pastas_hoje": 38,
-  "pastas_previsto": 40,
+  "pastas_previsto": 41,
   "grupos": [
     {
       "nome": "Núcleo da Presidência",
@@ -15,10 +15,26 @@
           "nomes": [
             {
               "nome": "Camilo Santana",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-CE",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. O senador aceitou o convite em 26/11. Segundo O Povo (23/12), a ida de Rui Costa para Minas e Energia deixa a Casa Civil livre e nos bastidores Camilo é dado como certo, sem confirmação oficial.",
-              "fonte": "Jovem Pan (20/12); O Povo (26/11); O Povo (23/12)",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Miriam Belchior, que vai para a nova Secretaria de Projetos Estratégicos.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania",
+          "hoje": "",
+          "nova": true,
+          "nota": "Secretaria nova da Presidência, anunciada em 23/12.",
+          "nomes": [
+            {
+              "nome": "Miriam Belchior",
+              "status": "confirmado",
+              "partido": "PT",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Deixa a Casa Civil para comandar a nova secretaria.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "alta"
             }
           ]
@@ -94,20 +110,20 @@
           "nota": "",
           "nomes": [
             {
+              "nome": "Reginaldo Lopes",
+              "status": "confirmado",
+              "partido": "PT-MG",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Sidônio Palmeira.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
+            {
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Perde espaço na Secom: a Jovem Pan a coloca no Desenvolvimento Social.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Preterido: o Planalto anunciou Reginaldo Lopes em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "queda"
-            },
-            {
-              "nome": "Reginaldo Lopes",
-              "status": "rumor",
-              "partido": "PT-MG",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
             }
           ]
         },
@@ -119,18 +135,18 @@
           "nomes": [
             {
               "nome": "Guilherme Boulos",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "Em transição para o PT",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "alta"
             },
             {
               "nome": "Gleisi Hoffmann",
               "status": "rumor",
               "partido": "PT-PR",
-              "obs": "Perde espaço aqui: a Jovem Pan a coloca no Desenvolvimento Social.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Preterido: o Planalto anunciou Guilherme Boulos em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "queda"
             }
           ]
@@ -157,25 +173,36 @@
           "nota": "",
           "nomes": [
             {
+              "nome": "Vinícius Carvalho",
+              "partido": "",
+              "status": "confirmado",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
+            {
               "nome": "Mauro Menezes",
               "status": "rumor",
               "partido": "",
-              "obs": "Citado nas apurações para a CGU. Vinícius Carvalho teria dito que seu ciclo no órgão se encerrou.",
-              "fonte": "Brasil em Folhas (19/12)"
+              "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Georghio Tomelin",
               "status": "rumor",
               "partido": "",
-              "obs": "Citado nas apurações para a CGU. Vinícius Carvalho teria dito que seu ciclo no órgão se encerrou.",
-              "fonte": "Brasil em Folhas (19/12)"
+              "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Eveline Martins Brito",
               "status": "rumor",
               "partido": "",
-              "obs": "Citada nas apurações para a CGU. Vinícius Carvalho teria dito que seu ciclo no órgão se encerrou.",
-              "fonte": "Brasil em Folhas (19/12)"
+              "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -187,10 +214,11 @@
           "nomes": [
             {
               "nome": "Jorge Messias",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Lula deve mantê-lo no cargo, segundo apuração. Ele também é citado para a Justiça.",
-              "fonte": "Brasil em Folhas (19/12)"
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo; a escolha para o STF ficou para 2027.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
             }
           ]
         }
@@ -644,10 +672,10 @@
           "nomes": [
             {
               "nome": "Gleisi Hoffmann",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-PR",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. Ficaria com o Bolsa Família.",
-              "fonte": "Jovem Pan (20/12); Revista Fórum",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Wellington Dias, que vai liderar o governo no Senado.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "alta"
             }
           ]
@@ -787,10 +815,10 @@
           "nomes": [
             {
               "nome": "Jack Rocha",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-ES",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Deputada federal; assume a pasta que foi de Anielle Franco.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "alta"
             }
           ]
@@ -848,26 +876,26 @@
           ]
         },
         {
-          "nome": "Ministério do Idoso (nome em debate)",
+          "nome": "Direitos e Proteção à Pessoa Idosa",
           "hoje": "",
           "nova": true,
-          "nota": "Lula anunciou que haverá uma pasta para a população idosa. O formato (ministério ou supersecretaria) e o nome, que pode incluir \"longevidade\", seguem em estudo.",
+          "nota": "Ministério novo, criado por Lula após a eleição a partir de uma área dos Direitos Humanos; nome oficial anunciado em 23/12.",
           "nomes": [
+            {
+              "nome": "Benedita da Silva",
+              "status": "confirmado",
+              "partido": "PT-RJ",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Comandará o novo Ministério dos Direitos e Proteção à Pessoa Idosa.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
             {
               "nome": "Paulo Paim",
               "status": "rumor",
               "partido": "PT-RS",
-              "obs": "Perde força com a definição de Benedita da Silva, segundo a Jovem Pan.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Preterido: o Planalto anunciou Benedita da Silva em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
               "tendencia": "queda"
-            },
-            {
-              "nome": "Benedita da Silva",
-              "status": "rumor",
-              "partido": "PT-RJ",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
             }
           ]
         }
@@ -1063,6 +1091,22 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "23/12",
+      "edicao": "19h",
+      "t": "Planalto anuncia mais dez ministros; governo chega a 18 confirmados",
+      "fina": "Camilo Santana vai para a Casa Civil, Gleisi Hoffmann para o Desenvolvimento Social, Reginaldo Lopes para a Secom e Jack Rocha para a Igualdade Racial. Boulos, Messias e Vinícius Carvalho ficam nos cargos.",
+      "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732359-lula-define-10-novos-ministros-e-da-mais-espaco-ao-pt-no-quarto-mandato.html",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "19h",
+      "t": "Benedita da Silva comandará o novo ministério da pessoa idosa",
+      "fina": "A pasta se chamará Ministério dos Direitos e Proteção à Pessoa Idosa. Miriam Belchior deixa a Casa Civil e assume a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania.",
+      "url": "https://www.politicaetc.com.br/2026/12/lula-anuncia-dez-novos-ministros-para-o-proximo-governo",
+      "materia": ""
+    },
     {
       "data": "23/12",
       "edicao": "15h",
