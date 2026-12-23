@@ -127,12 +127,15 @@
     "vanessa_dolce_itamaraty_22",
     "guimaraes_despedida_22",
     "lula_ministerio_mdb_randolfe_23",
-    "brasil_eua_embaixadores_23"
+    "brasil_eua_embaixadores_23",
+    "ministro_minas_rui_costa_23",
+    "esplanada_confirmados_lula4_23",
+    "trabuco_equipe_fazenda_23"
    ],
-   "verificada": "2026-12-23-11h",
+   "verificada": "2026-12-23-19h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: Lula fecha três ministérios com o MDB (Renan Filho, Jader Filho e a articulação com Isnaldo Bulhões) e Guimarães deixa a SRI por motivo de saúde; Marcos Pereira recusou o convite (22/12).",
-   "proximo": "Definição da pasta de Portos e Aeroportos e das demais pastas do Republicanos."
+   "ultimo_fato": "23/12: Lula anuncia Rui Costa (PT-BA) para Minas e Energia a partir de janeiro, no lugar de Alexandre Silveira; Trabuco confirma equipe da Fazenda (Samuel Pessôa, George Santoro, Laura Carvalho e Felipe Salto); nove chefes de pasta confirmados até a quarta (23).",
+   "proximo": "Destino de Silveira, pastas que faltam anunciar e posse em 6 de janeiro."
   },
   {
    "id": "tse-acoes",
@@ -193,9 +196,9 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-19h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: PF abre nova frente da Aposta Fugaz com advogado de Curitiba; Flávio e aliados reagem e falam em perseguição seletiva.",
+   "ultimo_fato": "23/12: Flávio Bolsonaro chama de fake e perseguição de Moraes a Operação Aposta Fugaz, que investiga lavagem com bets e busca endereços ligados a ele e ao advogado Willer Tomaz.",
    "proximo": "Análise do material apreendido e defesas no STF."
   },
   {
@@ -661,12 +664,13 @@
     "israel_eisenkot_governo_23",
     "israel_eisenkot_posse_11",
     "eisenkot_hamas_comissao_14",
-    "israel_protesto_eisenkot_20"
+    "israel_protesto_eisenkot_20",
+    "exercito_obuseiros_israel_23"
    ],
-   "verificada": "2026-12-23-07h",
+   "verificada": "2026-12-23-19h",
    "fato_novo": true,
-   "ultimo_fato": "22/12: Trump diz que não há plano imediato sobre o Irã após reunião com o premier Eisenkot.",
-   "proximo": "Formação do governo e posição sobre o Irã."
+   "ultimo_fato": "23/12: Exército assina a compra das duas primeiras unidades do obuseiro Atmos 2000 com a AEL (Elbit), quatro dias após a posse de Eisenkot; Trump diz não ter plano imediato contra o Irã.",
+   "proximo": "Formação do governo israelense e posição sobre o Irã."
   },
   {
    "id": "ira-oriente-medio",
@@ -897,44 +901,45 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
-    "posse_ataques_grupo_extremista_23"
+    "posse_ataques_grupo_extremista_23",
+    "pf_advogado_ameaca_lula_23"
    ],
-   "verificada": "2026-12-23-15h",
+   "verificada": "2026-12-23-19h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: operação Ante Impetum cumpre 15 mandados em oito estados; dois presos em flagrante, um com explosivos em Diadema; Fachin informa ministros de ameaças de assassinato e de destruição do STF.",
-   "proximo": "Análise do material apreendido, decisão sobre as prisões pedidas pela Polícia Civil do DF e eventual denúncia do Ministério Público."
+   "ultimo_fato": "23/12: Polícia Civil do DF cumpre a operação Anti Impetum contra 15 suspeitos em oito estados; conversas citam Congresso, Planalto, aeroportos e metrô. A PF abriu inquérito contra advogado que convocou atentado contra Lula na posse.",
+   "proximo": "Análise do material apreendido, denúncia e decisão sobre as prisões."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-23-11h",
-   "achado": "Israel: Trump recebe Eisenkot em Mar-a-Lago e diz que não há plano imediato sobre o Irã; Gaza, ajuda militar e Cruz Vermelha. Venezuela: indulto de dezembro, sem data de eleição (ND Mais, 17/12)."
+   "feita": "2026-12-23-19h",
+   "achado": "Israel: Trump recebe o premiê Gadi Eisenkot na Flórida e diz não ter plano imediato contra o Irã; Paraguai declara catástrofe climática (Alliana). Cuba: EUA reforçam Guantánamo, sem decisão de Trump."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-23-15h",
-   "achado": "Paraguai decreta catástrofe climática em todo o país por 120 dias; Peru registra cerca de 35 mortos em deslizamentos ligados ao El Niño."
+   "feita": "2026-12-23-19h",
+   "achado": "Paraguai: catástrofe climática nacional por El Niño, Forças Armadas nas ruas. Peru: deslizamento associado ao El Niño chega a 35 mortos (g1). Bolívia: 35 mineiros presos em mina inundada (Folha). Argentina: Milei imita choro na Câmara; Lula convida vice para a posse."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-23-11h",
-   "achado": "Ucrânia: proposta de nova rodada de negociações em Abu Dhabi (18/12), sem resposta do Kremlin. Israel/Gaza: Trump apoiaria ação se o Hamas não se desarmar."
+   "feita": "2026-12-23-19h",
+   "achado": "Cuba: preparativos militares dos EUA em Guantánamo (NYT via Folha). Ucrânia e Oriente Médio: busca sem novidade do dia nesta passada."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-23-11h",
-   "achado": "EUA: Trump anuncia venda da sede da Cruz Vermelha à fundação de sua biblioteca; democratas reagem. Israel: Trump diz que Israel não precisa mais de ajuda, sem corte formal."
+   "feita": "2026-12-23-19h",
+   "achado": "EUA: Pentágono envia fuzileiros e forças especiais à base de Guantánamo; decisão sobre Cuba pendente."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Nada novo de peso além de petróleo e expectativa do PCE dos EUA (23/12).",
-   "feita": "2026-12-23-07h"
+   "achado": "Petróleo: Brent cai abaixo de US$ 92 após sinal de Trump sobre o Irã, interrompendo alta de 13% em cinco dias (InfoMoney).",
+   "feita": "2026-12-23-19h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-23-11h",
-   "achado": "MDB com três ministérios e liderança do governo no Congresso; Guimarães deixa a SRI por saúde; Pereira recusa Portos; agrément a Perez."
+   "feita": "2026-12-23-19h",
+   "achado": "Planalto: Rui Costa anunciado para Minas e Energia (nota do Planalto, 23/12); Lula chega a nove ministros confirmados."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
@@ -943,28 +948,28 @@
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-23-15h",
-   "achado": "Fachin relata a ministros ameaças de assassinato e de destruição do STF no caso da posse; Congresso promulga decreto do Conanda; PF indicia Paulo Guedes."
+   "feita": "2026-12-23-19h",
+   "achado": "STF: Moraes assina redução de penas de 134 condenados pelo 8 de janeiro; PF abre inquérito contra advogado que incitou atentado contra Lula; Aposta Fugaz (Flávio) e pedido de defesa de Vorcaro na audiência com Mendonça."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-23-07h",
-   "achado": "Quaest dos governadores já coberta; nada novo de pesquisa nacional nesta edição."
+   "feita": "2026-12-23-19h",
+   "achado": "Partidos/bastidores: Flávio chama a operação da PF de perseguição; Motta diz que inquérito do Master provará correção de conduta. Pesquisas: sem busca nova nesta passada."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-23-15h",
-   "achado": "IPCA-15 de dezembro 0,67% (12 meses 5,08%); PF indicia Paulo Guedes (caso Onil); Copasa reajusta tarifas em 7,74%."
+   "feita": "2026-12-23-19h",
+   "achado": "Fazenda: Trabuco confirma equipe econômica (Pessôa, Santoro, Laura Carvalho, Salto); abono salarial de 2026 tem 239 mil pagamentos pendentes (MTE, R$ 263,3 mi)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-23-15h",
-   "achado": "RJ: taxa de turismo de até R$ 20 sancionada. SP: deslizamento mata duas em Franco da Rocha. MG: Copasa 7,74%. Demais sub-regiões seguem na passada 2."
+   "feita": "2026-12-23-19h",
+   "achado": "Regiões: Rondônia (secretariado e Seinfra, Mosquini) e São Paulo (exoneração de secretário de Cultura). Demais sub-regiões não foram varridas nesta passada."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-23-15h",
-   "achado": "Verificadas nesta passada: congresso-novo, economia-mercado e a nova pauta posse-ataques. As demais seguem pendentes para a passada 2."
+   "feita": "2026-12-23-19h",
+   "achado": "Pautas P0/P1: transição Lula, posse com ataques, Israel e Aposta Fugaz com fato novo em 23/12; demais pautas não verificadas nesta passada."
   }
  ]
 }
