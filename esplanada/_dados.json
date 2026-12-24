@@ -1,1617 +1,1625 @@
 {
- "atualizado": "24/12/2026",
- "edicao": "08h",
- "pastas_hoje": 38,
- "pastas_previsto": 41,
- "grupos": [
-  {
-   "nome": "Núcleo da Presidência",
-   "pastas": [
+  "atualizado": "24/12/2026",
+  "edicao": "11h",
+  "pastas_hoje": 38,
+  "pastas_previsto": 41,
+  "grupos": [
     {
-     "nome": "Casa Civil",
-     "hoje": "Miriam Belchior",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Camilo Santana",
-       "status": "confirmado",
-       "partido": "PT-CE",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Miriam Belchior, que vai para a nova Secretaria de Projetos Estratégicos.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      }
-     ]
+      "nome": "Núcleo da Presidência",
+      "pastas": [
+        {
+          "nome": "Casa Civil",
+          "hoje": "Miriam Belchior",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Camilo Santana",
+              "status": "confirmado",
+              "partido": "PT-CE",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Miriam Belchior, que vai para a nova Secretaria de Projetos Estratégicos.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania",
+          "hoje": "",
+          "nova": true,
+          "nota": "Secretaria nova da Presidência, anunciada em 23/12.",
+          "nomes": [
+            {
+              "nome": "Miriam Belchior",
+              "status": "confirmado",
+              "partido": "PT",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Deixa a Casa Civil para comandar a nova secretaria.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Secretaria de Relações Institucionais",
+          "hoje": "José Guimarães",
+          "nova": false,
+          "nota": "O atual ministro José Guimarães deve ficar de fora, segundo o Metrópoles (17/12).",
+          "nomes": [
+            {
+              "nome": "Silvio Costa Filho",
+              "status": "rumor",
+              "partido": "Republicanos-PE",
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Dr. Luizinho",
+              "status": "rumor",
+              "partido": "PP-RJ",
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Antônio Brito",
+              "status": "rumor",
+              "partido": "PSD-BA",
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "João Paulo Cunha",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Gleisi Hoffmann",
+              "status": "rumor",
+              "partido": "PT-PR",
+              "obs": "Deixou de ser citada para a SRI. A aposta é o Desenvolvimento Social.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "status": "rumor",
+              "nome": "Isnaldo Bulhões",
+              "partido": "MDB-AL",
+              "obs": "Lula o convidou e ele aceitou, segundo o presidente do MDB, Baleia Rossi (21/12). Ainda não há anúncio do Planalto nem do próprio deputado.",
+              "fonte": "Exame, TV Sim Brasil (21/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "José Guimarães",
+              "status": "rumor",
+              "partido": "PT-CE",
+              "obs": "O Metrópoles diz que o atual ministro fica de fora do novo governo. Aparece como cotado para o Banco do Nordeste.",
+              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Secretaria de Comunicação Social (Secom)",
+          "hoje": "Sidônio Palmeira",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Reginaldo Lopes",
+              "status": "confirmado",
+              "partido": "PT-MG",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Sidônio Palmeira.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Gleisi Hoffmann",
+              "status": "rumor",
+              "partido": "PT-PR",
+              "obs": "Preterido: o Planalto anunciou Reginaldo Lopes em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Secretaria-Geral da Presidência",
+          "hoje": "Guilherme Boulos",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Guilherme Boulos",
+              "status": "confirmado",
+              "partido": "Em transição para o PT",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Gleisi Hoffmann",
+              "status": "rumor",
+              "partido": "PT-PR",
+              "obs": "Preterido: o Planalto anunciou Guilherme Boulos em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Gabinete de Segurança Institucional",
+          "hoje": "Marcos Antonio Amaro dos Santos",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Marcos Amaro",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual ministro é citado como cotado para seguir no GSI, que o Metrópoles lista entre as pastas sem definição. Sem anúncio oficial.",
+              "fonte": "Metrópoles (24/12)"
+            },
+            {
+              "nome": "Tomás Paiva",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual comandante do Exército é cotado para o GSI.",
+              "fonte": "Revista Fórum (21/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Controladoria-Geral da União",
+          "hoje": "Vinícius Carvalho",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Vinícius Carvalho",
+              "partido": "",
+              "status": "confirmado",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Mauro Menezes",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Georghio Tomelin",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Eveline Martins Brito",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Advocacia-Geral da União",
+          "hoje": "Jorge Messias",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Jorge Messias",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo; a escolha para o STF ficou para 2027.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nome": "Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania",
-     "hoje": "",
-     "nova": true,
-     "nota": "Secretaria nova da Presidência, anunciada em 23/12.",
-     "nomes": [
-      {
-       "nome": "Miriam Belchior",
-       "status": "confirmado",
-       "partido": "PT",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Deixa a Casa Civil para comandar a nova secretaria.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      }
-     ]
+      "nome": "Economia e gestão",
+      "pastas": [
+        {
+          "nome": "Fazenda",
+          "hoje": "Dario Durigan",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Luiz Carlos Trabuco",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Confirmado por Lula em 26/11 para assumir em 2027. No primeiro discurso após a escolha, em 1º/12, defendeu conter o avanço das despesas e estabilizar a dívida pública.",
+              "fonte": "CNN Brasil (29/11), Folha (01/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Planejamento e Orçamento",
+          "hoje": "Bruno Moretti",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Bruno Moretti",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. É o atual ministro.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Miriam Belchior",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Aloizio Mercadante",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Gestão e Inovação em Serviços Públicos",
+          "hoje": "Esther Dweck",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Esther Dweck",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Lula confirmou a permanência em live em 20/12.",
+              "fonte": "O Globo/Tribuna do Sertão (20/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Desenvolvimento, Indústria, Comércio e Serviços",
+          "hoje": "Márcio Elias Rosa",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "status": "rumor",
+              "nome": "Aguinaldo Ribeiro",
+              "partido": "PP-PB",
+              "obs": "Aceitou o convite de Lula para o MDIC, segundo a Band (21/12). Ainda falta o anúncio oficial. A vaga é aberta pela ida de Elias Rosa à Defesa.",
+              "fonte": "Band, via Blog Milton Figueiredo (21/12); Muita Informação, Times Brasil (11/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Empreendedorismo, Microempresa e Pequena Empresa",
+          "hoje": "Paulo Henrique Rodrigues Pereira",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Paulo Henrique Pereira",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Titular desde abril de 2026, aparece como cotado para seguir na pasta no balanço de pastas sem definição do Metrópoles. Sem anúncio oficial.",
+              "fonte": "Metrópoles (24/12); Band (22/04)"
+            },
+            {
+              "nome": "Rodrigo Gambale",
+              "status": "rumor",
+              "partido": "Podemos-SP",
+              "obs": "Foi o escolhido do Podemos para a pasta, segundo o Poder360.",
+              "fonte": "Gazeta do Povo (16/12)"
+            },
+            {
+              "nome": "Renata Abreu",
+              "status": "rumor",
+              "partido": "Podemos-SP",
+              "obs": "A presidente do Podemos foi sondada por Lula e resistiu. O Sebrae é citado como alternativa.",
+              "fonte": "Gazeta do Povo (16/12)",
+              "tendencia": "queda"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nome": "Secretaria de Relações Institucionais",
-     "hoje": "José Guimarães",
-     "nova": false,
-     "nota": "O atual ministro José Guimarães deve ficar de fora, segundo o Metrópoles (17/12).",
-     "nomes": [
-      {
-       "nome": "Silvio Costa Filho",
-       "status": "rumor",
-       "partido": "Republicanos-PE",
-       "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Dr. Luizinho",
-       "status": "rumor",
-       "partido": "PP-RJ",
-       "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Antônio Brito",
-       "status": "rumor",
-       "partido": "PSD-BA",
-       "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "João Paulo Cunha",
-       "status": "rumor",
-       "partido": "PT-SP",
-       "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Gleisi Hoffmann",
-       "status": "rumor",
-       "partido": "PT-PR",
-       "obs": "Deixou de ser citada para a SRI. A aposta é o Desenvolvimento Social.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "status": "rumor",
-       "nome": "Isnaldo Bulhões",
-       "partido": "MDB-AL",
-       "obs": "Lula o convidou e ele aceitou, segundo o presidente do MDB, Baleia Rossi (21/12). Ainda não há anúncio do Planalto nem do próprio deputado.",
-       "fonte": "Exame, TV Sim Brasil (21/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "José Guimarães",
-       "status": "rumor",
-       "partido": "PT-CE",
-       "obs": "O Metrópoles diz que o atual ministro fica de fora do novo governo. Aparece como cotado para o Banco do Nordeste.",
-       "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
-       "tendencia": "queda"
-      }
-     ]
+      "nome": "Infraestrutura e energia",
+      "pastas": [
+        {
+          "nome": "Transportes",
+          "hoje": "George Santoro",
+          "nova": false,
+          "nota": "Fusão com Portos e Aeroportos em estudo; o Centrão resiste (O Globo, 19/11).",
+          "nomes": [
+            {
+              "nome": "Renan Filho",
+              "status": "rumor",
+              "partido": "MDB-AL",
+              "obs": "Voltará à pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio senador.",
+              "fonte": "Exame, TV Sim Brasil (21/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Portos e Aeroportos",
+          "hoje": "Tomé Franca",
+          "nova": false,
+          "nota": "Pode ser fundido a Transportes; o Centrão tem interesse em manter as pastas separadas (O Globo, 19/11).",
+          "nomes": [
+            {
+              "nome": "Silvio Costa Filho",
+              "status": "rumor",
+              "partido": "Republicanos-PE",
+              "obs": "Uma ala do PT quer a volta do ex-ministro, que comandou a pasta até março.",
+              "fonte": "CNN Brasil (21/12)"
+            },
+            {
+              "status": "rumor",
+              "nome": "Anderson Pomini",
+              "partido": "Republicanos",
+              "obs": "Segundo a Jovem Pan (23/12), Lula fechou acordo com o Republicanos e cedeu ao nome, antes barrado no Planalto, depois que Marcos Pereira recusou a pasta. A decisão teria sido comunicada ao partido na noite de 22/12, mas ainda não há anúncio oficial.",
+              "fonte": "Jovem Pan (23/12); Reconecta News/BE News (23/12); Metrópoles (21/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Marcos Pereira",
+              "status": "rumor",
+              "partido": "Republicanos-SP",
+              "obs": "Segundo a TV Sim Brasil (23/12), recusou o convite para Portos e Aeroportos. Lula o receberia em 21/12, e o Republicanos seguia defendendo Anderson Pomini, nome com resistência no Planalto.",
+              "fonte": "TV Sim Brasil (23/12); Regional Notícia (23/12); CNN Brasil (18/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Marcos Jorge",
+              "status": "rumor",
+              "partido": "Republicanos-RR",
+              "obs": "Teria recusado a pasta por causa do perfil bolsonarista de sua base, segundo coluna do Metrópoles.",
+              "fonte": "Metrópoles (21/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Cidades",
+          "hoje": "",
+          "nova": false,
+          "nota": "O MDB, que comandava a área, deve perder a pasta para o PSD (Exame, 21/12).",
+          "nomes": [
+            {
+              "nome": "Gilberto Kassab",
+              "status": "rumor",
+              "partido": "PSD-SP",
+              "obs": "Lula já o convidou, segundo a Exame (21/12), e o MDB fechou três pastas sem Cidades. Ainda não há anúncio oficial do Planalto nem de Kassab.",
+              "fonte": "Exame (21/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Eduardo Paes",
+              "status": "rumor",
+              "partido": "PSD-RJ",
+              "obs": "O PSD apresentou o nome do ex-prefeito do Rio para a Esplanada. Ele era o nome cogitado antes para Cidades.",
+              "fonte": "TV Sim Brasil (21/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Minas e Energia",
+          "hoje": "Alexandre Silveira",
+          "nova": false,
+          "nota": "Alexandre Silveira (PSD) deixa a pasta em janeiro; Lula agradeceu a ele na nota de 23/12.",
+          "nomes": [
+            {
+              "nome": "Rui Costa",
+              "status": "confirmado",
+              "partido": "PT-BA",
+              "obs": "Anunciado nesta quarta (23/12) em nota do Planalto e em publicação de Lula, que agradeceu a Alexandre Silveira. Segundo o Diário do Nordeste, é o 9º ministro confirmado do governo Lula 4.",
+              "fonte": "Planalto (nota, 23/12); O Povo (23/12); Diário do Nordeste (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Integração e Desenvolvimento Regional",
+          "hoje": "",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Pedro Lucas Fernandes",
+              "status": "rumor",
+              "partido": "União Brasil-MA",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Comunicações",
+          "hoje": "",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "José Priante",
+              "status": "rumor",
+              "partido": "MDB",
+              "obs": "Perde força com a definição de Jader Filho, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Jader Filho",
+              "status": "rumor",
+              "partido": "MDB",
+              "obs": "Vai para a pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio indicado.",
+              "fonte": "Exame, TV Sim Brasil (21/12)",
+              "tendencia": "alta"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nome": "Secretaria de Comunicação Social (Secom)",
-     "hoje": "Sidônio Palmeira",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Reginaldo Lopes",
-       "status": "confirmado",
-       "partido": "PT-MG",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Sidônio Palmeira.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Gleisi Hoffmann",
-       "status": "rumor",
-       "partido": "PT-PR",
-       "obs": "Preterido: o Planalto anunciou Reginaldo Lopes em 23/12.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "queda"
-      }
-     ]
+      "nome": "Campo e meio ambiente",
+      "pastas": [
+        {
+          "nome": "Agricultura e Pecuária",
+          "hoje": "André de Paula",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Domingos Neto",
+              "status": "rumor",
+              "partido": "PSD-CE",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "André de Paula",
+              "status": "rumor",
+              "partido": "PSD-PE",
+              "obs": "Perde força com a definição de Domingos Neto para a pasta.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Desenvolvimento Agrário e Agricultura Familiar",
+          "hoje": "Fernanda Machiaveli",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Fernanda Machiaveli",
+              "status": "rumor",
+              "partido": "",
+              "obs": "A permanência da atual ministra está encaminhada, segundo uma liderança governista, com o aval do PT.",
+              "fonte": "O Liberal (14/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Pesca e Aquicultura",
+          "hoje": "Rivetla Édipo Araújo Cruz",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "André de Paula",
+              "status": "rumor",
+              "partido": "PSD-PE",
+              "obs": "O PSD voltou a indicá-lo para retornar à Pesca.",
+              "fonte": "TV Sim Brasil (21/12)"
+            },
+            {
+              "status": "rumor",
+              "nome": "Murilo Galdino",
+              "partido": "Republicanos-PB",
+              "obs": "Segundo a Jovem Pan (23/12), Lula aceitou a indicação do Republicanos para a Pesca. É relato de imprensa; ainda não há anúncio oficial.",
+              "fonte": "Jovem Pan (23/12); Brasil 247 (20/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Meio Ambiente e Mudança do Clima",
+          "hoje": "João Paulo Capobianco",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Marina Silva",
+              "status": "rumor",
+              "partido": "Rede-SP",
+              "obs": "Lula ainda não decidiu a pasta e não falou com ela, segundo a TV Sim Brasil (23/12); em conversas reservadas, Marina diria a aliados que pode aceitar um convite. Ambientalistas pedem sua volta e a bancada ruralista é contra. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil (23/12); Diário de Pernambuco, Jovem Pan (20/12)"
+            },
+            {
+              "nome": "Luciana Santos",
+              "status": "rumor",
+              "partido": "PCdoB-PE",
+              "obs": "Lula a recebeu em 22/12, mas a ideia de levá-la ao Meio Ambiente \"não avançou\", segundo a TV Sim Brasil (23/12). O Brasil 247 diz que o PCdoB quer o Ibama para aceitar a pasta e que há resistência ao nome. Sem anúncio oficial.",
+              "fonte": "TV Sim Brasil (23/12, 22/12); O Globo via Tribuna do Sertão (22/12); Brasil 247 (21/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Márcio Macêdo",
+              "status": "rumor",
+              "partido": "PT-SE",
+              "obs": "O ex-ministro da Secretaria-Geral foi recomendado pelo PT e tem o apoio de Janja. Ganhou força em 8/12, mas a lista de 16/12 prioriza Luciana Santos.",
+              "fonte": "SBT News (08/12), Tribuna do Sertão (14/12)"
+            },
+            {
+              "nome": "Nilto Tatto",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "O deputado foi recomendado pelo PT, ao lado de Márcio Macêdo, em ofício enviado a Lula.",
+              "fonte": "Tribuna do Sertão (14/12)"
+            },
+            {
+              "nome": "João Paulo Capobianco",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual ministro segue como opção, e Marina defende que ele fique, segundo O Globo (22/12). A lista de 16/12 o apontava para a secretaria-executiva.",
+              "fonte": "O Globo via Tribuna do Sertão (22/12); Brasil em Folhas (16/12)"
+            },
+            {
+              "nome": "Randolfe Rodrigues",
+              "status": "rumor",
+              "partido": "PT-AP",
+              "obs": "O senador também é citado como cotado para a pasta.",
+              "fonte": "Muita Informação"
+            },
+            {
+              "nome": "Jorge Viana",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Aparece como cotado, ligado a Marina Silva, no balanço do Metrópoles; a pasta segue sem definição e sem anúncio oficial.",
+              "fonte": "Metrópoles (24/12)"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nome": "Secretaria-Geral da Presidência",
-     "hoje": "Guilherme Boulos",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Guilherme Boulos",
-       "status": "confirmado",
-       "partido": "Em transição para o PT",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Gleisi Hoffmann",
-       "status": "rumor",
-       "partido": "PT-PR",
-       "obs": "Preterido: o Planalto anunciou Guilherme Boulos em 23/12.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "queda"
-      }
-     ]
+      "nome": "Social, educação e cultura",
+      "pastas": [
+        {
+          "nome": "Saúde",
+          "hoje": "Alexandre Padilha",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Alexandre Padilha",
+              "status": "confirmado",
+              "partido": "PT-SP",
+              "obs": "Lula confirmou a permanência em cerimônia no Planalto em 17/12, na sanção da lei da Força Nacional do SUS.",
+              "fonte": "TV Sim Brasil, BBC News Brasil (17/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Aguinaldo Ribeiro",
+              "status": "rumor",
+              "partido": "PP-PB",
+              "obs": "Perde espaço com a confirmação de Padilha; segue cotado para o MDIC.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Educação",
+          "hoje": "Leonardo Barchini",
+          "nova": false,
+          "nota": "Entidades enviaram cartas a Lula contra possíveis mudanças no comando do MEC, segundo a Folha.",
+          "nomes": [
+            {
+              "nome": "Leonardo Barchini",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual ministro deve ir para a secretaria-executiva da Casa Civil se Fonteles assumir.",
+              "fonte": "Folha via PEB (11/12), Agora RN",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Izolda Cela",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Cid Gomes",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Luizianne Lins",
+              "status": "rumor",
+              "partido": "PT-CE",
+              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Rafael Fonteles",
+              "status": "rumor",
+              "partido": "PT-PI",
+              "obs": "Lula o convidou em 10/12 e o nome ficou entre os encaminhados, mas o anúncio ainda não saiu. Há resistência de setores técnicos da educação.",
+              "fonte": "O Povo (11/12), Tribuna do Planalto",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Desenvolvimento e Assistência Social",
+          "hoje": "Wellington Dias",
+          "nova": false,
+          "nota": "Wellington Dias deve deixar a pasta em 2027 e é cotado para liderar o governo no Senado. O PT quer manter o ministério; o PP também pede espaço nele.",
+          "nomes": [
+            {
+              "nome": "Gleisi Hoffmann",
+              "status": "confirmado",
+              "partido": "PT-PR",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Wellington Dias, que vai liderar o governo no Senado.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Previdência Social",
+          "hoje": "Wolney Queiroz",
+          "nova": false,
+          "nota": "O atual ministro Wolney Queiroz fica de fora, segundo o Metrópoles (17/12).",
+          "nomes": [
+            {
+              "nome": "Matheus Schuch",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Não aparece nas listas de 12 a 17/12, que trazem só Paulo Pimenta para a Previdência.",
+              "fonte": "Metrópoles (17/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Paulo Pimenta",
+              "status": "rumor",
+              "partido": "PT-RS",
+              "obs": "É o nome das listas de 12 a 17/12 para a Previdência, pasta que era do PDT. O atual ministro, Wolney Queiroz, fica de fora.",
+              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Trabalho e Emprego",
+          "hoje": "",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Luiz Marinho",
+              "status": "confirmado",
+              "partido": "PT-SP",
+              "obs": "Lula confirmou a permanência em live em 20/12.",
+              "fonte": "O Globo/Tribuna do Sertão (20/12), Jovem Pan",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Cultura",
+          "hoje": "Margareth Menezes",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Margareth Menezes",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Lula confirmou a permanência em live em 20/12.",
+              "fonte": "O Globo/Tribuna do Sertão (20/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Esporte",
+          "hoje": "",
+          "nova": false,
+          "nota": "Hoje nas mãos do PP. Hugo Motta pode pedir a pasta, que ganha peso com a Copa do Mundo Feminina de 2027 (Veja).",
+          "nomes": [
+            {
+              "nome": "Cláudio Cajado",
+              "status": "rumor",
+              "partido": "PP-BA",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Turismo",
+          "hoje": "Gustavo Feliciano",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Moses Rodrigues",
+              "status": "rumor",
+              "partido": "União Brasil-CE",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Gustavo Feliciano",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Perde força com a definição de Moses Rodrigues, segundo a Jovem Pan.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Mulheres",
+          "hoje": "Márcia Lopes",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Márcia Lopes",
+              "status": "rumor",
+              "partido": "",
+              "obs": "A atual ministra é citada como cotada para a pasta no balanço do Metrópoles, que a lista entre as seis sem definição. Sem anúncio oficial.",
+              "fonte": "Metrópoles (24/12)"
+            },
+            {
+              "nome": "Luna Zarattini",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "A deputada eleita é a favorita, e a indicação cabe a Janja, segundo a Folha. Ela também é cotada para a Prefeitura de São Paulo em 2028.",
+              "fonte": "Ric (17/12), Agenda do Poder (17/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Luciana Santos",
+              "status": "rumor",
+              "partido": "PCdoB-PE",
+              "obs": "Lula planejava mandar o PCdoB para as Mulheres, mas agora ela é cotada para o Meio Ambiente.",
+              "fonte": "Brasil em Folhas (16/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Fátima Bezerra",
+              "status": "rumor",
+              "partido": "PT-RN",
+              "obs": "Lula a sondou para a pasta, mas ela quer um ministério de mais peso. Também já foi citada para o Desenvolvimento Social.",
+              "fonte": "Metrópoles (18/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Igualdade Racial",
+          "hoje": "Rachel Barros",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Jack Rocha",
+              "status": "confirmado",
+              "partido": "PT-ES",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Deputada federal; assume a pasta que foi de Anielle Franco.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Povos Indígenas",
+          "hoje": "Eloy Terena",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Eloy Terena",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O PSOL defende a permanência do atual ministro, que tem o apoio de Sonia Guajajara. Lula ainda não sinalizou a decisão.",
+              "fonte": "CNN Brasil (16/12), Correio do Povo Penedo (02/12)"
+            },
+            {
+              "nome": "Juliana Cardoso",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "Uma ala do PT articula a indicação da deputada, que é de origem Terena. A saída dela abriria vaga na Câmara para Rui Falcão.",
+              "fonte": "CNN Brasil (16/12)"
+            },
+            {
+              "nome": "Célia Xakriabá",
+              "status": "rumor",
+              "partido": "PSOL-MG",
+              "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
+              "fonte": "CNN Brasil (16/12)"
+            },
+            {
+              "nome": "Joenia Wapichana",
+              "status": "rumor",
+              "partido": "",
+              "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
+              "fonte": "CNN Brasil (16/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Direitos Humanos e Cidadania",
+          "hoje": "",
+          "nova": false,
+          "nota": "Governo avalia incorporar a área ao Ministério da Justiça (O Globo, 19/11).",
+          "nomes": [
+            {
+              "nome": "Marcelo Freixo",
+              "status": "rumor",
+              "partido": "PT",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12)",
+              "tendencia": "alta"
+            }
+          ]
+        },
+        {
+          "nome": "Direitos e Proteção à Pessoa Idosa",
+          "hoje": "",
+          "nova": true,
+          "nota": "Ministério novo, criado por Lula após a eleição a partir de uma área dos Direitos Humanos; nome oficial anunciado em 23/12.",
+          "nomes": [
+            {
+              "nome": "Benedita da Silva",
+              "status": "confirmado",
+              "partido": "PT-RJ",
+              "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Comandará o novo Ministério dos Direitos e Proteção à Pessoa Idosa.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Paulo Paim",
+              "status": "rumor",
+              "partido": "PT-RS",
+              "obs": "Preterido: o Planalto anunciou Benedita da Silva em 23/12.",
+              "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
+              "tendencia": "queda"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nome": "Gabinete de Segurança Institucional",
-     "hoje": "Marcos Antonio Amaro dos Santos",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Marcos Amaro",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O atual ministro é citado como cotado para seguir no GSI, que o Metrópoles lista entre as pastas sem definição. Sem anúncio oficial.",
-       "fonte": "Metrópoles (24/12)"
-      },
-      {
-       "nome": "Tomás Paiva",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O atual comandante do Exército é cotado para o GSI.",
-       "fonte": "Revista Fórum (21/12)"
-      }
-     ]
+      "nome": "Justiça, segurança, defesa e relações exteriores",
+      "pastas": [
+        {
+          "nome": "Ministério da Segurança Pública",
+          "hoje": "",
+          "nova": true,
+          "nota": "Lula assinou em 3/12 a medida provisória de criação da pasta, após a promulgação da Emenda Constitucional 142/2026. O comando de Alckmin está previsto para o novo mandato.",
+          "nomes": [
+            {
+              "nome": "Geraldo Alckmin",
+              "status": "confirmado",
+              "partido": "PSB",
+              "obs": "Lula confirmou o vice-presidente em 30/11 para comandar a pasta no quarto mandato. Em 3/12, assinou a medida provisória de criação do ministério na sessão de promulgação da emenda da Segurança Pública.",
+              "fonte": "Agência Brasil (30/11), Câmara dos Deputados, Folha e UOL (03/12)"
+            },
+            {
+              "nome": "Lincoln Gakiya",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O promotor de Justiça é citado para uma secretaria da nova estrutura. A escolha segue em aberto.",
+              "fonte": "Folha (03/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Justiça e Segurança Pública",
+          "hoje": "Wellington César Lima e Silva",
+          "nova": false,
+          "nota": "A medida provisória assinada em 3/12 cria uma pasta própria para a Segurança Pública, até aqui vinculada à Justiça.",
+          "nomes": [
+            {
+              "nome": "Wellington César Lima e Silva",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O atual ministro era tido como mantido (Itatiaia), mas a reportagem de 20/12 dá a vantagem a Marco Aurélio de Carvalho.",
+              "fonte": "Itatiaia; BRA1 (20/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Marco Aurélio de Carvalho",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Fundador do grupo Prerrogativas, é apontado como favorito ao Ministério da Justiça em 20/12.",
+              "fonte": "BRA1 / Jovem Pan (20/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Jorge Messias",
+              "status": "rumor",
+              "partido": "",
+              "obs": "O advogado-geral da União também aparece entre os citados para a Justiça.",
+              "fonte": "Revista Fórum, InfoMoney (21/12)"
+            }
+          ]
+        },
+        {
+          "nome": "Defesa",
+          "hoje": "José Múcio",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Márcio Elias Rosa",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Lula anunciou o atual ministro do MDIC, aliado de Alckmin, para a Defesa em 17/12. Substitui José Múcio em janeiro.",
+              "fonte": "BBC News Brasil, TV Prefeito, Edna Soares (17/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Cinara Wagner Fredo",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Era a preferida de Múcio, mas fica como secretária-geral, número 2 da Defesa.",
+              "fonte": "Diário do Centro do Mundo (03/12), NC News (04/12)",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Relações Exteriores",
+          "hoje": "Mauro Vieira",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "Mauro Vieira",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Deixa o Itamaraty no Lula 4, segundo as reportagens, após Lula mudar de ideia durante o G20.",
+              "fonte": "Brasil de Fato (18/12), Band",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "Audo Faleiro",
+              "status": "confirmado",
+              "partido": "",
+              "obs": "Diplomata, número 2 da Assessoria Especial de Celso Amorim. Lula o confirmou em live em 20/12 e substitui Mauro Vieira em janeiro.",
+              "fonte": "O Globo/Tribuna do Sertão, Jornal O Goiás (20/12); Reuters (18/12)",
+              "tendencia": "alta"
+            },
+            {
+              "nome": "Maurício Lyrio",
+              "status": "rumor",
+              "partido": "",
+              "obs": "Era o mais cotado para suceder Vieira antes da escolha de Faleiro.",
+              "fonte": "eixos",
+              "tendencia": "queda"
+            }
+          ]
+        },
+        {
+          "nome": "Ciência, Tecnologia e Inovação",
+          "hoje": "Luciana Santos",
+          "nova": false,
+          "nota": "",
+          "nomes": [
+            {
+              "nome": "João Campos",
+              "status": "rumor",
+              "partido": "PSB-PE",
+              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em reunião em 21/12, segundo O Globo; não há confirmação de que ele aceitou nem anúncio oficial.",
+              "fonte": "Plantão Brasil, com base no O Globo (23/12); TV Sim Brasil (22/12); O Povo (18/12)",
+              "tendencia": "alta"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nome": "Controladoria-Geral da União",
-     "hoje": "Vinícius Carvalho",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Vinícius Carvalho",
-       "partido": "",
-       "status": "confirmado",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Mauro Menezes",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Georghio Tomelin",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Eveline Martins Brito",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Preterido: o Planalto anunciou Vinícius Carvalho em 23/12.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Advocacia-Geral da União",
-     "hoje": "Jorge Messias",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Jorge Messias",
-       "status": "confirmado",
-       "partido": "",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Permanece no cargo; a escolha para o STF ficou para 2027.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      }
-     ]
+      "nome": "Nomes sem pasta definida",
+      "pastas": [
+        {
+          "nome": "Negociações em curso",
+          "hoje": "",
+          "nova": false,
+          "nota": "A CNN Brasil apurou 11 pastas para MDB, PSD, União Brasil, PP e Republicanos em 2/12. No dia seguinte, o Painel da Folha falou em duas pastas para cada partido. Os números refletem relatos sobre negociações em curso.",
+          "nomes": [
+            {
+              "nome": "Antonio Carlos Rodrigues",
+              "status": "rumor",
+              "partido": "SP",
+              "obs": "Indicado pelo Podemos, que pede um ministério; o deputado é citado também para a presidência do Serpro.",
+              "fonte": "Folha (Painel); Gazeta do Povo (16/12)"
+            },
+            {
+              "nome": "Simone Tebet",
+              "status": "rumor",
+              "partido": "PSB",
+              "obs": "Cotada para o STF, para o TCU ou para um ministério; Lula só decide depois de fechar a Fazenda.",
+              "fonte": "Estadão"
+            },
+            {
+              "nome": "Márcio França",
+              "status": "rumor",
+              "partido": "PSB-SP",
+              "obs": "Há dúvidas sobre seu espaço; o PSB não enviou lista de cargos a Lula.",
+              "fonte": "Estadão"
+            },
+            {
+              "nome": "Fernando Haddad",
+              "status": "rumor",
+              "partido": "PT-SP",
+              "obs": "Recusou o convite para o governo, segundo o Muita Informação. Em novembro ele já tinha dito a Lula que não assumiria cargo.",
+              "fonte": "Muita Informação (12/12), Folhapress (nov.)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "André Janones",
+              "status": "rumor",
+              "partido": "Rede-MG",
+              "obs": "Lula disse na live de 12/12 que o deputado recusou o convite para a equipe ministerial.",
+              "fonte": "BP Money (12/12)",
+              "tendencia": "queda"
+            },
+            {
+              "nome": "José Guimarães",
+              "status": "rumor",
+              "partido": "PT-CE",
+              "obs": "Cotado para o Banco do Nordeste, que não é ministério. Aguarda definição.",
+              "fonte": "Muita Informação (12/12)",
+              "tendencia": "queda"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "nome": "Economia e gestão",
-   "pastas": [
+  ],
+  "atualizacoes": [
     {
-     "nome": "Fazenda",
-     "hoje": "Dario Durigan",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Luiz Carlos Trabuco",
-       "status": "confirmado",
-       "partido": "",
-       "obs": "Confirmado por Lula em 26/11 para assumir em 2027. No primeiro discurso após a escolha, em 1º/12, defendeu conter o avanço das despesas e estabilizar a dívida pública.",
-       "fonte": "CNN Brasil (29/11), Folha (01/12)"
-      }
-     ]
+      "data": "23/12",
+      "edicao": "11h",
+      "t": "Lula anuncia dez ministros: Camilo na Casa Civil, Gleisi no Desenvolvimento Social, Rui Costa em Minas e Energia",
+      "fina": "Anúncios feitos pelo presidente na quarta (23): Camilo Santana (PT-CE) na Casa Civil; Gleisi Hoffmann (PT-PR) no MDS; Reginaldo Lopes (PT-MG) na Secom; Benedita da Silva (PT-RJ) na nova pasta da pessoa idosa; Jack Rocha (PT-ES) na Igualdade Racial; Rui Costa (PT-BA) no Ministério de Minas e Energia. Wellington Dias deixa o MDS para liderar o governo no Senado. Marco Aurélio de Carvalho para a Justiça ainda não foi oficializado.",
+      "materia": "",
+      "url": "https://www.estadao.com.br/politica/lula-confirma-camilo-na-casa-civil-e-mantem-messias-e-boulos-no-quarto-mandato-veja-outros-nomes/"
     },
     {
-     "nome": "Planejamento e Orçamento",
-     "hoje": "Bruno Moretti",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Bruno Moretti",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. É o atual ministro.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Miriam Belchior",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Aloizio Mercadante",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "queda"
-      }
-     ]
+      "data": "24/12",
+      "edicao": "08h",
+      "t": "Metrópoles: 18 oficializados, 17 encaminhados e 6 pastas sem definição",
+      "fina": "O balanço de 24/12 lista sem definição Justiça (Marco Aurélio de Carvalho), Meio Ambiente (Jorge Viana), Mulheres (Márcia Lopes), GSI (Marcos Amaro), Povos Indígenas (Eloy Terena) e Empreendedorismo (Paulo Henrique Pereira). Nenhum nome foi oficializado. Corrigido o titular atual de Empreendedorismo.",
+      "url": "https://www.metropoles.com/brasil/indefinicoes-de-lula-alimentam-bolsa-de-apostas-para-ministerios",
+      "materia": ""
     },
     {
-     "nome": "Gestão e Inovação em Serviços Públicos",
-     "hoje": "Esther Dweck",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Esther Dweck",
-       "status": "confirmado",
-       "partido": "",
-       "obs": "Lula confirmou a permanência em live em 20/12.",
-       "fonte": "O Globo/Tribuna do Sertão (20/12)",
-       "tendencia": "alta"
-      }
-     ]
+      "data": "24/12",
+      "edicao": "07h",
+      "t": "Petistas são metade dos 18 ministros anunciados; Marco Aurélio de Carvalho é cotado para a Justiça",
+      "fina": "Com Camilo, Gleisi, Benedita e Jack Rocha, o PT tem metade dos 18 nomes; a imprensa informa que o advogado Marco Aurélio de Carvalho deve ocupar a Justiça, sem anúncio oficial.",
+      "url": "https://oglobo.globo.com/politica/noticia/2026/12/24/com-rui-costa-e-gleisi-mas-ainda-sem-fonteles-petistas-sao-metade-dos-18-ministros-anunciados-por-lula-veja-nomes.ghtml",
+      "materia": ""
     },
     {
-     "nome": "Desenvolvimento, Indústria, Comércio e Serviços",
-     "hoje": "Márcio Elias Rosa",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "status": "rumor",
-       "nome": "Aguinaldo Ribeiro",
-       "partido": "PP-PB",
-       "obs": "Aceitou o convite de Lula para o MDIC, segundo a Band (21/12). Ainda falta o anúncio oficial. A vaga é aberta pela ida de Elias Rosa à Defesa.",
-       "fonte": "Band, via Blog Milton Figueiredo (21/12); Muita Informação, Times Brasil (11/12)",
-       "tendencia": "alta"
-      }
-     ]
+      "data": "23/12",
+      "edicao": "19h",
+      "t": "Planalto anuncia mais dez ministros; governo chega a 18 confirmados",
+      "fina": "Camilo Santana vai para a Casa Civil, Gleisi Hoffmann para o Desenvolvimento Social, Reginaldo Lopes para a Secom e Jack Rocha para a Igualdade Racial. Boulos, Messias e Vinícius Carvalho ficam nos cargos.",
+      "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732359-lula-define-10-novos-ministros-e-da-mais-espaco-ao-pt-no-quarto-mandato.html",
+      "materia": ""
     },
     {
-     "nome": "Empreendedorismo, Microempresa e Pequena Empresa",
-     "hoje": "Paulo Henrique Rodrigues Pereira",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Paulo Henrique Pereira",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Titular desde abril de 2026, aparece como cotado para seguir na pasta no balanço de pastas sem definição do Metrópoles. Sem anúncio oficial.",
-       "fonte": "Metrópoles (24/12); Band (22/04)"
-      },
-      {
-       "nome": "Rodrigo Gambale",
-       "status": "rumor",
-       "partido": "Podemos-SP",
-       "obs": "Foi o escolhido do Podemos para a pasta, segundo o Poder360.",
-       "fonte": "Gazeta do Povo (16/12)"
-      },
-      {
-       "nome": "Renata Abreu",
-       "status": "rumor",
-       "partido": "Podemos-SP",
-       "obs": "A presidente do Podemos foi sondada por Lula e resistiu. O Sebrae é citado como alternativa.",
-       "fonte": "Gazeta do Povo (16/12)",
-       "tendencia": "queda"
-      }
-     ]
+      "data": "23/12",
+      "edicao": "19h",
+      "t": "Benedita da Silva comandará o novo ministério da pessoa idosa",
+      "fina": "A pasta se chamará Ministério dos Direitos e Proteção à Pessoa Idosa. Miriam Belchior deixa a Casa Civil e assume a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania.",
+      "url": "https://www.politicaetc.com.br/2026/12/lula-anuncia-dez-novos-ministros-para-o-proximo-governo",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "15h",
+      "t": "Lula anuncia Rui Costa em Minas e Energia",
+      "fina": "O Planalto divulgou nota e Lula publicou registro do encontro com Rui Costa e Alexandre Silveira. É o primeiro anúncio oficial do dia, e a Casa Civil fica em aberto, com Camilo Santana apontado nos bastidores.",
+      "url": "https://www.opovo.com.br/noticias/politica/2026/12/23/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.html",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "15h",
+      "t": "Lula fecha com o Republicanos: Pomini em Portos e Galdino na Pesca",
+      "fina": "Segundo a Jovem Pan, Lula cedeu ao nome de Anderson Pomini depois que Marcos Pereira recusou a pasta, e aceitou Murilo Galdino para a Pesca. Relato de imprensa, sem anúncio oficial.",
+      "url": "https://jovempan.com.br/politica/lula-fecha-acordo-com-republicanos-e-indica-galdino-para-a-pesca-e-pomini-para-portos-e-aeroportos/",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "8h",
+      "t": "Lula ainda não decidiu o Meio Ambiente; Marina pode aceitar convite",
+      "fina": "Segundo a TV Sim Brasil, Lula não falou com Marina Silva e a hipótese Luciana Santos no Meio Ambiente não avançou. A Frente Parlamentar da Agropecuária reage à volta de Marina. Não há anúncio oficial.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/23/lula-nao-decide-marina-silva-volta-meio-ambiente",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "8h",
+      "t": "Lula reitera convite a João Campos para o MCTI",
+      "fina": "Segundo O Globo, relatado pelo Plantão Brasil, Lula reforçou o convite ao presidente do PSB em reunião na segunda (21). Não há confirmação de aceite nem anúncio oficial.",
+      "url": "https://www.plantaobrasil.net/noticias/170746-lula-intensifica-articulacao-e-convida-joao-campos-para-ministerio-estrategico",
+      "materia": ""
+    },
+    {
+      "data": "23/12",
+      "edicao": "8h",
+      "t": "Republicanos segue sem solução para Portos e Aeroportos",
+      "fina": "Segundo a matéria de 23/12, o impasse sobre Anderson Pomini persiste e Marcos Pereira teria recusado a pasta. Lula quer fechar o ministério, mas os anúncios podem sair aos poucos até janeiro.",
+      "url": "https://www.regionalnoticia.com/noticia/8133/campo-grande/politica/lula-quer-fechar-o-novo-ministerio-ate-hoje-23-impasse-com-o-republicanos-e-o-no.html",
+      "materia": ""
+    },
+    {
+      "data": "22/12",
+      "edicao": "15h",
+      "t": "Lula recebe Luciana Santos; Capobianco segue como opção no Meio Ambiente",
+      "fina": "Segundo O Globo, a presidente licenciada do PCdoB foi recebida por Lula nesta terça (22), sem decisão relatada. O atual ministro João Paulo Capobianco segue citado, com apoio de Marina. Não há anúncio oficial.",
+      "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/22/1051063-lula-se-reune-com-luciana-santos-cotada-para-trocar-ciencia-e-tecnologia-pelo-meio-ambiente",
+      "materia": ""
+    },
+    {
+      "data": "22/12",
+      "edicao": "11h",
+      "t": "PCdoB condiciona Meio Ambiente ao comando do Ibama",
+      "fina": "Segundo o Brasil 247, com base em coluna do Globo, Luciana Santos quer o Ibama para aceitar a pasta, e seu nome enfrenta resistência entre quem prefere um técnico. Não há anúncio oficial.",
+      "url": "https://www.brasil247.com/brasilia/pcdob-condiciona-ida-ao-meio-ambiente-ao-comando-do-ibama",
+      "materia": ""
+    },
+    {
+      "data": "22/12",
+      "edicao": "8h",
+      "t": "Lula recebe o PCdoB e testa Luciana Santos no Meio Ambiente",
+      "fina": "Segundo relato dos bastidores, a reunião no Alvorada é nesta terça (22). João Campos segue como favorito ao MCTI. Lula quer fechar a Esplanada até quarta (23). Não há anúncio oficial.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/lula-testa-luciana-santos-meio-ambiente-fecha-ministerio",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "19h",
+      "t": "Aguinaldo Ribeiro aceita convite para o MDIC",
+      "fina": "Segundo a Band, o deputado do PP aceitou comandar o Desenvolvimento, Indústria, Comércio e Serviços a partir de janeiro. O anúncio oficial ainda não saiu.",
+      "url": "https://blogdomiltonfigueiredo.com.br/noticias/geral/urgente-aguinaldo-ribeiro-aceita-convite-de-lula-para-ser-ministro-e-aguarda-anuncio-oficial/",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "15h",
+      "t": "MDB diz que Renan Filho, Jader Filho e Isnaldo serão ministros",
+      "fina": "Segundo Baleia Rossi, os três aceitaram os convites para Transportes, Comunicações e Relações Institucionais. O Planalto ainda não anunciou.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/21/lula-fecha-mdb-3-ministerios-lider-governo-congresso",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "15h",
+      "t": "Cidades deve sair do MDB e ir para Kassab",
+      "fina": "Segundo a Exame, o presidente do PSD já foi convidado por Lula. Não há anúncio oficial.",
+      "url": "https://exame.com/brasil/lula-convida-renan-filho-jader-e-isnaldo-para-ser-ministros-e-marcelo-castro-para-lider-do-governo/",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "12h",
+      "t": "Lula deve fechar o ministério até quarta (23), dizem lideranças",
+      "fina": "A informação é de coluna do Metrópoles e não há confirmação oficial. No domingo (20), o PT havia informado que o anúncio do restante da equipe seria na live de sábado (26).",
+      "url": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "12h",
+      "t": "Portos: Pomini perde força e Marcos Jorge teria recusado",
+      "fina": "Segundo o Metrópoles, Anderson Pomini não passou na análise prévia do Planalto, e Marcos Jorge não quis a pasta. A escolha segue em aberto.",
+      "url": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "08h",
+      "t": "Republicanos leva Pomini a Lula para Portos",
+      "fina": "Marcos Pereira se reúne com o presidente nesta segunda; o nome enfrenta resistência no Planalto e em parte do PT.",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "08h",
+      "t": "PSD apresenta Paes, e Cidades vira disputa",
+      "fina": "MDB, PT e PSD querem a pasta. O PSD também indica André de Paula para voltar à Pesca.",
+      "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/21/ministerios-centrao-sobem-8-para-11-governo-lula",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "08h",
+      "t": "Lula tenta fechar a Esplanada antes do Natal",
+      "fina": "O comandante do Exército, Tomás Paiva, é citado para o GSI, e Jorge Messias aparece entre os cotados para a Justiça.",
+      "url": "https://revistaforum.com.br/politica/lula-ministerio",
+      "materia": ""
+    },
+    {
+      "data": "21/12",
+      "edicao": "07h",
+      "t": "Lula negocia pastas com MDB, PSD, PP e União Brasil e deve ouvir o Republicanos",
+      "fina": "Os nomes e pastas em discussão são relatos de negociação, sem anúncio do Planalto. A conversa com o Republicanos é esperada para segunda (21) ou terça (22), e há nova transmissão no sábado (26).",
+      "url": "https://plox.com.br/noticia/20/12/2026/lula-negocia-ministerios-centrao-apoio-congresso",
+      "materia": ""
+    },
+    {
+      "data": "20/12",
+      "edicao": "23h",
+      "t": "Lula confirma Faleiro no Itamaraty e mantém Menezes, Dweck e Marinho",
+      "fina": "São oito ministros confirmados, com Trabuco, Alckmin, Elias Rosa e Padilha. Lula disse que vai definir o governo a partir de segunda (21).",
+      "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/20/1049695-lula-confirma-permanencia-de-ministros-em-novo-governo-veja-os-nomes-anunciados",
+      "materia": ""
+    },
+    {
+      "data": "20/12",
+      "edicao": "23h",
+      "t": "Jovem Pan lista 17 nomes já definidos, sem anúncio oficial",
+      "fina": "Entre eles estão Camilo (Casa Civil), Kassab (Cidades), Isnaldo (SRI), Gleisi (Desenvolvimento Social) e Freixo (Direitos Humanos). Justiça e Meio Ambiente seguem em disputa.",
+      "url": "https://www.bra1.com.br/politica/id-754767/lula_confirma_audo_faleiro_no_itamaraty_e_mantem_margareth_menezes_dweck_e_marinho_nos_ministerios",
+      "materia": ""
+    },
+    {
+      "data": "18/12",
+      "edicao": "23h",
+      "t": "Lula escolhe Audo Faleiro para o Itamaraty",
+      "fina": "A Reuters ouviu duas fontes sobre a troca de Mauro Vieira, decidida durante o G20.",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazil-s-foreign-minister-sources-say",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "15h",
+      "t": "Lula confirma Padilha na Saúde e Elias Rosa na Defesa",
+      "fina": "São quatro ministros confirmados: Trabuco (Fazenda), Alckmin (Segurança Pública), Elias Rosa (Defesa) e Padilha (Saúde). Lula diz que a composição está 99% pronta.",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/17/lula-confirma-padilha-saude-4-ministro-semana",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Janja deve indicar as ministras da Cultura e das Mulheres",
+      "fina": "Margareth Menezes tende a continuar na Cultura, e Luna Zarattini é a favorita para as Mulheres, segundo a Folha.",
+      "url": "https://agendadopoder.com.br/janja-devera-indicar-duas-ministras-no-novo-governo-lula/",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Disputa no Meio Ambiente envolve Marina, Márcio Macêdo e Luciana Santos",
+      "fina": "O PCdoB reivindica a pasta e indica Luciana Santos, enquanto o PT recomenda Macêdo e Nilto Tatto. Marina é cotada para a Autoridade Climática.",
+      "url": "https://brasilemfolhas.com.br/2026/12/lula-avalia-entregar-meio-ambiente-ao-pc-do-b/",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Povos Indígenas vira disputa entre PT e PSOL",
+      "fina": "O PSOL quer manter Eloy Terena, uma ala do PT defende Juliana Cardoso, e a Apib pede uma mulher indígena.",
+      "url": "https://www.cnnbrasil.com.br/politica/o-ministerio-que-virou-ringue-entre-pt-e-psol-no-lula-4/",
+      "materia": ""
+    },
+    {
+      "data": "17/12",
+      "edicao": "11h",
+      "t": "Lula retoma os anúncios nesta quinta com os nomes do PT",
+      "fina": "Padilha fica na Saúde. José Guimarães, Alexandre Silveira e Wolney Queiroz ficam de fora, e Lula quer conversar com eles antes. O PT pediu que seus ministros sejam anunciados de uma vez.",
+      "url": "https://metropoles.com/brasil/com-padilha-lula-retomara-anuncios-com-as-posicoes-do-pt-na-esplanada",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "11h",
+      "t": "Live termina sem anúncio de ministros, e Janones recusa o convite",
+      "fina": "Lula não oficializou nomes na live com André Janones, que disse ter recusado um cargo na equipe. O anúncio ficou para a semana seguinte.",
+      "url": "https://bpmoney.com.br/politica/lula-termina-live-sem-anuncio-ministros-definicao-proxima-semana/",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "11h",
+      "t": "Pimenta na Previdência e Marinho no Trabalho aparecem como prováveis; Haddad recusa convite",
+      "fina": "As listas do Nexo e do Muita Informação citam ainda Isnaldo na SRI, Reginaldo Lopes na Secom e Miriam Belchior numa secretaria de investimentos. O Planalto não confirmou os nomes.",
+      "url": "https://muitainformacao.com.br/politica/lula-amplia-espaco-do-centrao-e-redefine-nucleo-politico-do-governo/",
+      "materia": ""
+    },
+    {
+      "data": "16/12",
+      "edicao": "07h",
+      "t": "Impasse sobre Fonteles no MEC adia anúncios de ministros, segundo a imprensa",
+      "fina": "O nome do governador do Piauí provoca atrito no PT, e entidades escreveram a Lula contra mudanças na pasta. Não há anúncio oficial do Planalto.",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
+      "materia": ""
+    },
+    {
+      "data": "15/12",
+      "edicao": "07h",
+      "t": "Planalto negocia Portos e Pesca com o Republicanos",
+      "fina": "Marcos Pereira descarta assumir ministério, Tarcísio é contra a adesão e a conversa decisiva é esperada para quinta (17).",
+      "url": "https://www.poder360.com.br/poder-governo/lula-negocia-portos-e-pesca-com-o-republicanos-para-2027/",
+      "materia": ""
+    },
+    {
+      "data": "14/12",
+      "edicao": "07h",
+      "t": "Veto a indicado do Republicanos trava Portos e Aeroportos",
+      "fina": "Aliados de Lula rejeitam Anderson Pomini, presidente do Porto de Santos, e a escolha fica para depois da volta do presidente.",
+      "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/11/1042953-aliados-de-lula-sinalizam-veto-a-pomini-indicado-pelo-republicanos-ao-ministerio-de-portos",
+      "materia": ""
+    },
+    {
+      "data": "13/12",
+      "edicao": "07h",
+      "t": "Lula viaja ao G20 sem anunciar ministros e diz que fecha o governo na volta",
+      "fina": "O presidente afirmou na live de sábado (12) que anunciará os partidos aliados e os ministros do PT depois de voltar dos Estados Unidos.",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "07h",
+      "t": "Domingos Neto é escolhido para a Agricultura, segundo a imprensa",
+      "fina": "O PSD indicou o deputado cearense para o lugar de André de Paula. Não há anúncio oficial do Planalto.",
+      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/lula-escolhe-domingos-neto-como-novo-ministro-da-agricultura-1.1772582",
+      "materia": ""
+    },
+    {
+      "data": "12/12",
+      "edicao": "07h",
+      "t": "Kassab aceita convite para Cidades, e Lula prepara anúncio de ministros em live neste sábado",
+      "fina": "Segundo a imprensa, o PSD leva Cidades e é convidado para a Agricultura, e o MDB deve ficar com a articulação política. Nenhum desses nomes foi anunciado oficialmente.",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-escolhe-kassab-para-assumir-ministerio-das-cidades,9e16652b118bd2e8aa6ccbaf8ea3e3c4zqr7f9ka.html",
+      "materia": ""
+    },
+    {
+      "data": "11/12",
+      "edicao": "15h",
+      "t": "Benedita da Silva é convidada para o Ministério dos Idosos, com anúncio previsto para sábado (12)",
+      "fina": "Coluna do Metrópoles (10/12) diz que Lula estuda Reginaldo Lopes para a Secom e cogita Fátima Bezerra para o MDS; o PT deve manter o MDS, e Wellington Dias deve voltar ao Senado. O convite a Rafael Fonteles para o MEC é relato de imprensa, sem confirmação oficial.",
+      "url": "https://www.metropoles.com/colunas/matheus-leitao/lula-pode-levar-reginaldo-fonteles-benedita-e-fatima-para-a-esplanada",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "22h",
+      "t": "Lula prepara live no sábado (12) para anunciar até dez ministros, a maioria do PT",
+      "fina": "A transmissão com André Janones deve oficializar nomes do PT. O Centrão negocia dois ministérios por partido, e nenhum dos nomes foi anunciado oficialmente até agora.",
+      "url": "https://tvtnews.com.br/lula-live-anunciar-dez-ministros-do-proximo-governo/",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "22h",
+      "t": "Gleisi no Desenvolvimento Social, Fonteles no MEC e Reginaldo Lopes na Secom ganham força",
+      "fina": "Também são citados Jack Rocha na Igualdade Racial, Marcelo Freixo nos Direitos Humanos e Benedita da Silva nos Idosos. As fontes divergem sobre Leonardo Barchini, que pode ir para a Casa Civil ou ficar no MEC.",
+      "url": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "22h",
+      "t": "Lula quer antecipar petistas para conter a pressão do PT sobre Isnaldo Bulhões",
+      "fina": "Parte do PT quer manter a SRI. A expectativa é que a nomeação de Camilo, Rui Costa e Gleisi reduza a resistência ao deputado do MDB.",
+      "url": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "19h",
+      "t": "Previdência tem dois nomes gaúchos em disputa: Schuch é chamado, segundo GZH, e Pimenta é cotado, segundo o Correio do Povo",
+      "fina": "GZH diz que Matheus Schuch foi chamado por Lula para a pasta. O Correio do Povo aponta Paulo Pimenta, líder do governo na Câmara, como principal cotado, após reunião no Alvorada. Nenhum nome foi oficializado.",
+      "url": "https://gauchazh.clicrbs.com.br/colunistas/matheus-schuch/noticia/2026/12/deputado-gaucho-e-chamado-por-lula-para-assumir-ministerio-da-previdencia-cmxhjsb6900ss01h7d6uai3dk.html",
+      "materia": ""
+    },
+    {
+      "data": "10/12",
+      "edicao": "19h",
+      "t": "Camilo Santana relatou a PEC do ajuste no Senado e é apontado para a Casa Civil",
+      "fina": "Relator da PEC aprovada no Senado, Camilo Santana (PT-CE) é apontado para a Casa Civil. Coluna do O Povo diz que o anúncio pode sair no sábado (12). Sem anúncio oficial.",
+      "url": "https://mais.opovo.com.br/colunistas/henrique-araujo/2026/12/10/camilo-acumula-desgaste-na-vespera-de-anuncio-de-ministerio.html",
+      "materia": ""
+    },
+    {
+      "data": "09/12",
+      "edicao": "22h",
+      "t": "Lula assume a negociação com o Centrão e quer fechar a divisão nesta semana",
+      "fina": "Estavam na agenda Kassab no Alvorada, o líder do PP Doutor Luizinho, o presidente do Republicanos Marcos Pereira e o União Brasil, por videoconferência. Só Trabuco e Alckmin foram anunciados oficialmente.",
+      "url": "https://www.metropoles.com/brasil/lula-negocia-pessoalmente-e-quer-terminar-escalacao-do-centrao-na-esplanada",
+      "materia": ""
+    },
+    {
+      "data": "08/12",
+      "edicao": "22h",
+      "t": "Rui Costa deve ser o próximo ministro anunciado, diz colunista",
+      "fina": "Rui Costa seria o novo titular de Minas e Energia. A informação é de Valdo Cruz, da GloboNews, e o nome ainda precisa ser oficializado.",
+      "url": "https://bahia.ba/politica/rui-costa-deve-ser-o-proximo-ministro-anunciado-por-lula-veja-lista/",
+      "materia": ""
+    },
+    {
+      "data": "07/12",
+      "edicao": "22h",
+      "t": "Desenho da nova Esplanada ganha forma, sem mulheres anunciadas",
+      "fina": "O PT mantém as áreas fundamentais e o Centrão disputa Cidades, Agricultura, Esporte, MDIC, Portos e Pesca. As primeiras indicações geraram críticas pela ausência de mulheres.",
+      "url": "https://www.correiodamanha.com.br/politica/2026/12/341079-o-perfil-da-esplanada-dos-ministerios-no-governo-lula-4-comeca-a-ganhar-forma.html",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "Congresso promulga a emenda da Segurança e Lula assina a criação do ministério",
+      "fina": "A Emenda Constitucional 142/2026 integra o Sistema Único de Segurança Pública à Constituição. Lula assinou a medida provisória que separa a Segurança da Justiça. Alckmin foi escolhido para a nova pasta.",
+      "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-promulga-pec-da-seguranca-e-abre-caminho-para-lula-criar-ministerio-de-alckmin.shtml",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "Rui Costa é apontado para Minas e Energia e Wellington César para seguir na Justiça",
+      "fina": "Camilo Santana continua apontado para a Casa Civil. Os nomes aguardam anúncio formal.",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-avanca-em-desenho-da-esplanada-enquanto-calibra-timing-de-anuncios/",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "União Brasil e PSD encaminham indicações para Turismo, Integração, Cidades e Agricultura",
+      "fina": "Moses Rodrigues, Pedro Lucas Fernandes, Gilberto Kassab e Domingos Neto são citados nas negociações. Nenhuma dessas nomeações foi anunciada.",
+      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-nao-pretende-vetar-nomes-indicados-pelo-centrao-para-comandar-ministerios.shtml",
+      "materia": ""
+    },
+    {
+      "data": "03/12",
+      "edicao": "14h",
+      "t": "PT prepara ato de filiação de Guilherme Boulos em São Paulo",
+      "fina": "A data de 18 de dezembro está em discussão. O ministro da Secretaria-Geral decidiu aceitar o convite para ingressar no partido.",
+      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/boulos-deve-se-filiar-ao-pt-em-ato-em-sp-em-18-de-dezembro.shtml",
+      "materia": ""
+    },
+    {
+      "data": "02/12",
+      "edicao": "14h",
+      "t": "Negociação do Planalto projeta 11 pastas para cinco partidos do Centrão",
+      "fina": "A divisão apurada prevê três pastas para o MDB e duas para cada um dos outros quatro partidos. Os nomes e as pastas seguem em negociação.",
+      "url": "https://www.cnnbrasil.com.br/politica/planalto-fecha-mapa-de-ministerios-com-centrao-que-deve-comandar-11-pastas/",
+      "materia": ""
+    },
+    {
+      "data": "01/12",
+      "edicao": "14h",
+      "t": "Trabuco defende conter despesas e estabilizar a dívida em primeiro discurso após escolha",
+      "fina": "O futuro ministro da Fazenda falou em almoço da Federação Brasileira de Bancos e defendeu coordenação entre a política fiscal e a monetária.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml",
+      "materia": ""
+    },
+    {
+      "data": "30/11",
+      "edicao": "19h",
+      "t": "Lula confirma Geraldo Alckmin no futuro Ministério da Segurança Pública",
+      "fina": "O Planalto oficializou o convite nesta segunda-feira. A criação da pasta foi vinculada à promulgação da PEC da Segurança.",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/lula-alckmin-ministerio.ghtm",
+      "materia": ""
+    },
+    {
+      "data": "28/11",
+      "edicao": "19h",
+      "t": "Trabuco recusou de início e só aceitou a Fazenda depois de três horas de conversa com Lula",
+      "fina": "Coluna do Estadão diz que o banqueiro ofereceu ajudar de outro modo e que o presidente não aceitou o não. A transição na Fazenda começa na próxima semana.",
+      "materia": "bastidor_trabuco_sim_28b"
+    },
+    {
+      "data": "28/11",
+      "edicao": "19h",
+      "t": "Trabuco divide a esquerda: PSOL questiona o banqueiro, e aliados de Lula pedem voto de confiança",
+      "fina": "Janones e o próprio presidente defendem o nome; Lula diz que, sem maioria no Congresso, precisa construir alianças.",
+      "materia": "esquerda_trabuco_psol_28b"
+    },
+    {
+      "data": "28/11",
+      "edicao": "19h",
+      "t": "Lula quer garantir as pastas estratégicas antes de abrir a conta do Centrão; Motta mira Turismo e Esporte",
+      "fina": "Fazenda tem dono, a Casa Civil está encaminhada e Alckmin deve ficar com a Segurança. Só depois vem a negociação com os partidos.",
+      "materia": "motta_cargos_esplanada_28b"
+    },
+    {
+      "data": "28/11",
+      "edicao": "19h",
+      "t": "Podemos negocia entrada no governo e quer ministério para Antonio Carlos Rodrigues",
+      "fina": "O partido, que apoiou Flávio Bolsonaro no 2º turno, também quer manter a Geap e uma vice-presidência da Caixa.",
+      "materia": "podemos_emissarios_lula_ministerio_28b"
+    },
+    {
+      "data": "28/11",
+      "edicao": "15h",
+      "t": "Trabuco aceita comandar a Fazenda, e o dólar cai 3,97% em um dia, para R$ 5,51",
+      "fina": "Lula defende o escolhido em live; Camilo e Alckmin devem ser anunciados antes da viagem ao Mercosul.",
+      "materia": "trabuco_fazenda_26"
+    },
+    {
+      "data": "28/11",
+      "edicao": "11h",
+      "t": "Lula escolhe Camilo Santana para a Casa Civil e confirma Trabuco na Fazenda",
+      "fina": "O senador coordenou a campanha de reeleição no 2º turno; o anúncio oficial deve sair antes de 3 de dezembro.",
+      "materia": "haddad_casa_civil_disputa_25"
+    },
+    {
+      "data": "28/11",
+      "edicao": "7h",
+      "t": "Camilo na Casa Civil e Alckmin na Segurança: Moretti e Padilha devem ficar, e Rui Costa é esperado em Minas e Energia",
+      "fina": "Anúncios são aguardados antes da viagem de Lula a Montevidéu, nos dias 3 e 4 de dezembro.",
+      "materia": "haddad_casa_civil_disputa_25"
+    },
+    {
+      "data": "26/11",
+      "edicao": "15h",
+      "t": "Trabuco é cotado para a Fazenda, e o Ibovespa dispara 3%",
+      "fina": "O presidente do Conselho do Bradesco ganha força; a Bolsa reage também ao IPCA-15 abaixo do esperado. Na quinta, ele aceita o convite.",
+      "materia": "trabuco_fazenda_26"
+    },
+    {
+      "data": "26/11",
+      "edicao": "15h",
+      "t": "Alckmin ganha força para o Ministério da Segurança Pública",
+      "fina": "A pasta só será criada se o Congresso promulgar a PEC da Segurança; Lula escolhe pela experiência à frente de polícias.",
+      "materia": "lula_sem_pressa_ministros_20"
+    },
+    {
+      "data": "26/11",
+      "edicao": "11h",
+      "t": "Haddad diz a Lula que só aceitaria a Casa Civil e que não deve integrar o novo governo",
+      "fina": "No encontro de terça (24), no Alvorada, Lula não fez convite; o ex-ministro planeja voltar às aulas na USP em 2027.",
+      "materia": "haddad_casa_civil_disputa_25"
     }
-   ]
-  },
-  {
-   "nome": "Infraestrutura e energia",
-   "pastas": [
-    {
-     "nome": "Transportes",
-     "hoje": "George Santoro",
-     "nova": false,
-     "nota": "Fusão com Portos e Aeroportos em estudo; o Centrão resiste (O Globo, 19/11).",
-     "nomes": [
-      {
-       "nome": "Renan Filho",
-       "status": "rumor",
-       "partido": "MDB-AL",
-       "obs": "Voltará à pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio senador.",
-       "fonte": "Exame, TV Sim Brasil (21/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Portos e Aeroportos",
-     "hoje": "Tomé Franca",
-     "nova": false,
-     "nota": "Pode ser fundido a Transportes; o Centrão tem interesse em manter as pastas separadas (O Globo, 19/11).",
-     "nomes": [
-      {
-       "nome": "Silvio Costa Filho",
-       "status": "rumor",
-       "partido": "Republicanos-PE",
-       "obs": "Uma ala do PT quer a volta do ex-ministro, que comandou a pasta até março.",
-       "fonte": "CNN Brasil (21/12)"
-      },
-      {
-       "status": "rumor",
-       "nome": "Anderson Pomini",
-       "partido": "Republicanos",
-       "obs": "Segundo a Jovem Pan (23/12), Lula fechou acordo com o Republicanos e cedeu ao nome, antes barrado no Planalto, depois que Marcos Pereira recusou a pasta. A decisão teria sido comunicada ao partido na noite de 22/12, mas ainda não há anúncio oficial.",
-       "fonte": "Jovem Pan (23/12); Reconecta News/BE News (23/12); Metrópoles (21/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Marcos Pereira",
-       "status": "rumor",
-       "partido": "Republicanos-SP",
-       "obs": "Segundo a TV Sim Brasil (23/12), recusou o convite para Portos e Aeroportos. Lula o receberia em 21/12, e o Republicanos seguia defendendo Anderson Pomini, nome com resistência no Planalto.",
-       "fonte": "TV Sim Brasil (23/12); Regional Notícia (23/12); CNN Brasil (18/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Marcos Jorge",
-       "status": "rumor",
-       "partido": "Republicanos-RR",
-       "obs": "Teria recusado a pasta por causa do perfil bolsonarista de sua base, segundo coluna do Metrópoles.",
-       "fonte": "Metrópoles (21/12)",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Cidades",
-     "hoje": "",
-     "nova": false,
-     "nota": "O MDB, que comandava a área, deve perder a pasta para o PSD (Exame, 21/12).",
-     "nomes": [
-      {
-       "nome": "Gilberto Kassab",
-       "status": "rumor",
-       "partido": "PSD-SP",
-       "obs": "Lula já o convidou, segundo a Exame (21/12), e o MDB fechou três pastas sem Cidades. Ainda não há anúncio oficial do Planalto nem de Kassab.",
-       "fonte": "Exame (21/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Eduardo Paes",
-       "status": "rumor",
-       "partido": "PSD-RJ",
-       "obs": "O PSD apresentou o nome do ex-prefeito do Rio para a Esplanada. Ele era o nome cogitado antes para Cidades.",
-       "fonte": "TV Sim Brasil (21/12)"
-      }
-     ]
-    },
-    {
-     "nome": "Minas e Energia",
-     "hoje": "Alexandre Silveira",
-     "nova": false,
-     "nota": "Alexandre Silveira (PSD) deixa a pasta em janeiro; Lula agradeceu a ele na nota de 23/12.",
-     "nomes": [
-      {
-       "nome": "Rui Costa",
-       "status": "confirmado",
-       "partido": "PT-BA",
-       "obs": "Anunciado nesta quarta (23/12) em nota do Planalto e em publicação de Lula, que agradeceu a Alexandre Silveira. Segundo o Diário do Nordeste, é o 9º ministro confirmado do governo Lula 4.",
-       "fonte": "Planalto (nota, 23/12); O Povo (23/12); Diário do Nordeste (23/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Integração e Desenvolvimento Regional",
-     "hoje": "",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Pedro Lucas Fernandes",
-       "status": "rumor",
-       "partido": "União Brasil-MA",
-       "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Comunicações",
-     "hoje": "",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "José Priante",
-       "status": "rumor",
-       "partido": "MDB",
-       "obs": "Perde força com a definição de Jader Filho, segundo a Jovem Pan.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Jader Filho",
-       "status": "rumor",
-       "partido": "MDB",
-       "obs": "Vai para a pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio indicado.",
-       "fonte": "Exame, TV Sim Brasil (21/12)",
-       "tendencia": "alta"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nome": "Campo e meio ambiente",
-   "pastas": [
-    {
-     "nome": "Agricultura e Pecuária",
-     "hoje": "André de Paula",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Domingos Neto",
-       "status": "rumor",
-       "partido": "PSD-CE",
-       "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "André de Paula",
-       "status": "rumor",
-       "partido": "PSD-PE",
-       "obs": "Perde força com a definição de Domingos Neto para a pasta.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Desenvolvimento Agrário e Agricultura Familiar",
-     "hoje": "Fernanda Machiaveli",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Fernanda Machiaveli",
-       "status": "rumor",
-       "partido": "",
-       "obs": "A permanência da atual ministra está encaminhada, segundo uma liderança governista, com o aval do PT.",
-       "fonte": "O Liberal (14/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Pesca e Aquicultura",
-     "hoje": "Rivetla Édipo Araújo Cruz",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "André de Paula",
-       "status": "rumor",
-       "partido": "PSD-PE",
-       "obs": "O PSD voltou a indicá-lo para retornar à Pesca.",
-       "fonte": "TV Sim Brasil (21/12)"
-      },
-      {
-       "status": "rumor",
-       "nome": "Murilo Galdino",
-       "partido": "Republicanos-PB",
-       "obs": "Segundo a Jovem Pan (23/12), Lula aceitou a indicação do Republicanos para a Pesca. É relato de imprensa; ainda não há anúncio oficial.",
-       "fonte": "Jovem Pan (23/12); Brasil 247 (20/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Meio Ambiente e Mudança do Clima",
-     "hoje": "João Paulo Capobianco",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Marina Silva",
-       "status": "rumor",
-       "partido": "Rede-SP",
-       "obs": "Lula ainda não decidiu a pasta e não falou com ela, segundo a TV Sim Brasil (23/12); em conversas reservadas, Marina diria a aliados que pode aceitar um convite. Ambientalistas pedem sua volta e a bancada ruralista é contra. Sem anúncio oficial.",
-       "fonte": "TV Sim Brasil (23/12); Diário de Pernambuco, Jovem Pan (20/12)"
-      },
-      {
-       "nome": "Luciana Santos",
-       "status": "rumor",
-       "partido": "PCdoB-PE",
-       "obs": "Lula a recebeu em 22/12, mas a ideia de levá-la ao Meio Ambiente \"não avançou\", segundo a TV Sim Brasil (23/12). O Brasil 247 diz que o PCdoB quer o Ibama para aceitar a pasta e que há resistência ao nome. Sem anúncio oficial.",
-       "fonte": "TV Sim Brasil (23/12, 22/12); O Globo via Tribuna do Sertão (22/12); Brasil 247 (21/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Márcio Macêdo",
-       "status": "rumor",
-       "partido": "PT-SE",
-       "obs": "O ex-ministro da Secretaria-Geral foi recomendado pelo PT e tem o apoio de Janja. Ganhou força em 8/12, mas a lista de 16/12 prioriza Luciana Santos.",
-       "fonte": "SBT News (08/12), Tribuna do Sertão (14/12)"
-      },
-      {
-       "nome": "Nilto Tatto",
-       "status": "rumor",
-       "partido": "PT-SP",
-       "obs": "O deputado foi recomendado pelo PT, ao lado de Márcio Macêdo, em ofício enviado a Lula.",
-       "fonte": "Tribuna do Sertão (14/12)"
-      },
-      {
-       "nome": "João Paulo Capobianco",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O atual ministro segue como opção, e Marina defende que ele fique, segundo O Globo (22/12). A lista de 16/12 o apontava para a secretaria-executiva.",
-       "fonte": "O Globo via Tribuna do Sertão (22/12); Brasil em Folhas (16/12)"
-      },
-      {
-       "nome": "Randolfe Rodrigues",
-       "status": "rumor",
-       "partido": "PT-AP",
-       "obs": "O senador também é citado como cotado para a pasta.",
-       "fonte": "Muita Informação"
-      },
-      {
-       "nome": "Jorge Viana",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Aparece como cotado, ligado a Marina Silva, no balanço do Metrópoles; a pasta segue sem definição e sem anúncio oficial.",
-       "fonte": "Metrópoles (24/12)"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nome": "Social, educação e cultura",
-   "pastas": [
-    {
-     "nome": "Saúde",
-     "hoje": "Alexandre Padilha",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Alexandre Padilha",
-       "status": "confirmado",
-       "partido": "PT-SP",
-       "obs": "Lula confirmou a permanência em cerimônia no Planalto em 17/12, na sanção da lei da Força Nacional do SUS.",
-       "fonte": "TV Sim Brasil, BBC News Brasil (17/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Aguinaldo Ribeiro",
-       "status": "rumor",
-       "partido": "PP-PB",
-       "obs": "Perde espaço com a confirmação de Padilha; segue cotado para o MDIC.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Educação",
-     "hoje": "Leonardo Barchini",
-     "nova": false,
-     "nota": "Entidades enviaram cartas a Lula contra possíveis mudanças no comando do MEC, segundo a Folha.",
-     "nomes": [
-      {
-       "nome": "Leonardo Barchini",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O atual ministro deve ir para a secretaria-executiva da Casa Civil se Fonteles assumir.",
-       "fonte": "Folha via PEB (11/12), Agora RN",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Izolda Cela",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Cid Gomes",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Luizianne Lins",
-       "status": "rumor",
-       "partido": "PT-CE",
-       "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Rafael Fonteles",
-       "status": "rumor",
-       "partido": "PT-PI",
-       "obs": "Lula o convidou em 10/12 e o nome ficou entre os encaminhados, mas o anúncio ainda não saiu. Há resistência de setores técnicos da educação.",
-       "fonte": "O Povo (11/12), Tribuna do Planalto",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Desenvolvimento e Assistência Social",
-     "hoje": "Wellington Dias",
-     "nova": false,
-     "nota": "Wellington Dias deve deixar a pasta em 2027 e é cotado para liderar o governo no Senado. O PT quer manter o ministério; o PP também pede espaço nele.",
-     "nomes": [
-      {
-       "nome": "Gleisi Hoffmann",
-       "status": "confirmado",
-       "partido": "PT-PR",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Substitui Wellington Dias, que vai liderar o governo no Senado.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Previdência Social",
-     "hoje": "Wolney Queiroz",
-     "nova": false,
-     "nota": "O atual ministro Wolney Queiroz fica de fora, segundo o Metrópoles (17/12).",
-     "nomes": [
-      {
-       "nome": "Matheus Schuch",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Não aparece nas listas de 12 a 17/12, que trazem só Paulo Pimenta para a Previdência.",
-       "fonte": "Metrópoles (17/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Paulo Pimenta",
-       "status": "rumor",
-       "partido": "PT-RS",
-       "obs": "É o nome das listas de 12 a 17/12 para a Previdência, pasta que era do PDT. O atual ministro, Wolney Queiroz, fica de fora.",
-       "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Trabalho e Emprego",
-     "hoje": "",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Luiz Marinho",
-       "status": "confirmado",
-       "partido": "PT-SP",
-       "obs": "Lula confirmou a permanência em live em 20/12.",
-       "fonte": "O Globo/Tribuna do Sertão (20/12), Jovem Pan",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Cultura",
-     "hoje": "Margareth Menezes",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Margareth Menezes",
-       "status": "confirmado",
-       "partido": "",
-       "obs": "Lula confirmou a permanência em live em 20/12.",
-       "fonte": "O Globo/Tribuna do Sertão (20/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Esporte",
-     "hoje": "",
-     "nova": false,
-     "nota": "Hoje nas mãos do PP. Hugo Motta pode pedir a pasta, que ganha peso com a Copa do Mundo Feminina de 2027 (Veja).",
-     "nomes": [
-      {
-       "nome": "Cláudio Cajado",
-       "status": "rumor",
-       "partido": "PP-BA",
-       "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Turismo",
-     "hoje": "Gustavo Feliciano",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Moses Rodrigues",
-       "status": "rumor",
-       "partido": "União Brasil-CE",
-       "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Gustavo Feliciano",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Perde força com a definição de Moses Rodrigues, segundo a Jovem Pan.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Mulheres",
-     "hoje": "Márcia Lopes",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Márcia Lopes",
-       "status": "rumor",
-       "partido": "",
-       "obs": "A atual ministra é citada como cotada para a pasta no balanço do Metrópoles, que a lista entre as seis sem definição. Sem anúncio oficial.",
-       "fonte": "Metrópoles (24/12)"
-      },
-      {
-       "nome": "Luna Zarattini",
-       "status": "rumor",
-       "partido": "PT-SP",
-       "obs": "A deputada eleita é a favorita, e a indicação cabe a Janja, segundo a Folha. Ela também é cotada para a Prefeitura de São Paulo em 2028.",
-       "fonte": "Ric (17/12), Agenda do Poder (17/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Luciana Santos",
-       "status": "rumor",
-       "partido": "PCdoB-PE",
-       "obs": "Lula planejava mandar o PCdoB para as Mulheres, mas agora ela é cotada para o Meio Ambiente.",
-       "fonte": "Brasil em Folhas (16/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Fátima Bezerra",
-       "status": "rumor",
-       "partido": "PT-RN",
-       "obs": "Lula a sondou para a pasta, mas ela quer um ministério de mais peso. Também já foi citada para o Desenvolvimento Social.",
-       "fonte": "Metrópoles (18/12)"
-      }
-     ]
-    },
-    {
-     "nome": "Igualdade Racial",
-     "hoje": "Rachel Barros",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Jack Rocha",
-       "status": "confirmado",
-       "partido": "PT-ES",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Deputada federal; assume a pasta que foi de Anielle Franco.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Povos Indígenas",
-     "hoje": "Eloy Terena",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Eloy Terena",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O PSOL defende a permanência do atual ministro, que tem o apoio de Sonia Guajajara. Lula ainda não sinalizou a decisão.",
-       "fonte": "CNN Brasil (16/12), Correio do Povo Penedo (02/12)"
-      },
-      {
-       "nome": "Juliana Cardoso",
-       "status": "rumor",
-       "partido": "PT-SP",
-       "obs": "Uma ala do PT articula a indicação da deputada, que é de origem Terena. A saída dela abriria vaga na Câmara para Rui Falcão.",
-       "fonte": "CNN Brasil (16/12)"
-      },
-      {
-       "nome": "Célia Xakriabá",
-       "status": "rumor",
-       "partido": "PSOL-MG",
-       "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
-       "fonte": "CNN Brasil (16/12)"
-      },
-      {
-       "nome": "Joenia Wapichana",
-       "status": "rumor",
-       "partido": "",
-       "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
-       "fonte": "CNN Brasil (16/12)"
-      }
-     ]
-    },
-    {
-     "nome": "Direitos Humanos e Cidadania",
-     "hoje": "",
-     "nova": false,
-     "nota": "Governo avalia incorporar a área ao Ministério da Justiça (O Globo, 19/11).",
-     "nomes": [
-      {
-       "nome": "Marcelo Freixo",
-       "status": "rumor",
-       "partido": "PT",
-       "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-       "fonte": "Jovem Pan (20/12)",
-       "tendencia": "alta"
-      }
-     ]
-    },
-    {
-     "nome": "Direitos e Proteção à Pessoa Idosa",
-     "hoje": "",
-     "nova": true,
-     "nota": "Ministério novo, criado por Lula após a eleição a partir de uma área dos Direitos Humanos; nome oficial anunciado em 23/12.",
-     "nomes": [
-      {
-       "nome": "Benedita da Silva",
-       "status": "confirmado",
-       "partido": "PT-RJ",
-       "obs": "Anunciado pelo Palácio do Planalto nesta quarta (23/12), no pacote de dez nomes do PT que eleva a 18 os ministros confirmados do governo Lula 4. Comandará o novo Ministério dos Direitos e Proteção à Pessoa Idosa.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Paulo Paim",
-       "status": "rumor",
-       "partido": "PT-RS",
-       "obs": "Preterido: o Planalto anunciou Benedita da Silva em 23/12.",
-       "fonte": "Planalto (anúncio, 23/12); Diario de Pernambuco (23/12); Política Etc (23/12)",
-       "tendencia": "queda"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nome": "Justiça, segurança, defesa e relações exteriores",
-   "pastas": [
-    {
-     "nome": "Ministério da Segurança Pública",
-     "hoje": "",
-     "nova": true,
-     "nota": "Lula assinou em 3/12 a medida provisória de criação da pasta, após a promulgação da Emenda Constitucional 142/2026. O comando de Alckmin está previsto para o novo mandato.",
-     "nomes": [
-      {
-       "nome": "Geraldo Alckmin",
-       "status": "confirmado",
-       "partido": "PSB",
-       "obs": "Lula confirmou o vice-presidente em 30/11 para comandar a pasta no quarto mandato. Em 3/12, assinou a medida provisória de criação do ministério na sessão de promulgação da emenda da Segurança Pública.",
-       "fonte": "Agência Brasil (30/11), Câmara dos Deputados, Folha e UOL (03/12)"
-      },
-      {
-       "nome": "Lincoln Gakiya",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O promotor de Justiça é citado para uma secretaria da nova estrutura. A escolha segue em aberto.",
-       "fonte": "Folha (03/12)"
-      }
-     ]
-    },
-    {
-     "nome": "Justiça e Segurança Pública",
-     "hoje": "Wellington César Lima e Silva",
-     "nova": false,
-     "nota": "A medida provisória assinada em 3/12 cria uma pasta própria para a Segurança Pública, até aqui vinculada à Justiça.",
-     "nomes": [
-      {
-       "nome": "Wellington César Lima e Silva",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O atual ministro era tido como mantido (Itatiaia), mas a reportagem de 20/12 dá a vantagem a Marco Aurélio de Carvalho.",
-       "fonte": "Itatiaia; BRA1 (20/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Marco Aurélio de Carvalho",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Fundador do grupo Prerrogativas, é apontado como favorito ao Ministério da Justiça em 20/12.",
-       "fonte": "BRA1 / Jovem Pan (20/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Jorge Messias",
-       "status": "rumor",
-       "partido": "",
-       "obs": "O advogado-geral da União também aparece entre os citados para a Justiça.",
-       "fonte": "Revista Fórum, InfoMoney (21/12)"
-      }
-     ]
-    },
-    {
-     "nome": "Defesa",
-     "hoje": "José Múcio",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Márcio Elias Rosa",
-       "status": "confirmado",
-       "partido": "",
-       "obs": "Lula anunciou o atual ministro do MDIC, aliado de Alckmin, para a Defesa em 17/12. Substitui José Múcio em janeiro.",
-       "fonte": "BBC News Brasil, TV Prefeito, Edna Soares (17/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Cinara Wagner Fredo",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Era a preferida de Múcio, mas fica como secretária-geral, número 2 da Defesa.",
-       "fonte": "Diário do Centro do Mundo (03/12), NC News (04/12)",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Relações Exteriores",
-     "hoje": "Mauro Vieira",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "Mauro Vieira",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Deixa o Itamaraty no Lula 4, segundo as reportagens, após Lula mudar de ideia durante o G20.",
-       "fonte": "Brasil de Fato (18/12), Band",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "Audo Faleiro",
-       "status": "confirmado",
-       "partido": "",
-       "obs": "Diplomata, número 2 da Assessoria Especial de Celso Amorim. Lula o confirmou em live em 20/12 e substitui Mauro Vieira em janeiro.",
-       "fonte": "O Globo/Tribuna do Sertão, Jornal O Goiás (20/12); Reuters (18/12)",
-       "tendencia": "alta"
-      },
-      {
-       "nome": "Maurício Lyrio",
-       "status": "rumor",
-       "partido": "",
-       "obs": "Era o mais cotado para suceder Vieira antes da escolha de Faleiro.",
-       "fonte": "eixos",
-       "tendencia": "queda"
-      }
-     ]
-    },
-    {
-     "nome": "Ciência, Tecnologia e Inovação",
-     "hoje": "Luciana Santos",
-     "nova": false,
-     "nota": "",
-     "nomes": [
-      {
-       "nome": "João Campos",
-       "status": "rumor",
-       "partido": "PSB-PE",
-       "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em reunião em 21/12, segundo O Globo; não há confirmação de que ele aceitou nem anúncio oficial.",
-       "fonte": "Plantão Brasil, com base no O Globo (23/12); TV Sim Brasil (22/12); O Povo (18/12)",
-       "tendencia": "alta"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nome": "Nomes sem pasta definida",
-   "pastas": [
-    {
-     "nome": "Negociações em curso",
-     "hoje": "",
-     "nova": false,
-     "nota": "A CNN Brasil apurou 11 pastas para MDB, PSD, União Brasil, PP e Republicanos em 2/12. No dia seguinte, o Painel da Folha falou em duas pastas para cada partido. Os números refletem relatos sobre negociações em curso.",
-     "nomes": [
-      {
-       "nome": "Antonio Carlos Rodrigues",
-       "status": "rumor",
-       "partido": "SP",
-       "obs": "Indicado pelo Podemos, que pede um ministério; o deputado é citado também para a presidência do Serpro.",
-       "fonte": "Folha (Painel); Gazeta do Povo (16/12)"
-      },
-      {
-       "nome": "Simone Tebet",
-       "status": "rumor",
-       "partido": "PSB",
-       "obs": "Cotada para o STF, para o TCU ou para um ministério; Lula só decide depois de fechar a Fazenda.",
-       "fonte": "Estadão"
-      },
-      {
-       "nome": "Márcio França",
-       "status": "rumor",
-       "partido": "PSB-SP",
-       "obs": "Há dúvidas sobre seu espaço; o PSB não enviou lista de cargos a Lula.",
-       "fonte": "Estadão"
-      },
-      {
-       "nome": "Fernando Haddad",
-       "status": "rumor",
-       "partido": "PT-SP",
-       "obs": "Recusou o convite para o governo, segundo o Muita Informação. Em novembro ele já tinha dito a Lula que não assumiria cargo.",
-       "fonte": "Muita Informação (12/12), Folhapress (nov.)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "André Janones",
-       "status": "rumor",
-       "partido": "Rede-MG",
-       "obs": "Lula disse na live de 12/12 que o deputado recusou o convite para a equipe ministerial.",
-       "fonte": "BP Money (12/12)",
-       "tendencia": "queda"
-      },
-      {
-       "nome": "José Guimarães",
-       "status": "rumor",
-       "partido": "PT-CE",
-       "obs": "Cotado para o Banco do Nordeste, que não é ministério. Aguarda definição.",
-       "fonte": "Muita Informação (12/12)",
-       "tendencia": "queda"
-      }
-     ]
-    }
-   ]
-  }
- ],
- "atualizacoes": [
-  {
-   "data": "24/12",
-   "edicao": "08h",
-   "t": "Metrópoles: 18 oficializados, 17 encaminhados e 6 pastas sem definição",
-   "fina": "O balanço de 24/12 lista sem definição Justiça (Marco Aurélio de Carvalho), Meio Ambiente (Jorge Viana), Mulheres (Márcia Lopes), GSI (Marcos Amaro), Povos Indígenas (Eloy Terena) e Empreendedorismo (Paulo Henrique Pereira). Nenhum nome foi oficializado. Corrigido o titular atual de Empreendedorismo.",
-   "url": "https://www.metropoles.com/brasil/indefinicoes-de-lula-alimentam-bolsa-de-apostas-para-ministerios",
-   "materia": ""
-  },
-  {
-   "data": "24/12",
-   "edicao": "07h",
-   "t": "Petistas são metade dos 18 ministros anunciados; Marco Aurélio de Carvalho é cotado para a Justiça",
-   "fina": "Com Camilo, Gleisi, Benedita e Jack Rocha, o PT tem metade dos 18 nomes; a imprensa informa que o advogado Marco Aurélio de Carvalho deve ocupar a Justiça, sem anúncio oficial.",
-   "url": "https://oglobo.globo.com/politica/noticia/2026/12/24/com-rui-costa-e-gleisi-mas-ainda-sem-fonteles-petistas-sao-metade-dos-18-ministros-anunciados-por-lula-veja-nomes.ghtml",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "19h",
-   "t": "Planalto anuncia mais dez ministros; governo chega a 18 confirmados",
-   "fina": "Camilo Santana vai para a Casa Civil, Gleisi Hoffmann para o Desenvolvimento Social, Reginaldo Lopes para a Secom e Jack Rocha para a Igualdade Racial. Boulos, Messias e Vinícius Carvalho ficam nos cargos.",
-   "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732359-lula-define-10-novos-ministros-e-da-mais-espaco-ao-pt-no-quarto-mandato.html",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "19h",
-   "t": "Benedita da Silva comandará o novo ministério da pessoa idosa",
-   "fina": "A pasta se chamará Ministério dos Direitos e Proteção à Pessoa Idosa. Miriam Belchior deixa a Casa Civil e assume a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania.",
-   "url": "https://www.politicaetc.com.br/2026/12/lula-anuncia-dez-novos-ministros-para-o-proximo-governo",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "15h",
-   "t": "Lula anuncia Rui Costa em Minas e Energia",
-   "fina": "O Planalto divulgou nota e Lula publicou registro do encontro com Rui Costa e Alexandre Silveira. É o primeiro anúncio oficial do dia, e a Casa Civil fica em aberto, com Camilo Santana apontado nos bastidores.",
-   "url": "https://www.opovo.com.br/noticias/politica/2026/12/23/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.html",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "15h",
-   "t": "Lula fecha com o Republicanos: Pomini em Portos e Galdino na Pesca",
-   "fina": "Segundo a Jovem Pan, Lula cedeu ao nome de Anderson Pomini depois que Marcos Pereira recusou a pasta, e aceitou Murilo Galdino para a Pesca. Relato de imprensa, sem anúncio oficial.",
-   "url": "https://jovempan.com.br/politica/lula-fecha-acordo-com-republicanos-e-indica-galdino-para-a-pesca-e-pomini-para-portos-e-aeroportos/",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "8h",
-   "t": "Lula ainda não decidiu o Meio Ambiente; Marina pode aceitar convite",
-   "fina": "Segundo a TV Sim Brasil, Lula não falou com Marina Silva e a hipótese Luciana Santos no Meio Ambiente não avançou. A Frente Parlamentar da Agropecuária reage à volta de Marina. Não há anúncio oficial.",
-   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/23/lula-nao-decide-marina-silva-volta-meio-ambiente",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "8h",
-   "t": "Lula reitera convite a João Campos para o MCTI",
-   "fina": "Segundo O Globo, relatado pelo Plantão Brasil, Lula reforçou o convite ao presidente do PSB em reunião na segunda (21). Não há confirmação de aceite nem anúncio oficial.",
-   "url": "https://www.plantaobrasil.net/noticias/170746-lula-intensifica-articulacao-e-convida-joao-campos-para-ministerio-estrategico",
-   "materia": ""
-  },
-  {
-   "data": "23/12",
-   "edicao": "8h",
-   "t": "Republicanos segue sem solução para Portos e Aeroportos",
-   "fina": "Segundo a matéria de 23/12, o impasse sobre Anderson Pomini persiste e Marcos Pereira teria recusado a pasta. Lula quer fechar o ministério, mas os anúncios podem sair aos poucos até janeiro.",
-   "url": "https://www.regionalnoticia.com/noticia/8133/campo-grande/politica/lula-quer-fechar-o-novo-ministerio-ate-hoje-23-impasse-com-o-republicanos-e-o-no.html",
-   "materia": ""
-  },
-  {
-   "data": "22/12",
-   "edicao": "15h",
-   "t": "Lula recebe Luciana Santos; Capobianco segue como opção no Meio Ambiente",
-   "fina": "Segundo O Globo, a presidente licenciada do PCdoB foi recebida por Lula nesta terça (22), sem decisão relatada. O atual ministro João Paulo Capobianco segue citado, com apoio de Marina. Não há anúncio oficial.",
-   "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/22/1051063-lula-se-reune-com-luciana-santos-cotada-para-trocar-ciencia-e-tecnologia-pelo-meio-ambiente",
-   "materia": ""
-  },
-  {
-   "data": "22/12",
-   "edicao": "11h",
-   "t": "PCdoB condiciona Meio Ambiente ao comando do Ibama",
-   "fina": "Segundo o Brasil 247, com base em coluna do Globo, Luciana Santos quer o Ibama para aceitar a pasta, e seu nome enfrenta resistência entre quem prefere um técnico. Não há anúncio oficial.",
-   "url": "https://www.brasil247.com/brasilia/pcdob-condiciona-ida-ao-meio-ambiente-ao-comando-do-ibama",
-   "materia": ""
-  },
-  {
-   "data": "22/12",
-   "edicao": "8h",
-   "t": "Lula recebe o PCdoB e testa Luciana Santos no Meio Ambiente",
-   "fina": "Segundo relato dos bastidores, a reunião no Alvorada é nesta terça (22). João Campos segue como favorito ao MCTI. Lula quer fechar a Esplanada até quarta (23). Não há anúncio oficial.",
-   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/lula-testa-luciana-santos-meio-ambiente-fecha-ministerio",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "19h",
-   "t": "Aguinaldo Ribeiro aceita convite para o MDIC",
-   "fina": "Segundo a Band, o deputado do PP aceitou comandar o Desenvolvimento, Indústria, Comércio e Serviços a partir de janeiro. O anúncio oficial ainda não saiu.",
-   "url": "https://blogdomiltonfigueiredo.com.br/noticias/geral/urgente-aguinaldo-ribeiro-aceita-convite-de-lula-para-ser-ministro-e-aguarda-anuncio-oficial/",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "15h",
-   "t": "MDB diz que Renan Filho, Jader Filho e Isnaldo serão ministros",
-   "fina": "Segundo Baleia Rossi, os três aceitaram os convites para Transportes, Comunicações e Relações Institucionais. O Planalto ainda não anunciou.",
-   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/21/lula-fecha-mdb-3-ministerios-lider-governo-congresso",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "15h",
-   "t": "Cidades deve sair do MDB e ir para Kassab",
-   "fina": "Segundo a Exame, o presidente do PSD já foi convidado por Lula. Não há anúncio oficial.",
-   "url": "https://exame.com/brasil/lula-convida-renan-filho-jader-e-isnaldo-para-ser-ministros-e-marcelo-castro-para-lider-do-governo/",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "12h",
-   "t": "Lula deve fechar o ministério até quarta (23), dizem lideranças",
-   "fina": "A informação é de coluna do Metrópoles e não há confirmação oficial. No domingo (20), o PT havia informado que o anúncio do restante da equipe seria na live de sábado (26).",
-   "url": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "12h",
-   "t": "Portos: Pomini perde força e Marcos Jorge teria recusado",
-   "fina": "Segundo o Metrópoles, Anderson Pomini não passou na análise prévia do Planalto, e Marcos Jorge não quis a pasta. A escolha segue em aberto.",
-   "url": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "08h",
-   "t": "Republicanos leva Pomini a Lula para Portos",
-   "fina": "Marcos Pereira se reúne com o presidente nesta segunda; o nome enfrenta resistência no Planalto e em parte do PT.",
-   "url": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "08h",
-   "t": "PSD apresenta Paes, e Cidades vira disputa",
-   "fina": "MDB, PT e PSD querem a pasta. O PSD também indica André de Paula para voltar à Pesca.",
-   "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/21/ministerios-centrao-sobem-8-para-11-governo-lula",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "08h",
-   "t": "Lula tenta fechar a Esplanada antes do Natal",
-   "fina": "O comandante do Exército, Tomás Paiva, é citado para o GSI, e Jorge Messias aparece entre os cotados para a Justiça.",
-   "url": "https://revistaforum.com.br/politica/lula-ministerio",
-   "materia": ""
-  },
-  {
-   "data": "21/12",
-   "edicao": "07h",
-   "t": "Lula negocia pastas com MDB, PSD, PP e União Brasil e deve ouvir o Republicanos",
-   "fina": "Os nomes e pastas em discussão são relatos de negociação, sem anúncio do Planalto. A conversa com o Republicanos é esperada para segunda (21) ou terça (22), e há nova transmissão no sábado (26).",
-   "url": "https://plox.com.br/noticia/20/12/2026/lula-negocia-ministerios-centrao-apoio-congresso",
-   "materia": ""
-  },
-  {
-   "data": "20/12",
-   "edicao": "23h",
-   "t": "Lula confirma Faleiro no Itamaraty e mantém Menezes, Dweck e Marinho",
-   "fina": "São oito ministros confirmados, com Trabuco, Alckmin, Elias Rosa e Padilha. Lula disse que vai definir o governo a partir de segunda (21).",
-   "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/20/1049695-lula-confirma-permanencia-de-ministros-em-novo-governo-veja-os-nomes-anunciados",
-   "materia": ""
-  },
-  {
-   "data": "20/12",
-   "edicao": "23h",
-   "t": "Jovem Pan lista 17 nomes já definidos, sem anúncio oficial",
-   "fina": "Entre eles estão Camilo (Casa Civil), Kassab (Cidades), Isnaldo (SRI), Gleisi (Desenvolvimento Social) e Freixo (Direitos Humanos). Justiça e Meio Ambiente seguem em disputa.",
-   "url": "https://www.bra1.com.br/politica/id-754767/lula_confirma_audo_faleiro_no_itamaraty_e_mantem_margareth_menezes_dweck_e_marinho_nos_ministerios",
-   "materia": ""
-  },
-  {
-   "data": "18/12",
-   "edicao": "23h",
-   "t": "Lula escolhe Audo Faleiro para o Itamaraty",
-   "fina": "A Reuters ouviu duas fontes sobre a troca de Mauro Vieira, decidida durante o G20.",
-   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazil-s-foreign-minister-sources-say",
-   "materia": ""
-  },
-  {
-   "data": "17/12",
-   "edicao": "15h",
-   "t": "Lula confirma Padilha na Saúde e Elias Rosa na Defesa",
-   "fina": "São quatro ministros confirmados: Trabuco (Fazenda), Alckmin (Segurança Pública), Elias Rosa (Defesa) e Padilha (Saúde). Lula diz que a composição está 99% pronta.",
-   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/17/lula-confirma-padilha-saude-4-ministro-semana",
-   "materia": ""
-  },
-  {
-   "data": "17/12",
-   "edicao": "11h",
-   "t": "Janja deve indicar as ministras da Cultura e das Mulheres",
-   "fina": "Margareth Menezes tende a continuar na Cultura, e Luna Zarattini é a favorita para as Mulheres, segundo a Folha.",
-   "url": "https://agendadopoder.com.br/janja-devera-indicar-duas-ministras-no-novo-governo-lula/",
-   "materia": ""
-  },
-  {
-   "data": "17/12",
-   "edicao": "11h",
-   "t": "Disputa no Meio Ambiente envolve Marina, Márcio Macêdo e Luciana Santos",
-   "fina": "O PCdoB reivindica a pasta e indica Luciana Santos, enquanto o PT recomenda Macêdo e Nilto Tatto. Marina é cotada para a Autoridade Climática.",
-   "url": "https://brasilemfolhas.com.br/2026/12/lula-avalia-entregar-meio-ambiente-ao-pc-do-b/",
-   "materia": ""
-  },
-  {
-   "data": "17/12",
-   "edicao": "11h",
-   "t": "Povos Indígenas vira disputa entre PT e PSOL",
-   "fina": "O PSOL quer manter Eloy Terena, uma ala do PT defende Juliana Cardoso, e a Apib pede uma mulher indígena.",
-   "url": "https://www.cnnbrasil.com.br/politica/o-ministerio-que-virou-ringue-entre-pt-e-psol-no-lula-4/",
-   "materia": ""
-  },
-  {
-   "data": "17/12",
-   "edicao": "11h",
-   "t": "Lula retoma os anúncios nesta quinta com os nomes do PT",
-   "fina": "Padilha fica na Saúde. José Guimarães, Alexandre Silveira e Wolney Queiroz ficam de fora, e Lula quer conversar com eles antes. O PT pediu que seus ministros sejam anunciados de uma vez.",
-   "url": "https://metropoles.com/brasil/com-padilha-lula-retomara-anuncios-com-as-posicoes-do-pt-na-esplanada",
-   "materia": ""
-  },
-  {
-   "data": "12/12",
-   "edicao": "11h",
-   "t": "Live termina sem anúncio de ministros, e Janones recusa o convite",
-   "fina": "Lula não oficializou nomes na live com André Janones, que disse ter recusado um cargo na equipe. O anúncio ficou para a semana seguinte.",
-   "url": "https://bpmoney.com.br/politica/lula-termina-live-sem-anuncio-ministros-definicao-proxima-semana/",
-   "materia": ""
-  },
-  {
-   "data": "12/12",
-   "edicao": "11h",
-   "t": "Pimenta na Previdência e Marinho no Trabalho aparecem como prováveis; Haddad recusa convite",
-   "fina": "As listas do Nexo e do Muita Informação citam ainda Isnaldo na SRI, Reginaldo Lopes na Secom e Miriam Belchior numa secretaria de investimentos. O Planalto não confirmou os nomes.",
-   "url": "https://muitainformacao.com.br/politica/lula-amplia-espaco-do-centrao-e-redefine-nucleo-politico-do-governo/",
-   "materia": ""
-  },
-  {
-   "data": "16/12",
-   "edicao": "07h",
-   "t": "Impasse sobre Fonteles no MEC adia anúncios de ministros, segundo a imprensa",
-   "fina": "O nome do governador do Piauí provoca atrito no PT, e entidades escreveram a Lula contra mudanças na pasta. Não há anúncio oficial do Planalto.",
-   "url": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
-   "materia": ""
-  },
-  {
-   "data": "15/12",
-   "edicao": "07h",
-   "t": "Planalto negocia Portos e Pesca com o Republicanos",
-   "fina": "Marcos Pereira descarta assumir ministério, Tarcísio é contra a adesão e a conversa decisiva é esperada para quinta (17).",
-   "url": "https://www.poder360.com.br/poder-governo/lula-negocia-portos-e-pesca-com-o-republicanos-para-2027/",
-   "materia": ""
-  },
-  {
-   "data": "14/12",
-   "edicao": "07h",
-   "t": "Veto a indicado do Republicanos trava Portos e Aeroportos",
-   "fina": "Aliados de Lula rejeitam Anderson Pomini, presidente do Porto de Santos, e a escolha fica para depois da volta do presidente.",
-   "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/11/1042953-aliados-de-lula-sinalizam-veto-a-pomini-indicado-pelo-republicanos-ao-ministerio-de-portos",
-   "materia": ""
-  },
-  {
-   "data": "13/12",
-   "edicao": "07h",
-   "t": "Lula viaja ao G20 sem anunciar ministros e diz que fecha o governo na volta",
-   "fina": "O presidente afirmou na live de sábado (12) que anunciará os partidos aliados e os ministros do PT depois de voltar dos Estados Unidos.",
-   "url": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
-   "materia": ""
-  },
-  {
-   "data": "12/12",
-   "edicao": "07h",
-   "t": "Domingos Neto é escolhido para a Agricultura, segundo a imprensa",
-   "fina": "O PSD indicou o deputado cearense para o lugar de André de Paula. Não há anúncio oficial do Planalto.",
-   "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/lula-escolhe-domingos-neto-como-novo-ministro-da-agricultura-1.1772582",
-   "materia": ""
-  },
-  {
-   "data": "12/12",
-   "edicao": "07h",
-   "t": "Kassab aceita convite para Cidades, e Lula prepara anúncio de ministros em live neste sábado",
-   "fina": "Segundo a imprensa, o PSD leva Cidades e é convidado para a Agricultura, e o MDB deve ficar com a articulação política. Nenhum desses nomes foi anunciado oficialmente.",
-   "url": "https://www.terra.com.br/noticias/brasil/politica/lula-escolhe-kassab-para-assumir-ministerio-das-cidades,9e16652b118bd2e8aa6ccbaf8ea3e3c4zqr7f9ka.html",
-   "materia": ""
-  },
-  {
-   "data": "11/12",
-   "edicao": "15h",
-   "t": "Benedita da Silva é convidada para o Ministério dos Idosos, com anúncio previsto para sábado (12)",
-   "fina": "Coluna do Metrópoles (10/12) diz que Lula estuda Reginaldo Lopes para a Secom e cogita Fátima Bezerra para o MDS; o PT deve manter o MDS, e Wellington Dias deve voltar ao Senado. O convite a Rafael Fonteles para o MEC é relato de imprensa, sem confirmação oficial.",
-   "url": "https://www.metropoles.com/colunas/matheus-leitao/lula-pode-levar-reginaldo-fonteles-benedita-e-fatima-para-a-esplanada",
-   "materia": ""
-  },
-  {
-   "data": "10/12",
-   "edicao": "22h",
-   "t": "Lula prepara live no sábado (12) para anunciar até dez ministros, a maioria do PT",
-   "fina": "A transmissão com André Janones deve oficializar nomes do PT. O Centrão negocia dois ministérios por partido, e nenhum dos nomes foi anunciado oficialmente até agora.",
-   "url": "https://tvtnews.com.br/lula-live-anunciar-dez-ministros-do-proximo-governo/",
-   "materia": ""
-  },
-  {
-   "data": "10/12",
-   "edicao": "22h",
-   "t": "Gleisi no Desenvolvimento Social, Fonteles no MEC e Reginaldo Lopes na Secom ganham força",
-   "fina": "Também são citados Jack Rocha na Igualdade Racial, Marcelo Freixo nos Direitos Humanos e Benedita da Silva nos Idosos. As fontes divergem sobre Leonardo Barchini, que pode ir para a Casa Civil ou ficar no MEC.",
-   "url": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
-   "materia": ""
-  },
-  {
-   "data": "10/12",
-   "edicao": "22h",
-   "t": "Lula quer antecipar petistas para conter a pressão do PT sobre Isnaldo Bulhões",
-   "fina": "Parte do PT quer manter a SRI. A expectativa é que a nomeação de Camilo, Rui Costa e Gleisi reduza a resistência ao deputado do MDB.",
-   "url": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
-   "materia": ""
-  },
-  {
-   "data": "10/12",
-   "edicao": "19h",
-   "t": "Previdência tem dois nomes gaúchos em disputa: Schuch é chamado, segundo GZH, e Pimenta é cotado, segundo o Correio do Povo",
-   "fina": "GZH diz que Matheus Schuch foi chamado por Lula para a pasta. O Correio do Povo aponta Paulo Pimenta, líder do governo na Câmara, como principal cotado, após reunião no Alvorada. Nenhum nome foi oficializado.",
-   "url": "https://gauchazh.clicrbs.com.br/colunistas/matheus-schuch/noticia/2026/12/deputado-gaucho-e-chamado-por-lula-para-assumir-ministerio-da-previdencia-cmxhjsb6900ss01h7d6uai3dk.html",
-   "materia": ""
-  },
-  {
-   "data": "10/12",
-   "edicao": "19h",
-   "t": "Camilo Santana relatou a PEC do ajuste no Senado e é apontado para a Casa Civil",
-   "fina": "Relator da PEC aprovada no Senado, Camilo Santana (PT-CE) é apontado para a Casa Civil. Coluna do O Povo diz que o anúncio pode sair no sábado (12). Sem anúncio oficial.",
-   "url": "https://mais.opovo.com.br/colunistas/henrique-araujo/2026/12/10/camilo-acumula-desgaste-na-vespera-de-anuncio-de-ministerio.html",
-   "materia": ""
-  },
-  {
-   "data": "09/12",
-   "edicao": "22h",
-   "t": "Lula assume a negociação com o Centrão e quer fechar a divisão nesta semana",
-   "fina": "Estavam na agenda Kassab no Alvorada, o líder do PP Doutor Luizinho, o presidente do Republicanos Marcos Pereira e o União Brasil, por videoconferência. Só Trabuco e Alckmin foram anunciados oficialmente.",
-   "url": "https://www.metropoles.com/brasil/lula-negocia-pessoalmente-e-quer-terminar-escalacao-do-centrao-na-esplanada",
-   "materia": ""
-  },
-  {
-   "data": "08/12",
-   "edicao": "22h",
-   "t": "Rui Costa deve ser o próximo ministro anunciado, diz colunista",
-   "fina": "Rui Costa seria o novo titular de Minas e Energia. A informação é de Valdo Cruz, da GloboNews, e o nome ainda precisa ser oficializado.",
-   "url": "https://bahia.ba/politica/rui-costa-deve-ser-o-proximo-ministro-anunciado-por-lula-veja-lista/",
-   "materia": ""
-  },
-  {
-   "data": "07/12",
-   "edicao": "22h",
-   "t": "Desenho da nova Esplanada ganha forma, sem mulheres anunciadas",
-   "fina": "O PT mantém as áreas fundamentais e o Centrão disputa Cidades, Agricultura, Esporte, MDIC, Portos e Pesca. As primeiras indicações geraram críticas pela ausência de mulheres.",
-   "url": "https://www.correiodamanha.com.br/politica/2026/12/341079-o-perfil-da-esplanada-dos-ministerios-no-governo-lula-4-comeca-a-ganhar-forma.html",
-   "materia": ""
-  },
-  {
-   "data": "03/12",
-   "edicao": "14h",
-   "t": "Congresso promulga a emenda da Segurança e Lula assina a criação do ministério",
-   "fina": "A Emenda Constitucional 142/2026 integra o Sistema Único de Segurança Pública à Constituição. Lula assinou a medida provisória que separa a Segurança da Justiça. Alckmin foi escolhido para a nova pasta.",
-   "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-promulga-pec-da-seguranca-e-abre-caminho-para-lula-criar-ministerio-de-alckmin.shtml",
-   "materia": ""
-  },
-  {
-   "data": "03/12",
-   "edicao": "14h",
-   "t": "Rui Costa é apontado para Minas e Energia e Wellington César para seguir na Justiça",
-   "fina": "Camilo Santana continua apontado para a Casa Civil. Os nomes aguardam anúncio formal.",
-   "url": "https://www.cnnbrasil.com.br/politica/lula-avanca-em-desenho-da-esplanada-enquanto-calibra-timing-de-anuncios/",
-   "materia": ""
-  },
-  {
-   "data": "03/12",
-   "edicao": "14h",
-   "t": "União Brasil e PSD encaminham indicações para Turismo, Integração, Cidades e Agricultura",
-   "fina": "Moses Rodrigues, Pedro Lucas Fernandes, Gilberto Kassab e Domingos Neto são citados nas negociações. Nenhuma dessas nomeações foi anunciada.",
-   "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-nao-pretende-vetar-nomes-indicados-pelo-centrao-para-comandar-ministerios.shtml",
-   "materia": ""
-  },
-  {
-   "data": "03/12",
-   "edicao": "14h",
-   "t": "PT prepara ato de filiação de Guilherme Boulos em São Paulo",
-   "fina": "A data de 18 de dezembro está em discussão. O ministro da Secretaria-Geral decidiu aceitar o convite para ingressar no partido.",
-   "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/boulos-deve-se-filiar-ao-pt-em-ato-em-sp-em-18-de-dezembro.shtml",
-   "materia": ""
-  },
-  {
-   "data": "02/12",
-   "edicao": "14h",
-   "t": "Negociação do Planalto projeta 11 pastas para cinco partidos do Centrão",
-   "fina": "A divisão apurada prevê três pastas para o MDB e duas para cada um dos outros quatro partidos. Os nomes e as pastas seguem em negociação.",
-   "url": "https://www.cnnbrasil.com.br/politica/planalto-fecha-mapa-de-ministerios-com-centrao-que-deve-comandar-11-pastas/",
-   "materia": ""
-  },
-  {
-   "data": "01/12",
-   "edicao": "14h",
-   "t": "Trabuco defende conter despesas e estabilizar a dívida em primeiro discurso após escolha",
-   "fina": "O futuro ministro da Fazenda falou em almoço da Federação Brasileira de Bancos e defendeu coordenação entre a política fiscal e a monetária.",
-   "url": "https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml",
-   "materia": ""
-  },
-  {
-   "data": "30/11",
-   "edicao": "19h",
-   "t": "Lula confirma Geraldo Alckmin no futuro Ministério da Segurança Pública",
-   "fina": "O Planalto oficializou o convite nesta segunda-feira. A criação da pasta foi vinculada à promulgação da PEC da Segurança.",
-   "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/lula-alckmin-ministerio.ghtm",
-   "materia": ""
-  },
-  {
-   "data": "28/11",
-   "edicao": "19h",
-   "t": "Trabuco recusou de início e só aceitou a Fazenda depois de três horas de conversa com Lula",
-   "fina": "Coluna do Estadão diz que o banqueiro ofereceu ajudar de outro modo e que o presidente não aceitou o não. A transição na Fazenda começa na próxima semana.",
-   "materia": "bastidor_trabuco_sim_28b"
-  },
-  {
-   "data": "28/11",
-   "edicao": "19h",
-   "t": "Trabuco divide a esquerda: PSOL questiona o banqueiro, e aliados de Lula pedem voto de confiança",
-   "fina": "Janones e o próprio presidente defendem o nome; Lula diz que, sem maioria no Congresso, precisa construir alianças.",
-   "materia": "esquerda_trabuco_psol_28b"
-  },
-  {
-   "data": "28/11",
-   "edicao": "19h",
-   "t": "Lula quer garantir as pastas estratégicas antes de abrir a conta do Centrão; Motta mira Turismo e Esporte",
-   "fina": "Fazenda tem dono, a Casa Civil está encaminhada e Alckmin deve ficar com a Segurança. Só depois vem a negociação com os partidos.",
-   "materia": "motta_cargos_esplanada_28b"
-  },
-  {
-   "data": "28/11",
-   "edicao": "19h",
-   "t": "Podemos negocia entrada no governo e quer ministério para Antonio Carlos Rodrigues",
-   "fina": "O partido, que apoiou Flávio Bolsonaro no 2º turno, também quer manter a Geap e uma vice-presidência da Caixa.",
-   "materia": "podemos_emissarios_lula_ministerio_28b"
-  },
-  {
-   "data": "28/11",
-   "edicao": "15h",
-   "t": "Trabuco aceita comandar a Fazenda, e o dólar cai 3,97% em um dia, para R$ 5,51",
-   "fina": "Lula defende o escolhido em live; Camilo e Alckmin devem ser anunciados antes da viagem ao Mercosul.",
-   "materia": "trabuco_fazenda_26"
-  },
-  {
-   "data": "28/11",
-   "edicao": "11h",
-   "t": "Lula escolhe Camilo Santana para a Casa Civil e confirma Trabuco na Fazenda",
-   "fina": "O senador coordenou a campanha de reeleição no 2º turno; o anúncio oficial deve sair antes de 3 de dezembro.",
-   "materia": "haddad_casa_civil_disputa_25"
-  },
-  {
-   "data": "28/11",
-   "edicao": "7h",
-   "t": "Camilo na Casa Civil e Alckmin na Segurança: Moretti e Padilha devem ficar, e Rui Costa é esperado em Minas e Energia",
-   "fina": "Anúncios são aguardados antes da viagem de Lula a Montevidéu, nos dias 3 e 4 de dezembro.",
-   "materia": "haddad_casa_civil_disputa_25"
-  },
-  {
-   "data": "26/11",
-   "edicao": "15h",
-   "t": "Trabuco é cotado para a Fazenda, e o Ibovespa dispara 3%",
-   "fina": "O presidente do Conselho do Bradesco ganha força; a Bolsa reage também ao IPCA-15 abaixo do esperado. Na quinta, ele aceita o convite.",
-   "materia": "trabuco_fazenda_26"
-  },
-  {
-   "data": "26/11",
-   "edicao": "15h",
-   "t": "Alckmin ganha força para o Ministério da Segurança Pública",
-   "fina": "A pasta só será criada se o Congresso promulgar a PEC da Segurança; Lula escolhe pela experiência à frente de polícias.",
-   "materia": "lula_sem_pressa_ministros_20"
-  },
-  {
-   "data": "26/11",
-   "edicao": "11h",
-   "t": "Haddad diz a Lula que só aceitaria a Casa Civil e que não deve integrar o novo governo",
-   "fina": "No encontro de terça (24), no Alvorada, Lula não fez convite; o ex-ministro planeja voltar às aulas na USP em 2027.",
-   "materia": "haddad_casa_civil_disputa_25"
-  }
- ]
+  ]
 }
