@@ -1,6 +1,6 @@
 {
  "atualizado": "24/12/2026",
- "edicao": "07h",
+ "edicao": "08h",
  "pastas_hoje": 38,
  "pastas_previsto": 41,
  "grupos": [
@@ -158,6 +158,13 @@
      "nota": "",
      "nomes": [
       {
+       "nome": "Marcos Amaro",
+       "status": "rumor",
+       "partido": "",
+       "obs": "O atual ministro é citado como cotado para seguir no GSI, que o Metrópoles lista entre as pastas sem definição. Sem anúncio oficial.",
+       "fonte": "Metrópoles (24/12)"
+      },
+      {
        "nome": "Tomás Paiva",
        "status": "rumor",
        "partido": "",
@@ -308,10 +315,17 @@
     },
     {
      "nome": "Empreendedorismo, Microempresa e Pequena Empresa",
-     "hoje": "Tadeu Alencar",
+     "hoje": "Paulo Henrique Rodrigues Pereira",
      "nova": false,
      "nota": "",
      "nomes": [
+      {
+       "nome": "Paulo Henrique Pereira",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Titular desde abril de 2026, aparece como cotado para seguir na pasta no balanço de pastas sem definição do Metrópoles. Sem anúncio oficial.",
+       "fonte": "Metrópoles (24/12); Band (22/04)"
+      },
       {
        "nome": "Rodrigo Gambale",
        "status": "rumor",
@@ -584,6 +598,13 @@
        "partido": "PT-AP",
        "obs": "O senador também é citado como cotado para a pasta.",
        "fonte": "Muita Informação"
+      },
+      {
+       "nome": "Jorge Viana",
+       "status": "rumor",
+       "partido": "",
+       "obs": "Aparece como cotado, ligado a Marina Silva, no balanço do Metrópoles; a pasta segue sem definição e sem anúncio oficial.",
+       "fonte": "Metrópoles (24/12)"
       }
      ]
     }
@@ -782,6 +803,13 @@
      "nova": false,
      "nota": "",
      "nomes": [
+      {
+       "nome": "Márcia Lopes",
+       "status": "rumor",
+       "partido": "",
+       "obs": "A atual ministra é citada como cotada para a pasta no balanço do Metrópoles, que a lista entre as seis sem definição. Sem anúncio oficial.",
+       "fonte": "Metrópoles (24/12)"
+      },
       {
        "nome": "Luna Zarattini",
        "status": "rumor",
@@ -1091,6 +1119,14 @@
   }
  ],
  "atualizacoes": [
+  {
+   "data": "24/12",
+   "edicao": "08h",
+   "t": "Metrópoles: 18 oficializados, 17 encaminhados e 6 pastas sem definição",
+   "fina": "O balanço de 24/12 lista sem definição Justiça (Marco Aurélio de Carvalho), Meio Ambiente (Jorge Viana), Mulheres (Márcia Lopes), GSI (Marcos Amaro), Povos Indígenas (Eloy Terena) e Empreendedorismo (Paulo Henrique Pereira). Nenhum nome foi oficializado. Corrigido o titular atual de Empreendedorismo.",
+   "url": "https://www.metropoles.com/brasil/indefinicoes-de-lula-alimentam-bolsa-de-apostas-para-ministerios",
+   "materia": ""
+  },
   {
    "data": "24/12",
    "edicao": "07h",
