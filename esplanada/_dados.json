@@ -1,6 +1,6 @@
 {
-  "atualizado": "24/12/2026",
-  "edicao": "11h",
+  "atualizado": "25/12/2026",
+  "edicao": "08h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -972,8 +972,8 @@
               "nome": "Marco Aurélio de Carvalho",
               "status": "rumor",
               "partido": "",
-              "obs": "Fundador do grupo Prerrogativas, é apontado como favorito ao Ministério da Justiça em 20/12.",
-              "fonte": "BRA1 / Jovem Pan (20/12)",
+              "obs": "Fundador do grupo Prerrogativas. A coluna de Andreza Matais (Metrópoles, 23/12) diz que Lula o escolheu para a Justiça, mas o anúncio oficial fica para janeiro e há resistência no Judiciário. É relato de imprensa; ele disse em 12/12 que não tinha recebido convite formal.",
+              "fonte": "Metrópoles (23/12), BRA1 / Jovem Pan (20/12), IstoÉ (12/12)",
               "tendencia": "alta"
             },
             {
@@ -1119,6 +1119,22 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "25/12",
+      "edicao": "08h",
+      "t": "Anúncios de ministros param no Natal; retomada depende da volta de Lula a Brasília",
+      "fina": "Lula passa o Natal em São Paulo, sem agenda prevista, e os novos anúncios ficam adiados, segundo o Página 1 (24/12). Seguem sem anúncio oficial Justiça, Educação, Meio Ambiente, Mulheres, Portos, Empreendedorismo, Desenvolvimento Agrário, GSI e os nomes do MDB, PSD, PP, Republicanos e União.",
+      "url": "https://www.pagina1.com.br/noticia/lula-define-18-ministros-do-governo-lula-e-faz-pausa-para-os-festejos-natalinos",
+      "materia": ""
+    },
+    {
+      "data": "25/12",
+      "edicao": "08h",
+      "t": "Metrópoles: Lula escolheu Marco Aurélio de Carvalho para a Justiça, mas anúncio fica para janeiro",
+      "fina": "A coluna de Andreza Matais (23/12) relata a escolha do advogado para o Ministério da Justiça, com anúncio previsto só para janeiro e resistência no Judiciário. Não há nota oficial; segue como rumor.",
+      "url": "https://www.metropoles.com/colunas/andreza-matais/lula-bate-martelo-e-marco-aurelio-sera-novo-ministro-da-justica",
+      "materia": ""
+    },
     {
       "data": "23/12",
       "edicao": "11h",
