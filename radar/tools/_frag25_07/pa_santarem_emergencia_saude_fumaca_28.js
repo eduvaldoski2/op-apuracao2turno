@@ -9,27 +9,17 @@ _U('pa_santarem_emergencia_saude_fumaca_28', {hora:'24/12',
 
 ## O ar na véspera de Natal
 
-O painel FioAres Ar, mantido pela Ufopa, registrou concentração média de 212 microgramas de partículas por metro cúbico ao longo do dia, informa a Agência Brasil. Nesse nível, a escala indica risco sério de problemas respiratórios e cardiovasculares agudos para toda a população, com mais perigo para crianças, idosos, gestantes e pessoas com doenças crônicas. Na escala brasileira de qualidade do ar, o monitoramento da universidade chegou a 314 pontos, e qualquer valor acima de 200 já é classificado como péssimo, conta o g1.
+O painel FioAres Ar, mantido pela Ufopa, registrou concentração média de 212 microgramas de partículas por metro cúbico ao longo do dia, informa a Agência Brasil. Nesse nível, a escala indica risco sério de problemas respiratórios e cardiovasculares agudos para toda a população, e o perigo é maior para crianças, idosos, gestantes e pessoas com doenças crônicas. Na escala brasileira de qualidade do ar, o monitoramento da universidade chegou a 314 pontos, e qualquer valor acima de 200 já é classificado como péssimo, conta o g1.
 
 A cena nas ruas mudou de uma semana para outra. Moradores relataram à reportagem do g1 que a cidade acordou imersa em fumaça, inclusive dentro de casa, algo que antes não acontecia. O sol mal atravessava a nuvem, o Rio Tapajós sumiu no horizonte e motoristas reduziram a velocidade e acenderam os faróis para circular.
 
-## Atendimentos e mortes
+## Atendimentos, mortes e a resposta da prefeitura
 
-Pelo balanço citado pelo g1, foram mais de mil atendimentos por intoxicação em quase dez dias. A reportagem informa uma morte confirmada e outras duas sob investigação. Reportagens publicadas em meados de dezembro já tratavam de mortes associadas à fumaça na cidade, e a contagem final depende da conclusão das investigações médicas.
+Pelo balanço citado pelo g1, foram mais de mil atendimentos por intoxicação em quase dez dias, com uma morte confirmada e outras duas sob investigação. Reportagens de meados de dezembro já tratavam de mortes associadas à fumaça na cidade, e a contagem final depende da conclusão das apurações médicas; as duas em análise ainda não têm causa oficial atribuída à poluição. No dia 14, a Secretaria Municipal de Saúde abriu um canal de atendimento por WhatsApp, das 8h às 20h, para quem foi afetado pela fumaça, segundo a Agência Brasil, e a pasta pede que pessoas com sintomas respiratórios intensos procurem uma unidade de saúde.
 
-No dia 14, a Secretaria Municipal de Saúde abriu um canal de atendimento por WhatsApp, das 8h às 20h, para quem foi afetado pela fumaça, segundo a Agência Brasil. A pasta pede que pessoas com sintomas respiratórios intensos procurem uma unidade de saúde.
-
-## Um quadro que vem de outubro
-
-Os incêndios florestais recorrentes nos últimos meses explicam o cenário. Em 28 de outubro, a prefeitura, chefiada por José Maria Tapajós, já havia declarado emergência ambiental e proibido o uso do fogo por 180 dias, inclusive para limpeza de terrenos. Em novembro veio a emergência em saúde pública, com decreto que acelera a compra de remédios e equipamentos e permitiu a vinda de especialistas do Ministério da Saúde.
-
-Mesmo com essas medidas, a fumaça voltou com força no fim do ano. O período coincide com o El Niño, fenômeno climático de aquecimento das águas do Pacífico que, neste verão, é associado a calor acima da média e a chuvas irregulares em várias regiões do país, o que dificulta a contenção de focos de fogo.
+O quadro vem de outubro. Os incêndios florestais recorrentes nos últimos meses levaram a prefeitura, chefiada por José Maria Tapajós, a declarar em 28 de outubro emergência ambiental e a proibir o uso do fogo por 180 dias, inclusive para limpeza de terrenos. Em novembro veio a emergência em saúde pública, com decreto que acelera a compra de remédios e equipamentos e permitiu a vinda de especialistas do Ministério da Saúde. Mesmo com essas medidas, a fumaça voltou com força no fim do ano, num período que coincide com o El Niño, fenômeno de aquecimento das águas do Pacífico associado neste verão a calor acima da média e a chuvas irregulares, o que dificulta a contenção de focos de fogo.
 
 ## O que vem agora
 
-A qualidade do ar continuará sendo acompanhada pelo painel da Ufopa, e a prefeitura mantém o canal de atendimento. A melhora depende do controle dos incêndios na região e da volta das chuvas.
-
-## O que ainda não está confirmado
-
-As duas mortes em apuração ainda não têm causa oficial atribuída à fumaça. Também não há previsão divulgada de quando o decreto de emergência em saúde será encerrado.`,
+A Ufopa continua monitorando o ar, e a prefeitura mantém o canal de atendimento; a melhora depende do controle dos incêndios e da volta das chuvas, e não há previsão de quando o decreto de emergência em saúde será encerrado.`,
  fontes:[['g1 Pará / Jornal Nacional (fumaça encobre Santarém)','https://g1.globo.com/jornal-nacional/noticia/2026/12/24/fumaca-de-queimadas-encobre-santarem-no-para-e-deixa-qualidade-do-ar-em-nivel-pessimo.ghtml'],['Agência Brasil (painel da Ufopa)','https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar'],['Notícias do Dia (alerta à saúde)','https://ndmais.com.br/saude/fumaca-de-incendios-florestais-volta-a-tomar-cidade-do-para-na-vespera-de-natal-e-acende-alerta-a-saude/'],['Tribuna do Norte (Santarém volta a registrar fumaça)','https://tribunadonorte.com.br/brasil/santarem-no-para-volta-a-registrar-muita-fumaca-e-baixa-qualidade-do-ar/'],['O Liberal (emergência em saúde)','https://www.oliberal.com/para/santarem-decreta-emergencia-em-saude-publica-por-causa-da-fumaca-das-queimadas-1.1199250']]});
