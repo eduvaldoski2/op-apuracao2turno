@@ -24,10 +24,24 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 25/12 (busca das 11h): o último fato verificado segue sendo de novembro, com o presidente Alliana informando pagamentos a cerca de 95% dos poupadores do Ueno Bank (10/11); nenhuma investigação criminal nova encontrada.",
+   "ultimo_fato": "Sem fato novo na busca das 15h. A investigação aberta pelo Ministério Público paraguaio em 5/11 contra 39 pessoas, incluindo Peña e Alliana, segue sem novo desdobramento nas reportagens consultadas; a apuração trata de recursos do IPS e da Itaipu no Ueno Bank.",
    "proximo": "Possível denúncia sobre o dinheiro do IPS e novos documentos da defesa de Julio Rey."
+  },
+  {
+   "id": "caso-master-stf",
+   "tema": "Caso Master no STF: PGR pede que Fachin reassuma a relatoria ou que haja novo sorteio sem quatro ministros",
+   "prio": "P1",
+   "aberta": true,
+   "materias": [
+    "uczai_mendonca_stf_16",
+    "ministros_stf_aproximacao_2027_25"
+   ],
+   "verificada": "2026-12-25-15h",
+   "fato_novo": true,
+   "ultimo_fato": "25/12: Fachin disse que vai analisar com serenidade o pedido cautelar de Gonet, que quer a relatoria de volta ou novo sorteio sem Mendonça, Nunes Marques, Moraes e Toffoli; o pedido é inédito, segundo o Estadão.",
+   "proximo": "Decisão de Fachin sobre o pedido cautelar, sem prazo informado."
   },
   {
    "id": "transicao-lula",
@@ -140,10 +154,10 @@
     "bastidor_camilo_casa_civil_25",
     "lula_pronunciamento_natal_25"
    ],
-   "verificada": "2026-12-25-07h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "25/12: Lula negocia os ministérios restantes com MDB, PSD, PP, União Brasil e Republicanos; 18 ministros já anunciados, metade do PT; Wellington Dias deve liderar o governo no Senado; Camilo Santana quer mudar o perfil da Casa Civil.",
-   "proximo": "Fechamento do primeiro escalão antes da posse, em 5/1/2027."
+   "ultimo_fato": "25/12: Camilo Santana (PT-CE) confirmado na Casa Civil e 18 ministros anunciados, metade do PT; Wellington Dias deixa o MDS para liderar o governo no Senado; faltam pastas do MDB, PP, PSB, Republicanos e Podemos.",
+   "proximo": "Fechamento das pastas em aberto antes da posse, em 5/1/2027."
   },
   {
    "id": "tse-acoes",
@@ -169,7 +183,7 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 25/12 (capas e buscas das 07h). Último: 24/12: a ação de Flávio Bolsonaro contra a chapa Lula-Alckmin por abuso de poder econômico, protocolada em 10/12, segue com o corregedor Ricardo Villas Bôas Cueva.",
    "proximo": "Defesa de Lula e Alckmin e fase de instrução.",
@@ -204,9 +218,9 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "22/12: a PF cumpre 21 mandados da Operação Aposta Fugaz; Willer Tomaz movimentou R$ 5 bi em apostas em 2025 e depositou R$ 258 mi; e-mails apontam Flávio Bolsonaro como “usuário master” de conta ligada à Alcazar Holdings; o senador e Willer negam sociedade em comum.",
+   "ultimo_fato": "23/12 (busca das 15h): Flávio chamou a Operação Aposta Fugaz de perseguição, em vídeo, e atribuiu a Moraes a autorização das buscas; a PF cita e-mails que o apontam como usuário master de conta ligada à Alcazar Holdings; ele nega relação com o caso, e Willer Tomaz nega lavagem.",
    "proximo": "Análise do material apreendido pela PF e manifestações das defesas no STF."
   },
   {
@@ -306,10 +320,10 @@
     "congresso_recesso_23",
     "congresso_pauta_2027_25"
    ],
-   "verificada": "2026-12-25-07h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "25/12: Congresso fecha 2026 com marco da IA, ampliação do Simples e MP das bets na pauta de 2027; trabalhos retomam em 1º/2.",
-   "proximo": "Eleição da Mesa do Senado em fevereiro de 2027; ação do Conanda no STF."
+   "ultimo_fato": "25/12: o Congresso deixou para 2027 o marco da IA (votação adiada, novo relatório em fevereiro), o teto do Simples (sem consenso sobre a compensação) e a MP das bets (prazo até 4/3/2027). Os trabalhos voltam em 1º/2/2027.",
+   "proximo": "Eleição dos presidentes da Câmara e do Senado, em fevereiro, e instalação das comissões."
   },
   {
    "id": "seguranca-publica",
@@ -364,10 +378,10 @@
     "pgr_instituto_mendonca_venda_influencia_10",
     "moro_gilmar_depoimento_calunia_11"
    ],
-   "verificada": "2026-12-25-07h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 25/12 (capas e buscas das 07h). Último: PEC promulgada e Ministério da Segurança criado por MP no início de dezembro, sob Alckmin; o indulto em preparo exclui facções (20/12), sem fato novo sobre o ministério.",
-   "proximo": "Instalação das secretarias e votação da MP.",
+   "ultimo_fato": "Sem fato novo na busca das 15h. A MP que recria o Ministério da Segurança Pública, sob Geraldo Alckmin, foi publicada em 4/12 e abriga PF, PRF e Polícia Penal.",
+   "proximo": "Estruturação da pasta e nomeações.",
    "ultimo": "Em 3/12 o governo recriou o Ministério da Segurança Pública, com Alckmin no comando, após a promulgação da EC 142; a MP precisa ser votada pelo Congresso."
   },
   {
@@ -392,10 +406,10 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-25-07h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 25/12 (capas e buscas das 07h). Último: 22/12: Ministério do Trabalho fiscalizará o fim da 6x1 com dupla visita nos primeiros 90 dias.",
-   "proximo": "Ajuste dos acordos coletivos e 40 horas em dezembro de 2027."
+   "ultimo_fato": "24/12: Lula celebrou, no pronunciamento de Natal, o fim da escala 6x1; as regras de transição já foram regulamentadas por decreto.",
+   "proximo": "Acompanhamento da aplicação das regras de transição pelos setores."
   },
   {
    "id": "economia-mercado",
@@ -573,10 +587,10 @@
     "lula_natal_custo_vida_cesta_tarifa_zero_25",
     "eua_senado_chips_nvidia_21"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: Ibovespa fecha em 166.987 pontos (+0,63%) e dólar em R$ 5,648 (-0,10%); IPCA-15 de dezembro sobe 0,67%; B3 volta na segunda (28).",
-   "proximo": "IGP-M e Pnad (29/12), Caged e dados fiscais (30/12); reunião do Fed em janeiro com 85% de chance de alta, segundo o FedWatch.",
+   "ultimo_fato": "24/12: Ibovespa fecha em 166.987 pontos (+0,63% no dia, +1,17% na semana), dólar a R$ 5,648 e Brent a US$ 90,65 (-3,46%), com nomes da equipe econômica da Fazenda anunciados.",
+   "proximo": "Pregões pós-Natal e formalização da equipe econômica.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -651,10 +665,10 @@
     "ucrania_tregua_prorrogacao_24",
     "russia_ucrania_violacoes_tregua_24"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "23/12: Rússia lança mais de 30 mísseis e 140 drones contra a Ucrânia na véspera da trégua de Natal de 48 horas (começou às 18h de Brasília); Kiev tem 330 mil casas sem luz; Kremlin promete resposta “em grande escala” a qualquer violação.",
-   "proximo": "Respeito à trégua de Natal e à de Ano-Novo (31/12 a 2/1), segundo as tréguas anunciadas por Trump."
+   "ultimo_fato": "25/12: a trégua de Natal segue até as 18h01 com acusações mútuas de violação; o Kremlin diz que o cessar-fogo está funcionando e espera que as tréguas de Ano Novo e da Igreja Ortodoxa também funcionem; Kiev relata mais de 4 mil drones russos.",
+   "proximo": "Fim da trégua às 18h01 e novas pausas para o Ano Novo e o Natal Ortodoxo."
   },
   {
    "id": "israel-governo",
@@ -684,10 +698,10 @@
     "israel_protesto_eisenkot_20",
     "exercito_obuseiros_israel_23"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "19/12: protesto de apoiadores de Netanyahu em Tel Aviv deixa 43 policiais feridos e bloqueia rodovia; Eisenkot condena violência em 20/12; Golan acusa Netanyahu de incentivar atos.",
-   "proximo": "Novos protestos convocados por Netanyahu e teste de sustentação do governo minoritário."
+   "ultimo_fato": "25/12: Netanyahu convoca protesto para sábado (26) e acusa Yair Golan de incitação; Eisenkot convida o ex-premiê a explicar a reunião com Trump e o fim da ajuda militar dos EUA (orçamento de 2027 prevê US$ 3,8 bi).",
+   "proximo": "Protesto de sábado (26) e eventual encontro entre Eisenkot e Netanyahu sobre a ajuda americana."
   },
   {
    "id": "ira-oriente-medio",
@@ -711,10 +725,10 @@
     "ira_cantora_chibatadas_24",
     "hormuz_bloqueio_petroleiros_20"
    ],
-   "verificada": "2026-12-25-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 25/12 (capas e buscas das 07h). Último: Sem fato novo de peso em 20-21/12 sobre Ormuz; TV estatal anunciou fechamento de repartições na terça para economizar energia.",
-   "proximo": "Situação em Ormuz e guerra no Iêmen."
+   "verificada": "2026-12-25-15h",
+   "fato_novo": true,
+   "ultimo_fato": "24/12: o presidente Trump disse que não há planos de intervenção militar contra o Irã no momento, o que reduziu o temor de ação militar e derrubou o petróleo.",
+   "proximo": "Sem prazo definido; acompanhar declarações americanas e a movimentação militar na região."
   },
   {
    "id": "equipe-interpol-sul",
@@ -758,10 +772,10 @@
     "venezuela_indultos_delcy_06",
     "venezuela_indulto_foro_penal_23"
    ],
-   "ultimo_fato": "Sem fato novo em 25/12 (capas e buscas das 07h). Último: 14/12: decreto de indulto de Delcy Rodríguez a mais de mil pessoas; lista de beneficiados não divulgada; Foro Penal pede publicação, e não há data para eleições.",
-   "proximo": "Divulgação da lista de beneficiados e reforma do CNE.",
+   "ultimo_fato": "Sem fato novo na busca das 15h. O último anúncio verificado é de 2/12, quando Delcy Rodríguez anunciou indulto a presos por violência política.",
+   "proximo": "Efetivação dos indultos anunciados e lista de beneficiados.",
    "aberta": true,
-   "verificada": "2026-12-25-07h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": false
   },
   {
@@ -866,10 +880,10 @@
     "co_brb_fux_homologa_19",
     "df_brb_lei_estatal_sancionada_25"
    ],
-   "verificada": "2026-12-25-07h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "24-25/12: a governadora Celina Leão sanciona a lei da empresa pública que assume os passivos do BRB, aprovada pela CLDF por 17 a 7.",
-   "proximo": "Execução do acordo com a União."
+   "ultimo_fato": "24/12: Celina Leão sancionou a Lei nº 7.986/2026, que autoriza a empresa pública do BRB; a Caixa empresta R$ 3 bi; a MP federal só vale após a adesão de cinco tribunais de Justiça; o prazo do balanço diverge (este ano ou janeiro).",
+   "proximo": "Adesão dos tribunais à MP e divulgação do balanço do banco."
   },
   {
    "id": "libano-hezbollah",
@@ -908,10 +922,10 @@
    "materias": [
     "rio_bonito_prefeito_morto_09"
    ],
-   "verificada": "2026-12-25-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 25/12 (capas e buscas das 07h). Último: 11/12: suspeito de atirar é preso; sem fato novo nas buscas de 21/12.",
-   "proximo": "Identificação do mandante e do segundo participante."
+   "verificada": "2026-12-25-15h",
+   "fato_novo": true,
+   "ultimo_fato": "24/12: a Polícia Civil identificou e prendeu o segundo suspeito, Léo Burunga, e o primeiro, Bigaia, confessou o assassinato do prefeito Marcos Abrahão, morto em 9/12, segundo o MP-RJ.",
+   "proximo": "Denúncia do Ministério Público contra os dois suspeitos."
   },
   {
    "id": "posse-ataques",
@@ -937,17 +951,17 @@
     "cuba_exercicios_guantanamo_22",
     "cuba_pressao_eua_natal_24"
    ],
-   "verificada": "2026-12-25-11h",
+   "verificada": "2026-12-25-15h",
    "fato_novo": true,
-   "ultimo_fato": "22/12: Trump diz que não há “situação imediata” contra Cuba; autoridades americanas dizem que o Pentágono amplia planos militares e envia centenas de militares a Guantánamo para exercícios; Havana diz estar preparada.",
-   "proximo": "Calendário dos exercícios em Guantánamo e eventual decisão de Trump sobre ação militar."
+   "ultimo_fato": "25/12: Trump diz que não há ação imediata contra Cuba, mas o Pentágono amplia planos; a China cobra que os EUA cessem ameaças; o NYT fala em centenas de fuzileiros e forças especiais enviados a Guantánamo.",
+   "proximo": "Decisão de Trump prometida para as próximas semanas."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-25-11h",
-   "achado": "Sem queda de chefe de governo nas buscas de 11h; Keiko Fujimori (Peru) cancela viagem aos EUA para coordenar resposta a desastre; sem outros casos."
+   "feita": "2026-12-25-15h",
+   "achado": "Sem queda de chefe de governo nas buscas das 15h; premiê Eisenkot (Israel) e presidente Stubb (Finlândia) seguem no cargo; Trump disse que não há ação imediata contra Cuba."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
@@ -956,33 +970,33 @@
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-25-11h",
-   "achado": "Ucrânia: 30+ mísseis e 140 drones na véspera da trégua de Natal; Israel: protestos de 19/12 com 43 policiais feridos; Cuba: tropas para Guantánamo."
+   "feita": "2026-12-25-15h",
+   "achado": "Ucrânia: trégua de Natal segue até as 18h01 com acusações mútuas de violação. Gaza: ataques de 23/12 deixam ao menos 5 mortos; desde a trégua de out/2025, 1.817 mortos. Sudão sem fato novo nas buscas."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-25-11h",
-   "achado": "Cuba: Trump diz que não há ação imediata; Pentágono amplia planos; Trump e veto ao pacote de chips seguem sem decisão."
+   "feita": "2026-12-25-15h",
+   "achado": "China ameaça contramedidas se Trump sancionar lei que amplia controle sobre venda de chips; Cuba: Pentágono amplia planos, China cobra fim das ameaças; Finlândia confirma míssil russo Kh-101 abatido na quarta (23)."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Sem crise bancária nova; petróleo cai (Brent a US$ 90,65) com estoques americanos e menos temor de ação contra o Irã.",
-   "feita": "2026-12-25-11h"
+   "achado": "Brent a US$ 90,65 (-3,46%) com alta dos estoques americanos; Trump afirma que não há plano de intervenção no Irã. Sem crise bancária nova nas buscas.",
+   "feita": "2026-12-25-15h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-25-07h",
-   "achado": "Pronunciamento de Natal de Lula (tarifa zero, bets, custo de vida); negociação com o centrão por ministérios; 18 ministros anunciados."
+   "feita": "2026-12-25-15h",
+   "achado": "Lula confirma Camilo Santana na Casa Civil e chega a 18 ministros, metade do PT; Wellington Dias deixa o MDS para liderar o governo no Senado; pronunciamento de Natal prometeu tarifa zero aos fins de semana em 2027."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-25-07h",
-   "achado": "Pauta de 2027: marco da IA, Simples e MP das bets; recesso até 1º/2."
+   "feita": "2026-12-25-15h",
+   "achado": "Congresso deixa para 2027 o marco da IA, o teto do Simples e a MP das bets (prazo até 4/3/2027); retorno em 1º/2/2027."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-25-11h",
-   "achado": "PF: Operação Aposta Fugaz (22/12) mira Willer Tomaz e cita Flávio Bolsonaro; defesas se manifestam."
+   "feita": "2026-12-25-15h",
+   "achado": "PGR pede que Fachin reassuma o caso Master (caráter cautelar); STF: Moraes reduz mais 57 penas do 8 de Janeiro; Mendonça solta dois investigados do caso INSS e mantém Careca do INSS preso; ministros do STF articulam aproximação para 2027."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
@@ -991,8 +1005,8 @@
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-25-11h",
-   "achado": "IPCA-15 de dezembro +0,67%; Ibovespa 166.987 pts; sem decisão do BC no período."
+   "feita": "2026-12-25-15h",
+   "achado": "Dólar a R$ 5,648 e Ibovespa a 166.987 pontos no último pregão antes do Natal; IPCA-15 de dezembro +0,67%; nomes da equipe econômica da Fazenda anunciados."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
