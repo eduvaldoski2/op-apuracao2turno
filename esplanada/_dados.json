@@ -1,6 +1,6 @@
 {
   "atualizado": "25/12/2026",
-  "edicao": "08h",
+  "edicao": "20h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -1119,6 +1119,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "25/12",
+      "edicao": "20h",
+      "t": "Brasil 247: Lula deve anunciar o restante do ministério na live de sábado (26)",
+      "fina": "A matéria de 25/12 diz que a live do Exército do Lula no sábado (26) deve trazer os demais nomes, com a estrutura chegando a 41 ministérios; são 18 confirmados até agora. Cita como cotados Rafael Fonteles (Educação), João Campos (MCTI), Bruno Moretti (Planejamento) e Eloy Terena (Povos Indígenas). Não há anúncio oficial: todos seguem como rumor.",
+      "url": "https://www.brasil247.com/brasilia/lula-deve-anunciar-restante-do-ministerio-na-live-do-exercito-neste-sabado/",
+      "materia": ""
+    },
     {
       "data": "25/12",
       "edicao": "08h",
