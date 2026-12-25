@@ -86714,3 +86714,98 @@ AMANHA = [
 ["Sáb, 26/12","agenda","Sabesp prevê retomada gradual do abastecimento em Guarulhos","A adutora rompida na quinta (24), após a queda de um muro de uma empresa, deve voltar a abastecer de forma gradual; a companhia monitora o consumo elevado pelo calor.","https://www.metropoles.com/sao-paulo/alta-no-consumo-de-agua-faz-sabesp-colocar-caminhoes-pipa-de-prontidao","sabesp_calor_guarulhos_25"]
 ];
 /* ===== FIM DOS DADOS 25/12 19h (passada 2) ===== */
+
+/* ===== DADOS DA EDIÇÃO 19h (2026-12-25) — passada 2b (destaques de capa aprofundados) ===== */
+_UO25("datafolha_congresso_32_25", {"ed":"politica","k":"Política · Congresso · Pesquisa","hora":"25/12",
+"t":"Um em cada três brasileiros avalia mal o Congresso, pior que em 2022; 46% esperam uma legislatura melhor",
+"sub":"Datafolha divulgada nesta sexta (25) mostra 32% de avaliação ruim ou péssima, contra 26% em dezembro de 2022; 20% aprovam e 43% consideram regular.",
+"resumo":"Pesquisa Datafolha divulgada nesta sexta-feira (25) mostra que 32% dos brasileiros consideram ruim ou péssimo o trabalho do Congresso Nacional, 43% o avaliam como regular e 20% como ótimo ou bom. Em dezembro de 2022, ao fim da legislatura anterior, a reprovação era de 26%. Para a legislatura que começa em fevereiro, 46% esperam um trabalho ótimo ou bom.",
+"fundo":[
+["p","Um em cada três brasileiros (32%) considera ruim ou péssimo o trabalho do Congresso Nacional, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). A avaliação ótima ou boa soma 20%, e a regular, 43%. Em dezembro de 2022, ao fim da legislatura anterior, a reprovação era de 26%, e a regular, 48%. A pesquisa foi feita nos dias 16 e 17 de dezembro, com 2.002 entrevistas em 117 municípios, e tem margem de erro de dois pontos percentuais para mais ou para menos, com 95% de confiança."],
+["p","O índice atual é menor que o de setembro de 2026, quando 37% reprovavam o Congresso, segundo o Datafolha. A melhora em relação ao meio do ano, porém, não é avaliação positiva: a aprovação ficou em 20%, no mesmo patamar de 2022. Na prática, a maior parte dos entrevistados vê o Legislativo como regular ou ruim."],
+["p","A série histórica do instituto mostra um recorde de reprovação ao fim de legislatura: 48%, registrado em 2018, no último ano do governo Michel Temer. A marca atual, de 32%, fica abaixo desse patamar, mas acima do registrado quatro anos antes."],
+["p","A insatisfação atravessa os campos políticos. Entre os que votaram em Lula, 25% avaliam mal o Congresso e 28% avaliam bem. Entre os que votaram em Flávio Bolsonaro (PL), 37% dão nota ruim ou péssima e 12% dão nota boa ou ótima. Entre os entrevistados com ensino superior e entre os de renda familiar acima de cinco salários mínimos, 40% avaliam mal o Legislativo."],
+["p","Ao mesmo tempo, a pesquisa registra otimismo com o próximo ciclo. Para 46% dos entrevistados, a nova legislatura terá um trabalho ótimo ou bom, e 15% esperam ruim ou péssimo. A expectativa é maior entre os eleitores de Flávio Bolsonaro, com 53% de ótimo ou bom, e menor entre os de Lula, com 43%."],
+["p","A composição que assume em fevereiro já mostra mudanças. Segundo o g1, o PL cresce para 121 deputados na Câmara e terá 28 senadores, e o PT chega a 70 cadeiras. A eleição das presidências das duas Casas está marcada para fevereiro."],
+["p","A legislatura que termina deixou para 2027 três temas que pesavam na agenda: o marco da inteligência artificial, o aumento do teto do Simples Nacional e a MP das bets. A avaliação de 32% reflete, em parte, esse saldo, mas a pesquisa não mede o motivo de cada opinião."],
+["p","O dado chega ao fim do período eleitoral com o Legislativo no centro da disputa por cargos. A sequência de votações adiadas, de acordo com o balanço publicado pelas reportagens, alimentou a percepção de baixa produtividade que aparece nos números."],
+["h","O que vem agora"],
+["p","A Câmara e o Senado voltam em fevereiro, com a eleição das mesas diretoras e a instalação das comissões. A reportagem não informa a data da próxima rodada do Datafolha sobre o Congresso."]
+],
+"fontes":[["CartaCapital","https://www.cartacapital.com.br/politica/congresso-nacional-chega-ao-fim-da-legislatura-mais-mal-avaliado-que-em-2022-diz-datafolha/"],["g1","https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml"],["Brasil de Fato","https://www.brasildefato.com.br/2026/12/25/datafolha-32-dos-brasileiros-tem-avaliacao-negativa-do-congresso-46-esperam-que-proxima-legislatura-seja-melhor/"],["Agenda do Poder","https://agendadopoder.com.br/datafolha-reprovacao-do-congresso-sobe-para-32-e-apenas-20-dos-brasileiros-aprovam-desempenho-dos-parlamentares/"]]});
+
+_UO25("peru_deslizamento_puno_23", {"ed":"mundo","k":"Mundo · Peru · Desastre","hora":"25/12",
+"t":"Número de mortos em avalanche de lama no Peru sobe para 73, e ao menos 60 pessoas seguem desaparecidas",
+"sub":"O deslizamento, associado às chuvas do El Niño, atingiu uma estrada de San Gabán, na região de Puno; equipes de resgate não conseguem chegar ao local por causa de novas chuvas.",
+"resumo":"O número de mortos em uma avalanche de lama no sudeste do Peru subiu para 73, segundo o prefeito de San Gabán, Antonio Escobar, citado pela AFP. Na quinta-feira (24), a Defesa Civil falava em 61 mortos. Ao menos 60 pessoas seguem desaparecidas, segundo relatos oficiais. O deslizamento está associado às chuvas intensificadas pelo fenômeno El Niño.",
+"upd":"Balanço subiu de 61 para 73 mortos nesta sexta; ao menos 60 pessoas seguem desaparecidas, e novas chuvas travam o acesso ao local.",
+"fundo":[
+["p","O número de mortos em uma avalanche de lama no sudeste do Peru subiu para 73 nesta sexta-feira (25), segundo o prefeito de San Gabán, Antonio Escobar, que falou por telefone à agência AFP. Ao menos 60 pessoas seguem desaparecidas, segundo relatos oficiais. O deslizamento ocorreu na noite de segunda-feira (21), em uma área de selva nas encostas dos Andes, na região de Puno, a cerca de 1.400 km de Lima."],
+["p","A lama destruiu casas e arrastou veículos. Segundo o Centro de Operações de Emergência Regional (COER) de Puno, dois quilômetros de estrada foram afetados, 19 casas foram destruídas e dois ônibus interprovinciais foram arrastados."],
+["p","O balanço cresceu ao longo da semana. Na quarta-feira (23), já se falava em 54 mortos, segundo o O Povo. Na quinta (24), a Defesa Civil informou 61. Nesta sexta, o prefeito de San Gabán chegou a 73. Como os números vêm de autoridades locais e nacionais, ainda não há um balanço consolidado único."],
+["p","O deslizamento está associado às chuvas intensificadas pelo fenômeno El Niño. Segundo a Organização Meteorológica Mundial, citada na reportagem da AFP, trata-se do El Niño mais potente já observado. O Ministério da Defesa do Peru informou que as equipes de resgate seguem para o ponto do deslizamento, mas a área está intransitável por causa das novas chuvas."],
+["p","Militares aparecem em vídeos publicados nas redes sociais fazendo buscas e conversando com familiares e autoridades municipais. Um militar não identificado pediu paciência e disse que alguns corpos ainda estão cobertos de lama, segundo a AFP."],
+["p","A tragédia de San Gabán não é isolada. Na semana anterior, outro deslizamento em uma montanha de Huancavelica, nos Andes centrais, deixou 25 mortos e destruiu dezenas de casas, segundo a Semana, da Colômbia."],
+["p","O Serviço Nacional de Meteorologia e Hidrologia do Peru (Senamhi) emitiu alerta de chuvas de moderada a forte intensidade na serra central e sul até quarta-feira. A previsão de mais chuva é o principal obstáculo para o resgate, segundo o Ministério da Defesa."],
+["h","O que vem agora"],
+["p","O número de desaparecidos ainda não foi confirmado por órgão oficial, e o balanço segue sendo atualizado pelas autoridades locais. A reportagem não informa prazo para o fim das buscas."]
+],
+"fontes":[["g1 (AFP)","https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml"],["Semana (Colômbia)","https://www.semana.com/mundo/articulo/sube-a-73-la-cifra-de-muertos-en-peru-por-una-avalancha-de-lodo-asociada-al-fenomeno-de-el-nino/202635/"],["El Colombiano (Colômbia)","https://www.elcolombiano.com/internacional/73-muertos-60-desaparecidos-en-peru-por-avalancha-de-lodo-lluvias-LF45262898"],["Milenio (México)","https://www.milenio.com/internacional/sube-numero-muertos-avalancha-lodo-peru"],["O Povo","https://www.opovo.com.br/noticias/mundo/2026/12/23/sobe-para-54-o-numero-de-mortos-apos-avalanche-de-lama-causada-pelo-el-nino-no-peru.html"]]});
+
+_UO25("ucrania_tregua_prorrogacao_24", {"ed":"mundo","k":"Mundo · Rússia e Ucrânia · Trégua","hora":"25/12",
+"t":"Trégua de Natal entre Rússia e Ucrânia termina com acusações mútuas de violação; Kremlin recusa prorrogar",
+"sub":"A pausa de 48 horas acaba às 18h01 de Brasília; Zelensky propôs estendê-la até 7 de janeiro, e as próximas tréguas são no Ano-Novo e no Natal ortodoxo.",
+"resumo":"A trégua de Natal de 48 horas entre Rússia e Ucrânia chegou ao fim nesta sexta-feira (25), com acusações mútuas de violação do cessar-fogo. O Kremlin recusou prorrogar a pausa, apesar de apelos de Kiev e de países europeus. A Rússia afirma que a Ucrânia violou a trégua em 3.556 ocasiões. Do lado ucraniano, há relatos de mortos em ataques de drones na região de Donetsk.",
+"upd":"Trégua de 48 horas termina às 18h01 de Brasília sem prorrogação; as próximas pausas, no Ano-Novo e no Natal ortodoxo, são mediadas pelos EUA.",
+"fundo":[
+["p","A trégua de Natal de 48 horas entre a Rússia e a Ucrânia chegou ao fim nesta sexta-feira (25), às 18h01 de Brasília, em meio a acusações mútuas de violação. O Kremlin recusou prorrogar a pausa, apesar dos apelos de Kiev e de países europeus, segundo O Povo."],
+["p","A pausa começou na quarta-feira (23), às 18h01 de Brasília, e foi a primeira de três tréguas de 48 horas previstas para as festas de fim de ano. Segundo a DW Brasil, a trégua chegou ao fim com denúncias de violações pelos dois lados e com a recusa de Moscou em responder aos apelos de prorrogação."],
+["p","O Ministério da Defesa russo afirmou que a Ucrânia violou a pausa em 3.556 ocasiões. Do lado ucraniano, o governador de Donetsk, Vadym Filashkin, disse que as forças russas bombardearam localidades da região 13 vezes em 24 horas. Em Sloviansk, ataques com quatro drones FPV deixaram um morto e um ferido. Outra pessoa morreu em Malotaranivka, e seis ficaram feridas em toda a região."],
+["p","O presidente ucraniano, Volodymyr Zelensky, denunciou violações russas, mas descreveu a situação como calma na maioria dos setores. O presidente russo, Vladimir Putin, falou em algumas violações menores, sem consequências significativas. Zelensky propôs manter a pausa, sem interrupção, até 7 de janeiro."],
+["p","O porta-voz do Kremlin, Dmitri Peskov, disse que foram acordados três cessar-fogos com Trump e que Putin não recebeu nenhuma proposta concreta para ir além. A posição de Moscou, portanto, é a de que a pausa de Natal cumpre o acordo já firmado, sem extensão."],
+["p","A trégua foi a primeira de um ciclo de pausas mediadas pelos Estados Unidos. As acusações mútuas mostram que o cessar-fogo é frágil: cada lado diz que o outro violou o acordo, mas as duas partes dizem que a pausa segue em vigor."],
+["h","O que vem agora"],
+["p","As próximas tréguas, mediadas pelos Estados Unidos, são de 31 de dezembro a 2 de janeiro, no Ano-Novo, e de 6 a 8 de janeiro, no Natal ortodoxo. A reportagem não informa se haverá negociação para estender a pausa desta sexta."]
+],
+"fontes":[["O Povo","https://www.opovo.com.br/noticias/mundo/2026/12/25/ucrania-e-russia-denunciam-violacoes-a-poucas-horas-do-fim-da-tregua-de-natal.html"],["DW Brasil","https://www.dw.com/pt-br/ucrânia-e-rússia-denunciam-violações-antes-do-fim-da-trégua-de-natal/a-80296296?maca=bra-rss-br-all-1030-rdf"],["Exame","https://exame.com/mundo/russia-e-ucrania-se-acusam-de-violar-tregua-de-natal-de-48-horas/"],["Portal Tela","https://www.portaltela.com/internacional/2026/12/25/ucrania-russia-denunciam-violacoes-tregua-natal/"]]});
+
+HOME_LEAD = 'datafolha_congresso_32_25';
+HOME_ROW = ['peru_deslizamento_puno_23','ucrania_tregua_prorrogacao_24'];
+/* ===== FIM DOS DADOS 25/12 19h (passada 2b) ===== */
+
+/* ===== DADOS DA EDIÇÃO 19h (2026-12-25) — passada 2c (correções e ampliações verificadas) ===== */
+_UO25("cuba_exercicios_guantanamo_22", {"ed":"mundo","k":"Mundo · EUA · Cuba","hora":"25/12",
+"t":"Trump diz que decisão sobre ação militar em Cuba sai nas próximas semanas; Pentágono fala em exercícios em Guantánamo",
+"sub":"Trump disse à NBC que ainda não sabe se Cuba fabrica armas; o presidente cubano, Miguel Díaz-Canel, advertiu que uma invasão encontraria “um inferno na Terra”.",
+"resumo":"Trump disse à NBC, na quinta-feira (24), que o governo definirá nas próximas semanas se há necessidade de ação militar em Cuba. O Pentágono trata o deslocamento de militares a Guantánamo como rotineiro e afirma que os reforços participarão de exercícios. Em 19 de dezembro, o presidente cubano, Miguel Díaz-Canel, disse não desejar confronto, mas advertiu que uma invasão encontraria “um inferno na Terra”.",
+"upd":"Trump diz à NBC que a decisão sobre ação militar sai nas próximas semanas; o Pentágono confirma reforço em Guantánamo para exercícios.",
+"fundo":[
+["p","O presidente americano, Donald Trump, disse na quinta-feira (24), em entrevista à NBC News, que o governo definirá nas próximas semanas se há necessidade de ação militar em Cuba. Na mesma entrevista, afirmou que ainda não sabe se a ilha fabrica armas e que é cedo no cronograma para Cuba, segundo a Rádio Itatiaia."],
+["p","O Pentágono reforçou a base de Guantánamo com centenas de militares, incluindo fuzileiros navais, segundo a Exame. A ABC News, citada pela mesma reportagem, afirma que cerca de 3 mil militares já estão na base. O órgão classifica o deslocamento como rotineiro e diz que os reforços participarão de exercícios nas próximas semanas, sem informar o calendário de chegada."],
+["p","Em nota citada pelo UOL e reproduzida pela Exame, o Pentágono afirmou estar pronto para executar qualquer missão determinada pelo comandante em chefe."],
+["p","Do lado cubano, o presidente Miguel Díaz-Canel afirmou, em 12 de dezembro, que nenhuma potência estrangeira governará, dominará ou controlará Cuba e que o país está preparado para pagar o preço máximo. Em 19 de dezembro, disse não desejar confronto com os Estados Unidos, mas advertiu que uma invasão encontraria “um inferno na Terra”, e se declarou disposto a negociar."],
+["p","Em dezembro, Trump disse à NBC que acredita que “algo vai acontecer com Cuba” antes do fim do mandato. Segundo fontes da própria NBC, o Pentágono planejava enviar centenas de militares a treinamentos na Baía de Guantánamo, e essas fontes afirmam que nenhuma operação foi ordenada. Marco Rubio evitou confirmar planos militares ou negociações, segundo a Itatiaia."],
+["p","O contexto citado pelas reportagens é a operação militar dos Estados Unidos na Venezuela, em janeiro, que capturou Nicolás Maduro, e que deu força à hipótese de ação em Cuba."],
+["h","O que vem agora"],
+["p","Trump disse que a decisão sobre uma eventual ação militar sai “nas próximas semanas”. Não há data definida, e o Pentágono não informou o calendário de chegada das tropas."]
+],
+"fontes":[["Exame","https://exame.com/mundo/eua-cuba-tropas-guantanamo-ameacas-trump/"],["Itatiaia","https://www.itatiaia.com.br/mundo/trump-sinaliza-decisao-sobre-possivel-acao-militar-em-cuba-para-as-proximas-semanas/"]]});
+
+_UO25("ma_sarney_sirio_libanes_20", {"ed":"regioes","reg":"ne","k":"Regiões · Maranhão · Saúde","hora":"25/12",
+"t":"Sarney melhora, está consciente e pode deixar a UTI na próxima semana; médicos avaliam transferência para o quarto",
+"sub":"O ex-presidente, de 96 anos, trata broncopneumonia e infecção urinária no Sírio-Libanês, em São Paulo, onde está internado desde 18 de dezembro.",
+"resumo":"O ex-presidente José Sarney, de 96 anos, apresentou melhora no quadro de saúde, está consciente e lúcido, e pode ser transferido da UTI para um quarto na próxima semana, segundo o Estadão. Ele segue internado no Hospital Sírio-Libanês, em São Paulo, para tratar broncopneumonia e infecção urinária.",
+"upd":"Equipe médica avalia transferência da UTI para o quarto na próxima semana; Sarney está consciente e lúcido.",
+"fundo":[
+["p","O ex-presidente José Sarney apresentou melhora no quadro de saúde, está consciente e lúcido, e pode ser transferido da UTI para um quarto na próxima semana, segundo apuração do Estadão publicada nesta sexta-feira (25). Os médicos falam com cautela por causa da idade avançada e de comorbidades."],
+["p","Sarney segue na UTI do Hospital Sírio-Libanês, em São Paulo, para tratar broncopneumonia e infecção urinária. Na quarta-feira (23), a equipe reposicionou um dreno colocado na pleura, que ajuda a retirar o líquido acumulado e melhora a respiração, segundo o Estadão."],
+["p","A internação atual começou em São Luís. Em 17 de dezembro, ele foi internado no UDI Hospital, três dias depois de receber alta por infecção urinária. No dia 18, foi transferido para São Paulo em UTI aérea e internado no Sírio-Libanês."],
+["p","O relatório médico de 18 de dezembro, assinado pelo diretor clínico do hospital, Álvaro Sarkis, e pelo diretor técnico substituto, Sergio Samir Arap, afirmava que o paciente estava clinicamente estável. Um médico que acompanha o ex-presidente disse, depois, que ele está lúcido, conversando e contando histórias, segundo o Metrópoles."],
+["p","Em outubro de 2026, Sarney foi hospitalizado no Maranhão e passou por cirurgia para tratar uma obstrução intestinal. Na ocasião, recebeu visita do presidente Lula. Sarney foi presidente da República entre 1985 e 1990, o primeiro civil a ocupar o cargo depois do regime militar."],
+["h","O que vem agora"],
+["p","A equipe médica avalia a transferência para o quarto na próxima semana, com cautela por causa da idade e das comorbidades. A reportagem não informa data de alta hospitalar."]
+],
+"fontes":[["InfoMoney","https://www.infomoney.com.br/politica/jose-sarney-melhora-quadro-saude-uti/"],["DGABC","https://www.dgabc.com.br/Noticia/4376240/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti"],["Diario de Pernambuco","https://www.diariodepernambuco.com.br/brasil/2026/12/11732471-sarney-apresenta-melhora-esta-consciente-e-pode-deixar-uti-na-proxima-semana.html"],["Metrópoles","https://metropoles.com/sao-paulo/sarney-esta-lucido-e-contando-historias-diz-medico-do-ex-presidente"]]});
+
+ORDER.mundo = _top(ORDER.mundo, ["ucrania_tregua_prorrogacao_24","cuba_exercicios_guantanamo_22"]);
+/* ===== FIM DOS DADOS 25/12 19h (passada 2c) ===== */
