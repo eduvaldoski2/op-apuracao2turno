@@ -4,7 +4,7 @@ _N('marinho_senado_regras_stf_pec_26', {ed:'politica', k:'Política · Senado ·
  sub:'O senador do PL propõe mandatos fixos, idade mínima e lista de nomes, e pretende usar a vaga aberta há mais de um ano no Supremo como moeda de troca com Lula; a eleição é em 1º de fevereiro.',
  dado:{n:'41 de 81', l:'votos necessários para vencer a eleição do Senado, em 1º de fevereiro de 2027'},
  resumo:'Aliados do senador Rogério Marinho (PL-RN), candidato à presidência do Senado, dizem que a primeira medida dele, se vencer a eleição de 1º de fevereiro, será mudar as regras de indicação de ministros do Supremo, por meio de PEC, antes de tratar de impeachment. A proposta prevê mandatos fixos, idade mínima, indicado que seja juiz de carreira e lista de nomes para o presidente. Marinho disputa com Davi Alcolumbre, apoiado por PT, MDB, União Brasil, PP e PSB.',
- fundo:`O senador Rogério Marinho (PL-RN), líder da oposição e candidato à presidência do Senado, pretende fazer da mudança nas regras de indicação de ministros do Supremo Tribunal Federal (STF) a primeira prioridade se vencer a eleição de fevereiro, antes de qualquer pedido de impeachment de magistrados. A estratégia foi revelada pela coluna Painel, da Folha, na sexta-feira (25), com base em aliados e em um interlocutor do senador.
+ fundo:`O senador Rogério Marinho (PL-RN), líder da oposição e candidato à presidência do Senado, pretende fazer da mudança nas regras de indicação de ministros do Supremo Tribunal Federal (STF) a primeira prioridade se vencer a eleição de fevereiro, antes de qualquer pedido de impeachment de magistrados. A estratégia foi revelada em coluna de bastidores na sexta-feira (25), com base em aliados e em um interlocutor do senador.
 
 ## O que Marinho quer mudar
 

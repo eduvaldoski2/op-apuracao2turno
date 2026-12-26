@@ -4,7 +4,7 @@ _N('banco_brasil_esim_correios_26', {ed:'economia', k:'Economia · Bancos · Tel
  sub:'A venda usa a estrutura dos cartões-presente do Shopping BB e abre a porta para outros parceiros; o banco avaliava, desde janeiro, entrar no mercado de telefonia móvel.',
  dado:{n:'R$ 30 a R$ 75', l:'faixa de preço dos planos pré-pagos de 10 GB a 35 GB; o eSIM custa R$ 5 à parte'},
  resumo:'O Banco do Brasil (BB) começou a vender o eSIM da Correios Celular no Shopping BB, o marketplace do aplicativo do banco. Os planos são pré-pagos, de R$ 30 a R$ 75, com 10 GB a 35 GB de internet, e o chip virtual custa R$ 5. O cliente paga no app e recebe um código QR para instalar a linha. O banco diz que o modelo, o mesmo dos cartões-presente, pode receber outros parceiros. Em janeiro, o BB negou ter lançado operadora própria, mas afirmou avaliar oportunidades.',
- fundo:`O Banco do Brasil (BB) passou a vender no aplicativo o eSIM da Correios Celular, a operadora móvel virtual dos Correios. O produto aparece no Shopping BB, o marketplace integrado ao app do banco, e permite contratar uma linha pré-paga sem comprar chip físico. Os planos custam de R$ 30 a R$ 75 e trazem de 10 gigabytes (GB) a 35 GB de internet, informa a Agência Brasil.
+ fundo:`O Banco do Brasil (BB) passou a vender no aplicativo o eSIM da Correios Celular, a operadora móvel virtual dos Correios. O produto aparece no Shopping BB, o marketplace integrado ao app do banco, e permite contratar uma linha pré-paga sem comprar chip físico. Os planos custam de R$ 30 a R$ 75 e trazem de 10 gigabytes (GB) a 35 GB de internet.
 
 ## Como funciona a contratação
 

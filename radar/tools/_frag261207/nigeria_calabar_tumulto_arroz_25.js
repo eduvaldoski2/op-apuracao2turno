@@ -1,6 +1,7 @@
 // ED: mundo
 _N('nigeria_calabar_tumulto_arroz_25', {ed:'mundo', k:'Mundo · Nigéria', hora:'25/12',
  t:'Boato sobre distribuição de arroz de Natal causa tumulto com 19 mortos em Calabar, na Nigéria; polícia ouve organizadores ligados a um senador',
+ upd:'A polícia nigeriana passou a ouvir organizadores ligados a um senador, e a Anistia Internacional eleva o balanço a 20 mortos.',
  sub:'A polícia diz que não havia distribuição anunciada neste ano, e a Anistia Internacional fala em 20 mortos e ao menos 180 mortes em tumultos por comida no país desde 2023.',
  dado:{n:'19 mortos', l:'balanço da polícia do estado de Cross River: 15 mulheres, três ou quatro homens e um menor, além de 12 feridos'},
  resumo:'Pelo menos 19 pessoas morreram e 12 ficaram feridas na madrugada de sexta-feira (25) em Calabar, no sul da Nigéria, quando uma multidão correu para um prédio onde acreditava haver distribuição de arroz de Natal. A polícia diz que nenhuma distribuição havia sido anunciada e que ainda não sabe o que provocou o tumulto. Os organizadores de eventos semelhantes, realizados em anos anteriores por um senador, foram chamados a depor. A Anistia Internacional calcula 20 mortos e ao menos 180 mortes do tipo desde 2023.',

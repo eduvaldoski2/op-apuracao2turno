@@ -5,7 +5,7 @@ _N('bastidor_mst_mda_machiaveli_26', {ed:'politica', k:'Política · Governo Lul
  dado:{n:'19 entidades', l:'assinaram cartas para manter Machiaveli no ministério, segundo coluna publicada em 8 de dezembro'},
  resumo:'A cúpula do Movimento dos Trabalhadores Rurais Sem Terra (MST) pediu ao presidente Lula, em reunião na terça (22), que a ministra do Desenvolvimento Agrário, Fernanda Machiaveli, não seja mantida no quarto mandato. O movimento indica o coordenador nacional, João Paulo Rodrigues. A Contag, maior entidade de trabalhadores rurais, e outras organizações defendem a permanência da ministra, que tem o apoio da primeira-dama Janja. Lula não anunciou decisão sobre a pasta.',
  fonteunica:false,
- fundo:`A cúpula do Movimento dos Trabalhadores Rurais Sem Terra (MST) pediu ao presidente Luiz Inácio Lula da Silva, em reunião na terça-feira (22), que a ministra do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, não seja mantida na pasta no quarto mandato. A informação é da Folha, que registra que a ministra não participou do encontro. Lula não anunciou até agora quem ficará com o ministério, que não consta entre os nomes confirmados.
+ fundo:`A cúpula do Movimento dos Trabalhadores Rurais Sem Terra (MST) pediu ao presidente Luiz Inácio Lula da Silva, em reunião na terça-feira (22), que a ministra do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, não seja mantida na pasta no quarto mandato. A ministra não participou do encontro. Lula não anunciou até agora quem ficará com o ministério, que não consta entre os nomes confirmados.
 
 ## O pedido do MST e a disputa pelos números
 
