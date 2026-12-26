@@ -158,8 +158,8 @@
         "bastidor_planalto_camilo_mello_26",
         "trabuco_comunicacao_fazenda_chagas_26"
       ],
-      "verificada": "2026-12-26-11h",
-      "fato_novo": true,
+      "verificada": "2026-12-26-19h",
+      "fato_novo": false,
       "ultimo_fato": "24/12: o Ministério da Fazenda confirmou Helena Chagas, ex-ministra-chefe da Secom no governo Dilma, para chefiar a comunicação da pasta na gestão de Trabuco; posse prevista em 5/1/2027. Bastidores de 26/12 sobre Meio Ambiente e Desenvolvimento Agrário seguem sem confirmação oficial.",
       "proximo": "Fechamento das pastas em aberto antes da posse, em 5/1/2027."
     },
@@ -324,10 +324,10 @@
         "congresso_recesso_23",
         "congresso_pauta_2027_25"
       ],
-      "verificada": "2026-12-26-07h",
-      "fato_novo": false,
-      "ultimo_fato": "Sem fato novo em 26/12 (capas e buscas das 07h). Último: 25/12: o Congresso deixou para 2027 o marco da IA (votação adiada, novo relatório em fevereiro), o teto do Simples (sem consenso sobre a compensação) e a MP das bets (prazo até 4/3/2027). Os trabalhos voltam em 1º/2/2027.",
-      "proximo": "Eleição dos presidentes da Câmara e do Senado, em fevereiro, e instalação das comissões."
+      "verificada": "2026-12-26-19h",
+      "fato_novo": true,
+      "ultimo_fato": "24/12: Hugo Motta (Câmara) e Davi Alcolumbre (Senado) articulam a reeleição; a eleição das Mesas está marcada para 1º/2/2027 e o PL, dividido, lançou Rogério Marinho para o Senado.",
+      "proximo": "Eleição das Mesas Diretoras em 1º de fevereiro de 2027."
     },
     {
       "id": "seguranca-publica",
@@ -671,10 +671,10 @@
         "russia_ucrania_violacoes_tregua_24",
         "finlandia_objeto_abatido_russia_26"
       ],
-      "verificada": "2026-12-26-11h",
-      "fato_novo": false,
-      "ultimo_fato": "25/12 à noite e 26/12: a trégua de Natal terminou sem prorrogação, com acusações mútuas de violação e explosões em Kiev; Finlândia abateu objeto vindo da Rússia.",
-      "proximo": "Tréguas mediadas pelos EUA em 31/12 a 2/1 e 6 a 8/1."
+      "verificada": "2026-12-26-19h",
+      "fato_novo": true,
+      "ultimo_fato": "26/12: o fim da trégua de Natal de 48 horas foi seguido de explosões em Kiev; Moscou acusa Kiev de 3.556 violações da pausa.",
+      "proximo": "Próximas pausas previstas: 31/12 a 2/1 e 6/1 a 8/1."
     },
     {
       "id": "israel-governo",
@@ -705,10 +705,10 @@
         "exercito_obuseiros_israel_23",
         "brasil_israel_obuseiros_atmos_elbit_26"
       ],
-      "verificada": "2026-12-26-15h",
+      "verificada": "2026-12-26-19h",
       "fato_novo": true,
-      "ultimo_fato": "Netanyahu convocou protesto para as 20h30 deste sábado (26/12) em Tel Aviv, após ato da semana passada com 43 policiais feridos e 45 detidos; Eisenkot convocou Conselho de Segurança Nacional para domingo (27/12).",
-      "proximo": "Protesto de sábado (26/12) e reunião do Conselho de Segurança Nacional no domingo (27/12)."
+      "ultimo_fato": "26/12: Netanyahu convocou novo ato para as 20h30 de sábado no cruzamento das ruas Begin e Kaplan, em Tel Aviv; Eisenkot convocou para domingo (27/12) o Conselho de Segurança Nacional sobre violência e incitação. O ato de 19/12 deixou 43 policiais feridos e 45 detidos.",
+      "proximo": "Reunião do Conselho de Segurança Nacional de Israel no domingo (27/12)."
     },
     {
       "id": "ira-oriente-medio",
@@ -732,10 +732,10 @@
         "ira_cantora_chibatadas_24",
         "hormuz_bloqueio_petroleiros_20"
       ],
-      "verificada": "2026-12-25-15h",
+      "verificada": "2026-12-26-19h",
       "fato_novo": true,
-      "ultimo_fato": "24/12: o presidente Trump disse que não há planos de intervenção militar contra o Irã no momento, o que reduziu o temor de ação militar e derrubou o petróleo.",
-      "proximo": "Sem prazo definido; acompanhar declarações americanas e a movimentação militar na região."
+      "ultimo_fato": "25/12: a Guarda Revolucionária do Irã ameaçou paralisar por dois ou três anos a produção regional de petróleo e gás se o território for atacado por via aérea de novo; em 23/12 Trump disse que não há pressa para atacar.",
+      "proximo": "Acompanhar declarações de Trump e a disputa pelo Estreito de Ormuz."
     },
     {
       "id": "equipe-interpol-sul",
@@ -887,8 +887,8 @@
         "co_brb_fux_homologa_19",
         "df_brb_lei_estatal_sancionada_25"
       ],
-      "verificada": "2026-12-26-15h",
-      "fato_novo": true,
+      "verificada": "2026-12-26-19h",
+      "fato_novo": false,
       "ultimo_fato": "MP 1.408/2026 publicada em 20/12 segue o acordo homologado por Fux (18/12): estatal do DF, R$ 24 bi segregados e empréstimo de R$ 3 bi da Caixa; efetivação depende da adesão integral dos cinco tribunais (Agência Brasil, 20-21/12).",
       "proximo": "Criação da estatal pelo GDF, convênios com os tribunais e entrada da Caixa na administração; sem prazo definido."
     },
@@ -902,10 +902,10 @@
         "libano_hezbollah_protestos_08",
         "lib_hezbollah_greve_08"
       ],
-      "verificada": "2026-12-26-07h",
-      "fato_novo": false,
-      "ultimo_fato": "Sem fato novo em 26/12 (capas e buscas das 07h). Último: Sem fato novo em 25/12 (capas e buscas das 07h). Último: 20/12: Hezbollah leva cerca de 200 mil às ruas de Beirute; tiroteio após o ato mata duas pessoas.",
-      "proximo": "Investigação das mortes; continuidade dos protestos e caso no Conselho Judicial."
+      "verificada": "2026-12-26-19h",
+      "fato_novo": true,
+      "ultimo_fato": "26/12: o Hezbollah retomou os protestos depois da trégua de Natal e bloqueou as vias de acesso ao aeroporto de Beirute; os voos foram suspensos na manhã de domingo (27/12).",
+      "proximo": "Continuidade dos protestos, que já duram três semanas, contra a decisão do governo sobre os explosivos do grupo."
     },
     {
       "id": "juscelino-stf",
@@ -960,9 +960,9 @@
         "brasil_repudia_eua_cuba_itamaraty_26",
         "cuba_navio_williams_26"
       ],
-      "verificada": "2026-12-26-15h",
+      "verificada": "2026-12-26-19h",
       "fato_novo": true,
-      "ultimo_fato": "Trump disse à NBC News, na quinta (24/12), que decide nas próximas duas semanas se ordena operação militar contra Cuba; Trinidad e Tobago rompeu relações com Havana (25/12, segundo o DN).",
+      "ultimo_fato": "26/12: a AFP identificou cerca de 20 aviões-tanque deslocados para bases na Flórida em 24 horas; Trump disse à NBC (24/12) que decide em duas semanas se ordena operação militar.",
       "proximo": "Decisão de Trump prometida para até cerca de 7/1/2027, sem data firme."
     }
   ],
@@ -974,13 +974,13 @@
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-26-11h",
-      "achado": "Equador: 17 mortos por chuvas ligadas ao El Niño, com alerta máximo (26/12); Peru e Paraguai com mortes do mesmo fenômeno."
+      "feita": "2026-12-26-19h",
+      "achado": "Paraguai: rio em recorde em Assunção (9,02 m), catástrofe climática e 28 mortos; Equador: 17 mortos em Esmeraldas e alerta máximo; Peru: 73 mortos em San Gabán (EFE, 26/12)."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-26-15h",
-      "achado": "Boko Haram mata 56 soldados no Chade, com balanço oficial divulgado em 25/12; Netanyahu convoca novo protesto em Tel Aviv (26/12)."
+      "feita": "2026-12-26-19h",
+      "achado": "Gaza: ataques em Beit Lahiya e Shati com 4 mortos (Al Jazeera); Irã: Guarda ameaça paralisar petróleo (EFE, 25/12); Ucrânia: fim da trégua seguido de explosões em Kiev; Líbano: Hezbollah bloqueia aeroporto de Beirute."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
@@ -989,18 +989,18 @@
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Governo bloqueou mais de 126 mil sites de bets ilegais em 2026 (balanço do MJSP); Anvisa manda recolher três produtos (DOU de 24/12).",
-      "feita": "2026-12-26-15h"
+      "achado": "Reino Unido proíbe patrocínio de bets sem licença na Premier League a partir de 2027/28 (CNN Brasil, ABola); petróleo caiu cerca de 3% em 23/12 após Trump descartar ataque imediato ao Irã.",
+      "feita": "2026-12-26-19h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-26-15h",
-      "achado": "Decreto 13.218/2026 de indulto de Natal publicado em 23/12, com exclusões de facções, hediondos e condenados do 8 de janeiro."
+      "feita": "2026-12-26-19h",
+      "achado": "Lula confirma que vai a Davos (18 a 22/1), diz que 20 das 41 pastas têm nome oficializado e confirma Kassab (Cidades) e Fátima Bezerra (Mulheres)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-26-07h",
-      "achado": "Congresso: recesso; resolução do Conanda suspensa; Marinho quer priorizar PEC das indicações ao STF se presidir o Senado."
+      "feita": "2026-12-26-19h",
+      "achado": "Motta e Alcolumbre articulam reeleição; eleição das Mesas em 1º/2/2027; PL dividido na Câmara (O Tempo, 24/12)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
@@ -1019,8 +1019,8 @@
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-26-11h",
-      "achado": "Sul: incêndio em Porto Belo (SC) com 14 mortos (25/12). Nordeste: BNB abre concurso com 744 vagas (24/12). Demais sub-regiões não varridas nesta passada."
+      "feita": "2026-12-26-19h",
+      "achado": "MG: vazamento em laboratório em Vespasiano (23 atendidos); AL: feminicídio na Ponta Verde (Maceió); RJ: Justiça manda Light restabelecer energia em 24h; SP: 26 km de lentidão no litoral e 85 acidentes no interior."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
