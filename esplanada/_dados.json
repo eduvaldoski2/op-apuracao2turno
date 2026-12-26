@@ -1,6 +1,6 @@
 {
   "atualizado": "26/12/2026",
-  "edicao": "07h",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -407,22 +407,23 @@
           "nome": "Cidades",
           "hoje": "",
           "nova": false,
-          "nota": "O MDB, que comandava a área, deve perder a pasta para o PSD (Exame, 21/12).",
+          "nota": "Pasta que era do MDB passa ao PSD, segundo a live de 26/12.",
           "nomes": [
             {
               "nome": "Gilberto Kassab",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PSD-SP",
-              "obs": "Lula já o convidou, segundo a Exame (21/12), e o MDB fechou três pastas sem Cidades. Ainda não há anúncio oficial do Planalto nem de Kassab.",
-              "fonte": "Exame (21/12)",
+              "obs": "Anunciado por Lula em live com o deputado André Janones neste sábado (26/12), para assumir em janeiro de 2027. A pasta, antes do MDB, passa ao PSD.",
+              "fonte": "Planalto/Lula (anúncio em live, 26/12); O Liberal (26/12); SBT News (26/12)",
               "tendencia": "alta"
             },
             {
               "nome": "Eduardo Paes",
               "status": "rumor",
               "partido": "PSD-RJ",
-              "obs": "O PSD apresentou o nome do ex-prefeito do Rio para a Esplanada. Ele era o nome cogitado antes para Cidades.",
-              "fonte": "TV Sim Brasil (21/12)"
+              "obs": "O PSD apresentou o nome do ex-prefeito do Rio para a Esplanada, mas Lula anunciou Kassab para Cidades em 26/12.",
+              "fonte": "TV Sim Brasil (21/12)",
+              "tendencia": "queda"
             }
           ]
         },
@@ -807,31 +808,33 @@
               "nome": "Márcia Lopes",
               "status": "rumor",
               "partido": "",
-              "obs": "A atual ministra é citada como cotada para a pasta no balanço do Metrópoles, que a lista entre as seis sem definição. Sem anúncio oficial.",
-              "fonte": "Metrópoles (24/12)"
+              "obs": "Perdeu a vaga: Lula anunciou Fátima Bezerra para a pasta em 26/12.",
+              "fonte": "O Liberal (26/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Luna Zarattini",
               "status": "rumor",
               "partido": "PT-SP",
-              "obs": "A deputada eleita é a favorita, e a indicação cabe a Janja, segundo a Folha. Ela também é cotada para a Prefeitura de São Paulo em 2028.",
-              "fonte": "Ric (17/12), Agenda do Poder (17/12)",
-              "tendencia": "alta"
+              "obs": "Era apontada como favorita, mas Lula anunciou Fátima Bezerra para a pasta em 26/12.",
+              "fonte": "O Liberal (26/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Luciana Santos",
               "status": "rumor",
               "partido": "PCdoB-PE",
               "obs": "Lula planejava mandar o PCdoB para as Mulheres, mas agora ela é cotada para o Meio Ambiente.",
-              "fonte": "Brasil em Folhas (16/12)",
+              "fonte": "Brasil em Folhas (16/12); O Liberal (26/12)",
               "tendencia": "queda"
             },
             {
               "nome": "Fátima Bezerra",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-RN",
-              "obs": "Lula a sondou para a pasta, mas ela quer um ministério de mais peso. Também já foi citada para o Desenvolvimento Social.",
-              "fonte": "Metrópoles (18/12)"
+              "obs": "Anunciada por Lula em live neste sábado (26/12), no lugar de Márcia Lopes. Governadora do Rio Grande do Norte, assume em janeiro de 2027.",
+              "fonte": "Planalto/Lula (anúncio em live, 26/12); O Liberal (26/12); SBT News (26/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -1119,6 +1122,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "26/12",
+      "edicao": "15h",
+      "t": "Lula anuncia em live Kassab nas Cidades e Fátima Bezerra nas Mulheres; sobe para 20 o número de confirmados",
+      "fina": "Na live com o deputado André Janones neste sábado (26), Lula anunciou Gilberto Kassab (PSD) para o Ministério das Cidades, antes do MDB, e a governadora Fátima Bezerra (PT-RN) para as Mulheres, no lugar de Márcia Lopes. Os demais nomes ficam, segundo Lula, para a virada do ano (31/12 ou 1º/1). A posse é em 5/1/2027.",
+      "url": "https://oliberal.com/politica/lula-anuncia-gilberto-kassab-e-fatima-bezerra-como-ministros-a-partir-de-2027-1.1207451",
+      "materia": ""
+    },
     {
       "data": "26/12",
       "edicao": "07h",
