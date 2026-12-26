@@ -705,10 +705,10 @@
         "exercito_obuseiros_israel_23",
         "brasil_israel_obuseiros_atmos_elbit_26"
       ],
-      "verificada": "2026-12-26-11h",
-      "fato_novo": false,
-      "ultimo_fato": "26/12: o Brasil fechou a compra de dois obuseiros da israelense Elbit (US$ 7,96 mi) após 31 meses de impasse; não houve registro do protesto convocado para sábado (26) até a edição; o último foi em 19/12 em Tel Aviv.",
-      "proximo": "Protestos convocados por Netanyahu e eventual encontro de Eisenkot com o premiê."
+      "verificada": "2026-12-26-15h",
+      "fato_novo": true,
+      "ultimo_fato": "Netanyahu convocou protesto para as 20h30 deste sábado (26/12) em Tel Aviv, após ato da semana passada com 43 policiais feridos e 45 detidos; Eisenkot convocou Conselho de Segurança Nacional para domingo (27/12).",
+      "proximo": "Protesto de sábado (26/12) e reunião do Conselho de Segurança Nacional no domingo (27/12)."
     },
     {
       "id": "ira-oriente-medio",
@@ -887,10 +887,10 @@
         "co_brb_fux_homologa_19",
         "df_brb_lei_estatal_sancionada_25"
       ],
-      "verificada": "2026-12-26-11h",
+      "verificada": "2026-12-26-15h",
       "fato_novo": true,
-      "ultimo_fato": "26/12: o GDF criou estatal para administrar a reestruturação do BRB e absorver o passivo da relação com o Master; a Caixa empresta R$ 3 bi.",
-      "proximo": "Adesão dos tribunais à MP e divulgação do balanço do banco."
+      "ultimo_fato": "MP 1.408/2026 publicada em 20/12 segue o acordo homologado por Fux (18/12): estatal do DF, R$ 24 bi segregados e empréstimo de R$ 3 bi da Caixa; efetivação depende da adesão integral dos cinco tribunais (Agência Brasil, 20-21/12).",
+      "proximo": "Criação da estatal pelo GDF, convênios com os tribunais e entrada da Caixa na administração; sem prazo definido."
     },
     {
       "id": "libano-hezbollah",
@@ -960,17 +960,17 @@
         "brasil_repudia_eua_cuba_itamaraty_26",
         "cuba_navio_williams_26"
       ],
-      "verificada": "2026-12-26-11h",
+      "verificada": "2026-12-26-15h",
       "fato_novo": true,
-      "ultimo_fato": "26/12: navio-base da Marinha dos EUA Hershel \"Woody\" Williams foi filmado a cerca de 12 km da praia de Playa Covarrubias (vídeo de 24/12, verificado pela Reuters); o Pentágono fala em exercícios no Caribe. Trump disse na quinta (24) que decide em cerca de duas semanas.",
-      "proximo": "Decisão de Trump prometida para as próximas semanas, sem data."
+      "ultimo_fato": "Trump disse à NBC News, na quinta (24/12), que decide nas próximas duas semanas se ordena operação militar contra Cuba; Trinidad e Tobago rompeu relações com Havana (25/12, segundo o DN).",
+      "proximo": "Decisão de Trump prometida para até cerca de 7/1/2027, sem data firme."
     }
   ],
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-26-11h",
-      "achado": "Sem queda ou prisão de chefe de Estado nas buscas de 26/12; navio dos EUA filmado perto de Cuba (vídeo de 24/12 verificado pela Reuters)."
+      "feita": "2026-12-26-15h",
+      "achado": "Sem queda ou prisão de chefe de Estado nas buscas de 26/12; Trump disse, em entrevista à NBC (24/12), que decide em duas semanas sobre ação militar contra Cuba."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
@@ -979,23 +979,23 @@
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-26-11h",
-      "achado": "Finlândia informa nova violação de espaço aéreo por avião russo (26/12); trégua de Natal na Ucrânia terminou sem prorrogação."
+      "feita": "2026-12-26-15h",
+      "achado": "Boko Haram mata 56 soldados no Chade, com balanço oficial divulgado em 25/12; Netanyahu convoca novo protesto em Tel Aviv (26/12)."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-26-11h",
-      "achado": "Navio dos EUA perto de Cuba (26/12); China pediu que Washington cesse ameaças, segundo reportagens de 24/12."
+      "feita": "2026-12-26-15h",
+      "achado": "Congresso dos EUA aprovou lei de controle de chips de IA; Ministério do Comércio chinês prometeu contramedidas (24/12)."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Sem crise bancária nova nas buscas de 26/12; B3 volta a operar na segunda (28).",
-      "feita": "2026-12-26-11h"
+      "achado": "Governo bloqueou mais de 126 mil sites de bets ilegais em 2026 (balanço do MJSP); Anvisa manda recolher três produtos (DOU de 24/12).",
+      "feita": "2026-12-26-15h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-26-11h",
-      "achado": "Fazenda confirma Helena Chagas na comunicação (24/12); bastidores sobre Meio Ambiente e Desenvolvimento Agrário sem confirmação oficial."
+      "feita": "2026-12-26-15h",
+      "achado": "Decreto 13.218/2026 de indulto de Natal publicado em 23/12, com exclusões de facções, hediondos e condenados do 8 de janeiro."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
@@ -1004,8 +1004,8 @@
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-26-11h",
-      "achado": "PGR pediu que Fachin reassuma o caso Master (24/12); sem decisão de Fachin nas buscas de 26/12."
+      "feita": "2026-12-26-15h",
+      "achado": "Datafolha (16 a 17/12): avaliação negativa do STF cai de 47% para 40%."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
