@@ -7,6 +7,7 @@
    "prio": "P0",
    "aberta": true,
    "materias": [
+    "paraguai_missao_bombeiros_lula_27",
     "paraguai_ueno_ips_21",
     "paraguai_ueno_15",
     "paraguai_ueno_leilao_09",
@@ -24,9 +25,9 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-27-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: Páginas de 25/12 (Plantão Brasil) e de 07/11 (AJN1) relatam impeachment de Santiago Peña e prisão, mas com datas divergentes entre si (destituição em 6/11 ou 7/11; prisão em 16/11 ou logo após a decisão); a revisão dos fatos fica penden",
+   "verificada": "2026-12-27-19h",
+   "fato_novo": true,
+   "ultimo_fato": "27/12: o presidente do Paraguai, Santiago Peña, agradece a Lula a missão humanitária com 38 bombeiros brasileiros após enchentes no país. Sem novidade sobre o caso Ueno nas buscas de 27/12.",
    "proximo": "Possível denúncia sobre o dinheiro do IPS e novos documentos da defesa de Julio Rey."
   },
   {
@@ -35,15 +36,16 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "fachin_devolve_relatoria_mendonca_27",
     "fachin_mendonca_master_27",
     "uczai_mendonca_stf_16",
     "fachin_entrevista_plenario_marco_27",
     "ministros_stf_aproximacao_2027_25"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: Fachin diz que não defende o “indefensável” no caso Master, admite ferimentos pessoais e institucionais e prevê decisão do plenário entre a segunda quinzena de fevereiro e o fim de março; descarta acordo com o Congresso.",
-   "proximo": "Manifestação de Mendonça a partir de 7/1 (prazo de cinco dias) e decisão sobre o pedido da PGR."
+   "ultimo_fato": "27/12, 11h13: Fachin devolve a relatoria do caso Master a Mendonça; a PGR havia pedido que ele saísse e que quatro ministros fossem excluídos do sorteio. Fachin prevê decisão do plenário entre a segunda quinzena de fevereiro e o fim de março de 2027.",
+   "proximo": "Manifestação de Mendonça e decisão do plenário sobre o pedido da PGR."
   },
   {
    "id": "transicao-lula",
@@ -162,9 +164,9 @@
     "bastidor_planalto_camilo_mello_26",
     "trabuco_comunicacao_fazenda_chagas_26"
    ],
-   "verificada": "2026-12-27-15h",
-   "fato_novo": false,
-   "ultimo_fato": "27/12 (confirmado na busca das 11h): Kassab (PSD) nas Cidades e Fátima Bezerra (PT) nas Mulheres; Lula deixou para o réveillon os anúncios restantes, com 20 das 41 pastas oficializadas.",
+   "verificada": "2026-12-27-19h",
+   "fato_novo": true,
+   "ultimo_fato": "26/12 (live) e 27/12: Lula confirma Kassab (PSD) nas Cidades e Fátima Bezerra (PT) nas Mulheres; Camilo Santana vai à Casa Civil; 20 de 41 pastas têm nome. Os anúncios restantes saem em 30/12.",
    "proximo": "Anúncio das pastas restantes em 31/12 ou 1º/1 e posse em 5/1/2027."
   },
   {
@@ -191,7 +193,7 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: a ação de Flávio Bolsonaro contra a chapa Lula-Alckmin por abuso de poder econômico, protocolada em 10/12, segue com o corregedor Ricardo Villas Bôas Cueva.",
    "proximo": "Defesa de Lula e Alckmin e fase de instrução.",
@@ -227,9 +229,9 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: O PL assumiu a dívida de R$ 5,5 milhões da campanha de Flávio com a agência do marqueteiro Duda Lima; acordo de 14/11, pagamento em parcela única até 28/2/2027 com recursos do Fundo Partidário (prestação de contas ao TSE).",
+   "ultimo_fato": "27/12: O PL assumiu a dívida de R$ 5,5 milhões da campanha de Flávio com a agência de Duda Lima; acordo de 14/11, pagamento em parcela única até 28/2/2027 com recursos do Fundo Partidário.",
    "proximo": "Pagamento até 28/2/2027 e exame das contas de campanha pelo TSE; análise do material apreendido pela PF e manifestações das defesas no STF."
   },
   {
@@ -329,7 +331,7 @@
     "congresso_recesso_23",
     "congresso_pauta_2027_25"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: Hugo Motta (Câmara) e Davi Alcolumbre (Senado) articulam a reeleição; a eleição das Mesas está marcada para 1º/2/2027 e o PL, dividido, lançou Rogério Marinho para o Senado.",
    "proximo": "Eleição das Mesas Diretoras em 1º de fevereiro de 2027."
@@ -387,7 +389,7 @@
     "pgr_instituto_mendonca_venda_influencia_10",
     "moro_gilmar_depoimento_calunia_11"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: A MP que recria o Ministério da Segurança Pública, sob Geraldo Alckmin, foi publicada em 4/12 e abriga PF, PRF e Polícia Penal.",
    "proximo": "Estruturação da pasta e nomeações.",
@@ -415,7 +417,7 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: Lula celebrou, no pronunciamento de Natal, o fim da escala 6x1; as regras de transição já foram regulamentadas por decreto.",
    "proximo": "Acompanhamento da aplicação das regras de transição pelos setores."
@@ -597,7 +599,7 @@
     "eua_senado_chips_nvidia_21",
     "trabuco_equipe_fazenda_23"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24-26/12: Wall Street fechou em alta na véspera do Natal e a B3 volta a operar na segunda (28); o Planalto prepara o novo desenho da equipe econômica.",
    "proximo": "Pregões pós-Natal e formalização da equipe econômica.",
@@ -609,14 +611,15 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "somalia_remessas_trump_27",
     "eua_relatorio_fraude_midterms_21",
     "eua_epstein_veto_17",
     "eua_censo_imigrantes_13",
     "eua_epstein_processos_19"
    ],
-   "verificada": "2026-12-27-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 20/12: Trump diz que relatório sobre fraude e interferência nas eleições foi entregue e está sob sigilo; grupo de trabalho vai até 28/1.",
+   "verificada": "2026-12-27-19h",
+   "fato_novo": true,
+   "ultimo_fato": "27/12: Trump anuncia que pretende proibir por decreto as remessas de dinheiro dos EUA para a Somália, sob alegação de desvio para terroristas; o decreto ainda não foi publicado.",
    "proximo": "Desclassificação prometida, sem data.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
   },
@@ -677,9 +680,9 @@
     "ucrania_tregua_prorrogacao_24",
     "finlandia_objeto_abatido_russia_26"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: Zelenski anuncia que a Ucrânia atacou com mísseis próprios, pela primeira vez, a fábrica Elektrodetal, em Bryansk; a Rússia não se manifestou no texto consultado.",
+   "ultimo_fato": "27/12: Zelenski diz que a Ucrânia atacou com mísseis próprios, pela primeira vez, a fábrica Elektrodetal, em Bryansk; o governador russo fala em danos civis em Karachev, sem confirmação independente.",
    "proximo": "Resposta russa e evolução da trégua, sem data definida."
   },
   {
@@ -713,9 +716,9 @@
     "exercito_obuseiros_israel_23",
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: o presidente do Banco Central de Israel, Amir Yaron, anuncia renúncia para março de 2027 e critica a proposta do governo de elevar gastos militares em 2027; a saída ocorre após a posse de Eisenkot.",
+   "ultimo_fato": "27/12: o presidente do Banco de Israel, Amir Yaron, anuncia saída para o início de março de 2027 e critica a proposta de ampliar gastos militares em 2027.",
    "proximo": "Nomeação do sucessor de Yaron e o orçamento de 2027."
   },
   {
@@ -724,6 +727,7 @@
    "prio": "P2",
    "aberta": true,
    "materias": [
+    "ormuz_quatro_petroleiros_minas_27",
     "ira_ormuz_ataque_descartado_27",
     "houthis_riad_kingdom_centre_09",
     "f16_ormuz_05",
@@ -741,9 +745,9 @@
     "ira_cantora_chibatadas_24",
     "hormuz_bloqueio_petroleiros_20"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: autoridades iranianas dizem que petroleiros atingiram minas no Estreito de Ormuz (dois ou quatro navios, conforme a versão); os EUA não aparecem no texto consultado; sem confirmação independente.",
+   "ultimo_fato": "27/12: as Forças Armadas iranianas dizem que quatro petroleiros bateram em minas no Estreito de Ormuz; a EFE não conseguiu verificar a versão. Dezembro teve pelo menos 39 incidentes na região, segundo a UKMTO.",
    "proximo": "Resposta americana e confirmação independente dos incidentes; declarações de Trump sobre o Irã."
   },
   {
@@ -756,7 +760,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 1º/12: PF e Interpol firmam força-tarefa de 12 países; sem fato novo nas buscas de 21/12.",
    "proximo": "Operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -774,7 +778,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 22/12: Senado do Chile aprova Juan Andrés Fontaine para o Conselho do Banco Central por 38 votos a 2, com 2 abstenções; ele assume em 3 de fevereiro e vai até dezembro de 2029.",
    "proximo": "Nomeação de Fontaine para a presidência do BC, a cargo de Kast, sem prazo informado.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -791,7 +795,7 @@
    "ultimo_fato": "Até 22/12, o Foro Penal registrou 249 presos políticos libertados por indulto; estima 94 ainda detidos.",
    "proximo": "Efetivação dos indultos e novas libertações.",
    "aberta": true,
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -807,7 +811,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 23/12: Propag em Minas chega ao STF.",
    "proximo": "Decisão do STF e adesão formal.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -835,7 +839,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 2-3/12: Gaeco cumpre mandados em Barueri e Osasco; sem fato novo nas buscas de 21/12.",
    "proximo": "Denúncia e sindicâncias.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -849,7 +853,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 4/12: segunda etapa contrata 824 MW, total de cerca de 3 GW; sem fato novo nas buscas de 21/12.",
    "proximo": "Homologação, contratos e PL 3.716/2026.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -862,7 +866,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 2/12: Lula assina o projeto; relator não identificado nas buscas de 21/12.",
    "proximo": "Distribuição e relatoria no Congresso.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false
   },
   {
@@ -876,7 +880,7 @@
    "ultimo_fato": "O PL de R$ 250 milhões virou a Lei 11.385/26, sancionada e publicada no Diário Oficial de 8/12 (Folha do Leste). Sem fato novo verificado em 12/12.",
    "proximo": "Liberação dos recursos aos 92 municípios; a pauta pode ser fechada (lei sancionada).",
    "aberta": false,
-   "verificada": "2026-12-12-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "motivo": "Lei 11.385/26 publicada no Diário Oficial de 8/12, segundo a Folha do Leste."
   },
@@ -896,7 +900,7 @@
     "co_brb_fux_homologa_19",
     "df_brb_lei_estatal_sancionada_25"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: MP 1.408/2026 publicada em 20/12 segue o acordo homologado por Fux (18/12): estatal do DF, R$ 24 bi segregados e empréstimo de R$ 3 bi da Caixa; efetivação depende da adesão integral dos cinco tribunais (Agência Brasil, 20-21/12).",
    "proximo": "Criação da estatal pelo GDF, convênios com os tribunais e entrada da Caixa na administração; sem prazo definido."
@@ -912,9 +916,9 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: o Irã condena a morte de Bilal Abu Issa e pede ação do Conselho de Segurança da ONU; Israel atacou também um depósito de armas no Vale do Bekaa; o presidente Aoun condena os bombardeios.",
+   "ultimo_fato": "26/12 (sábado): Israel confirma a morte de Bilal Abu Issa, chefe do estado-maior do Hezbollah, num ataque perto de Beirute; o Irã fala em ato terrorista e o governo libanês condena o bombardeio.",
    "proximo": "Resposta do Hezbollah e continuidade dos bombardeios, que Israel sinalizou."
   },
   {
@@ -926,7 +930,7 @@
     "ma_juscelino_filho_dino_codevasf_21",
     "juscelino_filho_stf_15_14"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 15/12: julgamento retirado da pauta virtual para sessão presencial; sem nova data nas buscas de 21/12.",
    "proximo": "Nova data na Primeira Turma."
@@ -939,7 +943,7 @@
    "materias": [
     "rio_bonito_prefeito_morto_09"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: a Polícia Civil identificou e prendeu o segundo suspeito, Léo Burunga, e o primeiro, Bigaia, confessou o assassinato do prefeito Marcos Abrahão, morto em 9/12, segundo o MP-RJ.",
    "proximo": "Denúncia do Ministério Público contra os dois suspeitos."
@@ -954,7 +958,7 @@
     "stf_ameacas_anti_impetum_24",
     "posse_ataques_grupo_extremista_23"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
    "ultimo_fato": "26/12: a PF prendeu em Uberlândia (MG) o advogado Matheus Sathler Garcia, investigado por incitar atentado contra Lula na posse.",
    "proximo": "Denúncia e decisão sobre as prisões."
@@ -965,77 +969,78 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "cuba_trump_decisao_27",
     "cuba_exercicios_guantanamo_22",
     "cuba_guerra_todo_povo_27",
     "cuba_pressao_eua_natal_24",
     "brasil_repudia_eua_cuba_itamaraty_26",
     "cuba_navio_williams_26"
    ],
-   "verificada": "2026-12-27-15h",
+   "verificada": "2026-12-27-19h",
    "fato_novo": false,
-   "ultimo_fato": "27/12: Trump disse que decide nas próximas duas semanas sobre ação militar contra Cuba; navio de guerra dos EUA foi visto perto da costa cubana; Díaz-Canel afirmou que Cuba não se rende.",
+   "ultimo_fato": "24/12: Trump diz que decide nas próximas duas semanas se ordena operação militar contra Cuba (prazo estimado: cerca de 7/1/2027); navio americano foi visto a menos de 20 km da costa cubana.",
    "proximo": "Decisão de Trump até cerca de 7/1/2027."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-27-15h",
-   "achado": "Sem queda, renúncia ou prisão de chefe de Estado ou de governo nas buscas de 27/12; Trump mantém a decisão sobre Cuba prevista para as próximas duas semanas."
+   "feita": "2026-12-27-19h",
+   "achado": "Sem queda ou prisão de chefe de Estado nas buscas de 27/12; Trump anunciou decisão sobre Cuba em até duas semanas."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-27-15h",
+   "feita": "2026-12-27-19h",
    "achado": "Chile: pesquisa com 74% de desaprovação ao governo Kast (27/12). Argentina: Milei fala em inflação no fim em mensagem de Natal, sem dados. Sem quebra de governo."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-27-15h",
-   "achado": "Irã: petroleiros atingidos por minas em Ormuz (dois ou quatro navios, conforme a versão). Líbano: Irã condena a morte de Abu Issa. Ucrânia: sem trégua nova nas buscas."
+   "feita": "2026-12-27-19h",
+   "achado": "Ucrânia: ataque com mísseis próprios à Elektrodetal. Irã: quatro petroleiros atingidos por minas em Ormuz, sem confirmação independente. Líbano: Israel matou Abu Issa no sábado."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-27-15h",
-   "achado": "China conclui duas investigações sobre barreiras comerciais dos EUA, sem divulgar resultados. Europa e Ásia sem fato novo de governo nas buscas de 27/12."
+   "feita": "2026-12-27-19h",
+   "achado": "EUA: decreto anunciado contra remessas para a Somália; decisão sobre Cuba prevista para as próximas duas semanas. Israel: BC renuncia em março de 2027."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
    "achado": "Sem fato novo de banco central ou crise bancária. Dólar e Ibovespa sem movimento de destaque em 27/12 (último fechamento citado: dólar a R$ 5,64, em 23/12).",
-   "feita": "2026-12-27-15h"
+   "feita": "2026-12-27-19h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-27-15h",
-   "achado": "Lula: 20 de 41 pastas oficializadas; Kassab (Cidades) e Fátima Bezerra (Mulheres) já no Radar; lista final prevista para 31/12 ou 1º/1, sem anúncio novo."
+   "feita": "2026-12-27-19h",
+   "achado": "Lula confirmou Kassab (Cidades) e Fátima Bezerra (Mulheres); Camilo Santana vai à Casa Civil; 20 de 41 pastas definidas; anúncios restantes em 30/12."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-27-15h",
+   "feita": "2026-12-27-19h",
    "achado": "Recesso; eleição das Mesas em 1º/2/2027; sem sessão ou votação nas buscas de 27/12."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-27-15h",
-   "achado": "STF em recesso, com disputa sobre liminares individuais; Fachin mantém julgamento no recesso. Sem decisão nova do TSE nas buscas."
+   "feita": "2026-12-27-19h",
+   "achado": "Fachin devolveu a relatoria do caso Master a Mendonça (27/12); decisão do plenário prevista entre fevereiro e março de 2027."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-27-15h",
-   "achado": "PL assume dívida de R$ 5,5 milhões da campanha de Flávio com a agência de Duda Lima (acordo de 14/11; pagamento até 28/2/2027)."
+   "feita": "2026-12-27-19h",
+   "achado": "PL assume dívida de R$ 5,5 milhões da campanha de Flávio; Datafolha: avaliação negativa do Congresso passou de 26% para 32%."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-27-15h",
+   "feita": "2026-12-27-19h",
    "achado": "Sem fato novo do Copom, da Fazenda ou de balanço em 27/12. Selic de 13,75% já no Radar."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-27-15h",
-   "achado": "Sul: Inmet emite alerta laranja para 553 cidades de cinco estados (Paraná 289, Santa Catarina 218). Centro-Oeste, Sudeste e Nordeste: alerta de calor em 1.940 cidades até terça (29)."
+   "feita": "2026-12-27-19h",
+   "achado": "Sul: alerta laranja de tempestade para 553 cidades. SP: mortes na Barragem Subálvea, em Cubatão; São Silvestre pode antecipar largada. MG: queda de 18 m em Itabirito. NE: tartaruga morta coberta de óleo no RN. CO: homicídio no Itapoã (DF)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-27-15h",
+   "feita": "2026-12-27-19h",
    "achado": "Fato novo em caso-master-stf (Fachin), flavio-senado (dívida de campanha), ira-oriente-medio e libano-hezbollah (Ormuz e Abu Issa) e ucrania-paz (mísseis próprios); demais sem fato novo nas buscas de 27/12."
   }
  ]
