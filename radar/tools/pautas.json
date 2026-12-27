@@ -203,6 +203,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "flavio_divida_pl_marqueteiro_27",
     "pf_aposta_fugaz_flavio_22",
     "pt_apoio_alcolumbre_senado_17",
     "michelle_flavio_marinho_13",
@@ -226,10 +227,10 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-27-07h",
-   "fato_novo": false,
-   "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 23/12 (busca das 15h): Flávio chamou a Operação Aposta Fugaz de perseguição, em vídeo, e atribuiu a Moraes a autorização das buscas; a PF cita e-mails que o apontam como usuário master de conta ligada à Alcazar Holdings; ele nega relação com o caso, e Willer T",
-   "proximo": "Análise do material apreendido pela PF e manifestações das defesas no STF."
+   "verificada": "2026-12-27-15h",
+   "fato_novo": true,
+   "ultimo_fato": "27/12: O PL assumiu a dívida de R$ 5,5 milhões da campanha de Flávio com a agência do marqueteiro Duda Lima; acordo de 14/11, pagamento em parcela única até 28/2/2027 com recursos do Fundo Partidário (prestação de contas ao TSE).",
+   "proximo": "Pagamento até 28/2/2027 e exame das contas de campanha pelo TSE; análise do material apreendido pela PF e manifestações das defesas no STF."
   },
   {
    "id": "congresso-novo",
@@ -596,7 +597,7 @@
     "eua_senado_chips_nvidia_21",
     "trabuco_equipe_fazenda_23"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24-26/12: Wall Street fechou em alta na véspera do Natal e a B3 volta a operar na segunda (28); o Planalto prepara o novo desenho da equipe econômica.",
    "proximo": "Pregões pós-Natal e formalização da equipe econômica.",
@@ -738,10 +739,10 @@
     "ira_cantora_chibatadas_24",
     "hormuz_bloqueio_petroleiros_20"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-15h",
    "fato_novo": true,
-   "ultimo_fato": "26-27/12: Washington descartou ataque imediato ao Irã; segue a disputa pelo Estreito de Ormuz.",
-   "proximo": "Declarações de Trump e Ormuz."
+   "ultimo_fato": "27/12: autoridades iranianas dizem que petroleiros atingiram minas no Estreito de Ormuz (dois ou quatro navios, conforme a versão); os EUA não aparecem no texto consultado; sem confirmação independente.",
+   "proximo": "Resposta americana e confirmação independente dos incidentes; declarações de Trump sobre o Irã."
   },
   {
    "id": "equipe-interpol-sul",
@@ -909,10 +910,10 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-27-11h",
+   "verificada": "2026-12-27-15h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: Israel confirmou a morte de Bilal Abu Issa, chefe do Estado-Maior do Hezbollah, em ataque aéreo no Monte Líbano; o grupo confirmou a morte; o presidente Joseph Aoun condenou os bombardeios.",
-   "proximo": "Resposta do Hezbollah e novos ataques."
+   "ultimo_fato": "27/12: o Irã condena a morte de Bilal Abu Issa e pede ação do Conselho de Segurança da ONU; Israel atacou também um depósito de armas no Vale do Bekaa; o presidente Aoun condena os bombardeios.",
+   "proximo": "Resposta do Hezbollah e continuidade dos bombardeios, que Israel sinalizou."
   },
   {
    "id": "juscelino-stf",
@@ -977,62 +978,62 @@
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-27-07h",
-   "achado": "Sem queda ou prisão de chefe de Estado em 26-27/12; Trump decide em duas semanas sobre Cuba; Colômbia: De la Espriella corta 40% da burocracia; Sérvia vota presidente no domingo (27)."
+   "feita": "2026-12-27-15h",
+   "achado": "Sem queda, renúncia ou prisão de chefe de Estado ou de governo nas buscas de 27/12; Trump mantém a decisão sobre Cuba prevista para as próximas duas semanas."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-27-07h",
-   "achado": "Equador: 101 mortos por eventos climáticos desde 29/8 e 17 em Esmeraldas; Paraguai: rio a 9,09 m em Assunção; Venezuela: 249 libertações segundo o Foro Penal; Argentina e Chile sem fato novo."
+   "feita": "2026-12-27-15h",
+   "achado": "Chile: pesquisa com 74% de desaprovação ao governo Kast (27/12). Argentina: Milei fala em inflação no fim em mensagem de Natal, sem dados. Sem quebra de governo."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-27-07h",
-   "achado": "Ucrânia: ataque a Kiev após o fim da trégua; Líbano: Israel ataca chefe militar do Hezbollah; Gaza: prazo ao Hamas; Irã: ataque imediato descartado; Sudão sem fato novo."
+   "feita": "2026-12-27-15h",
+   "achado": "Irã: petroleiros atingidos por minas em Ormuz (dois ou quatro navios, conforme a versão). Líbano: Irã condena a morte de Abu Issa. Ucrânia: sem trégua nova nas buscas."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-27-07h",
-   "achado": "EUA-China: trégua prorrogada até 10/7/2027 e contramedidas à lei de chips; Alemanha deporta síria; Reino Unido, França, Espanha, Itália, Japão e Índia sem fato novo."
+   "feita": "2026-12-27-15h",
+   "achado": "China conclui duas investigações sobre barreiras comerciais dos EUA, sem divulgar resultados. Europa e Ásia sem fato novo de governo nas buscas de 27/12."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Colômbia: déficit de 6,4% do PIB e corte fiscal; sem fato novo de mercado em Mundo.",
-   "feita": "2026-12-27-07h"
+   "achado": "Sem fato novo de banco central ou crise bancária. Dólar e Ibovespa sem movimento de destaque em 27/12 (último fechamento citado: dólar a R$ 5,64, em 23/12).",
+   "feita": "2026-12-27-15h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-27-07h",
-   "achado": "Lula confirmou Kassab e Fátima Bezerra; 20 de 41 ministérios oficializados; lista final em 31/12 ou 1º/1; PSD ganha Agricultura."
+   "feita": "2026-12-27-15h",
+   "achado": "Lula: 20 de 41 pastas oficializadas; Kassab (Cidades) e Fátima Bezerra (Mulheres) já no Radar; lista final prevista para 31/12 ou 1º/1, sem anúncio novo."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-27-07h",
-   "achado": "Nada novo: recesso; eleição das Mesas em 1º/2/2027."
+   "feita": "2026-12-27-15h",
+   "achado": "Recesso; eleição das Mesas em 1º/2/2027; sem sessão ou votação nas buscas de 27/12."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-27-07h",
-   "achado": "Fachin deu cinco dias (a partir de 7/1) a Mendonça e disse que o plenário decide até março; STJ: Milton Leite segue internado sob custódia."
+   "feita": "2026-12-27-15h",
+   "achado": "STF em recesso, com disputa sobre liminares individuais; Fachin mantém julgamento no recesso. Sem decisão nova do TSE nas buscas."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-27-07h",
-   "achado": "Sem pesquisa nova; PSD ganha segundo ministério."
+   "feita": "2026-12-27-15h",
+   "achado": "PL assume dívida de R$ 5,5 milhões da campanha de Flávio com a agência de Duda Lima (acordo de 14/11; pagamento até 28/2/2027)."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-27-07h",
-   "achado": "Sem fato novo; B3 opera de 28 a 30/12 e fecha em 31/12 e 1º/1; ONS prevê carga 8,1% maior em janeiro."
+   "feita": "2026-12-27-15h",
+   "achado": "Sem fato novo do Copom, da Fazenda ou de balanço em 27/12. Selic de 13,75% já no Radar."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-27-07h",
-   "achado": "RS 44,3 °C em Cruz Alta; SP 37,2 °C; Rio no 4º dia de Calor 5; Porto Belo (SC): 14 mortos; Santarém: 1.189 casos de fumaça; covid na Bahia; Petrolina: PMs afastados; Acre: implosão suspensa."
+   "feita": "2026-12-27-15h",
+   "achado": "Sul: Inmet emite alerta laranja para 553 cidades de cinco estados (Paraná 289, Santa Catarina 218). Centro-Oeste, Sudeste e Nordeste: alerta de calor em 1.940 cidades até terça (29)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-27-07h",
+   "feita": "2026-12-27-15h",
    "achado": "Todas as pautas P0/P1 verificadas; fato novo em caso-master-stf, transicao-lula, libano-hezbollah, cuba-eua-guantanamo, ucrania-paz, israel-governo, ira-oriente-medio, posse-ataques e indultos-venezuela."
   }
  ]
