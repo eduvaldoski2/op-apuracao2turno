@@ -88713,4 +88713,5 @@ S.milton_leite_hospital_stj_27.fundo[0][1]=S.milton_leite_hospital_stj_27.fundo[
 (function(){var f=S.cuba_guerra_todo_povo_27.fundo; for(var i=f.length-1;i>=0;i--){ if(f[i][0]==='nums'){ f.splice(i,1); } } })();
 ORDER.mundo = ORDER.mundo.filter(function(i){return ["cuba_guerra_todo_povo_27"].indexOf(i)<0;}); ORDER.mundo.splice(8,0,"cuba_guerra_todo_povo_27");
 ORDER.mundo = _top(ORDER.mundo, ["libano_abu_issa_27","russia_ucrania_violacoes_tregua_24","israel_eisenkot_coalizao_19"]);
+S.cuba_guerra_todo_povo_27.fundo.forEach(function(b){ if(b[0]==='h' && b[1]==='Os limites da doutrina') b[1]='A desigualdade militar'; if(b[0]==='h' && b[1]==='O que mudou em 2026') b[1]='A pressão de Washington em 2026'; });
 /* ===== FIM DOS DADOS 27/12 07h (passada 2) ===== */
