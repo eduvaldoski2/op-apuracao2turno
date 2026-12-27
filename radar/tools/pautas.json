@@ -35,13 +35,14 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "fachin_mendonca_master_27",
     "uczai_mendonca_stf_16",
     "fachin_entrevista_plenario_marco_27",
     "ministros_stf_aproximacao_2027_25"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-11h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: Fachin disse ao O Globo que não haverá acordão com o Congresso e que o plenário deve decidir até março se investiga ministros; em 26/12 deu cinco dias, contados de 7/1, para Mendonça responder à PGR.",
+   "ultimo_fato": "27/12: Fachin descartou acordão com o Congresso e disse que o plenário decide até março se investiga ministros; afirmou que a suspeita sobre Mendonça não se confirmou até agora.",
    "proximo": "Manifestação de Mendonça a partir de 7/1 e decisão sobre o pedido da PGR."
   },
   {
@@ -161,9 +162,9 @@
     "bastidor_planalto_camilo_mello_26",
     "trabuco_comunicacao_fazenda_chagas_26"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-11h",
    "fato_novo": true,
-   "ultimo_fato": "26/12: Lula confirmou Kassab nas Cidades e Fátima Bezerra nas Mulheres; 20 das 41 pastas estão oficializadas e o resto sai em 31/12 ou 1º/1; o PSD ganha segundo ministério (Domingos Neto, Agricultura).",
+   "ultimo_fato": "27/12 (confirmado na busca das 11h): Kassab (PSD) nas Cidades e Fátima Bezerra (PT) nas Mulheres; Lula deixou para o réveillon os anúncios restantes, com 20 das 41 pastas oficializadas.",
    "proximo": "Anúncio das pastas restantes em 31/12 ou 1º/1 e posse em 5/1/2027."
   },
   {
@@ -685,6 +686,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "israel_protestos_tel_aviv_27",
     "israel_eisenkot_coalizao_19",
     "israel_eisenkot_trump_22_20",
     "israel_onu_siria_capacetes_17",
@@ -708,10 +710,10 @@
     "exercito_obuseiros_israel_23",
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-11h",
    "fato_novo": true,
-   "ultimo_fato": "26-27/12: Netanyahu acusou Eisenkot de agir sob ordens de árabes em novo protesto; Eisenkot convocou o Conselho de Segurança Nacional para domingo (27).",
-   "proximo": "Reunião do Conselho de Segurança Nacional (27/12)."
+   "ultimo_fato": "27/12: protestos contra o governo de Gadi Eisenkot em Tel Aviv terminaram em confrontos no fim de semana, com mais de 100 detidos e 37 policiais feridos; Eisenkot prometeu tolerância zero.",
+   "proximo": "Desdobramentos dos protestos e da coalizão de governo."
   },
   {
    "id": "ira-oriente-medio",
@@ -783,10 +785,10 @@
     "venezuela_indultos_delcy_06",
     "venezuela_indulto_foro_penal_23"
    ],
-   "ultimo_fato": "22-27/12: o Foro Penal contabiliza 249 libertações de 14 a 22/12 e estima 94 presos políticos ainda detidos.",
-   "proximo": "Efetivação dos indultos.",
+   "ultimo_fato": "Até 22/12, o Foro Penal registrou 249 presos políticos libertados por indulto; estima 94 ainda detidos.",
+   "proximo": "Efetivação dos indultos e novas libertações.",
    "aberta": true,
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-11h",
    "fato_novo": true
   },
   {
@@ -907,10 +909,10 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-11h",
    "fato_novo": true,
-   "ultimo_fato": "26-27/12: Israel atacou o chefe do Estado-Maior do Hezbollah, Bilal Abu Issa, no Monte Líbano; o Hezbollah diz que ele morreu e o Exército libanês não confirma; protestos bloqueiam acessos ao aeroporto de Beirute.",
-   "proximo": "Confirmação da morte de Abu Issa e resposta do Hezbollah."
+   "ultimo_fato": "27/12: Israel confirmou a morte de Bilal Abu Issa, chefe do Estado-Maior do Hezbollah, em ataque aéreo no Monte Líbano; o grupo confirmou a morte; o presidente Joseph Aoun condenou os bombardeios.",
+   "proximo": "Resposta do Hezbollah e novos ataques."
   },
   {
    "id": "juscelino-stf",
@@ -966,9 +968,9 @@
     "brasil_repudia_eua_cuba_itamaraty_26",
     "cuba_navio_williams_26"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-11h",
    "fato_novo": true,
-   "ultimo_fato": "26-27/12: a AFP contou ao menos 22 aviões-tanque na Flórida em 24 horas; Díaz-Canel diz que Cuba não se rende; Trump decide em duas semanas sobre ação militar.",
+   "ultimo_fato": "27/12: Trump disse que decide nas próximas duas semanas sobre ação militar contra Cuba; navio de guerra dos EUA foi visto perto da costa cubana; Díaz-Canel afirmou que Cuba não se rende.",
    "proximo": "Decisão de Trump até cerca de 7/1/2027."
   }
  ],
