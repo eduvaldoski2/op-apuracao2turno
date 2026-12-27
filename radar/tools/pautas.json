@@ -40,10 +40,10 @@
     "fachin_entrevista_plenario_marco_27",
     "ministros_stf_aproximacao_2027_25"
    ],
-   "verificada": "2026-12-27-11h",
+   "verificada": "2026-12-27-15h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: Fachin descartou acordão com o Congresso e disse que o plenário decide até março se investiga ministros; afirmou que a suspeita sobre Mendonça não se confirmou até agora.",
-   "proximo": "Manifestação de Mendonça a partir de 7/1 e decisão sobre o pedido da PGR."
+   "ultimo_fato": "27/12: Fachin diz que não defende o “indefensável” no caso Master, admite ferimentos pessoais e institucionais e prevê decisão do plenário entre a segunda quinzena de fevereiro e o fim de março; descarta acordo com o Congresso.",
+   "proximo": "Manifestação de Mendonça a partir de 7/1 (prazo de cinco dias) e decisão sobre o pedido da PGR."
   },
   {
    "id": "transicao-lula",
@@ -162,8 +162,8 @@
     "bastidor_planalto_camilo_mello_26",
     "trabuco_comunicacao_fazenda_chagas_26"
    ],
-   "verificada": "2026-12-27-11h",
-   "fato_novo": true,
+   "verificada": "2026-12-27-15h",
+   "fato_novo": false,
    "ultimo_fato": "27/12 (confirmado na busca das 11h): Kassab (PSD) nas Cidades e Fátima Bezerra (PT) nas Mulheres; Lula deixou para o réveillon os anúncios restantes, com 20 das 41 pastas oficializadas.",
    "proximo": "Anúncio das pastas restantes em 31/12 ou 1º/1 e posse em 5/1/2027."
   },
@@ -626,6 +626,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "ucrania_missil_proprio_27",
     "russia_ucrania_violacoes_tregua_24",
     "ponte_kerch_18",
     "ponte_crimeia_18_20",
@@ -676,10 +677,10 @@
     "ucrania_tregua_prorrogacao_24",
     "finlandia_objeto_abatido_russia_26"
    ],
-   "verificada": "2026-12-27-07h",
+   "verificada": "2026-12-27-15h",
    "fato_novo": true,
-   "ultimo_fato": "26/12: uma hora após o fim da trégua de Natal, a Rússia atacou Kiev (1 morto, 13 feridos); Moscou e Kiev trocam acusações de violações.",
-   "proximo": "Próximas pausas: 30/12 a 1/1 ou 31/12 a 2/1, conforme a fonte, e 6/1 a 8/1."
+   "ultimo_fato": "27/12: Zelenski anuncia que a Ucrânia atacou com mísseis próprios, pela primeira vez, a fábrica Elektrodetal, em Bryansk; a Rússia não se manifestou no texto consultado.",
+   "proximo": "Resposta russa e evolução da trégua, sem data definida."
   },
   {
    "id": "israel-governo",
@@ -687,6 +688,7 @@
    "prio": "P1",
    "aberta": true,
    "materias": [
+    "israel_banco_central_yaron_renuncia_27",
     "israel_protestos_tel_aviv_27",
     "israel_eisenkot_coalizao_19",
     "israel_eisenkot_trump_22_20",
@@ -711,10 +713,10 @@
     "exercito_obuseiros_israel_23",
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
-   "verificada": "2026-12-27-11h",
+   "verificada": "2026-12-27-15h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: protestos contra o governo de Gadi Eisenkot em Tel Aviv terminaram em confrontos no fim de semana, com mais de 100 detidos e 37 policiais feridos; Eisenkot prometeu tolerância zero.",
-   "proximo": "Desdobramentos dos protestos e da coalizão de governo."
+   "ultimo_fato": "27/12: o presidente do Banco Central de Israel, Amir Yaron, anuncia renúncia para março de 2027 e critica a proposta do governo de elevar gastos militares em 2027; a saída ocorre após a posse de Eisenkot.",
+   "proximo": "Nomeação do sucessor de Yaron e o orçamento de 2027."
   },
   {
    "id": "ira-oriente-medio",
@@ -789,8 +791,8 @@
    "ultimo_fato": "Até 22/12, o Foro Penal registrou 249 presos políticos libertados por indulto; estima 94 ainda detidos.",
    "proximo": "Efetivação dos indultos e novas libertações.",
    "aberta": true,
-   "verificada": "2026-12-27-11h",
-   "fato_novo": true
+   "verificada": "2026-12-27-15h",
+   "fato_novo": false
   },
   {
    "id": "minas-teto-propag",
@@ -952,8 +954,8 @@
     "stf_ameacas_anti_impetum_24",
     "posse_ataques_grupo_extremista_23"
    ],
-   "verificada": "2026-12-27-07h",
-   "fato_novo": true,
+   "verificada": "2026-12-27-15h",
+   "fato_novo": false,
    "ultimo_fato": "26/12: a PF prendeu em Uberlândia (MG) o advogado Matheus Sathler Garcia, investigado por incitar atentado contra Lula na posse.",
    "proximo": "Denúncia e decisão sobre as prisões."
   },
@@ -969,8 +971,8 @@
     "brasil_repudia_eua_cuba_itamaraty_26",
     "cuba_navio_williams_26"
    ],
-   "verificada": "2026-12-27-11h",
-   "fato_novo": true,
+   "verificada": "2026-12-27-15h",
+   "fato_novo": false,
    "ultimo_fato": "27/12: Trump disse que decide nas próximas duas semanas sobre ação militar contra Cuba; navio de guerra dos EUA foi visto perto da costa cubana; Díaz-Canel afirmou que Cuba não se rende.",
    "proximo": "Decisão de Trump até cerca de 7/1/2027."
   }
@@ -1034,7 +1036,7 @@
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
    "feita": "2026-12-27-15h",
-   "achado": "Todas as pautas P0/P1 verificadas; fato novo em caso-master-stf, transicao-lula, libano-hezbollah, cuba-eua-guantanamo, ucrania-paz, israel-governo, ira-oriente-medio, posse-ataques e indultos-venezuela."
+   "achado": "Fato novo em caso-master-stf (Fachin), flavio-senado (dívida de campanha), ira-oriente-medio e libano-hezbollah (Ormuz e Abu Issa) e ucrania-paz (mísseis próprios); demais sem fato novo nas buscas de 27/12."
   }
  ]
 }
