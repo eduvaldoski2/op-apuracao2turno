@@ -89065,3 +89065,10 @@ ORDER.regioes = ORDER.regioes.filter(function(i){return i!=='bb_pacote_chuvas_ms
 })();
 ORDER.economia = ORDER.economia.filter(function(i){return i!=='notas_50_100_200_pl_24';}).concat(['notas_50_100_200_pl_24']);
 /* ===== FIM DOS DADOS 27/12 15h (passada 3) ===== */
+
+/* ===== DADOS 27/12 15h (passada 3b: capa) ===== */
+HOME_LEAD = 'fachin_entrevista_plenario_marco_27';
+HOME_ROW = ['libano_abu_issa_27','ucrania_missil_proprio_27','israel_banco_central_yaron_renuncia_27'];
+ORDER.politica = _top(ORDER.politica, ["fachin_entrevista_plenario_marco_27","malafaia_carlos_visita_jair_27"]);
+ORDER.economia = _top(ORDER.economia, ["notas_50_100_200_pl_24"]);
+/* ===== FIM DOS DADOS 27/12 15h (passada 3b: capa) ===== */
