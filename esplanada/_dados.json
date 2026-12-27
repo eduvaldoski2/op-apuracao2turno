@@ -1,6 +1,6 @@
 {
-  "atualizado": "26/12/2026",
-  "edicao": "15h",
+  "atualizado": "27/12/2026",
+  "edicao": "11h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -604,8 +604,9 @@
               "nome": "Jorge Viana",
               "status": "rumor",
               "partido": "",
-              "obs": "Aparece como cotado, ligado a Marina Silva, no balanço do Metrópoles; a pasta segue sem definição e sem anúncio oficial.",
-              "fonte": "Metrópoles (24/12)"
+              "obs": "Cresce a aposta no ex-governador do Acre para o Meio Ambiente, segundo o Metrópoles (27/12), diante da pressão por Marina Silva e da dúvida sobre Luciana Santos. Sem anúncio oficial.",
+              "fonte": "Metrópoles (27/12, 24/12)",
+              "tendencia": "alta"
             }
           ]
         }
@@ -871,8 +872,9 @@
               "nome": "Juliana Cardoso",
               "status": "rumor",
               "partido": "PT-SP",
-              "obs": "Uma ala do PT articula a indicação da deputada, que é de origem Terena. A saída dela abriria vaga na Câmara para Rui Falcão.",
-              "fonte": "CNN Brasil (16/12)"
+              "obs": "Segue cotada, segundo o Metrópoles (27/12); a escolha tiraria o único espaço do PSOL no alto escalão. Sem anúncio oficial.",
+              "fonte": "Metrópoles (27/12); CNN Brasil (16/12)",
+              "tendencia": "alta"
             },
             {
               "nome": "Célia Xakriabá",
@@ -1122,6 +1124,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "27/12",
+      "edicao": "11h",
+      "t": "Metrópoles: aposta em Jorge Viana cresce no Meio Ambiente; Juliana Cardoso segue cotada em Povos Indígenas",
+      "fina": "Balanço do Metrópoles de 27/12 diz que Lula é pressionado a reconduzir Marina Silva, mas cresce a aposta em Jorge Viana (PT) para o Meio Ambiente. Marco Aurélio de Carvalho teria recebido convite para a Justiça, sem anúncio e com resistência no Congresso e no STF. Nada foi oficializado: seguem como rumor.",
+      "url": "https://www.metropoles.com/brasil/lula-enfrenta-indefinicoes-em-ministerios-a-9-dias-para-a-posse",
+      "materia": ""
+    },
     {
       "data": "26/12",
       "edicao": "15h",
