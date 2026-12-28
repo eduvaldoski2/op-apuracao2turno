@@ -42,9 +42,9 @@
     "fachin_entrevista_plenario_marco_27",
     "ministros_stf_aproximacao_2027_25"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-11h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: em entrevista, Fachin nega acordão com o Congresso e diz que o plenário aprecia a investigação sobre ministros entre a segunda quinzena de fevereiro e o fim de março; prazo de cinco dias de Mendonça começa em 7/1.",
+   "ultimo_fato": "Fachin deu cinco dias para Mendonça responder ao pedido da PGR de troca de relator; o prazo, segundo o pnba, começa em 7/1.",
    "proximo": "Resposta de Mendonça à PGR a partir de 7/1 e data da sessão do plenário."
   },
   {
@@ -680,10 +680,10 @@
     "ucrania_tregua_prorrogacao_24",
     "finlandia_objeto_abatido_russia_26"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-11h",
    "fato_novo": true,
-   "ultimo_fato": "27/12: ao menos 13 mortos em ataques russos; Zelenski alerta para ataque em massa antes da trégua de Ano Novo, que começa em 30/12.",
-   "proximo": "Trégua de 30/12 a 1/1 e monitoramento liderado pelos EUA."
+   "ultimo_fato": "Zelensky propôs nova rodada de negociações em Abu Dhabi depois das festas, condicionada ao aval dos EUA; as últimas conversas diretas foram em 10 e 11/11, sem avanços.",
+   "proximo": "Confirmação de data da nova rodada e resposta de Washington."
   },
   {
    "id": "israel-governo",
@@ -972,10 +972,10 @@
     "cuba_trump_decisao_27",
     "cuba_navio_williams_26"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-11h",
    "fato_novo": true,
-   "ultimo_fato": "28/12 (madrugada): Trump anuncia na Truth Social ataque de precisão a instalação militar e estaleiro no Porto de Havana; a AFP ouviu seis explosões. Rubio defende a ação, o Irã fala em crime, o Canadá pede saída diplomática; sem confirmação independente dos danos.",
-   "proximo": "Resposta oficial de Havana, confirmação independente dos danos e debate no Congresso dos EUA."
+   "ultimo_fato": "Trump anunciou na madrugada de 28/12 um ataque de precisão contra alvos militares em Havana; Itamaraty condenou nos 'mais veementes termos' e o Canadá pediu solução diplomática.",
+   "proximo": "Balanço dos danos, eventual retaliação cubana e novas ações americanas."
   }
  ],
  "varredura": [
