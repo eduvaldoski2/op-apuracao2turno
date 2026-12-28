@@ -1,6 +1,6 @@
 {
-  "atualizado": "27/12/2026",
-  "edicao": "11h",
+  "atualizado": "28/12/2026",
+  "edicao": "8h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -977,8 +977,8 @@
               "nome": "Marco Aurélio de Carvalho",
               "status": "rumor",
               "partido": "",
-              "obs": "Fundador do grupo Prerrogativas. A coluna de Andreza Matais (Metrópoles, 23/12) diz que Lula o escolheu para a Justiça, mas o anúncio oficial fica para janeiro e há resistência no Judiciário. É relato de imprensa; ele disse em 12/12 que não tinha recebido convite formal.",
-              "fonte": "Metrópoles (23/12), BRA1 / Jovem Pan (20/12), IstoÉ (12/12)",
+              "obs": "Fundador do grupo Prerrogativas. A coluna de Andreza Matais (Metrópoles, 23/12) diz que Lula o escolheu para a Justiça, mas o anúncio oficial fica para janeiro e há resistência no Judiciário. É relato de imprensa; ele disse em 12/12 que não tinha recebido convite formal. O Jornal do Comércio (27/12) diz que ele já consulta especialistas e ex-ministros para montar a equipe; segue sem anúncio oficial.",
+              "fonte": "Jornal do Comércio (27/12), Metrópoles (23/12), BRA1 / Jovem Pan (20/12), IstoÉ (12/12)",
               "tendencia": "alta"
             },
             {
@@ -1124,6 +1124,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "28/12",
+      "edicao": "8h",
+      "t": "Jornal do Comércio: escolhido para a Justiça, Marco Aurélio de Carvalho já consulta especialistas para montar equipe",
+      "fina": "Reportagem de 27/12 trata o advogado como escolhido de Lula para a Justiça e diz que ele ouve especialistas e ex-ministros sobre nomes para a nova estrutura, após o desmembramento da Segurança Pública. Não há anúncio oficial; segue como rumor. Lula reafirmou em live (26/12) que os últimos nomes saem na virada do ano.",
+      "url": "https://www.jornaldocomercio.com/politica/2026/12/1275359-escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.html",
+      "materia": ""
+    },
     {
       "data": "27/12",
       "edicao": "11h",
