@@ -1,6 +1,6 @@
 {
   "atualizado": "28/12/2026",
-  "edicao": "8h",
+  "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -498,8 +498,8 @@
               "nome": "Domingos Neto",
               "status": "rumor",
               "partido": "PSD-CE",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan. O Blog do Eliomar (28/12) diz que o anúncio sai nas próximas horas, ligando o nome à fala de Lula na live de 26/12 sobre \"um companheiro do Ceará\" no PSD. Relato de imprensa, sem anúncio oficial.",
+              "fonte": "Jovem Pan (20/12); Blog do Eliomar (28/12)",
               "tendencia": "alta"
             },
             {
@@ -1056,8 +1056,8 @@
               "nome": "João Campos",
               "status": "rumor",
               "partido": "PSB-PE",
-              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em reunião em 21/12, segundo O Globo; não há confirmação de que ele aceitou nem anúncio oficial.",
-              "fonte": "Plantão Brasil, com base no O Globo (23/12); TV Sim Brasil (22/12); O Povo (18/12)",
+              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em 21/12, segundo O Globo. A ministra Luciana Santos disse em 23/12 que \"a tendência é de confirmação\", mas que Lula ainda não decidiu e retoma as conversas após o Natal. Sem anúncio oficial.",
+              "fonte": "Correio Braziliense (23/12); Plantão Brasil, com base no O Globo (23/12); O Povo (18/12)",
               "tendencia": "alta"
             }
           ]
@@ -1124,6 +1124,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "28/12",
+      "edicao": "15h",
+      "t": "Blog do Eliomar: Domingos Neto deve ser anunciado na Agricultura nas próximas horas; Luciana Santos vê tendência de confirmar João Campos no MCTI",
+      "fina": "Relato de 28/12 liga a fala de Lula sobre \"um companheiro do Ceará\" no PSD a Domingos Neto, para Agricultura. Em 23/12, Luciana Santos disse que a tendência é confirmar João Campos no MCTI, mas Lula ainda não decidiu. Nada foi oficializado: seguem como rumor, com 20 confirmados.",
+      "url": "https://blogdoeliomar.com/domingos-neto-deve-ser-anunciado-nas-proximas-horas-como-ministro-de-lula/",
+      "materia": ""
+    },
     {
       "data": "28/12",
       "edicao": "8h",
