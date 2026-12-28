@@ -5,7 +5,7 @@ _U('reforma_cnpj_tecnico_27', {hora:'28/12',
  dado:{n:'1º/03/2027', l:'novo prazo de inscrição no CNPJ técnico, antes fixado em 31 de dezembro'},
  resumo:'Pessoas físicas que exercem determinadas atividades econômicas, em especial autônomos de alta renda, passam a ter até 1º de março de 2027 para se inscrever no CNPJ técnico, e não mais até 31 de dezembro. O Comitê Gestor do IBS (CGIBS) anunciou a mudança na quarta-feira (23), por causa do adiamento de dois meses da reforma tributária. A inscrição é feita no serviço PFAE, da Receita Federal, no portal Gov.br.',
  upd:'A reportagem desta segunda-feira detalha o anúncio do CGIBS de 23/12, o serviço PFAE da Receita e a recomendação de não deixar a inscrição para o fim do prazo.',
- fundo:`Autônomos de alta renda e outras pessoas físicas que exercem determinadas atividades econômicas têm até 1º de março de 2027 para fazer a inscrição no CNPJ técnico, o cadastro exigido pela reforma tributária. O prazo anterior era 31 de dezembro de 2026, e a mudança foi anunciada na quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), informa a Agência Brasil.
+ fundo:`Autônomos de alta renda e outras pessoas físicas que exercem determinadas atividades econômicas têm até 1º de março de 2027 para fazer a inscrição no CNPJ técnico, o cadastro exigido pela reforma tributária. O prazo anterior era 31 de dezembro de 2026, e a mudança foi anunciada na quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS).
 
 ## Por que o prazo mudou
 

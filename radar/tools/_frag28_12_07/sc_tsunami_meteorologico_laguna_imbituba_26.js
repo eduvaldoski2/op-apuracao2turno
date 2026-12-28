@@ -13,7 +13,7 @@ Os temporais trouxeram chuva forte e, principalmente, ventania, relata o NSC Tot
 
 ## O tsunami meteorológico de Laguna
 
-No sábado (26), uma mudança brusca do tempo levou banhistas a deixarem praias do litoral sul às pressas, com ventos de quase 100 km/h e queda de temperatura, conforme o Estadão. Em Laguna, o mar avançou na Praia do Cardoso, no que a reportagem classifica como o segundo tsunami meteorológico em dois dias. O fenômeno é uma onda provocada por tempestades intensas e mudanças na pressão atmosférica, sem relação com terremotos. A Defesa Civil não informou feridos no episódio e alertou para novos temporais no domingo, com risco de alagamentos e enxurradas, de acordo com o Estadão. Imbituba também teve avanço do mar, segundo a Exame.
+No sábado (26), uma mudança brusca do tempo levou banhistas a deixarem praias do litoral sul às pressas, com ventos de quase 100 km/h e queda de temperatura, conforme o Estadão. Em Laguna, o mar avançou na Praia do Cardoso, no que a reportagem classifica como o segundo tsunami meteorológico em dois dias. O fenômeno é uma onda provocada por tempestades intensas e mudanças na pressão atmosférica, sem relação com terremotos. A Defesa Civil não informou feridos no episódio e alertou para novos temporais no domingo, com risco de alagamentos e enxurradas, de acordo com o Estadão. Imbituba também teve avanço do mar, segundo a Exame. A chegada da ventania e a queda acentuada da temperatura, na tarde de sábado, fizeram os banhistas deixarem a faixa de areia às pressas, e a reportagem do Estadão também registra tempestade de areia no litoral catarinense. As imagens publicadas em redes sociais mostram o momento da mudança do tempo.
 
 ## O que vem agora
 

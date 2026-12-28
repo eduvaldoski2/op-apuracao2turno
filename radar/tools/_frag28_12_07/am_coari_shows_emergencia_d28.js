@@ -4,7 +4,7 @@ _N('am_coari_shows_emergencia_d28', {ed:'regioes', reg:'norte', k:'Regiões · A
  sub:'As contratações foram feitas sem licitação; em Borba, outro município amazonense, um show de R$ 800 mil foi cancelado na quarta (23) após recomendação do Ministério Público.',
  dado:{n:'R$ 2,4 mi', l:'valor dos dois shows: R$ 1,8 milhão da Calcinha Preta e R$ 600 mil de Raça Negra'},
  resumo:'A Prefeitura de Coari, no interior do Amazonas, contratou as bandas Calcinha Preta e Raça Negra para o Réveillon 2027 por R$ 2,4 milhões, por inexigibilidade de licitação, enquanto o município está em situação de emergência por causa da estiagem. A informação é do g1 Amazonas. Na quarta (23), a prefeitura de Borba cancelou um show de R$ 800 mil depois de recomendação de suspensão feita pelo Ministério Público.',
- fundo:`A Prefeitura de Coari, município do interior do Amazonas, contratou por R$ 2,4 milhões as bandas Calcinha Preta e Raça Negra para a programação de Réveillon de 2027, embora a cidade esteja em situação de emergência por causa da estiagem que atinge o estado. A informação foi divulgada pelo g1 Amazonas no domingo (27), com base em contratos publicados no Diário Oficial.
+ fundo:`A Prefeitura de Coari, município do interior do Amazonas, contratou por R$ 2,4 milhões as bandas Calcinha Preta e Raça Negra para a programação de Réveillon de 2027, embora a cidade esteja em situação de emergência por causa da estiagem que atinge o estado. A contratação consta de contratos publicados no Diário Oficial e foi divulgada no domingo (27).
 
 ## Os valores e a forma de contratação
 

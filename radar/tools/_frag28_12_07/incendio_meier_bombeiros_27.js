@@ -5,7 +5,7 @@ _U('incendio_meier_bombeiros_27', {hora:'28/12',
  dado:{n:'43', l:'anotações criminais atribuídas ao preso, segundo o g1 RJ'},
  resumo:'A polícia do Rio prendeu o homem apontado como autor do incêndio na loja Casa & Lazer, no Méier, na Zona Norte, que matou dois bombeiros na manhã de domingo (27). Imagens de câmeras de segurança divulgadas pela Polícia Civil mostram um homem perto do caixa e depois fugindo por uma janela. Os militares mortos são o soldado Guilherme Alexander de Castro Souza e o aspirante a oficial Renato Rodrigues de Carvalho Junior. Um terceiro bombeiro está internado.',
  upd:'Um homem foi preso como suspeito de atear o fogo, encontrado em uma favela e com 43 anotações criminais; as câmeras mostram o incêndio sendo provocado e os dois bombeiros mortos foram identificados.',
- fundo:`A polícia do Rio de Janeiro prendeu o homem suspeito de ter ateado fogo à loja Casa & Lazer, na Rua Dias da Cruz, no Méier, Zona Norte da cidade, incêndio que matou dois bombeiros militares na manhã de domingo (27). O g1 RJ informa que o preso tem 43 anotações criminais e foi encontrado em uma favela. Imagens de câmeras de segurança mostram o homem ateando fogo na loja.
+ fundo:`A polícia do Rio de Janeiro prendeu o homem suspeito de ter ateado fogo à loja Casa & Lazer, na Rua Dias da Cruz, no Méier, Zona Norte da cidade, incêndio que matou dois bombeiros militares na manhã de domingo (27). O preso tem 43 anotações criminais e foi encontrado em uma favela. Imagens de câmeras de segurança mostram o homem ateando fogo na loja.
 
 ## Os bombeiros mortos
 

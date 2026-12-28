@@ -10,9 +10,11 @@ _N('ma_hospital_caxias_incendio_d28', {ed:'regioes', reg:'ne', k:'Regiões · Ma
 
 Funcionários acionaram o Corpo de Bombeiros Militar do Maranhão por volta das 5h, ao suspeitar de vazamento de produto perigoso, informa o Imirante. A equipe chegou cerca de 15 minutos depois e entrou na unidade com equipamentos de proteção respiratória para identificar a origem do problema. Na vistoria, os bombeiros constataram que o fogo havia atingido todo o leito, e relacionaram o incêndio a um vazamento na tubulação de oxigênio do quarto. A SES afirma que o leito estava vazio no momento do incidente.
 
+Os pacientes da oncologia foram transferidos para outra ala do próprio hospital, e a unidade, que atende a macrorregião de Caxias, manteve o funcionamento normal ao longo do sábado. Os bombeiros foram avisados pelos próprios funcionários, que suspeitaram do vazamento antes de o fogo ser identificado.
+
 ## O segundo caso na semana
 
-O g1 Maranhão lembra que este foi o segundo incêndio em hospital do estado em poucos dias. O primeiro ocorreu em Coroatá, onde um aparelho de ar-condicionado pegou fogo, e pacientes foram transferidos para outras unidades depois que a fumaça se espalhou. O local passará por nova vistoria nesta segunda-feira (28).
+O g1 Maranhão lembra que este foi o segundo incêndio em hospital do estado em poucos dias. O primeiro ocorreu em Coroatá, onde um aparelho de ar-condicionado pegou fogo, e pacientes foram transferidos para outras unidades depois que a fumaça se espalhou. O local passará por nova vistoria nesta segunda-feira (28). Em Coroatá, a fumaça se espalhou pela unidade e foi o que levou à transferência dos pacientes; em Caxias, os bombeiros constataram que o fogo havia atingido todo o leito.
 
 ## Segurança em unidades de saúde
 

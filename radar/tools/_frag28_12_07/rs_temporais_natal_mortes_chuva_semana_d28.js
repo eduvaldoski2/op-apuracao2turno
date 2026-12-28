@@ -10,9 +10,11 @@ _N('rs_temporais_natal_mortes_chuva_semana_d28', {ed:'regioes', reg:'sul', k:'Re
 
 As tempestades do fim de semana de Natal deixaram, além dos dois mortos, feridos, desabrigados e rios cheios, de acordo com o g1 Rio Grande do Sul. Em Coronel Barros, cidade de menos de 3 mil habitantes a 330 quilômetros de Porto Alegre, o cantor tradicionalista Baitaca ajudou a desbloquear uma estrada tomada por obstáculos, conforme o g1. Em Passo Fundo, a chuva chegou à tarde de sábado (26), dia em que o município registrou uma morte decorrente do temporal. No domingo, a instabilidade perdeu força, com chance de chuva concentrada na metade norte do estado, pela manhã.
 
+A primeira morte ocorreu na sexta-feira (25), quando uma professora de 66 anos foi arrastada por uma enxurrada em Rosário do Sul, no Noroeste gaúcho. A segunda foi a de uma mulher de 62 anos atingida por uma árvore durante o temporal em Passo Fundo, no Norte do estado, no sábado; ela foi levada ao Hospital São Vicente de Paulo, mas não resistiu, conforme a Defesa Civil estadual. A identidade da vítima não foi divulgada. Ao Zero Hora, Baitaca disse que não fez mais do que a obrigação de ajudar quem precisava e que, do contrário, teria de esperar três horas parado no asfalto.
+
 ## A semana que começa
 
-Segundo a MetSul, citada pelo Correio do Povo, a precipitação avança para todas as regiões ao longo desta segunda, com alerta de chuva localmente forte acompanhada de trovoadas e sem descartar temporais isolados. O aumento da nebulosidade e da umidade deve conter o calor: em Porto Alegre, a temperatura varia entre 20 °C e 27 °C na segunda, com máximas entre 26 °C e 28 °C até sábado e 30 °C só no domingo, quando o sol deve voltar.
+Segundo a MetSul, citada pelo Correio do Povo, a precipitação avança para todas as regiões ao longo desta segunda, com alerta de chuva localmente forte acompanhada de trovoadas e sem descartar temporais isolados. O aumento da nebulosidade e da umidade deve conter o calor: em Porto Alegre, a temperatura varia entre 20 °C e 27 °C na segunda, com máximas entre 26 °C e 28 °C até sábado e 30 °C só no domingo, quando o sol deve voltar. Para o domingo, o g1 previa máximas mais altas em Porto Alegre e Uruguaiana, perto de 30 °C, com o calor e o abafamento em queda.
 
 ## O que vem agora
 

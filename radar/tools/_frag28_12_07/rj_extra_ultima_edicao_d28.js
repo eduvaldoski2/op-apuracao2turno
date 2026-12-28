@@ -1,10 +1,10 @@
 // ED: regioes
 _N('rj_extra_ultima_edicao_d28', {ed:'regioes', reg:'rj', k:'Rio de Janeiro · Imprensa', hora:'28/12',
  t:'Jornal Extra publica a última edição depois de quase 30 anos, com o fim do impresso e do site decidido pelo Grupo Globo',
- sub:'O encerramento foi anunciado em 8 de dezembro, com a demissão de dezenas de jornalistas e a unificação das redações do Extra e de O Globo.',
+ sub:'O encerramento foi anunciado em 8 de dezembro, com a demissão de dezenas de jornalistas e a unificação das redações.',
  dado:{n:'28 anos', l:'tempo de existência do Extra, popular carioca criado pelo Grupo Globo, segundo a Super Rádio Tupi'},
  resumo:'O jornal Extra, publicação popular do Grupo Globo no Rio de Janeiro, encerrou suas atividades com a última edição, na edição que se despede dos leitores. O fim do impresso e do digital foi anunciado em 8 de dezembro, junto com demissões em massa e a unificação das redações do Extra e de O Globo. A última edição traz despedidas de colunistas e de personagens do jornal.',
- fundo:`O jornal Extra, publicação popular do Grupo Globo no Rio de Janeiro, saiu pela última vez depois de quase 30 anos de história, informa o Correio. O encerramento, que atinge o impresso e o site, foi anunciado em 8 de dezembro, quando a empresa fez demissões em massa na redação, segundo o Diário do Rio e o Meio & Mensagem.
+ fundo:`O jornal Extra, publicação popular do Grupo Globo no Rio de Janeiro, saiu pela última vez depois de quase 30 anos de história. O encerramento, que atinge o impresso e o site, foi anunciado em 8 de dezembro, quando a empresa fez demissões em massa na redação.
 
 ## O anúncio e as demissões
 

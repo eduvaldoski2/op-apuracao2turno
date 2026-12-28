@@ -26,9 +26,9 @@
     "paraguai_alliana_mes_ueno_07"
    ],
    "verificada": "2026-12-28-07h",
-   "fato_novo": false,
-   "ultimo_fato": "27/12: o presidente do Paraguai, Santiago Peña, agradece a Lula a missão humanitária com 38 bombeiros brasileiros após enchentes no país. Sem novidade sobre o caso Ueno nas buscas de 27/12.",
-   "proximo": "Possível denúncia sobre o dinheiro do IPS e novos documentos da defesa de Julio Rey."
+   "fato_novo": true,
+   "ultimo_fato": "22-23/12: Promotoria imputa o ex-presidente do IPS Jorge Brítez e oito ex-conselheiros; juiz mantém a prisão preventiva de Julio Rey.",
+   "proximo": "Audiência dos conselheiros do IPS e pedidos de cooperação para recuperar ativos."
   },
   {
    "id": "caso-master-stf",
@@ -618,9 +618,9 @@
     "eua_epstein_processos_19"
    ],
    "verificada": "2026-12-28-07h",
-   "fato_novo": false,
-   "ultimo_fato": "27/12: Trump anuncia que pretende proibir por decreto as remessas de dinheiro dos EUA para a Somália, sob alegação de desvio para terroristas; o decreto ainda não foi publicado.",
-   "proximo": "Desclassificação prometida, sem data.",
+   "fato_novo": true,
+   "ultimo_fato": "27/12: Trump anuncia decreto contra remessas à Somália; liminar suspende a deportação de cerca de 4.400 somalis até 8/1.",
+   "proximo": "Publicação do decreto e decisão judicial em 8/1.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
   },
   {
@@ -717,9 +717,9 @@
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
    "verificada": "2026-12-28-07h",
-   "fato_novo": false,
-   "ultimo_fato": "27/12: o presidente do Banco de Israel, Amir Yaron, anuncia saída para o início de março de 2027 e critica a proposta de ampliar gastos militares em 2027.",
-   "proximo": "Nomeação do sucessor de Yaron e o orçamento de 2027."
+   "fato_novo": true,
+   "ultimo_fato": "26/12: terceiro sábado seguido de protestos em Tel Aviv, cerca de 100 detidos e dezenas de policiais feridos; saída de Yaron do Banco de Israel segue pendente.",
+   "proximo": "Novo ato em 2/1 e sucessor de Yaron."
   },
   {
    "id": "ira-oriente-medio",

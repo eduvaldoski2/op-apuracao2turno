@@ -22,7 +22,9 @@ Ao ser diplomado, em 17 de dezembro, Cleitinho disse esperar com a Assembleia um
 
 O governo recebe um orçamento com déficit estimado em R$ 10,51 bilhões, segundo o projeto revisado enviado em outubro à Assembleia, e a dívida com a União, tratada no programa Propag, ainda depende de acertos sobre ativos. Esses dois temas devem condicionar a pauta de projetos.
 
+A composição política do futuro governo é tema de análise de Bertha Maakaroun, colunista da Rádio Itatiaia, que descreve os partidos e os quatro núcleos de poder da gestão de Cleitinho.
+
 ## O que vem agora
 
 Cleitinho precisa fechar a CGE e enviar os projetos à Assembleia nos primeiros dias de governo. A resposta de Kataguiri ao convite não foi divulgada.`,
- fontes:[['Estado de Minas (coluna de Orion Teixeira)','https://www.em.com.br/colunistas/orion-teixeira/2026/12/7560139-cleitinho-convida-ate-kim-kataguiri-para-seu-governo.html'],['Estado de Minas (projetos para a ALMG)','https://www.em.com.br/politica/2026/12/7560138-os-projetos-que-cleitinho-quer-enviar-a-assembleia-no-inicio-do-governo.html']]});
+ fontes:[['Estado de Minas (coluna de Orion Teixeira)','https://www.em.com.br/colunistas/orion-teixeira/2026/12/7560139-cleitinho-convida-ate-kim-kataguiri-para-seu-governo.html'],['Estado de Minas (projetos para a ALMG)','https://www.em.com.br/politica/2026/12/7560138-os-projetos-que-cleitinho-quer-enviar-a-assembleia-no-inicio-do-governo.html'],['Itatiaia (núcleos de poder)','https://www.itatiaia.com.br/colunas/bertha-maakaroun/politica/os-partidos-e-os-quatro-nucleos-de-poder-do-governo-cleitinho/']]});

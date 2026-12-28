@@ -4,7 +4,7 @@ _N('fed_trump_inimigo_economia_d28', {ed:'economia', k:'Economia · Juros nos EU
  sub:'O banco central americano subiu os juros duas vezes desde setembro e projeta ao menos mais duas altas em 2027; o mercado precifica 85% de chance de novo aumento em janeiro.',
  dado:{n:'85%', l:'chance de nova alta de 0,25 ponto em janeiro precificada pelo mercado na quarta (23/12)'},
  resumo:'O presidente dos Estados Unidos, Donald Trump, voltou a atacar o Federal Reserve (Fed), o banco central americano, ao chamá-lo de maior inimigo do país, à frente de China e Rússia. A crítica ocorre num ciclo de alta de juros: o Fed está com a taxa entre 4% e 4,25% e projeta mais duas elevações em 2027, enquanto o PCE, medida de inflação preferida da instituição, está em 3,8% em 12 meses. ',
- fundo:`O presidente dos Estados Unidos, Donald Trump, passou a chamar o Federal Reserve (Fed), o banco central americano, de maior inimigo do país, à frente de China e Rússia, informa a Folha. A fala amplia uma série de ataques à instituição que fixa os juros da maior economia do mundo, num momento em que o Fed eleva a taxa para conter uma inflação ainda longe da meta.
+ fundo:`O presidente dos Estados Unidos, Donald Trump, passou a chamar o Federal Reserve (Fed), o banco central americano, de maior inimigo do país, à frente de China e Rússia. A fala amplia uma série de ataques à instituição que fixa os juros da maior economia do mundo, num momento em que o Fed eleva a taxa para conter uma inflação ainda longe da meta.
 
 ## O que Trump vem dizendo
 
