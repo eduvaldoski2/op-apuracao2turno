@@ -25,8 +25,8 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-28-07h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "22-23/12: Promotoria imputa o ex-presidente do IPS Jorge Brítez e oito ex-conselheiros; juiz mantém a prisão preventiva de Julio Rey.",
    "proximo": "Audiência dos conselheiros do IPS e pedidos de cooperação para recuperar ativos."
   },
@@ -42,7 +42,7 @@
     "fachin_entrevista_plenario_marco_27",
     "ministros_stf_aproximacao_2027_25"
    ],
-   "verificada": "2026-12-28-11h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": true,
    "ultimo_fato": "Fachin deu cinco dias para Mendonça responder ao pedido da PGR de troca de relator; o prazo, segundo o pnba, começa em 7/1.",
    "proximo": "Resposta de Mendonça à PGR a partir de 7/1 e data da sessão do plenário."
@@ -164,8 +164,8 @@
     "bastidor_planalto_camilo_mello_26",
     "trabuco_comunicacao_fazenda_chagas_26"
    ],
-   "verificada": "2026-12-28-07h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "27/12: Lula confirma Kassab (PSD) nas Cidades, Fátima Bezerra (PT) nas Mulheres, Camilo Santana na Casa Civil e Benedita da Silva para a pasta dos idosos; 20 de 41 pastas com nome.",
    "proximo": "Lista restante em 30 ou 31/12; posse em 5/1/2027."
   },
@@ -193,7 +193,7 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: a ação de Flávio Bolsonaro contra a chapa Lula-Alckmin por abuso de poder econômico, protocolada em 10/12, segue com o corregedor Ricardo Villas Bôas Cueva.",
    "proximo": "Defesa de Lula e Alckmin e fase de instrução.",
@@ -229,7 +229,7 @@
     "nikolas_eduardo_pl_11",
     "flavio_valdemar_eua_reuniao_11"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "27/12: O PL assumiu a dívida de R$ 5,5 milhões da campanha de Flávio com a agência de Duda Lima; acordo de 14/11, pagamento em parcela única até 28/2/2027 com recursos do Fundo Partidário.",
    "proximo": "Pagamento até 28/2/2027 e exame das contas de campanha pelo TSE; análise do material apreendido pela PF e manifestações das defesas no STF."
@@ -331,7 +331,7 @@
     "congresso_recesso_23",
     "congresso_pauta_2027_25"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: Hugo Motta (Câmara) e Davi Alcolumbre (Senado) articulam a reeleição; a eleição das Mesas está marcada para 1º/2/2027 e o PL, dividido, lançou Rogério Marinho para o Senado.",
    "proximo": "Eleição das Mesas Diretoras em 1º de fevereiro de 2027."
@@ -389,7 +389,7 @@
     "pgr_instituto_mendonca_venda_influencia_10",
     "moro_gilmar_depoimento_calunia_11"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: A MP que recria o Ministério da Segurança Pública, sob Geraldo Alckmin, foi publicada em 4/12 e abriga PF, PRF e Polícia Penal.",
    "proximo": "Estruturação da pasta e nomeações.",
@@ -417,7 +417,7 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: Lula celebrou, no pronunciamento de Natal, o fim da escala 6x1; as regras de transição já foram regulamentadas por decreto.",
    "proximo": "Acompanhamento da aplicação das regras de transição pelos setores."
@@ -600,10 +600,10 @@
     "trabuco_equipe_fazenda_23",
     "focus_fim_2026_28"
    ],
-   "verificada": "2026-12-28-11h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": true,
-   "ultimo_fato": "28/12: último Boletim Focus de 2026 eleva o IPCA de 2026 para 5,21% (ante 5,20% na semana) e mantém a Selic em 13,75%, decidida pelo Copom de 9/12.",
-   "proximo": "Primeiro Focus de 2027 e calendário de indicadores de janeiro.",
+   "ultimo_fato": "28/12: dólar sobe em linha com o exterior após o ataque dos EUA a Cuba; Focus de 28/12 eleva o IPCA de 2026 para 5,21%.",
+   "proximo": "Pregões curtos da última semana do ano e primeiro Focus de 2027.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -618,8 +618,8 @@
     "eua_censo_imigrantes_13",
     "eua_epstein_processos_19"
    ],
-   "verificada": "2026-12-28-07h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "27/12: Trump anuncia decreto contra remessas à Somália; liminar suspende a deportação de cerca de 4.400 somalis até 8/1.",
    "proximo": "Publicação do decreto e decisão judicial em 8/1.",
    "ultimo": "Em 4/12 Trump anunciou Mike Waltz como porta-voz da Casa Branca, com posse em 1º/1."
@@ -681,8 +681,8 @@
     "ucrania_tregua_prorrogacao_24",
     "finlandia_objeto_abatido_russia_26"
    ],
-   "verificada": "2026-12-28-11h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "Zelensky propôs nova rodada de negociações em Abu Dhabi depois das festas, condicionada ao aval dos EUA; as últimas conversas diretas foram em 10 e 11/11, sem avanços.",
    "proximo": "Confirmação de data da nova rodada e resposta de Washington."
   },
@@ -717,8 +717,8 @@
     "exercito_obuseiros_israel_23",
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
-   "verificada": "2026-12-28-11h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "10/12: o Knesset deu confiança ao governo de Gadi Eisenkot por 58 votos a 50, com 11 abstenções; Eisenkot tomou posse e Netanyahu foi destituído do cargo.",
    "proximo": "Primeiras votações de um governo de minoria e ofensiva da oposição liderada por Netanyahu."
   },
@@ -746,8 +746,8 @@
     "ira_cantora_chibatadas_24",
     "hormuz_bloqueio_petroleiros_20"
    ],
-   "verificada": "2026-12-28-07h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "27/12: centros marítimos contam centenas de incidentes no Golfo desde março; as minas citadas pelo Irã não foram confirmadas de forma independente.",
    "proximo": "Confirmação independente e resposta americana."
   },
@@ -761,7 +761,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 1º/12: PF e Interpol firmam força-tarefa de 12 países; sem fato novo nas buscas de 21/12.",
    "proximo": "Operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -779,7 +779,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 22/12: Senado do Chile aprova Juan Andrés Fontaine para o Conselho do Banco Central por 38 votos a 2, com 2 abstenções; ele assume em 3 de fevereiro e vai até dezembro de 2029.",
    "proximo": "Nomeação de Fontaine para a presidência do BC, a cargo de Kast, sem prazo informado.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -796,7 +796,7 @@
    "ultimo_fato": "Até 22/12, o Foro Penal registrou 249 presos políticos libertados por indulto; estima 94 ainda detidos.",
    "proximo": "Efetivação dos indultos e novas libertações.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -812,7 +812,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 23/12: Propag em Minas chega ao STF.",
    "proximo": "Decisão do STF e adesão formal.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -827,7 +827,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: Meados de dezembro: greve nas UPAs estaduais seguia, com relatos de falta de remédios (17/12); sem fato de 20/12 nas buscas.",
    "proximo": "Proposta formal e assembleia dos médicos.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -840,7 +840,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 2-3/12: Gaeco cumpre mandados em Barueri e Osasco; sem fato novo nas buscas de 21/12.",
    "proximo": "Denúncia e sindicâncias.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -854,7 +854,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 4/12: segunda etapa contrata 824 MW, total de cerca de 3 GW; sem fato novo nas buscas de 21/12.",
    "proximo": "Homologação, contratos e PL 3.716/2026.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -867,7 +867,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 2/12: Lula assina o projeto; relator não identificado nas buscas de 21/12.",
    "proximo": "Distribuição e relatoria no Congresso.",
    "aberta": true,
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false
   },
   {
@@ -901,7 +901,7 @@
     "co_brb_fux_homologa_19",
     "df_brb_lei_estatal_sancionada_25"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: MP 1.408/2026 publicada em 20/12 segue o acordo homologado por Fux (18/12): estatal do DF, R$ 24 bi segregados e empréstimo de R$ 3 bi da Caixa; efetivação depende da adesão integral dos cinco tribunais (Agência Brasil, 20-21/12).",
    "proximo": "Criação da estatal pelo GDF, convênios com os tribunais e entrada da Caixa na administração; sem prazo definido."
@@ -917,8 +917,8 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-28-07h",
-   "fato_novo": true,
+   "verificada": "2026-12-28-15h",
+   "fato_novo": false,
    "ultimo_fato": "27/12: Israel bombardeia o Bekaa e o sul do Líbano um dia após matar o chefe militar do Hezbollah; o presidente Aoun fala em escalada perigosa.",
    "proximo": "Resposta do Hezbollah e sucessor do chefe morto."
   },
@@ -931,7 +931,7 @@
     "ma_juscelino_filho_dino_codevasf_21",
     "juscelino_filho_stf_15_14"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 15/12: julgamento retirado da pauta virtual para sessão presencial; sem nova data nas buscas de 21/12.",
    "proximo": "Nova data na Primeira Turma."
@@ -944,7 +944,7 @@
    "materias": [
     "rio_bonito_prefeito_morto_09"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": false,
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: 24/12: a Polícia Civil identificou e prendeu o segundo suspeito, Léo Burunga, e o primeiro, Bigaia, confessou o assassinato do prefeito Marcos Abrahão, morto em 9/12, segundo o MP-RJ.",
    "proximo": "Denúncia do Ministério Público contra os dois suspeitos."
@@ -959,10 +959,10 @@
     "stf_ameacas_anti_impetum_24",
     "posse_ataques_grupo_extremista_23"
    ],
-   "verificada": "2026-12-28-07h",
-   "fato_novo": false,
-   "ultimo_fato": "26/12: a PF prendeu em Uberlândia (MG) o advogado Matheus Sathler Garcia, investigado por incitar atentado contra Lula na posse.",
-   "proximo": "Denúncia e decisão sobre as prisões."
+   "verificada": "2026-12-28-15h",
+   "fato_novo": true,
+   "ultimo_fato": "28/12: o investigado preso em 26/12 em Uberlândia é servidor concursado da Secretaria de Educação do DF; a pasta o afastou preventivamente e a Controladoria-Geral do DF vai apurar a conduta.",
+   "proximo": "Denúncia do Ministério Público e decisão sobre a prisão."
   },
   {
    "id": "cuba-eua-guantanamo",
@@ -973,10 +973,10 @@
     "cuba_trump_decisao_27",
     "cuba_navio_williams_26"
    ],
-   "verificada": "2026-12-28-11h",
+   "verificada": "2026-12-28-15h",
    "fato_novo": true,
-   "ultimo_fato": "Trump anunciou na madrugada de 28/12 um ataque de precisão contra alvos militares em Havana; Itamaraty condenou nos 'mais veementes termos' e o Canadá pediu solução diplomática.",
-   "proximo": "Balanço dos danos, eventual retaliação cubana e novas ações americanas."
+   "ultimo_fato": "28/12, 15h: Cuba rompe relações diplomáticas com os EUA após o ataque a Havana, fixa prazo para a saída dos diplomatas americanos, suspende voos de repatriação e pede reunião de emergência da ONU. Trump diz que a ação foi a \"primeira fase\".",
+   "proximo": "Prazo de saída dos diplomatas, eventual retaliação cubana e reunião da ONU."
   }
  ],
  "varredura": [

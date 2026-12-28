@@ -9,7 +9,7 @@ _U('cuba_trump_decisao_27', {hora:'28/12',
 
 ## O que disse Trump
 
-O presidente Donald Trump anunciou a operação na madrugada, em publicação nas redes sociais, e a descreveu como um "ataque de precisão" contra a capacidade ofensiva da ilha, que teria incluído um programa de drones e mísseis. Em entrevista coletiva, afirmou que Cuba representava uma ameaça "nova e mortal" e chamou a ação de "primeira fase". "Não terminamos", disse. Ele deu a Havana um ultimato: estaria disposto a conversar com o governo cubano por um curto período, mas depois agiria. Não fixou data. A ofensiva foi feita com caças F-35, segundo o g1, e Trump a classificou como "um sucesso completo".
+O presidente Donald Trump anunciou a operação na madrugada, em publicação nas redes sociais, e a descreveu como um "ataque de precisão" contra a capacidade ofensiva da ilha, que teria incluído um programa de drones e mísseis. Na publicação, ele atribuiu a execução às Forças Armadas e ao Comando Sul dos Estados Unidos. Em entrevista coletiva, afirmou que Cuba representava uma ameaça "nova e mortal" e chamou a ação de "primeira fase". "Não terminamos", disse. Ele deu a Havana um ultimato: estaria disposto a conversar com o governo cubano por um curto período, mas depois agiria. Não fixou data. A ofensiva foi feita com caças F-35, segundo o g1, e Trump a classificou como "um sucesso completo".
 
 ## A versão de Havana
 

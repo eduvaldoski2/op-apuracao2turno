@@ -15,6 +15,7 @@ code+="HOME_LEAD = 'cuba_trump_decisao_27';\nHOME_ROW = ['fachin_regimento_limin
 const cut=(s,n)=>s.length>n?s.slice(0,n-2).replace(/\s+\S*$/,'')+'…':s;
 const g=i=>{const o=novas[i];const f=o.fontes.find(x=>x[1])||o.fontes[0];return [cut(o.t,90),cut(o.sub||'',170),f[0].replace(/\s*\(.*$/,''),f[1],'',i]};
 const pick=[];['politica','mundo','economia','regioes'].forEach(k=>pick.push(...ord[k].filter(i=>tipo[i]==='N').slice(0,2).map(g)));
-code+="GIRO = "+JSON.stringify(pick)+".concat(GIRO).slice(0,20);\n";
+const extra=[["Dólar sobe em linha com exterior após ataque dos EUA a Cuba","Moeda americana sobe no Brasil acompanhando o movimento das bolsas e do petróleo no exterior.","O Dia","https://odia.ig.com.br/economia/2026/12/7335247-dolar-sobe-em-linha-com-exterior-apos-ataque-dos-eua-a-cuba.html","","mercado_abertura_28_d28"],["PRF registra 12 acidentes e duas mortes nas rodovias federais do Pará durante Operação Natal","Balanço da Polícia Rodoviária Federal no Pará durante a Operação Natal.","g1 Pará","https://g1.globo.com/pa/para/noticia/2026/12/28/prf-registra-12-acidentes-e-duas-mortes-nas-rodovias-federais-do-para-durante-operacao-natal.ghtml","","litoral_sp_lentidao_natal_26"]];
+code+="GIRO = "+JSON.stringify(extra.concat(pick))+".concat(GIRO).slice(0,20);\n";
 fs.writeFileSync('radar/_edicao.php',src.replace(/\s*$/,'\n')+code);
 console.log(Object.entries(ord).map(([k,v])=>k+':'+v.length).join(' '),'N',Object.values(tipo).filter(x=>x==='N').length,'U',Object.values(tipo).filter(x=>x==='U').length,'giro',pick.length);
