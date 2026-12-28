@@ -597,12 +597,13 @@
     "bolsas_asia_veto_chips_25",
     "lula_natal_custo_vida_cesta_tarifa_zero_25",
     "eua_senado_chips_nvidia_21",
-    "trabuco_equipe_fazenda_23"
+    "trabuco_equipe_fazenda_23",
+    "focus_fim_2026_28"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-11h",
    "fato_novo": true,
-   "ultimo_fato": "28/12: futuros de Nova York recuam e o dólar sobe após o anúncio do ataque a Cuba; Focus de 21/12 vê IPCA 2026 em 5,20%.",
-   "proximo": "Focus de 28/12 e pregões curtos da semana.",
+   "ultimo_fato": "28/12: último Boletim Focus de 2026 eleva o IPCA de 2026 para 5,21% (ante 5,20% na semana) e mantém a Selic em 13,75%, decidida pelo Copom de 9/12.",
+   "proximo": "Primeiro Focus de 2027 e calendário de indicadores de janeiro.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -716,10 +717,10 @@
     "exercito_obuseiros_israel_23",
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
-   "verificada": "2026-12-28-07h",
+   "verificada": "2026-12-28-11h",
    "fato_novo": true,
-   "ultimo_fato": "26/12: terceiro sábado seguido de protestos em Tel Aviv, cerca de 100 detidos e dezenas de policiais feridos; saída de Yaron do Banco de Israel segue pendente.",
-   "proximo": "Novo ato em 2/1 e sucessor de Yaron."
+   "ultimo_fato": "10/12: o Knesset deu confiança ao governo de Gadi Eisenkot por 58 votos a 50, com 11 abstenções; Eisenkot tomou posse e Netanyahu foi destituído do cargo.",
+   "proximo": "Primeiras votações de um governo de minoria e ofensiva da oposição liderada por Netanyahu."
   },
   {
    "id": "ira-oriente-medio",
