@@ -1,5 +1,5 @@
 {
-  "atualizado": "28/12/2026",
+  "atualizado": "29/12/2026",
   "edicao": "15h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
@@ -320,25 +320,35 @@
           "nota": "",
           "nomes": [
             {
+              "nome": "Luciana Santos",
+              "status": "rumor",
+              "partido": "PCdoB-PE",
+              "tendencia": "alta",
+              "obs": "Segundo O Globo (29/12), Lula a escolheu para o Empreendedorismo, disputado entre PCdoB e Podemos; a troca estaria ligada à ida de João Campos ao MCTI. Ainda precisa ser anunciada pelo presidente; a próxima leva de ministros é esperada para quarta (30/12). Sem anúncio oficial.",
+              "fonte": "Revista Fórum, com base no O Globo (29/12); Piranot (29/12)"
+            },
+            {
               "nome": "Paulo Henrique Pereira",
               "status": "rumor",
               "partido": "",
-              "obs": "Titular desde abril de 2026, aparece como cotado para seguir na pasta no balanço de pastas sem definição do Metrópoles. Sem anúncio oficial.",
-              "fonte": "Metrópoles (24/12); Band (22/04)"
+              "obs": "Titular desde abril de 2026, aparece como cotado para seguir na pasta no balanço de pastas sem definição do Metrópoles. Sem anúncio oficial. Perde força com a escolha relatada de Luciana Santos (O Globo, 29/12); o Podemos negocia Geap e Sebrae.",
+              "fonte": "Metrópoles (24/12); Band (22/04); Revista Fórum (29/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Rodrigo Gambale",
               "status": "rumor",
               "partido": "Podemos-SP",
-              "obs": "Foi o escolhido do Podemos para a pasta, segundo o Poder360.",
-              "fonte": "Gazeta do Povo (16/12)"
+              "obs": "Foi o escolhido do Podemos para a pasta, segundo o Poder360. Perde força com a escolha relatada de Luciana Santos (O Globo, 29/12); o Podemos negocia Geap e Sebrae.",
+              "fonte": "Gazeta do Povo (16/12); Revista Fórum (29/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Renata Abreu",
               "status": "rumor",
               "partido": "Podemos-SP",
-              "obs": "A presidente do Podemos foi sondada por Lula e resistiu. O Sebrae é citado como alternativa.",
-              "fonte": "Gazeta do Povo (16/12)",
+              "obs": "A presidente do Podemos foi sondada por Lula e resistiu. O Sebrae é citado como alternativa. Perde força com a escolha relatada de Luciana Santos (O Globo, 29/12); o Podemos negocia Geap e Sebrae.",
+              "fonte": "Gazeta do Povo (16/12); Revista Fórum (29/12)",
               "tendencia": "queda"
             }
           ]
@@ -1056,8 +1066,8 @@
               "nome": "João Campos",
               "status": "rumor",
               "partido": "PSB-PE",
-              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em 21/12, segundo O Globo. A ministra Luciana Santos disse em 23/12 que \"a tendência é de confirmação\", mas que Lula ainda não decidiu e retoma as conversas após o Natal. Sem anúncio oficial.",
-              "fonte": "Correio Braziliense (23/12); Plantão Brasil, com base no O Globo (23/12); O Povo (18/12)",
+              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em 21/12, segundo O Globo. A ministra Luciana Santos disse em 23/12 que \"a tendência é de confirmação\", mas que Lula ainda não decidiu e retoma as conversas após o Natal. Sem anúncio oficial. Em 29/12, O Globo liga a ida de Luciana Santos ao Empreendedorismo à expectativa de que João Campos assuma o MCTI.",
+              "fonte": "Correio Braziliense (23/12); Plantão Brasil, com base no O Globo (23/12); O Povo (18/12); Revista Fórum (29/12)",
               "tendencia": "alta"
             }
           ]
@@ -1124,6 +1134,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "29/12",
+      "edicao": "15h",
+      "t": "O Globo: Lula escolheu Luciana Santos (PCdoB) para o Empreendedorismo; João Campos seguiria para o MCTI",
+      "fina": "Relato de 29/12 diz que Lula escolheu a atual ministra de Ciência para o Empreendedorismo, pasta disputada com o Podemos, e que a troca está ligada à ida de João Campos ao MCTI. Falta o anúncio do presidente; a próxima leva é esperada para 30/12. Nada oficializado: seguem 20 confirmados.",
+      "url": "https://revistaforum.com.br/politica/luciana-santos-empreendedorismo/",
+      "materia": ""
+    },
     {
       "data": "28/12",
       "edicao": "15h",
