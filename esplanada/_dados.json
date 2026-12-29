@@ -1,6 +1,6 @@
 {
   "atualizado": "29/12/2026",
-  "edicao": "15h",
+  "edicao": "19h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -168,8 +168,9 @@
               "nome": "Tomás Paiva",
               "status": "rumor",
               "partido": "",
-              "obs": "O atual comandante do Exército é cotado para o GSI.",
-              "fonte": "Revista Fórum (21/12)"
+              "obs": "O atual comandante do Exército deve ir para o GSI, segundo O Globo (29/12) e o ND Mais (29/12). Relato de imprensa, sem anúncio oficial.",
+              "fonte": "O Globo via Portal Regional Notícia (29/12); ND Mais (29/12); Revista Fórum (21/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -259,8 +260,8 @@
               "nome": "Bruno Moretti",
               "status": "rumor",
               "partido": "",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial. É o atual ministro.",
-              "fonte": "Jovem Pan (20/12)",
+              "obs": "Deve permanecer no Planejamento, segundo O Globo (29/12), e já estava entre os 17 nomes citados pela Jovem Pan. É o atual ministro; sem anúncio oficial.",
+              "fonte": "O Globo via Portal Regional Notícia (29/12); Jovem Pan (20/12)",
               "tendencia": "alta"
             },
             {
@@ -897,8 +898,9 @@
               "nome": "Joenia Wapichana",
               "status": "rumor",
               "partido": "",
-              "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
-              "fonte": "CNN Brasil (16/12)"
+              "obs": "Entra na lista de sete pastas do PT para a leva de quarta (30/12), segundo O Globo, repercutido em 29/12. A Apib já a sugerira a Lula. Relato de imprensa, sem anúncio oficial.",
+              "fonte": "O Globo via Portal Regional Notícia (29/12); CNN Brasil (16/12)",
+              "tendencia": "alta"
             }
           ]
         },
@@ -1134,6 +1136,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "29/12",
+      "edicao": "19h",
+      "t": "Metrópoles e O Globo: Lula deve anunciar a próxima leva em live com Janones na quarta (30), às 18h; só falta definir o Empreendedorismo",
+      "fina": "A coluna de Matheus Leitão (Metrópoles, 29/12) prevê a live às 18h de quarta, mas avisa que ajustes podem atrasar. O Globo, via Portal Regional Notícia, lista nomes do PT (Joenia Wapichana em Povos Indígenas, Jorge Viana no Meio Ambiente, Marco Aurélio de Carvalho na Justiça) e diz que Tomás Paiva deve ir ao GSI e Bruno Moretti ficar no Planejamento. Nada foi oficializado: seguem 20 confirmados.",
+      "url": "https://www.metropoles.com/colunas/matheus-leitao/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta-30",
+      "materia": ""
+    },
     {
       "data": "29/12",
       "edicao": "15h",
