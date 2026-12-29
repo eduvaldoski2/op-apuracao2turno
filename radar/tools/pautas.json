@@ -167,10 +167,10 @@
         "trabuco_comunicacao_fazenda_chagas_26",
         "lula4_ministros_sudeste_70_d29"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": true,
-      "ultimo_fato": "29/12: coluna mostra 20 dos 41 ministros confirmados, 70% do Sudeste; Lula quer deixar notícia para o Ano Novo e a lista restante deve sair em 30 ou 31/12.",
-      "proximo": "Lista restante em 30 ou 31/12; posse em 5/1/2027."
+      "ultimo_fato": "26/12: Lula anunciou Gilberto Kassab (Cidades) e Fátima Bezerra (Mulheres), com 20 nomes confirmados; a lista restante fica para 30/12. Em 29/12 a coluna Esplanada mostra 70% dos confirmados do Sudeste.",
+      "proximo": "Lista restante em 30/12; posse em 5/1/2027."
     },
     {
       "id": "tse-acoes",
@@ -335,7 +335,7 @@
         "congresso_recesso_23",
         "congresso_pauta_2027_25"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": false,
       "ultimo_fato": "28/12: a eleição das Mesas da Câmara e do Senado está marcada para 1º de fevereiro de 2027; Hugo Motta diz ter o apoio de 15 partidos para manter a presidência da Câmara.",
       "proximo": "Eleição das Mesas Diretoras em 1º de fevereiro de 2027."
@@ -432,6 +432,8 @@
       "prio": "P1",
       "aberta": true,
       "materias": [
+        "pix_emprestimos_bc_custo_total_d29",
+        "cbs_marco_2027_imposto_seletivo_d29",
         "ipca15_dezembro_23",
         "receita_stf_reforma_655_10",
         "bilionarios_14_3_tri_21",
@@ -605,10 +607,10 @@
         "focus_fim_2026_28",
         "dolar_cuba_mercado_d28"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": true,
-      "ultimo_fato": "28/12: dólar fecha a R$ 5,679 e Ibovespa a 166.997 pontos, quase estáveis; Focus eleva IPCA de 2026 a 5,21%.",
-      "proximo": "Pregões curtos da última semana do ano e primeiro Focus de 2027.",
+      "ultimo_fato": "28/12: CBS e IBS passam a ser cobrados em 1º de março de 2027, após adiamento homologado por Toffoli; o Banco Central fixou regras para empréstimos oferecidos no Pix, com vigência a partir de 1º de julho de 2027.",
+      "proximo": "Período de testes da CBS até 28/2/2027; regras do Pix em 1º/7/2027.",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
@@ -686,7 +688,7 @@
         "ucrania_tregua_prorrogacao_24",
         "finlandia_objeto_abatido_russia_26"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": false,
       "ultimo_fato": "Zelensky propôs nova rodada de negociações em Abu Dhabi depois das festas, condicionada ao aval dos EUA; as últimas conversas diretas foram em 10 e 11/11, sem avanços.",
       "proximo": "Confirmação de data da nova rodada e resposta de Washington."
@@ -722,7 +724,7 @@
         "exercito_obuseiros_israel_23",
         "brasil_israel_obuseiros_atmos_elbit_26"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": false,
       "ultimo_fato": "10/12: o Knesset deu confiança ao governo de Gadi Eisenkot por 58 votos a 50, com 11 abstenções; Eisenkot tomou posse e Netanyahu foi destituído do cargo.",
       "proximo": "Primeiras votações de um governo de minoria e ofensiva da oposição liderada por Netanyahu."
@@ -733,6 +735,7 @@
       "prio": "P2",
       "aberta": true,
       "materias": [
+        "ira_petroleiros_minas_ormuz_d29",
         "ormuz_quatro_petroleiros_minas_27",
         "ira_ormuz_ataque_descartado_27",
         "houthis_riad_kingdom_centre_09",
@@ -751,10 +754,10 @@
         "ira_cantora_chibatadas_24",
         "hormuz_bloqueio_petroleiros_20"
       ],
-      "verificada": "2026-12-29-07h",
-      "fato_novo": false,
-      "ultimo_fato": "27/12: centros marítimos contam centenas de incidentes no Golfo desde março; as minas citadas pelo Irã não foram confirmadas de forma independente.",
-      "proximo": "Confirmação independente e resposta americana."
+      "verificada": "2026-12-29-11h",
+      "fato_novo": true,
+      "ultimo_fato": "29/12: o Irã diz que três petroleiros atingiram minas no Estreito de Ormuz, sem confirmação independente; a reportagem não traz resposta dos EUA.",
+      "proximo": "Confirmação independente ou desmentido e resposta americana."
     },
     {
       "id": "equipe-interpol-sul",
@@ -801,7 +804,7 @@
       "ultimo_fato": "Até 22/12, o Foro Penal registrou 249 presos políticos libertados por indulto; estima 94 ainda detidos.",
       "proximo": "Efetivação dos indultos e novas libertações.",
       "aberta": true,
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": false
     },
     {
@@ -922,7 +925,7 @@
         "libano_hezbollah_protestos_08",
         "lib_hezbollah_greve_08"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": false,
       "ultimo_fato": "27/12: Israel bombardeia o Bekaa e o sul do Líbano um dia após matar o chefe militar do Hezbollah; o presidente Aoun fala em escalada perigosa.",
       "proximo": "Resposta do Hezbollah e sucessor do chefe morto."
@@ -982,72 +985,72 @@
         "eua_ataques_oito_paises_trump_d29",
         "itamaraty_nobel_lula_cuba_analise_d29"
       ],
-      "verificada": "2026-12-29-07h",
+      "verificada": "2026-12-29-11h",
       "fato_novo": true,
-      "ultimo_fato": "29/12: Conselho de Segurança da ONU reúne-se às 12h de Brasília, a pedido de Rússia, China e Cuba; democratas dos EUA prometem barrar fundos a partir de 3/1; Brasil, México e Canadá pedem contenção.",
-      "proximo": "Sessão do Conselho de Segurança e resposta de Washington e Havana."
+      "ultimo_fato": "29/12: EUA atacaram alvos em Havana às 4h de Brasília de segunda (28); Cuba rompeu relações com Washington; Conselho de Segurança da ONU se reúne às 12h de Brasília desta terça (29), a pedido de Rússia, China e Cuba, com apoio do Brasil.",
+      "proximo": "Resultado da sessão do Conselho de Segurança e resposta de Washington e Havana; pedido cubano de reunião da Assembleia-Geral sem data."
     }
   ],
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2026-12-29-07h",
-      "achado": "Sem queda, prisão ou renúncia de chefe de Estado nas capas e feeds de 29/12. Coreia do Sul: audiência do impeachment do presidente da Suprema Corte, Jo Hee-de."
+      "feita": "2026-12-29-11h",
+      "achado": "Sem queda, prisão ou renúncia de chefe de Estado nas buscas desta edição. Cuba: ataque dos EUA em 28/12 e rompimento de relações com Washington."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2026-12-29-07h",
-      "achado": "Sem quebra de governo nos vizinhos sul-americanos nas buscas de 29/12; Cuba é o foco regional."
+      "feita": "2026-12-29-11h",
+      "achado": "Sem quebra de governo nas buscas desta edição. Venezuela: Foro Penal registra 249 presos políticos libertados por indulto (dado de 22/12)."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2026-12-29-07h",
-      "achado": "Cuba: reunião de emergência do Conselho de Segurança da ONU hoje. Gaza, Líbano e Ucrânia: nada novo datado de 29/12 nas buscas desta edição."
+      "feita": "2026-12-29-11h",
+      "achado": "Irã diz que três petroleiros atingiram minas em Ormuz (29/12), sem confirmação independente. Ucrânia: nova rodada em Abu Dhabi sem data. Líbano: sem fato novo de 29/12."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2026-12-29-07h",
-      "achado": "EUA: democratas prometem barrar fundos para operações em Cuba a partir de 3/1; companhias aéreas suspendem voos para a ilha."
+      "feita": "2026-12-29-11h",
+      "achado": "Cuba: Conselho de Segurança da ONU se reúne às 12h de 29/12; democratas do Congresso americano apresentam resolução sobre poderes de guerra. Vaticano: papa com cão (27/12)."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Mercado: dólar a R$ 5,679 e Ibovespa estável em 28/12; Focus eleva IPCA de 2026 a 5,21%. Dados da madrugada de 29/12 não localizados.",
-      "feita": "2026-12-29-07h"
+      "achado": "Último fechamento verificado (28/12): Ibovespa a 166.997 pontos (+0,01%), dólar em alta; Focus eleva IPCA de 2026 a 5,21%.",
+      "feita": "2026-12-29-11h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "Lula anunciou Kassab (Cidades) e Fátima Bezerra (Mulheres) em 26/12; 20 nomes confirmados; próximos anúncios em 30/12."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "Motta diz ter 15 partidos e 366 deputados; eleição das Mesas em 1º/2/2027. Nada novo de plenário nas buscas desta edição."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "Moraes reduz penas de mais 47 condenados do 8/1 (total de 384 beneficiados); STJ recebe 78 candidaturas para três vagas."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "Pesquisa Nexus (20 a 23/12): governo Lula com 49% de aprovação e 47% de desaprovação."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "BC: concurso com 150 vagas (28/12) e regras para empréstimos no Pix a partir de 1º/7/2027. CBS e IBS adiados para 1º/3/2027."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "MG: GCM de BH com acordo na Sejusp (28/12). RJ e SP: calor de nível máximo, com 38 graus previstos em SP. PE: turista morre afogado em Fernando de Noronha (28/12)."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2026-12-29-07h",
-      "achado": "Pesquisa por capas e feeds de 29/12: ver matérias novas e atualizadas desta edição; nada além do publicado."
+      "feita": "2026-12-29-11h",
+      "achado": "Com fato novo nesta edição: Cuba, Irã, economia (CBS e Pix) e transição de governo. Caso Master, Flávio, escala 6x1 e segurança pública sem fato novo verificado nesta edição."
     }
   ]
 }
