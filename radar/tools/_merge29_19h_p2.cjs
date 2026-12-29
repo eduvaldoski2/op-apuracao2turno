@@ -171,6 +171,7 @@ const stories = {
   }),
 };
 
+delete stories.ro_tce_seduc_compras_21;
 const NOVAS = ['light_rio_apagao_calor_29','negatio_golpe_falso_advogado_29','pm_petrolina_biesp_29','guterres_cuba_conselho_29'];
 const ATUAL = ['papa_leao_cao_max_d29','esplanada_confirmados_lula4_23','bolsonaro_pede_reducao_pena_17','ro_tce_seduc_compras_21','ne_onda_calor_grande_perigo_24'];
 
@@ -181,7 +182,7 @@ for (const id of Object.keys(stories)) {
   const o2 = Object.assign({}, o, { fundo: o.fundo.map(b => b[0] === 'h' ? '## ' + b[1] : b[1]).join('\n\n') });
   code += '_UO(' + JSON.stringify(id) + ', ' + JSON.stringify(o2) + ');\n';
 }
-code += "ORDER.regioes = _top(ORDER.regioes, " + JSON.stringify(['light_rio_apagao_calor_29','negatio_golpe_falso_advogado_29','pm_petrolina_biesp_29','ro_tce_seduc_compras_21','ne_onda_calor_grande_perigo_24']) + ");\n";
+code += "ORDER.regioes = _top(ORDER.regioes, " + JSON.stringify(['light_rio_apagao_calor_29','negatio_golpe_falso_advogado_29','pm_petrolina_biesp_29','ne_onda_calor_grande_perigo_24']) + ");\n";
 code += "ORDER.mundo = _top(ORDER.mundo, " + JSON.stringify(['guterres_cuba_conselho_29','papa_leao_cao_max_d29']) + ");\n";
 code += "ORDER.politica = _top(ORDER.politica, " + JSON.stringify(['esplanada_confirmados_lula4_23','bolsonaro_pede_reducao_pena_17']) + ");\n";
 code += "HOME_LEAD = 'guterres_cuba_conselho_29';\n";
