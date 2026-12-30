@@ -1,6 +1,6 @@
 {
   "atualizado": "30/12/2026",
-  "edicao": "11h",
+  "edicao": "20h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -44,60 +44,11 @@
           "nota": "O atual ministro José Guimarães deve ficar de fora, segundo o Metrópoles (17/12).",
           "nomes": [
             {
-              "nome": "Silvio Costa Filho",
-              "status": "rumor",
-              "partido": "Republicanos-PE",
-              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Dr. Luizinho",
-              "status": "rumor",
-              "partido": "PP-RJ",
-              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Antônio Brito",
-              "status": "rumor",
-              "partido": "PSD-BA",
-              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "João Paulo Cunha",
-              "status": "rumor",
-              "partido": "PT-SP",
-              "obs": "Perdeu espaço: as apurações de 8 a 17/12 apontam a SRI para Isnaldo Bulhões, do MDB.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Gleisi Hoffmann",
-              "status": "rumor",
-              "partido": "PT-PR",
-              "obs": "Deixou de ser citada para a SRI. A aposta é o Desenvolvimento Social.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "status": "rumor",
+              "status": "confirmado",
               "nome": "Isnaldo Bulhões",
               "partido": "MDB-AL",
-              "obs": "Lula o convidou e ele aceitou, segundo o presidente do MDB, Baleia Rossi (21/12). Ainda não há anúncio do Planalto nem do próprio deputado.",
-              "fonte": "Exame, TV Sim Brasil (21/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "José Guimarães",
-              "status": "rumor",
-              "partido": "PT-CE",
-              "obs": "O Metrópoles diz que o atual ministro fica de fora do novo governo. Aparece como cotado para o Banco do Nordeste.",
-              "fonte": "Metrópoles (17/12), Muita Informação (12/12)",
-              "tendencia": "queda"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui José Guimarães.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -138,19 +89,11 @@
           "nota": "",
           "nomes": [
             {
-              "nome": "Marcos Amaro",
-              "status": "rumor",
-              "partido": "",
-              "obs": "O atual ministro é citado como cotado para seguir no GSI, que o Metrópoles lista entre as pastas sem definição. Sem anúncio oficial.",
-              "fonte": "Metrópoles (24/12)"
-            },
-            {
               "nome": "Tomás Paiva",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "O atual comandante do Exército deve ir para o GSI, segundo O Globo (29/12) e o ND Mais (29/12). Relato de imprensa, sem anúncio oficial.",
-              "fonte": "O Globo via Portal Regional Notícia (29/12); ND Mais (29/12); Revista Fórum (21/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Marcos Antonio Amaro dos Santos.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -212,27 +155,10 @@
           "nomes": [
             {
               "nome": "Bruno Moretti",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Deve permanecer no Planejamento, segundo O Globo (29/12), e já estava entre os 17 nomes citados pela Jovem Pan. É o atual ministro; sem anúncio oficial.",
-              "fonte": "O Globo via Portal Regional Notícia (29/12); Jovem Pan (20/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "Miriam Belchior",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Aloizio Mercadante",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Perde força com a permanência de Bruno Moretti, segundo a Jovem Pan.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "queda"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Permanece no cargo.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -258,12 +184,11 @@
           "nota": "",
           "nomes": [
             {
-              "status": "rumor",
+              "status": "confirmado",
               "nome": "Aguinaldo Ribeiro",
               "partido": "PP-PB",
-              "obs": "Aceitou o convite de Lula para o MDIC, segundo a Band (21/12). Ainda falta o anúncio oficial. A vaga é aberta pela ida de Elias Rosa à Defesa.",
-              "fonte": "Band, via Blog Milton Figueiredo (21/12); Muita Informação, Times Brasil (11/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Márcio Elias Rosa.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -275,35 +200,10 @@
           "nomes": [
             {
               "nome": "Luciana Santos",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PCdoB-PE",
-              "tendencia": "alta",
-              "obs": "Segundo O Globo (29/12), Lula a escolheu para o Empreendedorismo, disputado entre PCdoB e Podemos; a troca estaria ligada à ida de João Campos ao MCTI. Ainda precisa ser anunciada pelo presidente; a próxima leva de ministros é esperada para quarta (30/12). Sem anúncio oficial.",
-              "fonte": "Revista Fórum, com base no O Globo (29/12); Piranot (29/12)"
-            },
-            {
-              "nome": "Paulo Henrique Pereira",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Titular desde abril de 2026, aparece como cotado para seguir na pasta no balanço de pastas sem definição do Metrópoles. Sem anúncio oficial. Perde força com a escolha relatada de Luciana Santos (O Globo, 29/12); o Podemos negocia Geap e Sebrae.",
-              "fonte": "Metrópoles (24/12); Band (22/04); Revista Fórum (29/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Rodrigo Gambale",
-              "status": "rumor",
-              "partido": "Podemos-SP",
-              "obs": "Foi o escolhido do Podemos para a pasta, segundo o Poder360. Perde força com a escolha relatada de Luciana Santos (O Globo, 29/12); o Podemos negocia Geap e Sebrae.",
-              "fonte": "Gazeta do Povo (16/12); Revista Fórum (29/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Renata Abreu",
-              "status": "rumor",
-              "partido": "Podemos-SP",
-              "obs": "A presidente do Podemos foi sondada por Lula e resistiu. O Sebrae é citado como alternativa. Perde força com a escolha relatada de Luciana Santos (O Globo, 29/12); o Podemos negocia Geap e Sebrae.",
-              "fonte": "Gazeta do Povo (16/12); Revista Fórum (29/12)",
-              "tendencia": "queda"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Paulo Henrique Rodrigues Pereira.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         }
@@ -320,11 +220,10 @@
           "nomes": [
             {
               "nome": "Renan Filho",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "MDB-AL",
-              "obs": "Voltará à pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio senador.",
-              "fonte": "Exame, TV Sim Brasil (21/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui George Santoro.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -335,35 +234,11 @@
           "nota": "Pode ser fundido a Transportes; o Centrão tem interesse em manter as pastas separadas (O Globo, 19/11).",
           "nomes": [
             {
-              "nome": "Silvio Costa Filho",
-              "status": "rumor",
-              "partido": "Republicanos-PE",
-              "obs": "Uma ala do PT quer a volta do ex-ministro, que comandou a pasta até março.",
-              "fonte": "CNN Brasil (21/12)"
-            },
-            {
-              "status": "rumor",
+              "status": "confirmado",
               "nome": "Anderson Pomini",
               "partido": "Republicanos",
-              "obs": "Segundo a Jovem Pan (23/12), Lula fechou acordo com o Republicanos e cedeu ao nome, antes barrado no Planalto, depois que Marcos Pereira recusou a pasta. A decisão teria sido comunicada ao partido na noite de 22/12, mas ainda não há anúncio oficial.",
-              "fonte": "Jovem Pan (23/12); Reconecta News/BE News (23/12); Metrópoles (21/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "Marcos Pereira",
-              "status": "rumor",
-              "partido": "Republicanos-SP",
-              "obs": "Segundo a TV Sim Brasil (23/12), recusou o convite para Portos e Aeroportos. Lula o receberia em 21/12, e o Republicanos seguia defendendo Anderson Pomini, nome com resistência no Planalto.",
-              "fonte": "TV Sim Brasil (23/12); Regional Notícia (23/12); CNN Brasil (18/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Marcos Jorge",
-              "status": "rumor",
-              "partido": "Republicanos-RR",
-              "obs": "Teria recusado a pasta por causa do perfil bolsonarista de sua base, segundo coluna do Metrópoles.",
-              "fonte": "Metrópoles (21/12)",
-              "tendencia": "queda"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Tomé Franca.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -405,11 +280,10 @@
           "nomes": [
             {
               "nome": "Pedro Lucas Fernandes",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "União Brasil-MA",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -420,20 +294,11 @@
           "nota": "",
           "nomes": [
             {
-              "nome": "José Priante",
-              "status": "rumor",
-              "partido": "MDB",
-              "obs": "Perde força com a definição de Jader Filho, segundo a Jovem Pan.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "queda"
-            },
-            {
               "nome": "Jader Filho",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "MDB",
-              "obs": "Vai para a pasta, segundo o presidente do MDB, Baleia Rossi, após reunião com Lula (21/12). Ainda não há anúncio do Planalto nem do próprio indicado.",
-              "fonte": "Exame, TV Sim Brasil (21/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         }
@@ -450,19 +315,10 @@
           "nomes": [
             {
               "nome": "Domingos Neto",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PSD-CE",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan. O Blog do Eliomar (28/12) diz que o anúncio sai nas próximas horas, ligando o nome à fala de Lula na live de 26/12 sobre \"um companheiro do Ceará\" no PSD. Relato de imprensa, sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12); Blog do Eliomar (28/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "André de Paula",
-              "status": "rumor",
-              "partido": "PSD-PE",
-              "obs": "Perde força com a definição de Domingos Neto para a pasta.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "queda"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui André de Paula.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -474,11 +330,10 @@
           "nomes": [
             {
               "nome": "Fernanda Machiaveli",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "A permanência da atual ministra está encaminhada, segundo uma liderança governista, com o aval do PT.",
-              "fonte": "O Liberal (14/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Permanece no cargo.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -489,19 +344,11 @@
           "nota": "",
           "nomes": [
             {
-              "nome": "André de Paula",
-              "status": "rumor",
-              "partido": "PSD-PE",
-              "obs": "O PSD voltou a indicá-lo para retornar à Pesca.",
-              "fonte": "TV Sim Brasil (21/12)"
-            },
-            {
-              "status": "rumor",
+              "status": "confirmado",
               "nome": "Murilo Galdino",
               "partido": "Republicanos-PB",
-              "obs": "Segundo a Jovem Pan (23/12), Lula aceitou a indicação do Republicanos para a Pesca. É relato de imprensa; ainda não há anúncio oficial.",
-              "fonte": "Jovem Pan (23/12); Brasil 247 (20/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Rivetla Édipo Araújo Cruz.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -512,55 +359,11 @@
           "nota": "",
           "nomes": [
             {
-              "nome": "Marina Silva",
-              "status": "rumor",
-              "partido": "Rede-SP",
-              "obs": "Lula ainda não decidiu a pasta e não falou com ela, segundo a TV Sim Brasil (23/12); em conversas reservadas, Marina diria a aliados que pode aceitar um convite. Ambientalistas pedem sua volta e a bancada ruralista é contra. Sem anúncio oficial.",
-              "fonte": "TV Sim Brasil (23/12); Diário de Pernambuco, Jovem Pan (20/12)"
-            },
-            {
-              "nome": "Luciana Santos",
-              "status": "rumor",
-              "partido": "PCdoB-PE",
-              "obs": "Lula a recebeu em 22/12, mas a ideia de levá-la ao Meio Ambiente \"não avançou\", segundo a TV Sim Brasil (23/12). O Brasil 247 diz que o PCdoB quer o Ibama para aceitar a pasta e que há resistência ao nome. Sem anúncio oficial.",
-              "fonte": "TV Sim Brasil (23/12, 22/12); O Globo via Tribuna do Sertão (22/12); Brasil 247 (21/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Márcio Macêdo",
-              "status": "rumor",
-              "partido": "PT-SE",
-              "obs": "O ex-ministro da Secretaria-Geral foi recomendado pelo PT e tem o apoio de Janja. Ganhou força em 8/12, mas a lista de 16/12 prioriza Luciana Santos.",
-              "fonte": "SBT News (08/12), Tribuna do Sertão (14/12)"
-            },
-            {
-              "nome": "Nilto Tatto",
-              "status": "rumor",
-              "partido": "PT-SP",
-              "obs": "O deputado foi recomendado pelo PT, ao lado de Márcio Macêdo, em ofício enviado a Lula.",
-              "fonte": "Tribuna do Sertão (14/12)"
-            },
-            {
-              "nome": "João Paulo Capobianco",
-              "status": "rumor",
-              "partido": "",
-              "obs": "O atual ministro segue como opção, e Marina defende que ele fique, segundo O Globo (22/12). A lista de 16/12 o apontava para a secretaria-executiva.",
-              "fonte": "O Globo via Tribuna do Sertão (22/12); Brasil em Folhas (16/12)"
-            },
-            {
-              "nome": "Randolfe Rodrigues",
-              "status": "rumor",
-              "partido": "PT-AP",
-              "obs": "O senador também é citado como cotado para a pasta.",
-              "fonte": "Muita Informação"
-            },
-            {
               "nome": "Jorge Viana",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Cresce a aposta no ex-governador do Acre para o Meio Ambiente, segundo o Metrópoles (27/12), diante da pressão por Marina Silva e da dúvida sobre Luciana Santos. Sem anúncio oficial.",
-              "fonte": "Metrópoles (27/12, 24/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui João Paulo Capobianco.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         }
@@ -591,44 +394,11 @@
           "nota": "Entidades enviaram cartas a Lula contra possíveis mudanças no comando do MEC, segundo a Folha.",
           "nomes": [
             {
-              "nome": "Leonardo Barchini",
-              "status": "rumor",
-              "partido": "",
-              "obs": "O atual ministro deve ir para a secretaria-executiva da Casa Civil se Fonteles assumir.",
-              "fonte": "Folha via PEB (11/12), Agora RN",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Izolda Cela",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Cid Gomes",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
-              "nome": "Luizianne Lins",
-              "status": "rumor",
-              "partido": "PT-CE",
-              "obs": "Perdeu espaço: Rafael Fonteles é o nome nas listas de 10 a 17/12.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
               "nome": "Rafael Fonteles",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-PI",
-              "obs": "Lula o convidou em 10/12 e o nome ficou entre os encaminhados, mas o anúncio ainda não saiu. Há resistência de setores técnicos da educação.",
-              "fonte": "O Povo (11/12), Tribuna do Planalto",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Leonardo Barchini.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -654,20 +424,11 @@
           "nota": "O atual ministro Wolney Queiroz fica de fora, segundo o Metrópoles (17/12).",
           "nomes": [
             {
-              "nome": "Matheus Schuch",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Não aparece nas listas de 12 a 17/12, que trazem só Paulo Pimenta para a Previdência.",
-              "fonte": "Metrópoles (17/12)",
-              "tendencia": "queda"
-            },
-            {
               "nome": "Paulo Pimenta",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT-RS",
-              "obs": "É o nome das listas de 12 a 17/12 para a Previdência, pasta que era do PDT. O atual ministro, Wolney Queiroz, fica de fora.",
-              "fonte": "Muita Informação (12/12), Metrópoles (17/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Wolney Queiroz.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -709,11 +470,10 @@
           "nomes": [
             {
               "nome": "Cláudio Cajado",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PP-BA",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -725,19 +485,10 @@
           "nomes": [
             {
               "nome": "Moses Rodrigues",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "União Brasil-CE",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "Gustavo Feliciano",
-              "status": "rumor",
-              "partido": "",
-              "obs": "Perde força com a definição de Moses Rodrigues, segundo a Jovem Pan.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "queda"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Gustavo Feliciano.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -778,34 +529,11 @@
           "nota": "",
           "nomes": [
             {
-              "nome": "Eloy Terena",
-              "status": "rumor",
-              "partido": "",
-              "obs": "O PSOL defende a permanência do atual ministro, que tem o apoio de Sonia Guajajara. Lula ainda não sinalizou a decisão.",
-              "fonte": "CNN Brasil (16/12), Correio do Povo Penedo (02/12)"
-            },
-            {
-              "nome": "Juliana Cardoso",
-              "status": "rumor",
-              "partido": "PT-SP",
-              "obs": "Segue cotada, segundo o Metrópoles (27/12); a escolha tiraria o único espaço do PSOL no alto escalão. Sem anúncio oficial.",
-              "fonte": "Metrópoles (27/12); CNN Brasil (16/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "Célia Xakriabá",
-              "status": "rumor",
-              "partido": "PSOL-MG",
-              "obs": "A Apib sugeriu o nome em carta a Lula, que pede uma mulher indígena na pasta.",
-              "fonte": "CNN Brasil (16/12)"
-            },
-            {
               "nome": "Joenia Wapichana",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Entra na lista de sete pastas do PT para a leva de quarta (30/12), segundo O Globo, repercutido em 29/12. A Apib já a sugerira a Lula. Relato de imprensa, sem anúncio oficial.",
-              "fonte": "O Globo via Portal Regional Notícia (29/12); CNN Brasil (16/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Eloy Terena.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -817,11 +545,10 @@
           "nomes": [
             {
               "nome": "Marcelo Freixo",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PT",
-              "obs": "Está entre os 17 nomes definidos por Lula, segundo a Jovem Pan, mas ainda sem anúncio oficial.",
-              "fonte": "Jovem Pan (20/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -867,27 +594,11 @@
           "nota": "A medida provisória assinada em 3/12 cria uma pasta própria para a Segurança Pública, até aqui vinculada à Justiça.",
           "nomes": [
             {
-              "nome": "Wellington César Lima e Silva",
-              "status": "rumor",
-              "partido": "",
-              "obs": "O atual ministro era tido como mantido (Itatiaia), mas a reportagem de 20/12 dá a vantagem a Marco Aurélio de Carvalho.",
-              "fonte": "Itatiaia; BRA1 (20/12)",
-              "tendencia": "queda"
-            },
-            {
               "nome": "Marco Aurélio de Carvalho",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "",
-              "obs": "Fundador do grupo Prerrogativas. A coluna de Andreza Matais (Metrópoles, 23/12) diz que Lula o escolheu para a Justiça, mas o anúncio oficial fica para janeiro e há resistência no Judiciário. É relato de imprensa; ele disse em 12/12 que não tinha recebido convite formal. O Jornal do Comércio (27/12) diz que ele já consulta especialistas e ex-ministros para montar a equipe; segue sem anúncio oficial.",
-              "fonte": "Jornal do Comércio (27/12), Metrópoles (23/12), BRA1 / Jovem Pan (20/12), IstoÉ (12/12)",
-              "tendencia": "alta"
-            },
-            {
-              "nome": "Jorge Messias",
-              "status": "rumor",
-              "partido": "",
-              "obs": "O advogado-geral da União também aparece entre os citados para a Justiça.",
-              "fonte": "Revista Fórum, InfoMoney (21/12)"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Wellington César Lima e Silva.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         },
@@ -929,11 +640,10 @@
           "nomes": [
             {
               "nome": "João Campos",
-              "status": "rumor",
+              "status": "confirmado",
               "partido": "PSB-PE",
-              "obs": "Lula reiterou o convite ao presidente do PSB para o MCTI em 21/12, segundo O Globo. A ministra Luciana Santos disse em 23/12 que \"a tendência é de confirmação\", mas que Lula ainda não decidiu e retoma as conversas após o Natal. Sem anúncio oficial. Em 29/12, O Globo liga a ida de Luciana Santos ao Empreendedorismo à expectativa de que João Campos assuma o MCTI.",
-              "fonte": "Correio Braziliense (23/12); Plantão Brasil, com base no O Globo (23/12); O Povo (18/12); Revista Fórum (29/12)",
-              "tendencia": "alta"
+              "obs": "Anunciado por Lula na live com André Janones em 30/12, que fechou os 41 ministérios do governo Lula 4. Substitui Luciana Santos.",
+              "fonte": "Lula, em live com André Janones (30/12); SBT News (30/12); Jovem Pan (30/12); O Tempo (30/12)"
             }
           ]
         }
@@ -946,28 +656,31 @@
           "nome": "Negociações em curso",
           "hoje": "",
           "nova": false,
-          "nota": "A CNN Brasil apurou 11 pastas para MDB, PSD, União Brasil, PP e Republicanos em 2/12. No dia seguinte, o Painel da Folha falou em duas pastas para cada partido. Os números refletem relatos sobre negociações em curso.",
+          "nota": "Os 41 ministérios foram fechados na live de 30/12. Os nomes abaixo não constam da lista final; restam aqui como registro das negociações.",
           "nomes": [
             {
               "nome": "Antonio Carlos Rodrigues",
               "status": "rumor",
               "partido": "SP",
-              "obs": "Indicado pelo Podemos, que pede um ministério; o deputado é citado também para a presidência do Serpro.",
-              "fonte": "Folha (Painel); Gazeta do Povo (16/12)"
+              "obs": "Indicado pelo Podemos, que pedia ministério. O Tempo informa que o partido ficou sem vaga na lista final (30/12).",
+              "fonte": "O Tempo (30/12); Folha (Painel)",
+              "tendencia": "queda"
             },
             {
               "nome": "Simone Tebet",
               "status": "rumor",
               "partido": "PSB",
-              "obs": "Cotada para o STF, para o TCU ou para um ministério; Lula só decide depois de fechar a Fazenda.",
-              "fonte": "Estadão"
+              "obs": "Não consta da lista dos 41 ministros anunciados em 30/12.",
+              "fonte": "SBT News (30/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Márcio França",
               "status": "rumor",
               "partido": "PSB-SP",
-              "obs": "Há dúvidas sobre seu espaço; o PSB não enviou lista de cargos a Lula.",
-              "fonte": "Estadão"
+              "obs": "Não consta da lista dos 41 ministros anunciados em 30/12.",
+              "fonte": "SBT News (30/12)",
+              "tendencia": "queda"
             },
             {
               "nome": "Fernando Haddad",
@@ -999,6 +712,14 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "30/12",
+      "edicao": "19h",
+      "t": "Lula anuncia em live os 21 ministros que faltavam e fecha a Esplanada com 41 nomes",
+      "fina": "Na live com André Janones, Lula anunciou Isnaldo Bulhões (SRI), Tomás Paiva (GSI), Luciana Santos (Empreendedorismo), João Campos (MCTI), Rafael Fonteles (Educação), Marco Aurélio de Carvalho (Justiça), Jorge Viana (Meio Ambiente), Domingos Neto (Agricultura) e os demais da lista. Todas as pastas têm nome; a posse é em 5 de janeiro. O Podemos ficou sem ministério, segundo O Tempo.",
+      "url": "https://www.otempo.com.br/politica/governo/2026/12/30/lula-fecha-ministerio-com-11-pastas-para-o-centrao-e-deixa-podemos-sem-vaga",
+      "materia": ""
+    },
     {
       "data": "30/12",
       "edicao": "11h",
