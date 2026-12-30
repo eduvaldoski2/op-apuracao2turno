@@ -42,11 +42,12 @@
     "fachin_entrevista_plenario_marco_27",
     "ministros_stf_aproximacao_2027_25",
     "stf_codigo_conduta_carmen_lucia_d29",
-    "fachin_regimento_liminares_d28"
+    "fachin_regimento_liminares_d28",
+    "vorcaro_internado_hospital_30"
    ],
-   "verificada": "2026-12-30-07h",
+   "verificada": "2026-12-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "30/12: sem resposta pública nova de Mendonça ao prazo de Fachin; Daniel Vorcaro deixou a Papuda e foi internado em Brasília com dores abdominais.",
+   "ultimo_fato": "29–30/12: Daniel Vorcaro deixou a Papudinha e foi internado no DF Star, em Brasília, com dores abdominais, sem previsão de alta; a PM diz que a custódia não muda (Estadão e Meio Norte).",
    "proximo": "Resposta de Mendonça ao pedido da PGR sobre a relatoria; decisão de Fachin depois da resposta."
   },
   {
@@ -165,12 +166,13 @@
     "bastidor_meio_ambiente_jorge_viana_26",
     "bastidor_planalto_camilo_mello_26",
     "trabuco_comunicacao_fazenda_chagas_26",
-    "lula4_ministros_sudeste_70_d29"
+    "lula4_ministros_sudeste_70_d29",
+    "luciana_empreendedorismo_29"
    ],
-   "verificada": "2026-12-30-07h",
+   "verificada": "2026-12-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "29–30/12: Camilo Santana monta equipe na Casa Civil; Tomás Paiva (Exército) indicado ao GSI e Luciana Santos ao Empreendedorismo; Rossano Maranhão confirmado no Banco do Brasil.",
-   "proximo": "Anúncio dos ministros restantes até 31/12; posse em 5/1/2027."
+   "ultimo_fato": "29–30/12: Lula decidiu Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo, sem anúncio oficial; Camilo Santana anunciou Chagas Vieira e Gilberto Carvalho na Casa Civil; Rossano Maranhão indicado ao BB; Bráulio Borges desistiu de cargo na Fazenda.",
+   "proximo": "Anúncios oficiais restantes e posse em 5/1/2027."
   },
   {
    "id": "tse-acoes",
@@ -987,34 +989,37 @@
     "brasil_onu_ficcao_lula_zona_paz_30",
     "israel_alerta_drones_cuba_mar_a_lago_30",
     "escudo_americas_mar_a_lago_cuba_30",
-    "cuba_reacao_mundo_d28"
+    "cuba_reacao_mundo_d28",
+    "cuba_potencias_conselho_30",
+    "cuba_juristas_legalidade_30",
+    "trump_ataques_12_paises_30"
    ],
-   "verificada": "2026-12-30-07h",
+   "verificada": "2026-12-30-11h",
    "fato_novo": true,
-   "ultimo_fato": "Conselho de Segurança da ONU reunido em 29/12; Brasil chama justificativa dos EUA de \"ficção\"; Lula telefona a Díaz-Canel; Israel teria alertado Trump sobre drones iranianos (30/12).",
-   "proximo": "Confirmar em fonte primária (ONU ou Departamento de Estado) o ataque de 28/12 e a sessão do Conselho de Segurança de 29/12, não encontrados na busca das 15h; resposta de Washington e Havana."
+   "ultimo_fato": "30/12: o secretário de Estado, Marco Rubio, disse que os EUA não vão pedir desculpas pelos ataques a Cuba (UOL). China, Rússia, França e Reino Unido afirmaram que a ação violou o direito internacional; a sessão do Conselho de 29/12 terminou sem resolução (Agência Brasil).",
+   "proximo": "Conversas Rubio-Havana, sem data divulgada; novo debate no Conselho de Segurança, sem data marcada."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-30-07h",
-   "achado": "Buscas de 30/12: sem queda ou prisão de chefe de Estado nova; Cuba/EUA segue como P0."
+   "feita": "2026-12-30-11h",
+   "achado": "Nenhuma queda, prisão ou renúncia de chefe de Estado nas buscas desta edição. Cuba segue como P0: ataque dos EUA (28/12) e sessão do Conselho de Segurança (29/12)."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-30-07h",
-   "achado": "Paraguai (IPS/Ueno) reescrito; Cuba no centro; sem fato novo de peso em Argentina, Chile ou Venezuela."
+   "feita": "2026-12-30-11h",
+   "achado": "Argentina e Colômbia apoiaram a ação dos EUA contra Cuba, segundo o Terra (29/12). Brasil, Canadá e México defenderam a soberania cubana em comunicado (28/12, g1). Escudo das Américas reuniu aliados em Mar-a-Lago na terça (29), esvaziado, segundo a Folha."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-30-07h",
-   "achado": "Ucrânia (troca de prisioneiros), Irã/Ormuz e Cuba/ONU atualizados."
+   "feita": "2026-12-30-11h",
+   "achado": "Cuba: ataque dos EUA (28/12) e debate na ONU sem resolução (29/12). Reuters (29/12): inteligência israelense alertou Trump sobre drones iranianos em Cuba; EUA não verificaram. Ucrânia e Oriente Médio não pesquisados nesta passada."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-30-07h",
-   "achado": "Cuba e ONU; alerta de Israel a Trump sobre drones; sem decisão nova de tarifas."
+   "feita": "2026-12-30-11h",
+   "achado": "EUA: Trump soma 12 países atacados nos dois mandatos, com Cuba (Folhapress, 29/12). Na ONU, China, Rússia, França e Reino Unido disseram que a ação violou o direito internacional (Agência Brasil, 29/12)."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
@@ -1023,38 +1028,38 @@
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-30-07h",
-   "achado": "Camilo na Casa Civil, Tomás Paiva no GSI, Luciana Santos no Empreendedorismo, Rossano Maranhão no BB."
+   "feita": "2026-12-30-11h",
+   "achado": "Lula decidiu Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo, sem anúncio oficial (Estadão, 29/12). Casa Civil: Chagas Vieira e Gilberto Carvalho (29/12). BB: Rossano Maranhão indicado (fato relevante, 29/12)."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-30-07h",
-   "achado": "Alcolumbre amplia auxílio-moradia e cota do Senado; lei fixa 35 anos de idade máxima na PM e bombeiros."
+   "feita": "2026-12-30-11h",
+   "achado": "Alcolumbre concedeu reajuste de mais de 90% no auxílio-moradia e de 7,35% na cota a partir de fevereiro de 2027 (Estadão, 29/12); depende da Comissão Diretora do Senado."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-30-07h",
-   "achado": "Fachin propõe regra contra liminares entre ministros; Vorcaro internado; Moraes nega visita de Malafaia a Bolsonaro."
+   "feita": "2026-12-30-11h",
+   "achado": "Fachin propõe limitar decisões monocráticas e fixar prazos para cautelares (Estadão, 29/12; OAB apoia). Moraes negou visita de Malafaia a Bolsonaro e autorizou padre (28/12). Anielle Franco aciona PF (29/12)."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-30-07h",
-   "achado": "Buscas de 30/12 não trouxeram pesquisa nacional nova datada; PT-PR (J.K. Rowling) e PT-MG (Pedro Rousseff) cobertos; eleição das Mesas segue em 1/2/2027."
+   "feita": "2026-12-30-11h",
+   "achado": "PT-BH abriu Comissão de Ética contra Pedro Rousseff por 11 votos a 1 (reunião de 28/12; Estado de Minas, 29/12). Rousseff reafirma a posição."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-30-07h",
-   "achado": "Desemprego em 5%; Lei de Reciprocidade contra a UE; BB e equipe de Trabuco; mercado de câmbio."
+   "feita": "2026-12-30-11h",
+   "achado": "IBGE: desemprego de 5% no trimestre até novembro (29/12). Bráulio Borges desiste de cargo na Fazenda (O Globo, 29/12). Anvisa manda recolher lote de água Indaiá (DOU, 29/12)."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-30-07h",
-   "achado": "14 matérias em RJ, SP, MG, NE, Norte, Sul e Centro-Oeste."
+   "feita": "2026-12-30-11h",
+   "achado": "RJ: Aneel cobra explicações da Light sobre apagão (O Globo, 29/12); Petrópolis chega a 78% de ocupação para o Réveillon (Tribuna de Petrópolis, 29/12). Demais sub-regiões não pesquisadas nesta passada."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-30-07h",
-   "achado": "Verificadas nesta edição: Cuba/EUA, Paraguai, caso Master, transição Lula, Ucrânia e Irã. As demais pautas não foram consultadas nesta edição."
+   "feita": "2026-12-30-11h",
+   "achado": "Pautas atualizadas nesta edição: cuba-eua-guantanamo, caso-master-stf, transicao-lula. Demais P0/P1 ainda sem verificação."
   }
  ]
 }

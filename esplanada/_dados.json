@@ -1,6 +1,6 @@
 {
-  "atualizado": "29/12/2026",
-  "edicao": "19h",
+  "atualizado": "30/12/2026",
+  "edicao": "11h",
   "pastas_hoje": 38,
   "pastas_previsto": 41,
   "grupos": [
@@ -999,6 +999,38 @@
     }
   ],
   "atualizacoes": [
+    {
+      "data": "30/12",
+      "edicao": "11h",
+      "t": "Lula decide Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo; anúncio oficial ainda não saiu",
+      "fina": "O Estadão apurou que Lula bateu o martelo sobre o general Tomás Paiva (comandante do Exército), que substituirá o general Marcos Amaro no GSI, e sobre Luciana Santos (ministra de Ciência e Tecnologia) para o Empreendedorismo. Vinte dos 41 ministros já foram anunciados oficialmente. Escolha relatada pela imprensa: rumor até o anúncio do Planalto.",
+      "url": "https://www.estadao.com.br/politica/lula-define-tomas-paiva-para-o-gsi-e-luciana-santos-para-o-empreendedorismo/",
+      "materia": ""
+    },
+    {
+      "data": "30/12",
+      "edicao": "11h",
+      "t": "Camilo Santana anuncia Chagas Vieira e Gilberto Carvalho para a equipe da Casa Civil",
+      "fina": "Em publicação nas redes sociais, na terça (29), Camilo confirmou Chagas Vieira como secretário-executivo e Gilberto Carvalho como chefe de gabinete. Chagas é suplente da senadora eleita Luizianne Lins; Carvalho foi ministro da Secretaria-Geral no governo Dilma.",
+      "url": "https://www.estadao.com.br/politica/camilo-santana-anuncia-chagas-vieira-e-gilberto-carvalho-para-a-equipe-da-casa-civil/",
+      "materia": ""
+    },
+    {
+      "data": "30/12",
+      "edicao": "11h",
+      "t": "Rossano Maranhão é indicado para presidir o Banco do Brasil no lugar de Tarciana Medeiros",
+      "fina": "O BB confirmou em fato relevante, na terça (29), a indicação feita por Lula. A troca depende de rito de governança, e Tarciana segue no cargo até lá. Não é pasta do governo, mas integra a montagem da equipe econômica.",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml",
+      "materia": ""
+    },
+    {
+      "data": "30/12",
+      "edicao": "11h",
+      "t": "Bráulio Borges desiste de cargo na equipe de Trabuco na Fazenda",
+      "fina": "Anunciado como secretário-adjunto de Política Econômica, cargo subordinado a Samuel Pêssoa, Bráulio alegou questões pessoais, segundo a Folha. A equipe do Tesouro segue com Felipe Salto, e Vilma Pinto aparece como subsecretária de Política Fiscal.",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/29/braulio-borges-desiste-de-compor-equipe-de-trabuco-na-fazenda.ghtml",
+      "materia": ""
+    },
     {
       "data": "29/12",
       "edicao": "19h",
