@@ -3,7 +3,8 @@ $e = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'
 $conf = 0; $rum = 0; $pastasComNome = 0;
 foreach ($dados['grupos'] as $g) foreach ($g['pastas'] as $p) {
   $tem = false;
-  foreach ($p['nomes'] as $n) { if (($n['status'] ?? '') === 'confirmado') $conf++; else $rum++; $tem = true; }
+  $pc = false; foreach ($p['nomes'] as $n) if (($n['status'] ?? '') === 'confirmado') $pc = true;
+  foreach ($p['nomes'] as $n) { if (($n['status'] ?? '') === 'confirmado') $conf++; elseif (!$pc) $rum++; $tem = true; }
   if ($tem && $g['nome'] !== 'Nomes sem pasta definida') $pastasComNome++;
 }
 $atu = $dados['atualizacoes'] ?? [];
@@ -114,7 +115,7 @@ details.mais summary::-webkit-details-marker{display:none}
 <h3><?= $e($p['nome']) ?><?php if (!empty($p['nova'])): ?> <span class="chip nv">PASTA NOVA</span><?php endif; ?></h3>
 <?php if (!empty($p['hoje'])): ?><p class="hoje">Hoje: <b><?= $e($p['hoje']) ?></b></p><?php endif; ?>
 <?php if ($tem): ?><ul class="nomes">
-<?php foreach ($p['nomes'] as $n): ?><li><div class="nm"><b><?= $e($n['nome']) ?></b><?php if (!empty($n['partido'])): ?><span class="pt"><?= $e($n['partido']) ?></span><?php endif; ?> <?= $chip($n['status'] ?? 'rumor') ?> <?= $tend($n['tendencia'] ?? '') ?></div>
+<?php foreach ($p['nomes'] as $n): if ($cf && ($n['status'] ?? '') !== 'confirmado') continue; ?><li><div class="nm"><b><?= $e($n['nome']) ?></b><?php if (!empty($n['partido'])): ?><span class="pt"><?= $e($n['partido']) ?></span><?php endif; ?> <?= $chip($n['status'] ?? 'rumor') ?> <?= $cf ? '' : $tend($n['tendencia'] ?? '') ?></div>
 <?php if (!empty($n['obs'])): ?><p class="obs"><?= $e($n['obs']) ?></p><?php endif; ?>
 <?php if (!empty($n['fonte'])): ?><span class="fonte">Fonte: <?= $e($n['fonte']) ?></span><?php endif; ?></li>
 <?php endforeach; ?></ul>
