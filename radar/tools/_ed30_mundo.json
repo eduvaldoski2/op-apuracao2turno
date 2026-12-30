@@ -188,12 +188,12 @@
   "k": "Mundo · Cuba e EUA",
   "hora": "29/12",
   "t": "Israel alertou Trump em 2025 sobre drones iranianos em Cuba que poderiam atingir Mar-a-Lago; agências americanas não confirmaram a presença das armas",
-  "sub": "A Reuters informa que os relatórios israelenses foram apresentados na Casa Branca e que dados obtidos na Venezuela apontaram possíveis laços entre Irã e o programa cubano de drones.",
-  "resumo": "Israel alertou o presidente Donald Trump em reuniões na Casa Branca, em meados de 2025, sobre drones iranianos em Cuba que poderiam ser usados contra os EUA, com a residência de Mar-a-Lago como possível alvo, informou a Reuters na terça-feira (29). As agências de inteligência americanas não conseguiram confirmar a presença dos drones na ilha. O governo Trump usa a ameaça de drones para justificar o ataque a Havana de segunda (28), e Cuba e Irã negam envolvimento.",
+  "sub": "Os relatórios israelenses foram apresentados na Casa Branca, e dados obtidos na Venezuela apontaram possíveis laços entre o Irã e o programa cubano de drones.",
+  "resumo": "Israel alertou o presidente Donald Trump em reuniões na Casa Branca, em meados de 2025, sobre drones iranianos em Cuba que poderiam ser usados contra os EUA, com a residência de Mar-a-Lago como possível alvo, segundo informações reveladas na terça-feira (29). As agências de inteligência americanas não conseguiram confirmar a presença dos drones na ilha. O governo Trump usa a ameaça de drones para justificar o ataque a Havana de segunda (28), e Cuba e Irã negam envolvimento.",
   "fundo": [
    [
     "p",
-    "O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel sobre drones iranianos em Cuba que poderiam ser usados em ataques ao território americano, com a residência de Mar-a-Lago, na Flórida, apontada como possível alvo, informou a agência Reuters na terça-feira (29). Os relatórios israelenses foram apresentados em reuniões na Casa Branca em meados de 2025, e as agências de inteligência dos EUA não conseguiram confirmar que os drones estivessem na ilha."
+    "O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel sobre drones iranianos em Cuba que poderiam ser usados em ataques ao território americano, com a residência de Mar-a-Lago, na Flórida, apontada como possível alvo, segundo informações reveladas na terça-feira (29). Os relatórios israelenses foram apresentados em reuniões na Casa Branca em meados de 2025, e as agências de inteligência dos EUA não conseguiram confirmar que os drones estivessem na ilha."
    ],
    [
     "h",
@@ -201,7 +201,7 @@
    ],
    [
     "p",
-    "A informação surge um dia depois de os EUA bombardearem instalações militares e um estaleiro no porto de Havana, sob a justificativa de destruir um programa cubano de drones e mísseis. Segundo a reportagem reproduzida pelo g1, dados obtidos na Venezuela depois da captura do presidente Nicolás Maduro por forças americanas, em 3 de janeiro de 2026, apontaram possíveis ligações entre o Irã e o programa de drones de Cuba. A Reuters já havia noticiado em agosto que os EUA não conseguiram verificar alertas anteriores de Israel sobre planos iranianos contra Trump."
+    "A informação surge um dia depois de os EUA bombardearem instalações militares e um estaleiro no porto de Havana, sob a justificativa de destruir um programa cubano de drones e mísseis. De acordo com a Reuters, em texto reproduzido pelo g1, dados obtidos na Venezuela depois da captura do presidente Nicolás Maduro por forças americanas, em 3 de janeiro de 2026, apontaram possíveis ligações entre o Irã e o programa de drones de Cuba. A Reuters já havia noticiado em agosto que os EUA não conseguiram verificar alertas anteriores de Israel sobre planos iranianos contra Trump."
    ],
    [
     "p",
@@ -294,8 +294,20 @@
     "O assessor do Kremlin Iuri Ushakov chamou a ação de “agressão sem provocação” e disse que ela pode afetar “em certa medida” a relação entre Rússia e Estados Unidos, segundo a Dawn. A China afirmou que o ataque viola o direito internacional e a soberania cubana, e o Irã o condenou nos termos mais fortes. A África do Sul falou em “ato de agressão”, e a União Africana manifestou “profunda preocupação”. A Índia pediu contenção, e o Vietnã exigiu o fim imediato das operações."
    ],
    [
+    "h",
+    "Conselho de Segurança e juristas"
+   ],
+   [
     "p",
-    "Na ONU, o secretário-geral António Guterres, que encerra o mandato, condenou o ataque como violação do direito internacional. Mais de cem especialistas em direito afirmaram que a ação é ilegal, de acordo com manchete da Reuters publicada na terça. Havana rompeu relações com Washington e expulsou diplomatas americanos."
+    "Na reunião de emergência do Conselho de Segurança, na terça, os outros quatro membros permanentes, China, Rússia, França e Reino Unido, questionaram a agressão americana e apontaram que ela violou o direito internacional, informa a Agência Brasil. O embaixador cubano, Ernesto Soberón Guzmán, negou que Cuba tenha armas ofensivas e disse que o país continuará defendendo o socialismo e a Revolução de 1959. O chanceler mexicano, Roberto Velasco, rejeitou o uso da força, segundo a Dawn."
+   ],
+   [
+    "p",
+    "No mesmo dia, mais de cem especialistas em direito internacional radicados nos EUA, entre eles professores de Harvard, Stanford e Yale, dirigentes de associações da área, ex-assessores jurídicos do governo e ex-advogados militares, publicaram carta aberta no site Just Security. “O ataque a Cuba é manifestamente ilegal”, diz o texto, que acusa Washington de violar a Carta das Nações Unidas, segundo a Folha de S.Paulo."
+   ],
+   [
+    "p",
+    "Na ONU, o secretário-geral António Guterres, que encerra o mandato, condenou o ataque como violação do direito internacional. Havana rompeu relações com Washington e expulsou diplomatas americanos."
    ],
    [
     "p",
@@ -318,6 +330,14 @@
    [
     "CartaCapital",
     "https://www.cartacapital.com.br/mundo/ue-apela-a-maxima-contencao-apos-agressao-dos-eua-contra-cuba/"
+   ],
+   [
+    "Agência Brasil (potências no Conselho)",
+    "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
+   ],
+   [
+    "Folha de S.Paulo (carta de juristas)",
+    "https://www1.folha.uol.com.br/mundo/2026/12/especialistas-em-direito-internacional-dizem-que-ataque-dos-eua-a-cuba-foi-ilegal.shtml"
    ],
    [
     "g1 (nota Brasil, Canadá e México)",
@@ -345,7 +365,7 @@
    ],
    [
     "p",
-    "Em 11 de dezembro, Trump disse, depois de conversar com o presidente russo, Vladimir Putin, que os dois países trocariam prisioneiros na fórmula de 1.702 por 1.702, soma de 3.404 pessoas, e que haveria cessar-fogo nas festas de fim de ano, segundo a emissora americana WJLA. A primeira etapa ocorreu em 15 de dezembro, com 500 prisioneiros devolvidos à Ucrânia, e a segunda em 16 de dezembro, com 502 soldados ucranianos libertados, conforme o Liga.net. Na ocasião, Trump escreveu que 2.004 prisioneiros haviam voltado em dois dias e que “outros 1.400 voltarão até o fim do ano”, citando como testemunhas os enviados americanos Steve Witkoff e Jared Kushner."
+    "Em 11 de dezembro, Trump disse, depois de conversar com o presidente russo, Vladimir Putin, que os dois países trocariam prisioneiros na fórmula de 1.702 por 1.702, soma de 3.404 pessoas, e que haveria cessar-fogo nas festas de fim de ano, segundo a emissora americana WJLA. A primeira etapa ocorreu em 15 de dezembro, com 500 prisioneiros devolvidos à Ucrânia, e a segunda em 16 de dezembro, com 502 soldados ucranianos libertados, conforme o Liga.net. Trump escreveu que 2.004 prisioneiros haviam voltado em dois dias e que “outros 1.400 voltarão até o fim do ano”, citando como testemunhas os enviados americanos Steve Witkoff e Jared Kushner."
    ],
    [
     "p",
@@ -357,11 +377,11 @@
    ],
    [
     "p",
-    "O porta-voz do Kremlin, Dmitri Peskov, disse em 21 de dezembro, segundo a mídia russa, que Moscou espera a retomada do formato trilateral “algum tempo depois das festas de Ano Novo” e atribuiu importância aos esforços americanos. Ele afirmou também que o Kremlin rejeita estender o cessar-fogo além de 8 de janeiro e que não tem informação sobre a iniciativa de Zelenski nesse sentido. Segundo a WJLA, as pausas anunciadas por Trump cobrem de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, a partir de um minuto depois da meia-noite, e não foram confirmadas de imediato por Putin nem por autoridades ucranianas."
+    "O porta-voz do Kremlin, Dmitri Peskov, disse em 21 de dezembro, segundo a mídia russa, que Moscou espera a retomada do formato trilateral “algum tempo depois das festas de Ano Novo” e atribuiu importância aos esforços americanos. Ele afirmou também que o Kremlin rejeita estender o cessar-fogo além de 8 de janeiro e que não tem informação sobre a iniciativa de Zelenski de prorrogar a pausa. Segundo a WJLA, as pausas anunciadas por Trump cobrem de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, a partir de um minuto depois da meia-noite, e não foram confirmadas de imediato por Putin nem por autoridades ucranianas."
    ],
    [
     "p",
-    "Na prática, os ataques continuaram. Em 23 de dezembro, a Rússia lançou ataque com mísseis contra Kiev e a região, horas antes da trégua de Natal, e sete pessoas morreram na capital. Em 26 de dezembro, mísseis balísticos atingiram Kiev cerca de uma hora depois do fim da pausa e mataram uma pessoa. Zelenski disse que ao menos 3.000 prédios residenciais da capital ficaram sem aquecimento depois dos dois ataques, de acordo com o NV."
+    "Os ataques, porém, continuaram. Em 23 de dezembro, a Rússia lançou ataque com mísseis contra Kiev e a região, horas antes da trégua de Natal, e sete pessoas morreram na capital. Em 26 de dezembro, mísseis balísticos atingiram Kiev cerca de uma hora depois do fim da pausa e mataram uma pessoa. Zelenski disse que ao menos 3.000 prédios residenciais da capital ficaram sem aquecimento depois dos dois ataques, de acordo com o NV."
    ],
    [
     "p",

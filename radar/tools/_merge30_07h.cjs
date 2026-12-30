@@ -9,7 +9,10 @@ let code = mark + '\nEDICAO = {hora:\'07h\', data:\'Quarta, 30 de dezembro de 20
 const tops = {politica:[],economia:[],mundo:[],regioes:[]};
 let giro = [];
 for (const e of eds) {
-  const arr = JSON.parse(fs.readFileSync('radar/tools/_ed30_' + e + '.json', 'utf8'));
+  let arr = JSON.parse(fs.readFileSync('radar/tools/_ed30_' + e + '.json', 'utf8'));
+  try { arr = arr.concat(JSON.parse(fs.readFileSync('radar/tools/_ed30b_' + e + '.json', 'utf8'))); } catch (x) {}
+  const drop = ['multas_transito_aviso_celular_2027_30','pe_pmpe_novo_comandante_petrolina_30']; arr = arr.filter(s => !drop.includes(s.id));
+  { const seen = new Set(); arr = arr.filter(s => !seen.has(s.id) && seen.add(s.id)); }
   for (const s of arr) {
     const id = s.id; const o = Object.assign({}, s); delete o.id;
     o.fundo = o.fundo.map(b => b[0] === 'h' ? '## ' + b[1] : b[1]).join('\n\n');

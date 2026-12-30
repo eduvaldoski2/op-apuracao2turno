@@ -983,10 +983,14 @@
     "eua_congresso_cuba_ataque_d29",
     "brasil_cuba_embaixador_senadores_d29",
     "eua_ataques_oito_paises_trump_d29",
-    "itamaraty_nobel_lula_cuba_analise_d29"
+    "itamaraty_nobel_lula_cuba_analise_d29",
+    "brasil_onu_ficcao_lula_zona_paz_30",
+    "israel_alerta_drones_cuba_mar_a_lago_30",
+    "escudo_americas_mar_a_lago_cuba_30",
+    "cuba_reacao_mundo_d28"
    ],
    "verificada": "2026-12-30-07h",
-   "fato_novo": false,
+   "fato_novo": true,
    "ultimo_fato": "Conselho de Segurança da ONU reunido em 29/12; Brasil chama justificativa dos EUA de \"ficção\"; Lula telefona a Díaz-Canel; Israel teria alertado Trump sobre drones iranianos (30/12).",
    "proximo": "Confirmar em fonte primária (ONU ou Departamento de Estado) o ataque de 28/12 e a sessão do Conselho de Segurança de 29/12, não encontrados na busca das 15h; resposta de Washington e Havana."
   }
