@@ -45,10 +45,10 @@
         "fachin_regimento_liminares_d28",
         "vorcaro_internado_hospital_30"
       ],
-      "verificada": "2026-12-30-11h",
+      "verificada": "2026-12-31-07h",
       "fato_novo": true,
-      "ultimo_fato": "29–30/12: Daniel Vorcaro deixou a Papudinha e foi internado no DF Star, em Brasília, com dores abdominais, sem previsão de alta; a PM diz que a custódia não muda (Estadão e Meio Norte).",
-      "proximo": "Resposta de Mendonça ao pedido da PGR sobre a relatoria; decisão de Fachin depois da resposta."
+      "ultimo_fato": "31/12: Vorcaro segue internado no DF Star sem previsão de alta; PGR pede que Mendonça deixe a relatoria e Fachin deu prazo de 5 dias contados de 7/1.",
+      "proximo": "Resposta de Mendonça após 7/1; decisão de Fachin sobre a relatoria."
     },
     {
       "id": "transicao-lula",
@@ -167,12 +167,16 @@
         "bastidor_planalto_camilo_mello_26",
         "trabuco_comunicacao_fazenda_chagas_26",
         "lula4_ministros_sudeste_70_d29",
-        "luciana_empreendedorismo_29"
+        "luciana_empreendedorismo_29",
+        "lula_41_ministros_recorde_31",
+        "marina_rebate_lula_31",
+        "brasil_cuba_embaixador_senadores_d29",
+        "df_esplanada_bloqueio_veiculos_posse_d29"
       ],
-      "verificada": "2026-12-30-11h",
+      "verificada": "2026-12-31-07h",
       "fato_novo": true,
-      "ultimo_fato": "29–30/12: Lula decidiu Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo, sem anúncio oficial; Camilo Santana anunciou Chagas Vieira e Gilberto Carvalho na Casa Civil; Rossano Maranhão indicado ao BB; Bráulio Borges desistiu de cargo na Fazenda.",
-      "proximo": "Anúncios oficiais restantes e posse em 5/1/2027."
+      "ultimo_fato": "31/12: Lula anunciou os 41 ministros do quarto mandato (21 nomes finais em 30/12); Marina Silva rebateu a fala de Lula sobre cansaço e ficou fora; Trump enviará comitiva à posse de 5/1; PF lançou a Operação Posse.",
+      "proximo": "Posse em 5/1/2027; conversa de Lula com Marina Silva; detalhes da cerimônia."
     },
     {
       "id": "tse-acoes",
@@ -693,10 +697,10 @@
         "ucrania_tregua_prorrogacao_24",
         "finlandia_objeto_abatido_russia_26"
       ],
-      "verificada": "2026-12-30-15h",
+      "verificada": "2026-12-31-07h",
       "fato_novo": true,
-      "ultimo_fato": "30/12: Trump anuncia que Rússia e Ucrânia trocarão 1.404 prisioneiros (702 de cada lado) na quinta (31) e diz que Putin libertou 1 mil; números só do presidente americano, sem confirmação de Kiev e Moscou (Poder360, Metrópoles).",
-      "proximo": "Data da nova rodada de conversas; resposta de Washington."
+      "ultimo_fato": "31/12: troca de prisioneiros anunciada por Trump (702 de cada lado) e trégua de Ano-Novo prevista; conclusão não confirmada por Moscou e Kiev.",
+      "proximo": "Confirmação da troca e do cessar-fogo de 48 horas."
     },
     {
       "id": "israel-governo",
@@ -997,12 +1001,13 @@
         "cuba_reacao_mundo_d28",
         "cuba_potencias_conselho_30",
         "cuba_juristas_legalidade_30",
-        "trump_ataques_12_paises_30"
+        "trump_ataques_12_paises_30",
+        "eua_cuba_tropas_guantanamo_17"
       ],
-      "verificada": "2026-12-30-15h",
+      "verificada": "2026-12-31-07h",
       "fato_novo": true,
-      "ultimo_fato": "28/12: Cuba rompe relações diplomáticas com os EUA após o ataque a Havana e suspende voos de repatriação; o chanceler diz que a suspensão é temporária (Agência Brasil, CNN Brasil, InfoMoney). 30/12: Trump promete Cuba livre na cúpula do Escudo das Américas e vê avanço nos contatos (Valor, CartaCapital); papa pede diálogo (Agência Brasil).",
-      "proximo": "Conversas Rubio-Havana, sem data divulgada; novo debate no Conselho de Segurança, sem data marcada."
+      "ultimo_fato": "31/12: Havana nega negociação com os EUA, Trump diz que Rubio fala com Cuba todo dia; Conselho de Segurança da ONU discutiu o caso em 29/12.",
+      "proximo": "Nova sessão na ONU e resposta de Washington; reação de Rússia e China."
     }
   ],
   "varredura": [
