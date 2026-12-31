@@ -341,12 +341,13 @@
     "recesso_comissao_representativa_23",
     "congresso_recesso_23",
     "congresso_pauta_2027_25",
-    "alcolumbre_auxilio_moradia_29"
+    "alcolumbre_auxilio_moradia_29",
+    "agenda_congresso_2027_governo_31"
    ],
    "verificada": "2026-12-31-11h",
    "fato_novo": true,
-   "ultimo_fato": "31/12, 11h: Alcolumbre autorizou reajuste de cerca de 90% no auxílio-moradia e de 7,35% na cota parlamentar dos senadores, a partir de fevereiro de 2027; custo estimado de R$ 3,2 mi; depende da Comissão Diretora.",
-   "proximo": "Aprovação na Comissão Diretora do Senado."
+   "ultimo_fato": "31/12, 11h: CNN Brasil (27/12) detalha a agenda do governo no Congresso para 2027: tarifa zero (PEC de R$ 12 bi em emendas), marco da IA adiado, MP das bets vence em 4/3; retomada em 1/2 e votações a partir de 15/2.",
+   "proximo": "Eleição das Mesas em fevereiro; prazo da MP das bets (4/3)."
   },
   {
    "id": "seguranca-publica",
@@ -1046,7 +1047,7 @@
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
    "feita": "2026-12-31-11h",
-   "achado": "Passada 11h: Alcolumbre amplia auxílio-moradia e cota de senadores a partir de 2027 (Boletim do Senado, 22/12)."
+   "achado": "Passada 11h: agenda do governo no Congresso para 2027 (CNN Brasil, 27/12); Alcolumbre amplia auxílio-moradia e cota de senadores a partir de 1/2/2027."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
@@ -1055,8 +1056,8 @@
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-31-07h",
-   "achado": "Distribuição partidária dos 41 ministérios; pesquisa nova não localizada."
+   "feita": "2026-12-31-11h",
+   "achado": "Passada 11h: pesquisa Nexus (28/12): aprovação 49%, desaprovação 47%; outubro 2026: Lula 40,5% e Flávio 37,7%."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
