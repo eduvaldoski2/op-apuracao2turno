@@ -1,0 +1,26 @@
+// ED: politica
+_U('dosimetria_virtual_20', {hora:'01/01', t:`Moraes mantém pena de 27 anos e 3 meses de Bolsonaro; defesa e aliados apostam agora na revisão criminal sob relatoria de Nunes Marques`, sub:`Depois de negar a Lei da Dosimetria ao ex-presidente e a aliados, o ministro vê a base de Bolsonaro reagir; a revisão criminal vira a principal aposta da defesa.`, dado:{n:'27 anos e 3 meses',l:'pena mantida de Bolsonaro'}, resumo:`O ministro Alexandre de Moraes, do STF, negou na quarta (30) a redução da pena de Jair Bolsonaro com base na Lei da Dosimetria e manteve a condenação de 27 anos e 3 meses por tentativa de golpe de Estado. Moraes afirmou que a lei não se aplica ao caso porque os crimes ocorreram em contextos distintos. Aliados, como o senador Rogério Marinho (PL-RN), criticaram a decisão. A revisão criminal, sob relatoria do ministro Nunes Marques, virou a principal via da defesa. O ex-presidente cumpre a pena em prisão domiciliar.`, upd:`A decisão de Moraes provocou reação de aliados de Bolsonaro e reposicionou a revisão criminal de Nunes Marques como principal aposta da defesa; na quinta (31), Moraes autorizou visita de irmãos de Michelle no réveillon.`, fundo:`O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou na quarta-feira (30) a redução da pena do ex-presidente Jair Bolsonaro, do PL, partido de direita, com base na Lei da Dosimetria e manteve a condenação de 27 anos e 3 meses de prisão por tentativa de golpe de Estado. A decisão mudou o cenário jurídico da defesa, que agora depende da revisão criminal no tribunal.
+
+A Lei da Dosimetria, aprovada pelo Congresso, altera as regras de cálculo das penas por crimes contra o Estado Democrático de Direito. Moraes já havia reduzido penas de centenas de condenados pelos ataques de 8 de janeiro, mas excluiu os condenados do núcleo da trama golpista. Segundo o ministro, a lei não se aplica ao caso de Bolsonaro porque os delitos foram praticados em contextos distintos, com episódios desde julho de 2021 de descrédito das urnas eletrônicas e discursos contra a ordem democrática até a depredação das sedes dos Três Poderes, informa a Veja. No mesmo dia ele rejeitou pedidos semelhantes de aliados do ex-presidente condenados no mesmo processo.
+
+## A reação de aliados
+
+O senador eleito Bruno Scheid (PL-RO) compartilhou na quinta (31) um texto do senador Rogério Marinho (PL-RN) que critica a decisão, segundo o News Rondônia. Marinho escreveu que Moraes "jamais deveria ter julgado um processo no qual se colocou na condição de vítima", e lembrou que o mesmo ministro conduziu a investigação, relatou o julgamento e agora executa a pena. O Globo registra que aliados de Bolsonaro avaliam a decisão como "um desastre".
+
+## A revisão criminal
+
+A recusa de Moraes deslocou o foco para a revisão criminal, ação que pede ao STF que reexamine uma condenação já definitiva. Ela está sob relatoria do ministro Kassio Nunes Marques, que pretendia analisar os requerimentos restantes do processo só no primeiro trimestre de 2027, informa a Veja. Com a negativa, cresce a cobrança sobre ele para acelerar a análise. A Agência Câmara ouviu o cientista político Antônio Augusto Queiroz, que prevê tensão no Congresso se o Supremo não reduzir as penas de Bolsonaro e de condenados do 8 de Janeiro, porque parlamentares mais distantes do governo podem usar o tema para pressionar o Planalto.
+
+## A rotina da prisão domiciliar
+
+Bolsonaro cumpre a pena em prisão domiciliar na casa de Michelle Bolsonaro, senadora eleita. Na quinta (31), Moraes autorizou que três irmãos dela passassem o réveillon e dormissem no imóvel, o que exige autorização judicial pelas regras da prisão, segundo o g1. O ministro escreveu que a medida é adequada para permitir as comemorações com familiares.
+
+## O que vem agora
+
+A defesa de Bolsonaro disse que vai recorrer. A revisão criminal deve ser analisada por Nunes Marques, e a data da análise depende da pauta do STF, que volta do recesso em fevereiro.
+
+## O que ainda não está confirmado
+
+Não há data para o julgamento da revisão criminal nem sinal de que o plenário analisará recurso contra a decisão de Moraes antes de fevereiro.
+
+NUMS 27 anos e 3 meses|pena mantida;30/12|data da decisão;fevereiro|volta do STF do recesso`, fontes:[['Veja','https://veja.abril.com.br/politica/a-estrategia-de-nunes-marques-no-stf-para-analisar-os-pedidos-de-revisao-da-condenacao-de-bolsonaro/'],['CNN Brasil','https://www.cnnbrasil.com.br/politica/moraes-descarta-aplicacao-de-lei-da-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos-e-3-meses-de-prisao/'],['Correio Braziliense','https://www.correiobraziliense.com.br/politica/2026/12/7561459-moraes-rejeita-dosimetria-e-mantem-pena-de-bolsonaro-de-27-anos.html'],['News Rondônia','https://newsrondonia.com.br/politica/2026/12/31/bruno-scheid-critica-moraes-por-manter-pena-de-bolsonaro/'],['g1 DF','https://g1.globo.com/df/distrito-federal/noticia/2026/12/31/moraes-autoriza-irmaos-de-michelle-a-passar-reveillon-na-casa-da-familia-onde-bolsonaro-esta-preso.ghtml'],['Agência Câmara','https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado'],['Agência Brasil','https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista']]});

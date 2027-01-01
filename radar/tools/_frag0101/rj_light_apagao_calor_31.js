@@ -1,0 +1,21 @@
+// ED: regioes
+_U('rj_light_apagao_calor_31', {hora:'01/01',
+t:`Light diz que vai indenizar prejuízos dos apagões no Rio, e Defensoria move duas ações civis públicas contra a concessionária`,
+sub:`Pedidos podem ser feitos por até cinco anos; 16 mil clientes seguiam sem luz horas antes da virada, e estudo de vereador aponta alta de 22% nas quedas de energia em 2026.`,
+dado:{n:'22%',l:'alta nas quedas de energia da Light em 2026'},
+resumo:`A Light anunciou que pagará indenizações por eletrodomésticos danificados e alimentos perdidos nos apagões do Rio, com pedidos em até cinco anos e unidades móveis de atendimento. A Defensoria Pública ajuizou duas ações civis públicas contra a concessionária, e órgãos de defesa do consumidor abriram procedimentos. Horas antes da virada, 16 mil clientes seguiam sem energia. Levantamento do vereador Pedro Duarte, do PSD, aponta 325.940 interrupções de janeiro a outubro, alta de 22% em 2026.`,
+upd:`A Light passou a prometer indenizações, e a Defensoria Pública ajuizou duas ações civis públicas; horas antes da virada, 16 mil clientes ainda estavam sem luz.`,
+fundo:`A Light, concessionária de energia que atende o Rio de Janeiro e parte da Baixada Fluminense, afirmou nesta quinta-feira (31) que pagará indenizações por prejuízos causados pelos apagões das últimas semanas. Moradores podem pedir ressarcimento por aparelhos danificados e alimentos perdidos nos canais oficiais da empresa.
+## O que a empresa prometeu
+O g1 Rio informa que o prazo para o pedido é de até cinco anos e que a Light vai instalar unidades móveis de atendimento para receber as demandas. A concessionária garantiu ter recursos para pagar as indenizações previstas nas regras do setor elétrico. Na véspera, um diretor da empresa havia admitido falta de investimentos, segundo O Dia, e moradores questionaram a prioridade dada à Zona Sul no envio de geradores.
+A promessa chega depois de dias de calor de até 40°C, em que falhas na rede deixaram bairros sem energia e sem água. A Defensoria Pública do Estado ajuizou duas ações civis públicas contra a Light, e órgãos de defesa do consumidor abriram procedimentos para investigar as falhas.
+## Ainda sem luz na virada
+O g1 registrou que, a poucas horas da virada, 16 mil clientes seguiam sem energia. O Dia relata que moradores do Leme voltaram a ficar sem luz, e que parte da população pediu o cancelamento do Réveillon de Copacabana por causa da crise. No Catete, moradores voltaram a protestar. Em um prédio de 11 andares na Rua do Senado, no Centro, os moradores estavam sem luz desde segunda (28) e guardavam comida em isopor.
+## O que dizem os números
+Um levantamento do vereador Pedro Duarte, do PSD, partido de centro, com dados da Agência Nacional de Energia Elétrica (Aneel), mostra 325.940 interrupções na área da Light entre janeiro e outubro de 2026, alta de 22% na comparação com o período anterior. O tempo médio sem luz subiu 42%. Cada unidade consumidora ficou 17,8 horas sem energia em média, e a empresa levou 9 horas e 17 minutos para resolver emergências, das quais 89% do tempo foi de preparação antes da saída da equipe. São Conrado liderou, com 40,1 horas sem luz. Duarte propôs uma força-tarefa.
+## O que vem agora
+A Light deve abrir os postos de atendimento para os pedidos de ressarcimento, e as duas ações da Defensoria seguem na Justiça.
+## O que ainda não está confirmado
+O valor total das indenizações e o número de clientes que terão direito ao ressarcimento não foram informados.
+NUMS 325.940|interrupções de jan. a out. de 2026;+22%|quedas de energia;+42%|tempo médio sem luz;16 mil|clientes sem luz horas antes da virada`,
+fontes:[['g1 Rio (indenizações da Light)','https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/light-diz-que-pagara-indenizacoes-por-prejuizos-pela-falta-de-luz-veja-como-pedir.ghtml'],['g1 Rio (estudo sobre quedas de energia)','https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/quedas-de-energia-no-rio-aumentam-na-area-da-light-e-tempo-medio-sem-luz-cresce.ghtml'],['O Dia (Leme sem luz)','https://odia.ig.com.br/rio-de-janeiro/2026/12/7336151-moradores-do-leme-voltam-a-ficar-sem-luz.html'],['O Dia (idosos no Centro)','https://odia.ig.com.br/rio-de-janeiro/2026/12/7336239-idosos-enfrentam-reveillon-sem-luz-e-agua-no-centro-do-rio.html']]});

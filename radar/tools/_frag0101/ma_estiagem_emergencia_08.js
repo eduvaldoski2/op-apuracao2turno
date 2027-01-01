@@ -1,0 +1,19 @@
+// ED: regioes
+_U('ma_estiagem_emergencia_08', {hora:'01/01',
+t:`Estiagem leva ao menos 23 municípios do Maranhão a decretar emergência, e a previsão é de seca também em 2027`,
+sub:`Dezoito a vinte cidades já têm reconhecimento federal e podem pedir recursos à União. Em Balsas, mais de 6 mil pessoas são atingidas.`,
+dado:{n:'23',l:'Municípios do Maranhão com decreto de emergência por estiagem, segundo levantamento do Imirante'},
+resumo:`Ao menos 23 municípios do Maranhão terminam 2026 com decreto de situação de emergência por estiagem, segundo levantamento do Imirante com dados do sistema S2iD do governo federal. Dezoito já tiveram o reconhecimento da Defesa Civil Nacional, 15 deles só em dezembro, o que permite pedir recursos da União. A falta de chuva compromete a água, as lavouras e a criação de animais. Em Balsas, mais de 6 mil pessoas são atingidas. A Uema prevê que a estiagem continue em 2027, por influência do El Niño.`,
+upd:`O número de municípios em emergência subiu para ao menos 23 no balanço de 30 e 31 de dezembro, e a Uema prevê estiagem também em 2027.`,
+fundo:`Ao menos 23 municípios do Maranhão chegam ao fim de 2026 com decreto de situação de emergência por causa da estiagem. O levantamento é do Imirante e usa dados do S2iD, o Sistema Integrado de Informações sobre Desastres do governo federal, além de decretos publicados pelas prefeituras até quarta (30). Outros balanços já falam em 25 cidades.
+## Quem já tem reconhecimento federal
+Desse total, 18 municípios já tiveram a emergência reconhecida pelo governo federal e estão aptos a pedir recursos para atender a população atingida. Só em dezembro, 15 cidades receberam o reconhecimento da Defesa Civil Nacional, ligada ao Ministério da Integração e do Desenvolvimento Regional. Na edição de 31 de dezembro, o jornal contabiliza 22 decretos, 20 deles reconhecidos. O Imparcial informa que pelo menos 25 municípios tinham decretado emergência até o fim do mês, 20 com reconhecimento federal e cinco ainda fora da lista vigente. As diferenças entre as contagens vêm das datas de corte e das fontes consultadas. A publicação mais recente citada pelo Imirante é a de Gonçalves Dias.
+## Impacto no campo e na água
+A falta de chuva compromete o abastecimento de água, provoca morte de animais e prejudica a produção agrícola em diferentes regiões, segundo as prefeituras. Rios, lagos, açudes e poços com nível baixo dificultam o acesso à água nas comunidades rurais, informa O Imparcial.
+Os agricultores familiares estão entre os mais afetados porque dependem do período chuvoso para iniciar o plantio. Em Balsas, no sul do estado, mais de 6 mil pessoas são atingidas. Em São João do Sóter, produtores esperam há mais de três meses pelo início das chuvas.
+Os decretos têm validade até 2027. A Universidade Estadual do Maranhão (Uema) prevê que a estiagem persista no ano que vem, por influência do El Niño, fenômeno climático de aquecimento das águas do Pacífico que altera o regime de chuvas.
+## O que vem agora
+Com o reconhecimento federal, as prefeituras podem solicitar recursos da União para ações de assistência. Outros cinco municípios publicaram decretos que ainda não constam da lista de reconhecimentos federais.
+O que ainda não está confirmado: o volume de recursos que a União liberará e o número de famílias atendidas.
+NUMS 23|municípios com decreto;18|com reconhecimento federal;15|reconhecidos só em dezembro;6 mil|atingidos em Balsas`,
+fontes:[['Imirante (levantamento de 30/12)','https://imirante.com/noticias/maranhao/2026/12/30/ipolitica-maranhao-23-cidades-emergencia-estiagem'],['Imirante (balanço de 31/12)','https://imirante.com/noticias/maranhao/2026/12/31/estiagem-leva-20-municipios-decretar-emergencia'],['O Imparcial (25 municípios)','https://oimparcial.com.br/noticias/2026/12/estiagem-leva-mais-de-20-municipios-do-maranhao-a-decretar-situacao-de-emergencia/']]});

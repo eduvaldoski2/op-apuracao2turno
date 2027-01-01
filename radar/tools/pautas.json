@@ -9,10 +9,10 @@
    "materias": [
     "ira_eua_novos_ataques_31"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": true,
-   "ultimo_fato": "31/12: NYT e Axios relatam que Trump pondera novos ataques ao Irã para forçar volta à mesa de negociação; a equipe de segurança se reuniu em Mar-a-Lago na quarta (30); Araghchi diz que o país está \"mais pronto do que nunca\".",
-   "proximo": "Decisão de Trump sobre ataques; resposta de Teerã às negociações; incidentes no Estreito de Ormuz."
+   "ultimo_fato": "01/01: estrondo em Bandar Abbas na madrugada; a província nega ataque ao aeroporto. Trump segue ponderando novos ataques (NYT e Axios, 31/12).",
+   "proximo": "Decisão de Trump sobre ataques; resposta de Teerã; incidentes em Ormuz."
   },
   {
    "id": "paraguai-pena",
@@ -38,7 +38,7 @@
     "itaipu_diretor_destituido_20",
     "paraguai_alliana_mes_ueno_07"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "Matéria sobre IPS/Ueno reescrita em 30/12 com as prisões ordenadas pela Promotoria.",
    "proximo": "Acompanhar audiências de Brítez e novas medidas no caso Ueno."
@@ -58,10 +58,10 @@
     "fachin_regimento_liminares_d28",
     "vorcaro_internado_hospital_30"
    ],
-   "verificada": "2026-12-31-15h",
-   "fato_novo": false,
-   "ultimo_fato": "31/12: Vorcaro segue internado no DF Star sem previsão de alta; PGR pede que Mendonça deixe a relatoria e Fachin deu prazo de 5 dias contados de 7/1.",
-   "proximo": "Resposta de Mendonça após 7/1; decisão de Fachin sobre a relatoria."
+   "verificada": "2027-01-01-07h",
+   "fato_novo": true,
+   "ultimo_fato": "31/12: Vorcaro recebe alta hospitalar; biópsia pendente; PGR pede que Mendonça deixe a relatoria.",
+   "proximo": "Resposta de Mendonça após 7/01; decisão de Fachin."
   },
   {
    "id": "transicao-lula",
@@ -188,10 +188,10 @@
     "gsi_tomas_paiva_31",
     "domingos_neto_agricultura_12"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": true,
-   "ultimo_fato": "31/12: Lula oficializa Domingos Neto (PSD-CE) para a Agricultura, na quarta (30); a pasta era ocupada por André de Paula. Tomás Paiva segue indicado para o GSI.",
-   "proximo": "Posse do novo ministério em 5 de janeiro; votações do Congresso a partir de fevereiro."
+   "ultimo_fato": "30–31/12: Lula conclui a escolha dos 41 ministérios; Marina Silva rebate Lula e Jorge Viana assume o Meio Ambiente; nº 2 da Segurança Pública definido.",
+   "proximo": "Posse de Lula em 5/01 e dos governadores em 6/01."
   },
   {
    "id": "tse-acoes",
@@ -217,7 +217,7 @@
     "tse_lula_flavio_mil_acoes_campanha_23",
     "pb_tse_flavio_brasileiro_07"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "04/12: o TSE formou maioria para aprovar, sem ressalvas, as contas da chapa Lula/Alckmin; não achei ação nova de 22–29/12.",
    "proximo": "Andamento das contas e a ação de Flávio Bolsonaro citada em 24/12 (não confirmada na busca).",
@@ -254,7 +254,7 @@
     "flavio_valdemar_eua_reuniao_11",
     "pl_valdemar_viagem_eua_flavio_eduardo_d29"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "13/12: Valdemar se reuniu com Flávio e Eduardo Bolsonaro nos EUA, em encontro conjunto, para discutir a reorganização do PL.",
    "proximo": "Viagem de Valdemar no início de janeiro."
@@ -358,7 +358,7 @@
     "alcolumbre_auxilio_moradia_29",
     "agenda_congresso_2027_governo_31"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "31/12, 11h: CNN Brasil (27/12) detalha a agenda do governo no Congresso para 2027: tarifa zero (PEC de R$ 12 bi em emendas), marco da IA adiado, MP das bets vence em 4/3; retomada em 1/2 e votações a partir de 15/2.",
    "proximo": "Eleição das Mesas em fevereiro; prazo da MP das bets (4/3)."
@@ -416,7 +416,7 @@
     "pgr_instituto_mendonca_venda_influencia_10",
     "moro_gilmar_depoimento_calunia_11"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "03/12: última norma datada encontrada na busca (MP 1.405/2026); conteúdo a conferir.",
    "proximo": "Estruturação da pasta e nomeações.",
@@ -444,7 +444,7 @@
     "hora_extra_divisor_21",
     "escala_6x1_transicao_natal_06b"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "O eSocial abriu o registro das novas jornadas, com prazo para empregadores informarem as mudanças até 15 de janeiro de 2027, segundo o gov.br e a imprensa de economia.",
    "proximo": "Prazo de 15/1 para atualizar jornadas no eSocial; acompanhar as regras de aplicação."
@@ -635,10 +635,10 @@
     "eua_waltz_porta_voz_06",
     "bndes_tr_lei_15617_31"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": true,
-   "ultimo_fato": "30/12: Novo Caged registra perda de 12.751 vagas com carteira em novembro, primeiro saldo negativo de 2026 (Agência Brasil); dívida bruta sobe a 83,6% do PIB (Veja, Valor); LCI e LCA passam a ter IR de 5% em títulos novos a partir de 1º/1/2027 (Lei 15.588/2026).",
-   "proximo": "Período de testes da CBS até 28/2/2027; regras do Pix em 1º/7/2027.",
+   "ultimo_fato": "31/12: Ibovespa fecha 2026 com alta de 4,71% e dólar a R$ 5,72; desoneração da gasolina prorrogada; MEIs com dívidas perdoadas a partir de 1º/01.",
+   "proximo": "Copom em 26 e 27/01; novas regras de 2027.",
    "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
   },
   {
@@ -653,7 +653,7 @@
     "eua_censo_imigrantes_13",
     "eua_epstein_processos_19"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "Não localizei, nas buscas desta passada, assinatura nova do decreto de Trump sobre voto pelo correio e urnas; a promessa foi anunciada em fevereiro e segue sem data confirmada.",
    "proximo": "Confirmar se o decreto é assinado e publicado.",
@@ -717,10 +717,10 @@
     "ucrania_tregua_prorrogacao_24",
     "finlandia_objeto_abatido_russia_26"
    ],
-   "verificada": "2026-12-31-15h",
-   "fato_novo": false,
-   "ultimo_fato": "31/12: troca de prisioneiros anunciada por Trump (702 de cada lado) e trégua de Ano-Novo prevista; conclusão não confirmada por Moscou e Kiev.",
-   "proximo": "Confirmação da troca e do cessar-fogo de 48 horas."
+   "verificada": "2027-01-01-07h",
+   "fato_novo": true,
+   "ultimo_fato": "30/12: primeira etapa da troca de prisioneiros (350 de cada lado); etapa final provisoriamente marcada para 7/01.",
+   "proximo": "Conclusão da troca e da trégua de Ano-Novo."
   },
   {
    "id": "israel-governo",
@@ -753,10 +753,10 @@
     "exercito_obuseiros_israel_23",
     "brasil_israel_obuseiros_atmos_elbit_26"
    ],
-   "verificada": "2026-12-31-15h",
-   "fato_novo": false,
-   "ultimo_fato": "31/12, 11h: Netanyahu segue na residência oficial quase três semanas após perder o cargo; acordo prevê saída até 10/1; Eisenkot aguarda em hotel de Jerusalém; obras de segurança na casa da Rua Gaza são o motivo alegado.",
-   "proximo": "Se Netanyahu sair até 10/1; conclusão das obras e da reforma da residência de Balfour."
+   "verificada": "2027-01-01-07h",
+   "fato_novo": true,
+   "ultimo_fato": "Netanyahu segue na residência oficial; prazo de saída em 10/01; Eisenkot só muda em 2027 (Ynet).",
+   "proximo": "Saída de Netanyahu até 10/01."
   },
   {
    "id": "ira-oriente-medio",
@@ -1025,72 +1025,72 @@
     "eua_cuba_tropas_guantanamo_17",
     "cuba_cuesta_morua_solto_31"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": true,
-   "ultimo_fato": "31/12: Manuel Cuesta Morúa foi solto em 30/12 após 57 horas detido em Havana, mas segue em prisão domiciliar; a detenção ocorreu horas após o ataque americano ao porto de Havana.",
-   "proximo": "Andamento da investigação por instigação contra Cuesta; novas ações americanas em Cuba."
+   "ultimo_fato": "30–31/12: avaliação da CIA, citada pela CNN, diz que os drones cubanos não alcançam os EUA; Cuba reforça patrulhas em Havana.",
+   "proximo": "Novas ações americanas em Cuba; reação da ONU e da região."
   }
  ],
  "varredura": [
   {
    "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-   "feita": "2026-12-31-15h",
-   "achado": "Chefes de Estado e de governo: sem queda ou prisão identificada nas manchetes. Vice da Argentina, Villarruel, critica Milei (matéria nova)."
+   "feita": "2027-01-01-07h",
+   "achado": "Sem queda ou prisão de chefe de Estado em 01/01; posse dos governadores fica para 6/01."
   },
   {
    "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-   "feita": "2026-12-31-15h",
-   "achado": "Argentina: vice Villarruel rompe silêncio. Cuba: opositor Cuesta solto após 57 horas, em prisão domiciliar."
+   "feita": "2027-01-01-07h",
+   "achado": "Cuba: CIA contesta a justificativa dos drones; Paraguai sem fato novo nas capas."
   },
   {
    "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-   "feita": "2026-12-31-15h",
-   "achado": "Irã: EUA avaliam novos ataques (NYT e Axios via Euronews); Oriente Médio com incidente de drone no Ormuz. Ucrânia não revisada nesta passada."
+   "feita": "2027-01-01-07h",
+   "achado": "Irã: estrondo em Bandar Abbas; Ucrânia: troca de prisioneiros em etapas; Gaza: 9 mortos em 01/01 (Reuters, sem matéria)."
   },
   {
    "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-   "feita": "2026-12-31-15h",
-   "achado": "EUA: lei proíbe carros chineses até 2042; proclamação de tarifa de 15% ao cobre refinado a partir de 2027."
+   "feita": "2027-01-01-07h",
+   "achado": "EUA: Trump ponderando ataques ao Irã; cobre e Embraer sem fato novo."
   },
   {
    "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-   "achado": "Petróleo sobe mais de 5% (US$ 88,80) com a tensão no Irã; tarifa de 10% sobre aviões da Embraer em avaliação.",
-   "feita": "2026-12-31-15h"
+   "achado": "Ibovespa +4,71% em 2026 e dólar a R$ 5,72 (B3).",
+   "feita": "2027-01-01-07h"
   },
   {
    "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-   "feita": "2026-12-31-15h",
-   "achado": "Lula oficializou Domingos Neto para a Agricultura (30/12); Tomás Paiva segue indicado ao GSI."
+   "feita": "2027-01-01-07h",
+   "achado": "Lula fecha 41 ministérios; posse em 5/01."
   },
   {
    "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-   "feita": "2026-12-31-15h",
-   "achado": "Lei 15.617 (BNDES, TR até 2030) publicada em 29/12. Retomada dos trabalhos em 1º/2."
+   "feita": "2027-01-01-07h",
+   "achado": "Congresso em recesso até 1º/02; sem votação."
   },
   {
    "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-   "feita": "2026-12-31-15h",
-   "achado": "Moraes autoriza irmãos de Michelle a passar o réveillon com Bolsonaro em prisão domiciliar."
+   "feita": "2027-01-01-07h",
+   "achado": "Moraes mantém 27 anos para Bolsonaro; Fachin fala em choque republicano; Vorcaro tem alta."
   },
   {
    "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-   "feita": "2026-12-31-15h",
-   "achado": "Sem fato novo verificado nesta passada além da pesquisa Nexus de 28/12 (já no Radar)."
+   "feita": "2027-01-01-07h",
+   "achado": "Gleisi revela tratamento de câncer; bastidores de PL e PSD."
   },
   {
    "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-   "feita": "2026-12-31-15h",
-   "achado": "Gasolina: desconto de R$ 0,79 até 31/1; etanol mantido; diesel renovado. BNDES: TR até 2030."
+   "feita": "2027-01-01-07h",
+   "achado": "Agenda do Copom em 26 e 27/01."
   },
   {
    "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-   "feita": "2026-12-31-15h",
-   "achado": "RS: 165 municípios e 195.605 afetados (Defesa Civil). RJ: operação em Rio Bonito. Norte: R$ 100 milhões para o Pará. Demais sub-regiões não varridas nesta passada."
+   "feita": "2027-01-01-07h",
+   "achado": "RJ, SP, MG, Sul, NE, Norte e CO cobertos com 2+ matérias cada (SC sem matéria nova)."
   },
   {
    "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-   "feita": "2026-12-31-15h",
-   "achado": "Atualizadas nesta edição: rio-bonito-prefeito, cuba-eua-guantanamo, transicao-lula e o Irã (nova pauta P0). As demais P0/P1 sem fato novo verificado nesta passada."
+   "feita": "2027-01-01-07h",
+   "achado": "nada novo"
   }
  ]
 }

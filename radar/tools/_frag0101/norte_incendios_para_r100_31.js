@@ -1,0 +1,23 @@
+// ED: regioes
+_U('norte_incendios_para_r100_31', {hora:'01/01',
+t:`Governo do Pará nega que bombeiros estejam de férias e rebate Lula, enquanto fumaça do oeste do estado chega a Manaus`,
+sub:`A União liberou R$ 100 milhões ao Ibama e ao ICMBio para o Baixo Amazonas, onde novembro teve mais de 14,5 mil focos. Santarém registrou 1.506 atendimentos por intoxicação por fumaça em 2026.`,
+dado:{n:'1.506',l:'Atendimentos por intoxicação por fumaça em Santarém em 2026'},
+resumo:`O governo do Pará negou na quinta (31) que os bombeiros que combatem incêndios no oeste do estado estejam de férias, em resposta a fala de Lula sobre a crise. A União liberou R$ 100 milhões em crédito suplementar ao Ibama e ao ICMBio para a região de Santarém, onde novembro teve mais de 14,5 mil focos, o segundo maior número para o mês desde 1998, segundo o Inpe. A fumaça chegou a Manaus e deixou o ar em nível péssimo em três pontos da capital e em Parintins e Barreirinha. O governo prevê 60 contratações emergenciais.`,
+upd:`O governo do Pará rebateu Lula na quinta (31) ao negar que bombeiros estejam de férias, e a fumaça do oeste paraense piorou a qualidade do ar em Manaus na noite de Réveillon.`,
+fundo:`O governo do Pará negou na quinta-feira (31) que os bombeiros que combatem incêndios florestais no estado estejam de férias. A resposta rebate o presidente Lula, que, em transmissão ao vivo, cobrou cooperação de estados e municípios na crise. O governo federal já havia anunciado R$ 100 milhões em crédito suplementar para o Ibama e o ICMBio no oeste paraense.
+## A disputa sobre a resposta ao fogo
+Lula afirmou que cada município deve ter brigadistas próprios e que estados e prefeituras precisam atuar junto com a União. Em nota, segundo o g1 Pará, o governo estadual disse que mantém a tropa mobilizada no oeste e contestou a referência a férias de bombeiros.
+O oeste do Pará e o Baixo Amazonas concentraram as maiores áreas queimadas do país em novembro. Nove das dez cidades que mais queimaram ficam na região, segundo o g1. O Pará voltou ao topo do ranking nacional de queimadas e vive emergência ambiental.
+## Os números do fogo e do dinheiro
+Segundo o Inpe, o Pará teve mais de 14,5 mil focos de incêndio em novembro de 2026, o segundo maior número para o mês desde 1998. O Ibama embargou mais de 152 mil hectares no oeste do estado por queimadas ilegais. O crédito de R$ 100 milhões foi anunciado durante visita de uma comitiva federal a Santarém, e o governo prevê 60 contratações emergenciais para reforçar as equipes de campo, conforme O Liberal e a Agência Brasil.
+A fumaça tem custo para a saúde. Santarém registrou 1.506 atendimentos por intoxicação por fumaça em 2026, e novembro concentrou a maior parte dos casos.
+## A fumaça chega a Manaus
+O efeito ultrapassou a fronteira do estado. Segundo o g1 Amazonas, a fumaça de queimadas do oeste paraense é transportada pelos ventos até a capital amazonense. Na noite de quinta (31), véspera de Ano Novo, a qualidade do ar chegou à classificação péssima em três pontos de Manaus, e a Cidade Nova registrou o pior índice de poluição.
+Na quarta (30), o ar já estava em nível péssimo em comunidades de Parintins e Barreirinha, com 440 e 340 microgramas de partículas por metro cúbico às 7h, respectivamente. A orientação é ficar em locais fechados, manter a hidratação, evitar atividade física ao ar livre e usar máscara.
+O governo federal não definiu prazo para a execução dos recursos. A evolução dos focos nas próximas semanas depende do período de seca e da fiscalização.
+## O que vem agora
+Estrutura aérea e equipes de campo seguem mobilizadas, e as 60 contratações emergenciais devem reforçar a fiscalização. O novo governo do Pará tem posse prevista para 6 de janeiro, junto com os demais governadores eleitos em 2026.
+O que ainda não está confirmado: a divisão do crédito entre Ibama e ICMBio e a data das contratações.
+NUMS 14,5 mil|focos em novembro no Pará;R$ 100 mi|crédito ao Ibama e ICMBio;1.506|atendimentos em Santarém;152 mil ha|embargados`,
+fontes:[['g1 Pará (resposta do governo a Lula)','https://g1.globo.com/pa/para/noticia/2026/12/31/governo-do-para-nega-que-bombeiros-estejam-de-ferias-e-rebate-fala-de-lula-sobre-incendios.ghtml'],['g1 Amazonas (fumaça em Manaus)','https://g1.globo.com/am/amazonas/noticia/2026/12/31/fumaca-piora-em-manaus-na-noite-de-reveillon-e-qualidade-do-ar-chega-a-nivel-pessimo-em-bairros.ghtml'],['O Liberal (R$ 100 milhões)','https://www.oliberal.com/para/governo-anuncia-r-100-milhoes-para-combater-incendios-no-oeste-do-para-1.1208829'],['Bahia Notícias (crédito ao Ibama e ICMBio)','https://www.bahianoticias.com.br/noticia/325237-governo-federal-libera-rdollar-100-mi-para-combater-incendios-no-para?t=1798737918030']]});
