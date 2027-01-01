@@ -11,7 +11,7 @@ O g1 Rio informa que o prazo para o pedido é de até cinco anos e que a Light v
 A promessa chega depois de dias de calor de até 40°C, em que falhas na rede deixaram bairros sem energia e sem água. A Defensoria Pública do Estado ajuizou duas ações civis públicas contra a Light, e órgãos de defesa do consumidor abriram procedimentos para investigar as falhas.
 ## Ainda sem luz na virada
 O g1 registrou que, a poucas horas da virada, 16 mil clientes seguiam sem energia. O Dia relata que moradores do Leme voltaram a ficar sem luz, e que parte da população pediu o cancelamento do Réveillon de Copacabana por causa da crise. No Catete, moradores voltaram a protestar. Em um prédio de 11 andares na Rua do Senado, no Centro, os moradores estavam sem luz desde segunda (28) e guardavam comida em isopor.
-## O que dizem os números
+## A alta das falhas em 2026
 Um levantamento do vereador Pedro Duarte, do PSD, partido de centro, com dados da Agência Nacional de Energia Elétrica (Aneel), mostra 325.940 interrupções na área da Light entre janeiro e outubro de 2026, alta de 22% na comparação com o período anterior. O tempo médio sem luz subiu 42%. Cada unidade consumidora ficou 17,8 horas sem energia em média, e a empresa levou 9 horas e 17 minutos para resolver emergências, das quais 89% do tempo foi de preparação antes da saída da equipe. São Conrado liderou, com 40,1 horas sem luz. Duarte propôs uma força-tarefa.
 ## O que vem agora
 A Light deve abrir os postos de atendimento para os pedidos de ressarcimento, e as duas ações da Defensoria seguem na Justiça.

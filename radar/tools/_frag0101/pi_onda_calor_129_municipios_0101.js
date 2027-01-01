@@ -1,0 +1,18 @@
+// ED: regioes
+_N('pi_onda_calor_129_municipios_0101', {ed:'regioes', reg:'ne', k:'Regiões · Piauí · Clima', hora:'01/01',
+t:`Piauí tem 129 municípios em alerta de risco à saúde por calor, 4 deles em nível extremo, e o Inmet mantém aviso de grande perigo`,
+sub:`Só São Paulo tem mais cidades em alerta do que o Piauí no balanço do Ministério da Saúde. O aviso vermelho do Inmet cobre onze municípios do sul do estado.`,
+dado:{n:'129',l:'Municípios do Piauí em alerta de risco à saúde por calor, segundo o Ministério da Saúde'},
+resumo:`O Piauí tem 129 municípios em alerta de risco à saúde por excesso de calor, segundo balanço do Ministério da Saúde de 28 de dezembro: 4 em risco extremo, 100 em severo e 25 em baixo. É o segundo maior número do país, atrás de São Paulo, com 346. O Inmet mantém aviso de grande perigo para onda de calor em onze municípios do sul do estado, entre eles Corrente, Parnaguá e Curimatá, e alerta de chuvas intensas para outros 137, incluindo Teresina. O país chega a 953 cidades em alerta em 17 estados.`,
+fundo:`O Piauí tem 129 municípios em alerta de risco à saúde por excesso de calor, de acordo com o balanço do Ministério da Saúde divulgado em 28 de dezembro. Quatro estão em risco extremo, 100 em severo e 25 em baixo. É o segundo maior número do país, atrás de São Paulo, que tem 346.
+## O que mostra o balanço do governo federal
+O levantamento, repercutido pela Agência Brasil e pela Folha de Pernambuco, projeta que o país chegue a 953 municípios em alerta de excesso de calor até a virada do ano, contra 483 antes, e que 751 deles estejam em situação severa ou extrema. São 17 estados atingidos. Depois de São Paulo e do Piauí, aparecem Minas Gerais, com 105, Ceará, com 83, Rio Grande do Norte, com 80, e Paraíba, com 79. Os dados vêm do Painel de Calor Extremo, da iniciativa AdaptaSus, e foram apresentados pelo ministro da Saúde, Alexandre Padilha.
+O Ministério recomenda que idosos, principalmente os acamados, recebam líquidos com regularidade e fiquem em quarto ventilado. Para bebês e crianças, a orientação é amamentar com mais frequência e reforçar a hidratação. Trabalhadores expostos ao sol devem fazer pausas à sombra a cada duas ou três horas.
+## Os avisos do Inmet para o estado
+Pelo painel de alertas do Meio Norte, o Instituto Nacional de Meteorologia (Inmet) mantém em vigor dois avisos para o Piauí. Um é de onda de calor, de grande perigo, com risco à saúde por temperatura 5 °C acima da média por mais de cinco dias. Ele vale para onze municípios: Avelino Lopes, Barreiras do Piauí, Corrente, Cristalândia do Piauí, Curimatá, Júlio Borges, Morro Cabeça no Tempo, Parnaguá, Riacho Frio, São Gonçalo do Gurguéia e Sebastião Barros.
+O outro é de chuvas intensas, de perigo potencial, para 137 municípios, incluindo Teresina, Floriano, Piripiri, Campo Maior, Oeiras, São Raimundo Nonato e Bom Jesus. O aviso prevê chuva de 20 a 30 milímetros por hora ou até 50 milímetros por dia e ventos de 40 a 60 quilômetros por hora, com baixo risco de queda de energia e alagamentos.
+## O que vem agora
+O Inmet atualiza os avisos diariamente.
+O que ainda não está confirmado: a lista dos quatro municípios piauienses em risco extremo, a data em que o aviso vermelho será encerrado e eventuais casos de atendimento por calor.
+NUMS 129|municípios em alerta no PI;4|em risco extremo;953|cidades em alerta no país;11|municípios com aviso vermelho`,
+fontes:[['Folha de Pernambuco (Agência Brasil, balanço do Ministério da Saúde)','https://www.folhape.com.br/noticias/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana/531922/'],['Meio Norte (avisos do Inmet para o Piauí)','https://www.meionorte.com/servicos/alertas']]});

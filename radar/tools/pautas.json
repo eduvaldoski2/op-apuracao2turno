@@ -7,6 +7,7 @@
    "prio": "P0",
    "aberta": true,
    "materias": [
+    "ira_eua_novos_ataques_31",
     "ira_eua_novos_ataques_31"
    ],
    "verificada": "2027-01-01-07h",
@@ -751,7 +752,8 @@
     "eisenkot_hamas_comissao_14",
     "israel_protesto_eisenkot_20",
     "exercito_obuseiros_israel_23",
-    "brasil_israel_obuseiros_atmos_elbit_26"
+    "brasil_israel_obuseiros_atmos_elbit_26",
+    "netanyahu_residencia_eisenkot_30"
    ],
    "verificada": "2027-01-01-07h",
    "fato_novo": true,
@@ -783,8 +785,8 @@
     "ira_cantora_chibatadas_24",
     "hormuz_bloqueio_petroleiros_20"
    ],
-   "verificada": "2026-12-30-07h",
-   "fato_novo": true,
+   "verificada": "2027-01-01-07h",
+   "fato_novo": false,
    "ultimo_fato": "Matéria sobre petroleiros e minas em Ormuz reescrita em 30/12; sem confirmação independente.",
    "proximo": "Confirmação independente ou desmentido e resposta americana."
   },
@@ -798,7 +800,7 @@
    "ultimo_fato": "1º/12: PF e Interpol firmam força-tarefa contra o crime organizado na América do Sul; não achei operação de 22–29/12.",
    "proximo": "Operações coordenadas, sem data.",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -816,7 +818,7 @@
    "ultimo_fato": "22/12: o Senado do Chile ratificou Juan Andrés Fontaine como consejero do Banco Central; Kast o indicou em 16/12.",
    "proximo": "Posse de Fontaine (data não encontrada).",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -833,7 +835,7 @@
    "ultimo_fato": "21/12: Foro Penal contabiliza mais de 1.500 presos políticos liberados em 2026; 243 foram soltos após o indulto (20/12).",
    "proximo": "Nova rodada de soltura e a lista do indulto.",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -849,7 +851,7 @@
    "ultimo_fato": "O governo de Minas pediu ao STF uma mesa de conciliação para negociar ativos do Propag com a União; a ação está suspensa desde fevereiro por 180 dias.",
    "proximo": "Decisão do STF sobre a mesa de conciliação; Gilmar deu ao estado até março para comprovar a meta de ensino técnico.",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -864,7 +866,7 @@
    "ultimo_fato": "Sem fato novo em 27/12 (capas e buscas das 07h). Último: Meados de dezembro: greve nas UPAs estaduais seguia, com relatos de falta de remédios (17/12); sem fato de 20/12 nas buscas.",
    "proximo": "Proposta formal e assembleia dos médicos.",
    "aberta": true,
-   "verificada": "2026-12-29-07h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -877,7 +879,7 @@
    "ultimo_fato": "22/12: Polícia Civil e Gaeco fazem operação contra o PCC em SP; não confirmada a ligação com a Operação Pastelaria (matérias de 02–03/12).",
    "proximo": "Verificar se a operação de 22/12 é desdobramento da Pastelaria.",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -891,7 +893,7 @@
    "ultimo_fato": "2/12: primeiro leilão de baterias da Aneel contratou 2,17 GW, com deságio de 53,58% e R$ 14,9 bi em investimentos estimados.",
    "proximo": "Assinatura dos contratos de 15 anos.",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -901,10 +903,10 @@
    "materias": [
     "lula_paaf_contratos_publicos_02_12"
    ],
-   "ultimo_fato": "Não localizei data nova para a votação da PEC da Segurança e do PL Antifacção; reportagens mais recentes sobre o tema datam de dezembro de 2025, quando a votação foi adiada para 2026.",
+   "ultimo_fato": "Reportagens da Agência Câmara indicam que o PL Antifacção foi aprovado na Câmara e aguarda sanção; a CCJ do Senado concluiu a PEC da Segurança em 14/10/2026 e o texto foi ao Plenário. Sem fato novo desde 29/12.",
    "proximo": "Definição da data da nova votação.",
    "aberta": true,
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false
   },
   {
@@ -938,7 +940,7 @@
     "co_brb_fux_homologa_19",
     "df_brb_lei_estatal_sancionada_25"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "A Caixa descartou a compra do BRB (14/12); o governo do DF sancionou lei que cria estatal para assumir R$ 24 bilhões em obrigações do banco e a Agência Brasil informa que o BRB continuará público.",
    "proximo": "Acompanhar a estatal e a decisão sobre federalização ou venda."
@@ -954,7 +956,7 @@
     "libano_hezbollah_protestos_08",
     "lib_hezbollah_greve_08"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "Israel anunciou a morte de outro comandante do Hezbollah e realizou novos ataques no Líbano; o grupo alertou para consequências graves (27/12).",
    "proximo": "Quem assume o comando militar do Hezbollah e a reação do governo libanês."
@@ -968,7 +970,7 @@
     "ma_juscelino_filho_dino_codevasf_21",
     "juscelino_filho_stf_15_14"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "14/12: o STF adiou o julgamento da ação contra Juscelino Filho por desvio de emendas; não achei fato de 22–29/12.",
    "proximo": "Nova data na Primeira Turma."
@@ -981,8 +983,8 @@
    "materias": [
     "rio_bonito_prefeito_morto_09"
    ],
-   "verificada": "2026-12-31-15h",
-   "fato_novo": true,
+   "verificada": "2027-01-01-07h",
+   "fato_novo": false,
    "ultimo_fato": "31/12: Polícia Civil cumpre mandados contra o presidente da Câmara de Rio Bonito e o relator do impeachment de Marcos Abrahão, em Rio Bonito e Maricá; a suspeita é de articulação do crime.",
    "proximo": "Análise do material apreendido; eventual participação dos vereadores."
   },
@@ -996,7 +998,7 @@
     "stf_ameacas_anti_impetum_24",
     "posse_ataques_grupo_extremista_23"
    ],
-   "verificada": "2026-12-31-15h",
+   "verificada": "2027-01-01-07h",
    "fato_novo": false,
    "ultimo_fato": "27/12: a PF prendeu um advogado investigado por incitar ataques contra Lula e apoiadores durante a posse; as fontes divergem sobre a cidade (DF ou Uberlândia).",
    "proximo": "Confirmar cidade, vínculo e data da prisão."
@@ -1023,7 +1025,8 @@
     "cuba_juristas_legalidade_30",
     "trump_ataques_12_paises_30",
     "eua_cuba_tropas_guantanamo_17",
-    "cuba_cuesta_morua_solto_31"
+    "cuba_cuesta_morua_solto_31",
+    "eua_cuba_cia_drones_0101"
    ],
    "verificada": "2027-01-01-07h",
    "fato_novo": true,

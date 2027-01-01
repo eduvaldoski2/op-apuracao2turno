@@ -1,0 +1,20 @@
+// ED: regioes
+_U('sul_pr_verao_chuva_21', {hora:'01/01',
+t:`Inmet prevê janeiro acima da média em todo o país, e o Sul entra em 2027 com alerta de tempestade no Paraná e temporais em Santa Catarina`,
+sub:`O Paraná tem alerta de tempestade para as 399 cidades e até 36°C no Norte; Santa Catarina espera instabilidade na tarde desta sexta (1º), e Curitiba teve o dia mais quente de 2026.`,
+dado:{n:'+2°C',l:'desvio previsto para janeiro no país'},
+resumo:`O Inmet prevê para janeiro temperaturas acima da média climatológica em todas as regiões, com desvios de até 2°C, e chuva irregular. No Sul, o instituto emitiu alerta de tempestade para as 399 cidades do Paraná na virada, com máxima de 36°C no Norte e Noroeste. Em Santa Catarina, a chuva deve cessar antes da meia-noite, mas a instabilidade volta na tarde de 1º de janeiro. Curitiba chegou a 34,4°C na quarta (30), o dia mais quente de 2026.`,
+upd:`A previsão para a virada e para janeiro trouxe alerta de tempestade a todo o Paraná e temporais em Santa Catarina.`,
+fundo:`O Instituto Nacional de Meteorologia (Inmet) prevê para janeiro de 2027 temperaturas acima da média climatológica em todas as regiões do Brasil, com desvios de até 2°C em algumas áreas, e chuvas irregulares, com temporais em alguns estados e estiagem em outros. No Sul, a virada do ano veio com alertas de tempestade.
+## Paraná
+O Inmet emitiu alerta de perigo potencial para tempestades nas 399 cidades do Paraná na quinta-feira (31), com previsão de granizo, ventos de até 60 km/h e chuva, segundo o g1 Paraná. O último dia do ano foi abafado, com 36°C no Norte e no Noroeste. O Sistema de Tecnologia e Monitoramento Ambiental do Paraná (Simepar) apontava risco maior de chuva à meia-noite nos Campos Gerais, no Centro-Sul e na Região Metropolitana de Curitiba. A capital registrou na quarta (30) o dia mais quente de 2026, com 34,4°C no Simepar e sensação térmica de 39°C, e o Inmet marcou 34,8°C, informa a Gazeta do Povo. Em Foz do Iguaçu, o vendaval daquele dia levou a prefeitura a decretar emergência.
+## Santa Catarina
+O g1 Santa Catarina informa que a combinação de calor, umidade e vento favorecia temporais com raios, ventos e granizo na quinta, com força à tarde e no início da noite entre os Planaltos e o Litoral. A Defesa Civil previa que a chuva cessaria em todo o estado antes da virada. Nesta sexta (1º), o tempo fica firme pela manhã, mas a instabilidade pode voltar a todas as áreas a partir do início da tarde, o que importa para quem está nas praias do litoral.
+## Alerta de calor no país
+O aviso de grande perigo do Inmet, com temperaturas pelo menos 5°C acima da média por mais de cinco dias, abrange principalmente São Paulo, Minas Gerais e Rio de Janeiro, além do Distrito Federal, de quase todo o estado de Goiás e do oeste da Bahia, segundo a Itatiaia. O Sul, portanto, fica fora do aviso de calor, mas dentro do quadro de temporais, como mostram os ventos de mais de 100 km/h no Rio Grande do Sul.
+## O que vem agora
+O Inmet atualiza os avisos diariamente, e o Sul deve seguir com risco de temporais isolados nos próximos dias.
+## O que ainda não está confirmado
+A previsão da chuva na tarde de 1º de janeiro para cada cidade do Sul depende de atualizações do Inmet e dos órgãos estaduais.
+NUMS 399|cidades do PR em alerta;36°C|máxima no Norte do PR;34,4°C|Curitiba, dia mais quente de 2026;+2°C|janeiro acima da média`,
+fontes:[['Rádio Itatiaia (previsão do Inmet para janeiro)','https://www.itatiaia.com.br/brasil/brasil-geral/brasil-recebe-2027-em-alerta-para-calor-intenso-e-previsao-de-tempestades/'],['g1 Paraná (alerta de tempestade)','https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/31/vai-chover-na-virada-do-ano-no-parana-veja-previsao-do-tempo.ghtml'],['g1 Santa Catarina (tempo na virada)','https://g1.globo.com/sc/santa-catarina/noticia/2026/12/31/como-fica-tempo-em-sc-reveillon-primeiro-dia-de-2027.ghtml'],['Gazeta do Povo (Curitiba)','https://www.gazetadopovo.com.br/parana/curitiba-registra-o-dia-mais-quente-de-2026/']]});
