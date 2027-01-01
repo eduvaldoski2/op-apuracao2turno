@@ -98133,6 +98133,6 @@ A homilia não tratou diretamente do uso da tecnologia nas guerras, tema do Dia 
 ## O que vem agora
 As reportagens consultadas não detalham a agenda do papa para os próximos dias.
 NUMS 1º/1|Dia Mundial da Paz, 60ª edição;60º|edição do Dia Mundial da Paz;Moçambique|país citado no pedido do Angelus`,
- fontes:[['Metrópoles','https://www.metropoles.com/mundo/papa-leao-xiv-critica-culto-ao-poder-e-defende-a-paz-em-1a-homilia-de-2027'],['O Liberal','https://www.oliberal.com/mundo/papa-leao-xiv-pede-paz-e-critica-culto-ao-poder-em-missa-de-ano-novo-1.1209075'],['DGABC','https://www.dgabc.com.br/Noticia/4377392/papa-leao-xiv-clama-pela-paz-e-contra-o-culto-ao-poder-em-missa-de-ano-novo',['AP (via ABC News)','https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418']]
+ fontes:[['Metrópoles','https://www.metropoles.com/mundo/papa-leao-xiv-critica-culto-ao-poder-e-defende-a-paz-em-1a-homilia-de-2027'],['O Liberal','https://www.oliberal.com/mundo/papa-leao-xiv-pede-paz-e-critica-culto-ao-poder-em-missa-de-ano-novo-1.1209075'],['DGABC','https://www.dgabc.com.br/Noticia/4377392/papa-leao-xiv-clama-pela-paz-e-contra-o-culto-ao-poder-em-missa-de-ano-novo'],['AP (via ABC News)','https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418']]
 });
 /* ===== FIM DOS DADOS (19h 01/01 passada 4) ===== */
