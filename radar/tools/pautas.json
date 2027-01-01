@@ -8,12 +8,12 @@
       "aberta": true,
       "materias": [
         "ira_eua_novos_ataques_31",
-        "ira_eua_novos_ataques_31"
+        "trump_ira_sem_ofensiva_0101"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-01-19h",
       "fato_novo": true,
-      "ultimo_fato": "01/01: estrondo em Bandar Abbas na madrugada; a província nega ataque ao aeroporto. Trump segue ponderando novos ataques (NYT e Axios, 31/12).",
-      "proximo": "Decisão de Trump sobre ataques; resposta de Teerã; incidentes em Ormuz."
+      "ultimo_fato": "01/01 (19h): Trump disse à imprensa não ter planos \"iminentes\" de nova ofensiva contra o Irã, mas afirmou que o regime \"se comporta mal\"; a guerra iniciada em fevereiro segue sem acordo de paz (Poder360).",
+      "proximo": "Se Trump autorizar nova ofensiva; resposta de Teerã; incidentes em Ormuz."
     },
     {
       "id": "paraguai-pena",
@@ -59,10 +59,10 @@
         "fachin_regimento_liminares_d28",
         "vorcaro_internado_hospital_30"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-01-19h",
       "fato_novo": true,
-      "ultimo_fato": "31/12: Vorcaro recebe alta hospitalar; biópsia pendente; PGR pede que Mendonça deixe a relatoria.",
-      "proximo": "Resposta de Mendonça após 7/01; decisão de Fachin."
+      "ultimo_fato": "31/12 (19h): Daniel Vorcaro recebeu alta hospitalar e voltou à Papudinha, onde está preso desde março (A Crítica; Estadão).",
+      "proximo": "Exames e tratamento na prisão; andamento dos processos do caso Master no STF."
     },
     {
       "id": "transicao-lula",
@@ -188,12 +188,15 @@
         "brasil_cuba_embaixador_senadores_d29",
         "df_esplanada_bloqueio_veiculos_posse_d29",
         "gsi_tomas_paiva_31",
-        "domingos_neto_agricultura_12"
+        "domingos_neto_agricultura_12",
+        "posse_acidente_montagem_0101",
+        "lula_veto_ldo_universidades_0101",
+        "china_presentes_lula_0101"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-01-19h",
       "fato_novo": true,
-      "ultimo_fato": "30–31/12: Lula anuncia 21 nomes e fecha os 41 ministérios; Marina Silva fica fora e Jorge Viana assume o Meio Ambiente (Agência Brasil, O Globo). Posse em 5/01.",
-      "proximo": "Posse de Lula em 5/01 e dos governadores em 6/01; Marina deve receber posto internacional, segundo Lula."
+      "ultimo_fato": "01/01 (19h): a posse do quarto mandato está marcada para terça (5), às 9h30, no Congresso (Portal 6); um trabalhador caiu na montagem da cobertura do parlatório do Planalto na noite de quinta (31) (g1 DF).",
+      "proximo": "Posse na terça (5); veto da LDO que o Congresso pode derrubar."
     },
     {
       "id": "tse-acoes",
@@ -718,12 +721,13 @@
         "russia_ucrania_tregua_natal_20p2",
         "ucrania_ataques_pre_tregua_23",
         "ucrania_tregua_prorrogacao_24",
-        "finlandia_objeto_abatido_russia_26"
+        "finlandia_objeto_abatido_russia_26",
+        "ue_proibe_gnl_russia_0101"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-01-19h",
       "fato_novo": true,
-      "ultimo_fato": "30/12: primeira etapa da troca de prisioneiros (350 de cada lado); etapa final provisoriamente marcada para 7/01.",
-      "proximo": "Conclusão da troca e da trégua de Ano-Novo."
+      "ultimo_fato": "01/01 (19h): entrou em vigor a proibição da UE à importação de GNL russo transportado por navios; a próxima etapa do bloco são os gasodutos (DW Brasil).",
+      "proximo": "Prazo da UE para proibir importações de gás russo por gasodutos; negociação de paz sem data."
     },
     {
       "id": "israel-governo",
@@ -1028,34 +1032,37 @@
         "trump_ataques_12_paises_30",
         "eua_cuba_tropas_guantanamo_17",
         "cuba_cuesta_morua_solto_31",
-        "eua_cuba_cia_drones_0101"
+        "eua_cuba_cia_drones_0101",
+        "cuba_especialistas_ilegal_0101",
+        "cuba_escudo_americas_declaracao_0101",
+        "rubio_vance_sucessao_0101"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-01-19h",
       "fato_novo": true,
-      "ultimo_fato": "30–31/12: CIA contesta a justificativa de Trump para o ataque de 28/12 (CNN); papa pede diálogo; governo reativa lei anticomunista de 70 anos contra apoiadores de Cuba nos EUA (Folha).",
-      "proximo": "Reação do Congresso americano a pedidos de limitar ações militares; resposta de Havana."
+      "ultimo_fato": "01/01 (19h): Cuba abriu à imprensa estrangeira a base bombardeada pelos EUA e mostrou dois modelos de drones, negando programa de ataque (g1); mais de 100 juristas dos EUA classificaram o ataque como ilegal (Agência Brasil, 1/1).",
+      "proximo": "Reação do Congresso americano ao apelo dos juristas; desdobramentos no Conselho de Segurança da ONU."
     }
   ],
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2027-01-01-11h",
-      "achado": "Sem queda ou prisão de chefe de Estado em 1º/01 até o fechamento desta passada."
+      "feita": "2027-01-01-19h",
+      "achado": "Sem queda, renúncia ou prisão de chefe de Estado nos textos lidos na passada 3 (19h)."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2027-01-01-11h",
-      "achado": "Cuba: Raúl Castro fala ao fim do ataque; Paraguai sem fato novo lido nesta passada."
+      "feita": "2027-01-01-19h",
+      "achado": "Argentina: Milei afirma que será reeleito em outubro sem abandonar a austeridade (Jornal de Brasília, 1/1). Cuba: base bombardeada mostrada a jornalistas (g1, 1/1)."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2027-01-01-11h",
-      "achado": "Gaza: ataques israelenses matam nove em 1º/01, segundo autoridades palestinas (Folha). Irã: sem fonte de 1º/01 confirmada nesta passada."
+      "feita": "2027-01-01-19h",
+      "achado": "Irã: Trump diz não ter planos imediatos de nova ofensiva (Poder360, 1/1). Ucrânia: UE proíbe importação de GNL russo por navios a partir de 1/1 (DW). Cuba: 100+ juristas dos EUA dizem que o ataque é ilegal (Agência Brasil)."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2027-01-01-11h",
-      "achado": "EUA: reativação de lei anticomunista de 70 anos (31/12). Sem outra decisão nova lida."
+      "feita": "2027-01-01-19h",
+      "achado": "EUA: aéreas pedem que Trump não aplique tarifa de 10% sobre aviões brasileiros, incluindo o Embraer E175 (Veja, 1/1). Rubio é destaque no caso Cuba e Vance fica à margem (BBC Brasil)."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
@@ -1064,18 +1071,18 @@
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2027-01-01-11h",
-      "achado": "Lula fecha 41 ministérios; posse em 5/01; Marina Silva fica fora."
+      "feita": "2027-01-01-19h",
+      "achado": "Lula vetou na quinta (31) trechos da LDO 2027 que protegiam universidades e poupavam Congresso e Judiciário de cortes; o veto já vale (g1, Veja, NSC)."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2027-01-01-11h",
-      "achado": "Congresso em recesso até 1º/02. Lei 15.605/2026 (sustentação oral em HC) sancionada em 28/12, sem vetos."
+      "feita": "2027-01-01-19h",
+      "achado": "O veto de Lula à LDO 2027 será analisado pelo Congresso, que pode derrubá-lo (g1, 1/1)."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2027-01-01-11h",
-      "achado": "Moraes autoriza visita de irmãos de Michelle no Réveillon (g1 DF). Fachin e Vorcaro sem fato novo lido além de 31/12."
+      "feita": "2027-01-01-19h",
+      "achado": "Vorcaro teve alta hospitalar na quinta (31) e voltou à Papudinha (A Crítica, 31/12)."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
