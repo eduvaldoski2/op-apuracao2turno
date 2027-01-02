@@ -7,13 +7,14 @@
       "prio": "P0",
       "aberta": true,
       "materias": [
-        "ira_eua_novos_ataques_31",
-        "trump_ira_sem_ofensiva_0101"
+        "ira_eua_ofensiva_retomada_0201",
+        "ira_jalili_morto_0201",
+        "ira_espaco_aereo_voos_0201"
       ],
-      "verificada": "2027-01-01-19h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": true,
-      "ultimo_fato": "01/01 (19h): Trump disse à imprensa não ter planos \"iminentes\" de nova ofensiva contra o Irã, mas afirmou que o regime \"se comporta mal\"; a guerra iniciada em fevereiro segue sem acordo de paz (Poder360).",
-      "proximo": "Se Trump autorizar nova ofensiva; resposta de Teerã; incidentes em Ormuz."
+      "ultimo_fato": "01/01 (noite) e 02/01: EUA e Israel retomaram os ataques aéreos contra o Irã, com explosões em Teerã, Mashhad e Isfahan; Trump confirmou a ofensiva e acusou Teerã de retomar o programa nuclear; Israel e Irã fecharam o espaço aéreo; TV iraniana noticiou a morte de Saeed Jalili, sem confirmação de EUA e Israel.",
+      "proximo": "Resposta militar iraniana prometida; reabertura do espaço aéreo; reação do petróleo na abertura dos mercados (domingo 3 à noite); eventual reunião do Conselho de Segurança da ONU."
     },
     {
       "id": "paraguai-pena",
@@ -39,7 +40,7 @@
         "itaipu_diretor_destituido_20",
         "paraguai_alliana_mes_ueno_07"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "Matéria sobre IPS/Ueno reescrita em 30/12 com as prisões ordenadas pela Promotoria.",
       "proximo": "Acompanhar audiências de Brítez e novas medidas no caso Ueno."
@@ -59,8 +60,8 @@
         "fachin_regimento_liminares_d28",
         "vorcaro_internado_hospital_30"
       ],
-      "verificada": "2027-01-01-19h",
-      "fato_novo": true,
+      "verificada": "2027-01-02-07h",
+      "fato_novo": false,
       "ultimo_fato": "31/12 (19h): Daniel Vorcaro recebeu alta hospitalar e voltou à Papudinha, onde está preso desde março (A Crítica; Estadão).",
       "proximo": "Exames e tratamento na prisão; andamento dos processos do caso Master no STF."
     },
@@ -191,12 +192,13 @@
         "domingos_neto_agricultura_12",
         "posse_acidente_montagem_0101",
         "lula_veto_ldo_universidades_0101",
-        "china_presentes_lula_0101"
+        "china_presentes_lula_0101",
+        "posse_5jan_programacao_seguranca_0201"
       ],
-      "verificada": "2027-01-01-19h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": true,
-      "ultimo_fato": "01/01 (19h): a posse do quarto mandato está marcada para terça (5), às 9h30, no Congresso (Portal 6); um trabalhador caiu na montagem da cobertura do parlatório do Planalto na noite de quinta (31) (g1 DF).",
-      "proximo": "Posse na terça (5); veto da LDO que o Congresso pode derrubar."
+      "ultimo_fato": "02/01: programação e esquema de segurança da posse de terça (5) detalhados; horário da sessão no Congresso diverge entre 9h30 e 10h nas fontes.",
+      "proximo": "Posse em 5/01; saída dos novos ministros."
     },
     {
       "id": "tse-acoes",
@@ -222,7 +224,7 @@
         "tse_lula_flavio_mil_acoes_campanha_23",
         "pb_tse_flavio_brasileiro_07"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "04/12: o TSE formou maioria para aprovar, sem ressalvas, as contas da chapa Lula/Alckmin; não achei ação nova de 22–29/12.",
       "proximo": "Andamento das contas e a ação de Flávio Bolsonaro citada em 24/12 (não confirmada na busca).",
@@ -259,7 +261,7 @@
         "flavio_valdemar_eua_reuniao_11",
         "pl_valdemar_viagem_eua_flavio_eduardo_d29"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "13/12: Valdemar se reuniu com Flávio e Eduardo Bolsonaro nos EUA, em encontro conjunto, para discutir a reorganização do PL.",
       "proximo": "Viagem de Valdemar no início de janeiro."
@@ -361,12 +363,13 @@
         "congresso_recesso_23",
         "congresso_pauta_2027_25",
         "alcolumbre_auxilio_moradia_29",
-        "agenda_congresso_2027_governo_31"
+        "agenda_congresso_2027_governo_31",
+        "lula_veto_ldo_universidades_0101"
       ],
-      "verificada": "2027-01-01-11h",
-      "fato_novo": false,
-      "ultimo_fato": "31/12, 11h: CNN Brasil (27/12) detalha a agenda do governo no Congresso para 2027: tarifa zero (PEC de R$ 12 bi em emendas), marco da IA adiado, MP das bets vence em 4/3; retomada em 1/2 e votações a partir de 15/2.",
-      "proximo": "Eleição das Mesas em fevereiro; prazo da MP das bets (4/3)."
+      "verificada": "2027-01-02-07h",
+      "fato_novo": true,
+      "ultimo_fato": "01/01: deputados criticam veto de Lula à proteção contra bloqueio na LDO; Congresso pode derrubar o veto, sem data.",
+      "proximo": "Sessão do Congresso para analisar vetos após a volta do recesso."
     },
     {
       "id": "seguranca-publica",
@@ -421,7 +424,7 @@
         "pgr_instituto_mendonca_venda_influencia_10",
         "moro_gilmar_depoimento_calunia_11"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "03/12: última norma datada encontrada na busca (MP 1.405/2026); conteúdo a conferir.",
       "proximo": "Estruturação da pasta e nomeações.",
@@ -449,7 +452,7 @@
         "hora_extra_divisor_21",
         "escala_6x1_transicao_natal_06b"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "O eSocial abriu o registro das novas jornadas, com prazo para empregadores informarem as mudanças até 15 de janeiro de 2027, segundo o gov.br e a imprensa de economia.",
       "proximo": "Prazo de 15/1 para atualizar jornadas no eSocial; acompanhar as regras de aplicação."
@@ -639,12 +642,13 @@
         "dolar_cuba_mercado_d28",
         "embraer_tarifa_eua_31",
         "eua_waltz_porta_voz_06",
-        "bndes_tr_lei_15617_31"
+        "bndes_tr_lei_15617_31",
+        "petroleo_ira_mercado_0201"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": true,
-      "ultimo_fato": "31/12: Ibovespa fecha 2026 com alta de 4,71% e dólar a R$ 5,72; desoneração da gasolina prorrogada; MEIs com dívidas perdoadas a partir de 1º/01.",
-      "proximo": "Copom em 26 e 27/01; novas regras de 2027.",
+      "ultimo_fato": "02/01: petróleo reabre no domingo (3) à noite sob o efeito da ofensiva contra o Irã; Brent fechou 2026 a US$ 90,33; B3 e câmbio só na segunda (4).",
+      "proximo": "Abertura dos mercados em 3 e 4/01.",
       "ultimo": "Em 4/12 o dólar fechou em alta, na faixa de R$ 5,70, com o payroll dos EUA e o adiamento do pacote fiscal; o Ibovespa recuou."
     },
     {
@@ -659,7 +663,7 @@
         "eua_censo_imigrantes_13",
         "eua_epstein_processos_19"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "Não localizei, nas buscas desta passada, assinatura nova do decreto de Trump sobre voto pelo correio e urnas; a promessa foi anunciada em fevereiro e segue sem data confirmada.",
       "proximo": "Confirmar se o decreto é assinado e publicado.",
@@ -724,8 +728,8 @@
         "finlandia_objeto_abatido_russia_26",
         "ue_proibe_gnl_russia_0101"
       ],
-      "verificada": "2027-01-01-19h",
-      "fato_novo": true,
+      "verificada": "2027-01-02-07h",
+      "fato_novo": false,
       "ultimo_fato": "01/01 (19h): entrou em vigor a proibição da UE à importação de GNL russo transportado por navios; a próxima etapa do bloco são os gasodutos (DW Brasil).",
       "proximo": "Prazo da UE para proibir importações de gás russo por gasodutos; negociação de paz sem data."
     },
@@ -761,8 +765,8 @@
         "brasil_israel_obuseiros_atmos_elbit_26",
         "netanyahu_residencia_eisenkot_30"
       ],
-      "verificada": "2027-01-01-11h",
-      "fato_novo": true,
+      "verificada": "2027-01-02-07h",
+      "fato_novo": false,
       "ultimo_fato": "Netanyahu segue na residência oficial; prazo de saída em 10/01; Eisenkot só muda em 2027 (Ynet).",
       "proximo": "Saída de Netanyahu até 10/01."
     },
@@ -806,7 +810,7 @@
       "ultimo_fato": "1º/12: PF e Interpol firmam força-tarefa contra o crime organizado na América do Sul; não achei operação de 22–29/12.",
       "proximo": "Operações coordenadas, sem data.",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -824,7 +828,7 @@
       "ultimo_fato": "22/12: o Senado do Chile ratificou Juan Andrés Fontaine como consejero do Banco Central; Kast o indicou em 16/12.",
       "proximo": "Posse de Fontaine (data não encontrada).",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -841,7 +845,7 @@
       "ultimo_fato": "21/12: Foro Penal contabiliza mais de 1.500 presos políticos liberados em 2026; 243 foram soltos após o indulto (20/12).",
       "proximo": "Nova rodada de soltura e a lista do indulto.",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -857,7 +861,7 @@
       "ultimo_fato": "O governo de Minas pediu ao STF uma mesa de conciliação para negociar ativos do Propag com a União; a ação está suspensa desde fevereiro por 180 dias.",
       "proximo": "Decisão do STF sobre a mesa de conciliação; Gilmar deu ao estado até março para comprovar a meta de ensino técnico.",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -885,7 +889,7 @@
       "ultimo_fato": "22/12: Polícia Civil e Gaeco fazem operação contra o PCC em SP; não confirmada a ligação com a Operação Pastelaria (matérias de 02–03/12).",
       "proximo": "Verificar se a operação de 22/12 é desdobramento da Pastelaria.",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -899,7 +903,7 @@
       "ultimo_fato": "2/12: primeiro leilão de baterias da Aneel contratou 2,17 GW, com deságio de 53,58% e R$ 14,9 bi em investimentos estimados.",
       "proximo": "Assinatura dos contratos de 15 anos.",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -912,7 +916,7 @@
       "ultimo_fato": "Reportagens da Agência Câmara indicam que o PL Antifacção foi aprovado na Câmara e aguarda sanção; a CCJ do Senado concluiu a PEC da Segurança em 14/10/2026 e o texto foi ao Plenário. Sem fato novo desde 29/12.",
       "proximo": "Definição da data da nova votação.",
       "aberta": true,
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false
     },
     {
@@ -946,7 +950,7 @@
         "co_brb_fux_homologa_19",
         "df_brb_lei_estatal_sancionada_25"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "A Caixa descartou a compra do BRB (14/12); o governo do DF sancionou lei que cria estatal para assumir R$ 24 bilhões em obrigações do banco e a Agência Brasil informa que o BRB continuará público.",
       "proximo": "Acompanhar a estatal e a decisão sobre federalização ou venda."
@@ -962,7 +966,7 @@
         "libano_hezbollah_protestos_08",
         "lib_hezbollah_greve_08"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "Israel anunciou a morte de outro comandante do Hezbollah e realizou novos ataques no Líbano; o grupo alertou para consequências graves (27/12).",
       "proximo": "Quem assume o comando militar do Hezbollah e a reação do governo libanês."
@@ -976,7 +980,7 @@
         "ma_juscelino_filho_dino_codevasf_21",
         "juscelino_filho_stf_15_14"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "14/12: o STF adiou o julgamento da ação contra Juscelino Filho por desvio de emendas; não achei fato de 22–29/12.",
       "proximo": "Nova data na Primeira Turma."
@@ -989,7 +993,7 @@
       "materias": [
         "rio_bonito_prefeito_morto_09"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "31/12: Polícia Civil cumpre mandados contra o presidente da Câmara de Rio Bonito e o relator do impeachment de Marcos Abrahão, em Rio Bonito e Maricá; a suspeita é de articulação do crime.",
       "proximo": "Análise do material apreendido; eventual participação dos vereadores."
@@ -1004,7 +1008,7 @@
         "stf_ameacas_anti_impetum_24",
         "posse_ataques_grupo_extremista_23"
       ],
-      "verificada": "2027-01-01-11h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": false,
       "ultimo_fato": "27/12: a PF prendeu um advogado investigado por incitar ataques contra Lula e apoiadores durante a posse; as fontes divergem sobre a cidade (DF ou Uberlândia).",
       "proximo": "Confirmar cidade, vínculo e data da prisão."
@@ -1035,74 +1039,75 @@
         "eua_cuba_cia_drones_0101",
         "cuba_especialistas_ilegal_0101",
         "cuba_escudo_americas_declaracao_0101",
-        "rubio_vance_sucessao_0101"
+        "rubio_vance_sucessao_0101",
+        "cuba_eua_delcy_mediadora_0201"
       ],
-      "verificada": "2027-01-01-19h",
+      "verificada": "2027-01-02-07h",
       "fato_novo": true,
-      "ultimo_fato": "01/01 (19h): Cuba abriu à imprensa estrangeira a base bombardeada pelos EUA e mostrou dois modelos de drones, negando programa de ataque (g1); mais de 100 juristas dos EUA classificaram o ataque como ilegal (Agência Brasil, 1/1).",
-      "proximo": "Reação do Congresso americano ao apelo dos juristas; desdobramentos no Conselho de Segurança da ONU."
+      "ultimo_fato": "02/01: coluna Painel (Folha) informa que os EUA querem Delcy Rodríguez como mediadora com Cuba; Trump disse que os Castros podem deixar o país (BBC Brasil, 01/01).",
+      "proximo": "Resposta de Havana; novas ações militares dos EUA."
     }
   ],
   "varredura": [
     {
       "tema": "Mundo: chefes de Estado e governo (queda, renúncia, impeachment, golpe, prisão, morte, doença)",
-      "feita": "2027-01-01-19h",
-      "achado": "Sem queda, renúncia ou prisão de chefe de Estado nos textos lidos na passada 3 (19h)."
+      "feita": "2027-01-02-07h",
+      "achado": "Sem queda, renúncia ou prisão de chefe de Estado nas leituras de 02/01 (07h); Jalili, ex-negociador nuclear, dado como morto pela TV iraniana, sem confirmação."
     },
     {
       "tema": "Mundo: vizinhos sul-americanos (Argentina, Paraguai, Uruguai, Chile, Bolívia, Peru, Colômbia, Venezuela, Equador) no veículo local",
-      "feita": "2027-01-01-19h",
-      "achado": "Argentina: Milei afirma que será reeleito em outubro sem abandonar a austeridade (Jornal de Brasília, 1/1). Cuba: base bombardeada mostrada a jornalistas (g1, 1/1)."
+      "feita": "2027-01-02-07h",
+      "achado": "Cuba: EUA querem Delcy Rodríguez como mediadora (Folha); Venezuela: um ano da captura de Maduro."
     },
     {
       "tema": "Mundo: guerras e conflitos (Ucrânia, Oriente Médio, Sudão, outros) e diplomacia",
-      "feita": "2027-01-01-19h",
-      "achado": "Irã: Trump diz não ter planos imediatos de nova ofensiva (Poder360, 1/1). Ucrânia: UE proíbe importação de GNL russo por navios a partir de 1/1 (DW). Cuba: 100+ juristas dos EUA dizem que o ataque é ilegal (Agência Brasil)."
+      "feita": "2027-01-02-07h",
+      "achado": "Irã: EUA e Israel retomaram ataques (01/01 noite); espaço aéreo fechado; Jalili dado como morto pela TV iraniana. Cuba: EUA querem Delcy como mediadora. Gaza: saldo de ao menos 15 mortos no Ano Novo."
     },
     {
       "tema": "Mundo: EUA, China, Europa e Ásia: decisões de governo, eleições, protestos, greves",
-      "feita": "2027-01-01-19h",
-      "achado": "EUA: aéreas pedem que Trump não aplique tarifa de 10% sobre aviões brasileiros, incluindo o Embraer E175 (Veja, 1/1). Rubio é destaque no caso Cuba e Vance fica à margem (BBC Brasil)."
+      "feita": "2027-01-02-07h",
+      "achado": "Salário mínimo de R$ 1.743 em vigor, multas digitais, Mega da Virada, petróleo; sem decisão nova do Banco Central ou do STF (recesso)."
     },
     {
       "tema": "Mundo: economia e finanças (bancos centrais, crises bancárias, calotes, bolsas, petróleo)",
-      "achado": "Petróleo subiu mais de 40% em 2026 (Folha). Ibovespa fechou 2026 com alta de 4,71%.",
-      "feita": "2027-01-01-11h"
+      "achado": "Salário mínimo de R$ 1.743 em vigor, multas digitais, Mega da Virada, petróleo; sem decisão nova do Banco Central ou do STF (recesso).",
+      "feita": "2027-01-02-07h"
     },
     {
       "tema": "Política: Planalto (decisões, ministérios, viagens, pronunciamentos)",
-      "feita": "2027-01-01-19h",
-      "achado": "Lula vetou na quinta (31) trechos da LDO 2027 que protegiam universidades e poupavam Congresso e Judiciário de cortes; o veto já vale (g1, Veja, NSC)."
+      "feita": "2027-01-02-07h",
+      "achado": "Veto da LDO criticado por deputados; Fux propõe extinguir turmas do STF; programação da posse (5/01); Marina e Janones."
     },
     {
       "tema": "Política: Congresso (plenário, CCJ, CPIs, vetos, MPs) pela Agência Câmara e Agência Senado",
-      "feita": "2027-01-01-19h",
-      "achado": "O veto de Lula à LDO 2027 será analisado pelo Congresso, que pode derrubá-lo (g1, 1/1)."
+      "feita": "2027-01-02-07h",
+      "achado": "Veto da LDO criticado por deputados; Fux propõe extinguir turmas do STF; programação da posse (5/01); Marina e Janones."
     },
     {
       "tema": "Política: Judiciário (STF, STJ, TSE, TCU, PGR, PF, operações)",
-      "feita": "2027-01-01-19h",
-      "achado": "Vorcaro teve alta hospitalar na quinta (31) e voltou à Papudinha (A Crítica, 31/12)."
+      "feita": "2027-01-02-07h",
+      "achado": "Veto da LDO criticado por deputados; Fux propõe extinguir turmas do STF; programação da posse (5/01); Marina e Janones."
     },
     {
       "tema": "Política: partidos, eleições, pesquisas (Quaest, Datafolha, AtlasIntel) e bastidores",
-      "feita": "2027-01-01-11h",
-      "achado": "Datafolha: 21% esperam 2027 pior, maior índice desde 2020."
+      "feita": "2027-01-02-07h",
+      "achado": "Veto da LDO criticado por deputados; Fux propõe extinguir turmas do STF; programação da posse (5/01); Marina e Janones."
     },
     {
       "tema": "Economia: Banco Central, Fazenda, mercado, indicadores e balanços",
-      "feita": "2027-01-01-11h",
-      "achado": "Copom em 26 e 27/01. Perdão das dívidas do MEI começa em 1º/01 (gov.br)."
+      "feita": "2027-01-02-07h",
+      "achado": "Salário mínimo de R$ 1.743 em vigor, multas digitais, Mega da Virada, petróleo; sem decisão nova do Banco Central ou do STF (recesso)."
     },
     {
       "tema": "Regiões: cada sub-região (RJ, SP, MG, Nordeste, Sul, Norte, Centro-Oeste) em ao menos 3 veículos locais",
-      "feita": "2027-01-01-11h",
-      "achado": "NE: desabamento em Salvador (nova). RJ: Búzios atualizado. SP e MG sem nova matéria verificada nesta passada."
+      "feita": "2027-01-02-07h",
+      "achado": "Apagões no Rio e no RS, naufrágio em Arraial do Cabo, temporal em Laguna (SC), Copasa (MG), BRB (DF), tarifas do Recife."
     },
     {
       "tema": "Pautas abertas: pesquisa de fato novo em cada pauta P0 e P1 acima",
-      "feita": "2027-01-01-11h",
-      "achado": "Fato novo verificado em Cuba e Lula (atualizadas). Demais pautas sem fato novo lido nesta passada."
+      "feita": "2027-01-02-07h",
+      "achado": "Salário mínimo de R$ 1.743 em vigor, multas digitais, Mega da Virada, petróleo; sem decisão nova do Banco Central ou do STF (recesso)."
     }
   ]
 }
